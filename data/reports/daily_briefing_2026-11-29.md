@@ -1,5 +1,5 @@
 # Daily Indian Market AI Intelligence Briefing
-**Generated:** 2026-11-29 09:15:02 | **Powered by Stock AI Agent (CIO Intelligence)**
+**Generated:** 2026-11-29 18:00:02 | **Powered by Stock AI Agent (CIO Intelligence)**
 
 ---
 ## 1. Domestic & Global Market Overview
@@ -54,7 +54,7 @@
 | **ACUTAAS** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹3850.07 — ₹4095.37) | ₹4075.0 | ₹4564.0 | ₹5379.0 | ₹3583.47 |
 | **RUBICON** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹1695.7 — ₹1879.35) | ₹1870.0 | ₹2094.4 | ₹2468.4 | ₹1630.66 |
 | **RADICO** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹4540.1 — ₹4669.83) | ₹4646.6 | ₹5204.19 | ₹6133.51 | ₹4404.52 |
-| **GROWW** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹214.27 — ₹223.61) | ₹222.5 | ₹249.2 | ₹293.7 | ₹202.89 |
+| **IGIL** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹414.54 — ₹431.8) | ₹429.65 | ₹481.21 | ₹567.14 | ₹379.69 |
 | **LAURUSLABS** | Turnaround Growth & 52W Breakout | Active Breakout / Buy on Dip (₹2,280 - ₹2,320) | ₹2504.4 | ₹2650.0 | ₹3200.0 | ₹2180.0 |
 | **BSE** | Market Share Re-Rating & Derivative Boom | Pullback Buy Zone near 20-EMA | ₹3945.0 | ₹4400.0 | ₹5200.0 | ₹3520.0 |
 | **TRENT** | Structural Trend Compounder | Accumulate on 20/50 EMA Pullbacks | ₹3273.0 | ₹3652.7 | ₹4383.3 | ₹2954.0 |
@@ -82,7 +82,7 @@
 | **MCX** | ₹3900.0 | 9.3/10 | 76.48 | ₹4368.0 | ₹3348.01 | 1:0.85 |
 | **EMCURE** | ₹2302.0 | 9.3/10 | 60.83 | ₹2578.24 | ₹2046.87 | 1:1.08 |
 | **CEMPRO** | ₹1398.9 | 9.3/10 | 70.32 | ₹1566.77 | ₹1270.99 | 1:1.31 |
-| **GROWW** | ₹222.5 | 9.3/10 | 48.44 | ₹249.2 | ₹202.89 | 1:1.36 |
+| **IGIL** | ₹429.65 | 9.3/10 | 60.26 | ₹481.21 | ₹379.69 | 1:1.03 |
 
 ## 5. Curated Mutual Fund Recommendations & Rationale
 | Fund Name | Category | 1Y Return | 3Y CAGR | 5Y CAGR | Sharpe | Key Rationale |
