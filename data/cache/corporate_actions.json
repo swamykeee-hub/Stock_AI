@@ -1,6 +1,16 @@
 {
-  "timestamp": "2026-11-28 18:06:50",
+  "timestamp": "2026-11-29 08:48:12",
   "dividends": [
+    {
+      "stock_name": "Altius Telecom",
+      "symbol": "DIT03",
+      "event_type": "Dividend - Return on ",
+      "ex_date": "30/11/2026",
+      "dividend_amount": "\u20b92.58",
+      "cmp": "\u20b9176.25",
+      "estimated_yield": "1.46%",
+      "announcement_date": "19/11/2026"
+    },
     {
       "stock_name": "Altius Telecom",
       "symbol": "DIT03",
@@ -10,6 +20,16 @@
       "cmp": "\u20b9176.25",
       "estimated_yield": "\u2014",
       "announcement_date": "19/11/2026"
+    },
+    {
+      "stock_name": "Altius Telecom",
+      "symbol": "DIT03",
+      "event_type": "Dividend - Return of ",
+      "ex_date": "30/11/2026",
+      "dividend_amount": "\u20b91.46",
+      "cmp": "\u20b9176.25",
+      "estimated_yield": "0.83%",
+      "announcement_date": "20/11/2026"
     },
     {
       "stock_name": "Patanjali Foods",
@@ -24,20 +44,20 @@
   ],
   "earnings": [
     {
-      "date": "28 Nov",
-      "stock_name": "EBIX",
-      "symbol": "TE03",
+      "date": "17 Nov",
+      "stock_name": "Core4 Engineers",
+      "symbol": "CORE4",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b914.29",
-      "market_cap": "\u20b9306.23 Cr"
+      "ltp": "\u20b982.90",
+      "market_cap": "\u20b9171 Cr"
     },
     {
-      "date": "28 Nov",
-      "stock_name": "A F Enterprises",
-      "symbol": "AFE01",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b91.78",
-      "market_cap": "\u20b93.45 Cr"
+      "date": "18 Nov",
+      "stock_name": "Tata Consumer Products",
+      "symbol": "TATACONSUM",
+      "result_type": "Board Meeting / Results",
+      "ltp": "\u20b9942.50",
+      "market_cap": "\u20b987,500 Cr"
     }
   ],
   "splits_and_actions": [
@@ -58,5 +78,5 @@
       "announcement_date": "06/11/2026"
     }
   ],
-  "total_events": 6
+  "total_events": 8
 }
