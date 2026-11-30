@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29 18:03:26",
+  "timestamp": "2026-11-30 08:51:00",
   "dividends": [
     {
       "stock_name": "Altius Telecom",
@@ -44,20 +44,28 @@
   ],
   "earnings": [
     {
-      "date": "17 Nov",
-      "stock_name": "Core4 Engineers",
-      "symbol": "CORE4",
+      "date": "30 Nov",
+      "stock_name": "RBM Infracon",
+      "symbol": "RI45",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b982.90",
-      "market_cap": "\u20b9171 Cr"
+      "ltp": "\u20b9196.10",
+      "market_cap": "\u20b9208.51 Cr"
     },
     {
-      "date": "18 Nov",
-      "stock_name": "Tata Consumer Products",
-      "symbol": "TATACONSUM",
-      "result_type": "Board Meeting / Results",
-      "ltp": "\u20b9942.50",
-      "market_cap": "\u20b987,500 Cr"
+      "date": "30 Nov",
+      "stock_name": "GSM Foils",
+      "symbol": "GFL01",
+      "result_type": "Q2 FY26-27",
+      "ltp": "\u20b947.00",
+      "market_cap": "\u20b966.24 Cr"
+    },
+    {
+      "date": "30 Nov",
+      "stock_name": "Nova Iron & Steel",
+      "symbol": "NIS",
+      "result_type": "Q2 FY26-27",
+      "ltp": "\u20b913.50",
+      "market_cap": "\u20b948.79 Cr"
     }
   ],
   "splits_and_actions": [
@@ -78,5 +86,5 @@
       "announcement_date": "06/11/2026"
     }
   ],
-  "total_events": 8
+  "total_events": 9
 }

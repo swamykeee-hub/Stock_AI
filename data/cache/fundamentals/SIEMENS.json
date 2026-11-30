@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "is_consolidated": true,
-  "score": 6.4,
+  "score": 5.8,
   "quality_score": 6.9,
-  "inflection_score": 7.6,
+  "inflection_score": 6.0,
   "valuation_score": 3.2,
   "metrics": {
     "market_cap_cr": "128025",
@@ -23,19 +23,19 @@
     "roce_num": 21.4,
     "roe_num": 19.2,
     "pb_num": 8.1,
-    "peg_ratio": "3.65",
-    "peg_num": 3.65
+    "peg_ratio": "11.99",
+    "peg_num": 11.99
   },
   "ranges": {
-    "sales_cagr_3y": 15.0,
-    "sales_cagr_5y": 20.0,
+    "sales_cagr_3y": 1.0,
+    "sales_cagr_5y": 11.0,
     "sales_growth_ttm": 15.0,
-    "profit_cagr_3y": 23.0,
-    "profit_cagr_5y": 30.0,
+    "profit_cagr_3y": 7.0,
+    "profit_cagr_5y": 19.0,
     "profit_growth_ttm": -8.0,
     "roe_3y": 17.0,
     "roe_5y": 16.0,
-    "price_cagr_3y": 20.0,
+    "price_cagr_3y": 19.0,
     "price_cagr_5y": 24.0
   },
   "inflection": {
@@ -76,14 +76,14 @@
   "strengths": [
     "Strong Capital Return (ROCE: 21.4%)",
     "Fortress Balance Sheet (D/E: 0.02x)",
-    "Multi-Year Profit Compounding (3Y CAGR: +23%)",
     "Expanding ROCE Efficiency (+5.0% YoY)",
-    "Capex Capacity Runway Active (CWIP: \u20b9314 Cr)"
+    "Capex Capacity Runway Active (CWIP: \u20b9314 Cr)",
+    "Company is almost debt free."
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: 0.33x)",
-    "Expensive Valuation vs Growth (PEG: 3.65x)",
+    "Expensive Valuation vs Growth (PEG: 11.99x)",
     "Stock is trading at 8.10 times its book value",
-    "Earnings include an other income of Rs.2,203 Cr."
+    "The company has delivered a poor sales growth of 10.7% over past five years."
   ]
 }

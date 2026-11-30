@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "is_consolidated": false,
+  "is_consolidated": true,
   "score": 5.8,
   "quality_score": 10.0,
   "inflection_score": 1.0,
@@ -28,22 +28,22 @@
   },
   "ranges": {
     "sales_cagr_3y": 14.0,
-    "sales_cagr_5y": 46.0,
+    "sales_cagr_5y": null,
     "sales_growth_ttm": 17.0,
     "profit_cagr_3y": 12.0,
-    "profit_cagr_5y": 54.0,
+    "profit_cagr_5y": null,
     "profit_growth_ttm": 3.0,
     "roe_3y": 37.0,
-    "roe_5y": 39.0,
+    "roe_5y": null,
     "price_cagr_3y": -13.0,
-    "price_cagr_5y": -10.0
+    "price_cagr_5y": -11.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 16.0,
-    "qtr_pat_qoq_pct": -20.3,
-    "qtr_pat_yoy_pct": -23.1,
-    "qtr_pat_prev_yoy_pct": 0.0,
-    "qtr_eps_yoy_pct": -23.0,
+    "qtr_pat_qoq_pct": -20.0,
+    "qtr_pat_yoy_pct": -22.8,
+    "qtr_pat_prev_yoy_pct": -0.3,
+    "qtr_eps_yoy_pct": -23.1,
     "opm_latest_pct": 31.0,
     "opm_year_ago_pct": 35.0,
     "opm_expansion_bps": -400.0,
@@ -59,8 +59,8 @@
     "cwip_cr": 47.0,
     "cwip_growth_pct": 11.9,
     "cwip_to_fixed_assets_pct": 5.5,
-    "cfo_latest_cr": 1274.0,
-    "fcf_latest_cr": 1197.0,
+    "cfo_latest_cr": 1273.0,
+    "fcf_latest_cr": 1196.0,
     "cfo_ebitda_pct": 109.0,
     "cfo_to_pat_3y": 0.78,
     "promoter_pct": 62.4,
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Operating Margin Compression (-400 bps YoY)",
-    "Quarterly Earnings Contraction (-23.1% YoY)",
+    "Quarterly Earnings Contraction (-22.8% YoY)",
     "Institutional Distribution (FII+DII -3.4% over 4Q)",
     "Stock is trading at 7.55 times its book value"
   ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "is_consolidated": false,
+  "is_consolidated": true,
   "score": 6.6,
   "quality_score": 3.3,
   "inflection_score": 10.0,
@@ -28,15 +28,15 @@
   },
   "ranges": {
     "sales_cagr_3y": 20.0,
-    "sales_cagr_5y": 24.0,
+    "sales_cagr_5y": 20.0,
     "sales_growth_ttm": 18.0,
     "profit_cagr_3y": -2.0,
-    "profit_cagr_5y": 40.0,
+    "profit_cagr_5y": 42.0,
     "profit_growth_ttm": 1087.0,
     "roe_3y": 14.0,
     "roe_5y": 14.0,
     "price_cagr_3y": -16.0,
-    "price_cagr_5y": 13.0
+    "price_cagr_5y": 14.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 26.3,
@@ -60,7 +60,7 @@
     "cwip_growth_pct": 0.0,
     "cwip_to_fixed_assets_pct": 0.0,
     "cfo_latest_cr": -2770.0,
-    "fcf_latest_cr": -2788.0,
+    "fcf_latest_cr": -2787.0,
     "cfo_ebitda_pct": null,
     "cfo_to_pat_3y": -2.32,
     "promoter_pct": 63.83,
@@ -77,8 +77,7 @@
     "Sharp Margin Inflection (OPM +2400 bps YoY)",
     "Explosive Quarterly PAT Surge (+298.4% YoY)",
     "Smart Money Accumulation (FII+DII +2.9% over 4Q)",
-    "Deep GARP Value (PEG: 0.01x)",
-    "Company's median sales growth is 31.0% of last 10 years"
+    "Deep GARP Value (PEG: 0.01x)"
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -2.32x)",

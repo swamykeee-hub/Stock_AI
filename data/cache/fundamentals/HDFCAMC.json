@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
-  "is_consolidated": false,
-  "score": 8.4,
+  "is_consolidated": true,
+  "score": 8.0,
   "quality_score": 10.0,
-  "inflection_score": 7.4,
+  "inflection_score": 6.1,
   "valuation_score": 6.8,
   "metrics": {
     "market_cap_cr": "116157",
@@ -28,25 +28,25 @@
   },
   "ranges": {
     "sales_cagr_3y": 23.0,
-    "sales_cagr_5y": 16.0,
+    "sales_cagr_5y": null,
     "sales_growth_ttm": 15.0,
     "profit_cagr_3y": 26.0,
-    "profit_cagr_5y": 17.0,
-    "profit_growth_ttm": 9.0,
+    "profit_cagr_5y": null,
+    "profit_growth_ttm": 8.0,
     "roe_3y": 32.0,
-    "roe_5y": 30.0,
+    "roe_5y": null,
     "price_cagr_3y": 23.0,
-    "price_cagr_5y": 17.0
+    "price_cagr_5y": 16.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 14.0,
     "qtr_pat_qoq_pct": -10.5,
-    "qtr_pat_yoy_pct": 4.5,
-    "qtr_pat_prev_yoy_pct": 12.0,
-    "qtr_eps_yoy_pct": 4.2,
-    "opm_latest_pct": 80.0,
+    "qtr_pat_yoy_pct": 4.3,
+    "qtr_pat_prev_yoy_pct": 11.9,
+    "qtr_eps_yoy_pct": 3.9,
+    "opm_latest_pct": 79.0,
     "opm_year_ago_pct": 78.0,
-    "opm_expansion_bps": 200.0,
+    "opm_expansion_bps": 100.0,
     "is_sequential_pat_accel": false,
     "is_financial_sector": false
   },
@@ -59,8 +59,8 @@
     "cwip_cr": 0.0,
     "cwip_growth_pct": -100.0,
     "cwip_to_fixed_assets_pct": 0.0,
-    "cfo_latest_cr": 2530.0,
-    "fcf_latest_cr": 2508.0,
+    "cfo_latest_cr": 2528.0,
+    "fcf_latest_cr": 2506.0,
     "cfo_ebitda_pct": 88.0,
     "cfo_to_pat_3y": 0.86,
     "promoter_pct": 52.29,
@@ -78,7 +78,7 @@
     "Superior ROE: 32.9%",
     "Fortress Balance Sheet (D/E: 0.00x)",
     "Cash Generative Profits (CFO/EBITDA: 88%)",
-    "Expanding Operating Margins (+200 bps)"
+    "Multi-Year Profit Compounding (3Y CAGR: +26%)"
   ],
   "red_flags": [
     "Stock is trading at 13.5 times its book value"
