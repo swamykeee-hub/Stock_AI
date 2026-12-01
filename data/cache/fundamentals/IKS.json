@@ -6,23 +6,23 @@
   "inflection_score": 7.2,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "27767",
-    "current_price": "1618",
-    "stock_pe": "34.7",
+    "market_cap_cr": "27700",
+    "current_price": "1614",
+    "stock_pe": "34.6",
     "book_value": "195",
     "dividend_yield_pct": "0",
     "roce_pct": "31.5",
     "roe_pct": "31.4",
     "debt_to_equity": "1.78",
     "face_value": "1",
-    "pb_ratio": "8.30",
-    "market_cap_num": 27767.0,
-    "current_price_num": 1618.0,
-    "pe_num": 34.7,
+    "pb_ratio": "8.28",
+    "market_cap_num": 27700.0,
+    "current_price_num": 1614.0,
+    "pe_num": 34.6,
     "book_value_num": 195.0,
     "roce_num": 31.5,
     "roe_num": 31.4,
-    "pb_num": 8.3,
+    "pb_num": 8.28,
     "peg_ratio": "1.12",
     "peg_num": 1.12
   },
@@ -83,7 +83,7 @@
   "red_flags": [
     "Elevated Leverage (D/E: 1.78x)",
     "Operating Margin Compression (-700 bps YoY)",
-    "Stock is trading at 8.15 times its book value",
+    "Stock is trading at 8.32 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend"
   ]
 }

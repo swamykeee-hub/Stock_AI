@@ -6,25 +6,25 @@
   "inflection_score": 5.6,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "18323",
-    "current_price": "166",
-    "stock_pe": "7.76",
+    "market_cap_cr": "17153",
+    "current_price": "156",
+    "stock_pe": "7.26",
     "book_value": "159",
     "dividend_yield_pct": "0",
     "roce_pct": "5.84",
     "roe_pct": "15.4",
     "debt_to_equity": "N/A",
     "face_value": "1",
-    "pb_ratio": "1.04",
-    "market_cap_num": 18323.0,
-    "current_price_num": 166.0,
-    "pe_num": 7.76,
+    "pb_ratio": "0.98",
+    "market_cap_num": 17153.0,
+    "current_price_num": 156.0,
+    "pe_num": 7.26,
     "book_value_num": 159.0,
     "roce_num": 5.84,
     "roe_num": 15.4,
-    "pb_num": 1.04,
-    "peg_ratio": "0.30",
-    "peg_num": 0.3
+    "pb_num": 0.98,
+    "peg_ratio": "0.28",
+    "peg_num": 0.28
   },
   "ranges": {
     "sales_cagr_3y": 12.0,
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 13.0,
     "roe_3y": 16.0,
     "roe_5y": 14.0,
-    "price_cagr_3y": 15.0,
-    "price_cagr_5y": 35.0
+    "price_cagr_3y": 12.0,
+    "price_cagr_5y": 33.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 13.2,
@@ -56,9 +56,9 @@
     "roce_latest_tbl_pct": null,
     "roce_prev_pct": null,
     "roce_delta_pct": null,
-    "cwip_cr": -0.0,
+    "cwip_cr": 0.0,
     "cwip_growth_pct": -100.0,
-    "cwip_to_fixed_assets_pct": -0.0,
+    "cwip_to_fixed_assets_pct": 0.0,
     "cfo_latest_cr": -1126.0,
     "fcf_latest_cr": -1595.0,
     "cfo_ebitda_pct": null,
@@ -76,8 +76,8 @@
   "strengths": [
     "Multi-Year Profit Compounding (3Y CAGR: +26%)",
     "Smart Money Accumulation (FII+DII +5.4% over 4Q)",
-    "Deep GARP Value (PEG: 0.30x)",
-    "Stock is trading at 1.04 times its book value",
+    "Deep GARP Value (PEG: 0.28x)",
+    "Stock is trading at 0.98 times its book value",
     "Company has delivered good profit growth of 40.7% CAGR over last 5 years"
   ],
   "red_flags": [

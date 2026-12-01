@@ -6,25 +6,25 @@
   "inflection_score": 4.1,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "14471",
-    "current_price": "455",
-    "stock_pe": "49.7",
+    "market_cap_cr": "14628",
+    "current_price": "460",
+    "stock_pe": "50.2",
     "book_value": "40.2",
     "dividend_yield_pct": "0.93",
     "roce_pct": "39.2",
     "roe_pct": "29.1",
     "debt_to_equity": "0.00",
     "face_value": "1",
-    "pb_ratio": "11.32",
-    "market_cap_num": 14471.0,
-    "current_price_num": 455.0,
-    "pe_num": 49.7,
+    "pb_ratio": "11.44",
+    "market_cap_num": 14628.0,
+    "current_price_num": 460.0,
+    "pe_num": 50.2,
     "book_value_num": 40.2,
     "roce_num": 39.2,
     "roe_num": 29.1,
-    "pb_num": 11.32,
-    "peg_ratio": "1.34",
-    "peg_num": 1.34
+    "pb_num": 11.44,
+    "peg_ratio": "1.36",
+    "peg_num": 1.36
   },
   "ranges": {
     "sales_cagr_3y": 23.0,
@@ -36,7 +36,7 @@
     "roe_3y": 30.0,
     "roe_5y": 25.0,
     "price_cagr_3y": 2.0,
-    "price_cagr_5y": 19.0
+    "price_cagr_5y": 20.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": -3.0,
@@ -83,7 +83,7 @@
   "red_flags": [
     "Operating Margin Compression (-1100 bps YoY)",
     "Quarterly Earnings Contraction (-41.7% YoY)",
-    "Stock is trading at 11.3 times its book value",
+    "Stock is trading at 11.4 times its book value",
     "Debtor days have increased from 71.3 to 109 days."
   ]
 }

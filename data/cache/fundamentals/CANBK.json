@@ -6,25 +6,25 @@
   "inflection_score": 8.5,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "118925",
-    "current_price": "131",
-    "stock_pe": "6.04",
+    "market_cap_cr": "120504",
+    "current_price": "133",
+    "stock_pe": "6.12",
     "book_value": "136",
-    "dividend_yield_pct": "3.2",
+    "dividend_yield_pct": "3.16",
     "roce_pct": "6.55",
     "roe_pct": "18.1",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "0.96",
-    "market_cap_num": 118925.0,
-    "current_price_num": 131.0,
-    "pe_num": 6.04,
+    "pb_ratio": "0.98",
+    "market_cap_num": 120504.0,
+    "current_price_num": 133.0,
+    "pe_num": 6.12,
     "book_value_num": 136.0,
     "roce_num": 6.55,
     "roe_num": 18.1,
-    "pb_num": 0.96,
-    "peg_ratio": "0.26",
-    "peg_num": 0.26
+    "pb_num": 0.98,
+    "peg_ratio": "0.27",
+    "peg_num": 0.27
   },
   "ranges": {
     "sales_cagr_3y": 14.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 6.0,
     "roe_3y": 18.0,
     "roe_5y": 16.0,
-    "price_cagr_3y": 17.0,
+    "price_cagr_3y": 18.0,
     "price_cagr_5y": 26.0
   },
   "inflection": {
@@ -76,9 +76,9 @@
   "strengths": [
     "Sharp Margin Inflection (OPM +600 bps YoY)",
     "Multi-Year Profit Compounding (3Y CAGR: +23%)",
-    "Deep GARP Value (PEG: 0.26x)",
-    "Stock is trading at 0.97 times its book value",
-    "Stock is providing a good dividend yield of 3.20%."
+    "Deep GARP Value (PEG: 0.27x)",
+    "Stock is trading at 0.99 times its book value",
+    "Stock is providing a good dividend yield of 3.13%."
   ],
   "red_flags": [
     "Sub-par ROCE (6.5%)",

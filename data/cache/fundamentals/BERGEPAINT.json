@@ -6,25 +6,25 @@
   "inflection_score": 4.5,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "54435",
-    "current_price": "467",
-    "stock_pe": "43.9",
+    "market_cap_cr": "54621",
+    "current_price": "468",
+    "stock_pe": "44.1",
     "book_value": "60.7",
-    "dividend_yield_pct": "0.86",
+    "dividend_yield_pct": "0.85",
     "roce_pct": "21.6",
     "roe_pct": "17.3",
     "debt_to_equity": "0.15",
     "face_value": "1",
-    "pb_ratio": "7.69",
-    "market_cap_num": 54435.0,
-    "current_price_num": 467.0,
-    "pe_num": 43.9,
+    "pb_ratio": "7.71",
+    "market_cap_num": 54621.0,
+    "current_price_num": 468.0,
+    "pe_num": 44.1,
     "book_value_num": 60.7,
     "roce_num": 21.6,
     "roe_num": 17.3,
-    "pb_num": 7.69,
-    "peg_ratio": "3.66",
-    "peg_num": 3.66
+    "pb_num": 7.71,
+    "peg_ratio": "3.68",
+    "peg_num": 3.68
   },
   "ranges": {
     "sales_cagr_3y": 4.0,
@@ -80,8 +80,8 @@
     "Company has been maintaining a healthy dividend payout of 38.0%"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 3.66x)",
-    "Stock is trading at 7.69 times its book value",
+    "Expensive Valuation vs Growth (PEG: 3.68x)",
+    "Stock is trading at 7.75 times its book value",
     "The company has delivered a poor sales growth of 11.8% over past five years."
   ]
 }

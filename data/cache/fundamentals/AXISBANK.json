@@ -6,25 +6,25 @@
   "inflection_score": 9.5,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "438334",
-    "current_price": "1408",
-    "stock_pe": "14.6",
+    "market_cap_cr": "433871",
+    "current_price": "1393",
+    "stock_pe": "14.5",
     "book_value": "738",
     "dividend_yield_pct": "0.07",
     "roce_pct": "6.24",
     "roe_pct": "13.1",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "1.91",
-    "market_cap_num": 438334.0,
-    "current_price_num": 1408.0,
-    "pe_num": 14.6,
+    "pb_ratio": "1.89",
+    "market_cap_num": 433871.0,
+    "current_price_num": 1393.0,
+    "pe_num": 14.5,
     "book_value_num": 738.0,
     "roce_num": 6.24,
     "roe_num": 13.1,
-    "pb_num": 1.91,
-    "peg_ratio": "0.39",
-    "peg_num": 0.39
+    "pb_num": 1.89,
+    "peg_ratio": "0.38",
+    "peg_num": 0.38
   },
   "ranges": {
     "sales_cagr_3y": 15.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 15.0,
     "roe_3y": 16.0,
     "roe_5y": 14.0,
-    "price_cagr_3y": 12.0,
+    "price_cagr_3y": 8.0,
     "price_cagr_5y": 16.0
   },
   "inflection": {
@@ -76,7 +76,7 @@
   "strengths": [
     "Sharp Margin Inflection (OPM +700 bps YoY)",
     "Multi-Year Profit Compounding (3Y CAGR: +35%)",
-    "Deep GARP Value (PEG: 0.39x)",
+    "Deep GARP Value (PEG: 0.38x)",
     "Company has delivered good profit growth of 29.6% CAGR over last 5 years",
     "Company's working capital requirements have reduced from 49.4 days to 24.6 days"
   ],
