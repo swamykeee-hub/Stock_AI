@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "38248",
-    "current_price": "131",
-    "stock_pe": "255",
+    "market_cap_cr": "40109",
+    "current_price": "138",
+    "stock_pe": "268",
     "book_value": "16.1",
     "dividend_yield_pct": "0",
     "roce_pct": "3.99",
     "roe_pct": "-0.63",
     "debt_to_equity": "0.21",
     "face_value": "1",
-    "pb_ratio": "8.14",
-    "market_cap_num": 38248.0,
-    "current_price_num": 131.0,
-    "pe_num": 255.0,
+    "pb_ratio": "8.57",
+    "market_cap_num": 40109.0,
+    "current_price_num": 138.0,
+    "pe_num": 268.0,
     "book_value_num": 16.1,
     "roce_num": 3.99,
     "roe_num": -0.63,
-    "pb_num": 8.14,
-    "peg_ratio": "1.51",
-    "peg_num": 1.51
+    "pb_num": 8.57,
+    "peg_ratio": "1.59",
+    "peg_num": 1.59
   },
   "ranges": {
     "sales_cagr_3y": 74.0,
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Sub-par ROCE (4.0%)",
-    "Stock is trading at 8.14 times its book value",
+    "Stock is trading at 8.51 times its book value",
     "Earnings include an other income of Rs.278 Cr."
   ]
 }

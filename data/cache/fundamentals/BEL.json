@@ -6,7 +6,7 @@
   "inflection_score": 7.5,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "300761",
+    "market_cap_cr": "300432",
     "current_price": "411",
     "stock_pe": "47",
     "book_value": "35.9",
@@ -16,7 +16,7 @@
     "debt_to_equity": "0.00",
     "face_value": "1",
     "pb_ratio": "11.45",
-    "market_cap_num": 300761.0,
+    "market_cap_num": 300432.0,
     "current_price_num": 411.0,
     "pe_num": 47.0,
     "book_value_num": 35.9,
@@ -81,7 +81,7 @@
     "Reasonable GARP Multiple (PEG: 1.74x)"
   ],
   "red_flags": [
-    "Stock is trading at 11.4 times its book value",
+    "Stock is trading at 11.5 times its book value",
     "Company has high debtors of 170 days.",
     "Working capital days have increased from 79.4 days to 135 days"
   ]

@@ -6,25 +6,25 @@
   "inflection_score": 7.6,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "1144851",
-    "current_price": "1593",
-    "stock_pe": "19.4",
+    "market_cap_cr": "1209523",
+    "current_price": "1685",
+    "stock_pe": "20.5",
     "book_value": "540",
-    "dividend_yield_pct": "0.75",
+    "dividend_yield_pct": "0.71",
     "roce_pct": "7.18",
     "roe_pct": "15.9",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "2.95",
-    "market_cap_num": 1144851.0,
-    "current_price_num": 1593.0,
-    "pe_num": 19.4,
+    "pb_ratio": "3.12",
+    "market_cap_num": 1209523.0,
+    "current_price_num": 1685.0,
+    "pe_num": 20.5,
     "book_value_num": 540.0,
     "roce_num": 7.18,
     "roe_num": 15.9,
-    "pb_num": 2.95,
-    "peg_ratio": "0.91",
-    "peg_num": 0.91
+    "pb_num": 3.12,
+    "peg_ratio": "0.96",
+    "peg_num": 0.96
   },
   "ranges": {
     "sales_cagr_3y": 17.0,
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 11.0,
     "roe_3y": 17.0,
     "roe_5y": 17.0,
-    "price_cagr_3y": 19.0,
-    "price_cagr_5y": 17.0
+    "price_cagr_3y": 21.0,
+    "price_cagr_5y": 18.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 16.2,
@@ -75,12 +75,12 @@
   },
   "strengths": [
     "Expanding Operating Margins (+200 bps)",
-    "Deep GARP Value (PEG: 0.91x)"
+    "Deep GARP Value (PEG: 0.96x)"
   ],
   "red_flags": [
     "Sub-par ROCE (7.2%)",
     "Institutional Distribution (FII+DII -14.2% over 4Q)",
-    "Stock is trading at 2.95 times its book value",
+    "Stock is trading at 3.12 times its book value",
     "Company has low interest coverage ratio."
   ]
 }

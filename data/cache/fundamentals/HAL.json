@@ -6,25 +6,25 @@
   "inflection_score": 5.1,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "339336",
-    "current_price": "5074",
-    "stock_pe": "35.4",
+    "market_cap_cr": "352725",
+    "current_price": "5274",
+    "stock_pe": "36.8",
     "book_value": "658",
-    "dividend_yield_pct": "0.89",
+    "dividend_yield_pct": "0.85",
     "roce_pct": "32",
     "roe_pct": "24",
     "debt_to_equity": "0.00",
     "face_value": "5",
-    "pb_ratio": "7.71",
-    "market_cap_num": 339336.0,
-    "current_price_num": 5074.0,
-    "pe_num": 35.4,
+    "pb_ratio": "8.02",
+    "market_cap_num": 352725.0,
+    "current_price_num": 5274.0,
+    "pe_num": 36.8,
     "book_value_num": 658.0,
     "roce_num": 32.0,
     "roe_num": 24.0,
-    "pb_num": 7.71,
-    "peg_ratio": "2.21",
-    "peg_num": 2.21
+    "pb_num": 8.02,
+    "peg_ratio": "2.30",
+    "peg_num": 2.3
   },
   "ranges": {
     "sales_cagr_3y": 7.0,
@@ -36,7 +36,7 @@
     "roe_3y": 26.0,
     "roe_5y": 27.0,
     "price_cagr_3y": 29.0,
-    "price_cagr_5y": 51.0
+    "price_cagr_5y": 52.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 15.0,
@@ -81,7 +81,7 @@
     "Company has reduced debt."
   ],
   "red_flags": [
-    "Stock is trading at 7.71 times its book value",
+    "Stock is trading at 8.01 times its book value",
     "The company has delivered a poor sales growth of 7.78% over past five years.",
     "Earnings include an other income of Rs.4,087 Cr.",
     "Working capital days have increased from 153 days to 301 days"
