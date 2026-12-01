@@ -4,92 +4,92 @@
     "name": "Acutaas Chemicals Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b93888.87 \u2014 \u20b94105.42)",
-    "entry_trigger": 4085.0,
-    "target_3m": 4575.2,
-    "target_1y": 5392.2,
-    "stop_loss": 3617.27,
-    "risk_reward": "1:1.05",
+    "monitoring_status": "Auto-Discovered Entry (\u20b93891.83 \u2014 \u20b94135.57)",
+    "entry_trigger": 4115.0,
+    "target_3m": 4608.8,
+    "target_1y": 5431.8,
+    "stop_loss": 3618.48,
+    "risk_reward": "1:0.99",
     "cio_conviction": 9.6,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +147.8%, ROCE 31.6%, OPM +900 bps, Qtr PAT +70.8% YoY, and FII+DII 4Q accumulation +2.6%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +149.6%, ROCE 31.6%, OPM +900 bps, Qtr PAT +70.8% YoY, and FII+DII 4Q accumulation +2.6%.",
     "catalysts": [
       "Elite Capital Efficiency (ROCE: 31.6%)",
       "Superior ROE: 24.0%",
       "Fortress Balance Sheet (D/E: 0.01x)"
     ],
-    "cmp": 4085.0,
-    "day_change_pct": -0.03
+    "cmp": 4115.0,
+    "day_change_pct": 0.73
   },
   {
     "symbol": "RUBICON",
     "name": "Rubicon Research Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b91728.89 \u2014 \u20b91876.03)",
-    "entry_trigger": 1866.7,
-    "target_3m": 2090.7,
-    "target_1y": 2464.04,
-    "stop_loss": 1648.23,
-    "risk_reward": "1:1.03",
+    "monitoring_status": "Auto-Discovered Entry (\u20b91732.8 \u2014 \u20b91958.44)",
+    "entry_trigger": 1948.7,
+    "target_3m": 2182.54,
+    "target_1y": 2572.28,
+    "stop_loss": 1649.83,
+    "risk_reward": "1:0.78",
     "cio_conviction": 9.5,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +184.7%, ROCE 28.4%, OPM +200 bps, Qtr PAT +66.7% YoY, and FII+DII 4Q accumulation +7.3%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +197.2%, ROCE 28.4%, OPM +200 bps, Qtr PAT +66.7% YoY, and FII+DII 4Q accumulation +7.3%.",
     "catalysts": [
       "Elite Capital Efficiency (ROCE: 28.4%)",
       "Superior ROE: 27.0%",
       "Cash Generative Profits (CFO/EBITDA: 78%)"
     ],
-    "cmp": 1866.7,
-    "day_change_pct": 2.19
+    "cmp": 1948.7,
+    "day_change_pct": 4.39
   },
   {
     "symbol": "RADICO",
     "name": "Radico Khaitan Ltd",
     "sector": "Fast Moving Consumer Goods",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b94578.81 \u2014 \u20b94832.64)",
-    "entry_trigger": 4808.6,
-    "target_3m": 5385.63,
-    "target_1y": 6347.35,
-    "stop_loss": 4427.75,
-    "risk_reward": "1:1.52",
+    "monitoring_status": "Auto-Discovered Entry (\u20b94506.04 \u2014 \u20b94620.99)",
+    "entry_trigger": 4598.0,
+    "target_3m": 5149.76,
+    "target_1y": 6069.36,
+    "stop_loss": 4365.51,
+    "risk_reward": "1:2.37",
     "cio_conviction": 9.4,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Large-Cap Core). Trading with 1Y return +50.5%, ROCE 24.2%, OPM +400 bps, Qtr PAT +65.7% YoY, and FII+DII 4Q accumulation +3.1%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Large-Cap Core). Trading with 1Y return +43.9%, ROCE 24.2%, OPM +400 bps, Qtr PAT +65.7% YoY, and FII+DII 4Q accumulation +3.1%.",
     "catalysts": [
       "Strong Capital Return (ROCE: 24.2%)",
       "Superior ROE: 20.3%",
       "Fortress Balance Sheet (D/E: 0.11x)"
     ],
-    "cmp": 4808.6,
-    "day_change_pct": -1.24
+    "cmp": 4598.0,
+    "day_change_pct": -4.38
   },
   {
-    "symbol": "CHENNPETRO",
-    "name": "Chennai Petroleum Corporation Ltd.",
-    "sector": "Oil Gas & Consumable Fuels",
+    "symbol": "ENGINERSIN",
+    "name": "Engineers India Ltd.",
+    "sector": "Construction",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b91289.68 \u2014 \u20b91322.58)",
-    "entry_trigger": 1316.0,
-    "target_3m": 1473.92,
-    "target_1y": 1737.12,
-    "stop_loss": 1233.02,
-    "risk_reward": "1:1.9",
-    "cio_conviction": 9.4,
+    "monitoring_status": "Auto-Discovered Entry (\u20b9295.39 \u2014 \u20b9310.04)",
+    "entry_trigger": 308.5,
+    "target_3m": 345.52,
+    "target_1y": 407.22,
+    "stop_loss": 282.82,
+    "risk_reward": "1:1.44",
+    "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +48.2%, ROCE 34.9%, OPM +900 bps, Qtr PAT +212.5% YoY, and FII+DII 4Q accumulation +5.6%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +54.9%, ROCE 30.4%, OPM +1100 bps, Qtr PAT +137.3% YoY, and FII+DII 4Q accumulation +4.0%.",
     "catalysts": [
-      "Elite Capital Efficiency (ROCE: 34.9%)",
-      "Superior ROE: 32.0%",
-      "Fortress Balance Sheet (D/E: 0.16x)"
+      "Elite Capital Efficiency (ROCE: 30.4%)",
+      "Superior ROE: 23.4%",
+      "Fortress Balance Sheet (D/E: 0.00x)"
     ],
-    "cmp": 1316.0,
-    "day_change_pct": -0.27
+    "cmp": 308.5,
+    "day_change_pct": 2.78
   },
   {
     "symbol": "LAURUSLABS",
@@ -110,8 +110,8 @@
       "US FDA non-critical inspection clearance",
       "Non-ARV API diversification"
     ],
-    "cmp": 2573.7,
-    "day_change_pct": -0.73,
+    "cmp": 2519.3,
+    "day_change_pct": -2.11,
     "fifty_two_week_high": 2488.0,
     "fifty_two_week_low": 917.95,
     "dist_from_52w_high": 6.0,
@@ -136,8 +136,8 @@
       "Monetization of StAR MF platform transaction fees",
       "New commodity and interest rate derivative product rollouts"
     ],
-    "cmp": 4052.6,
-    "day_change_pct": -0.51,
+    "cmp": 4080.0,
+    "day_change_pct": 0.68,
     "fifty_two_week_high": 4446.8,
     "fifty_two_week_low": 2377.4,
     "dist_from_52w_high": 13.1,
@@ -162,8 +162,8 @@
       "Star Bazaar grocery retail turning EBITDA positive",
       "Rapid store addition pace accelerating market share"
     ],
-    "cmp": 3309.0,
-    "day_change_pct": 0.88,
+    "cmp": 3325.0,
+    "day_change_pct": 0.48,
     "fifty_two_week_high": 4417.8,
     "fifty_two_week_low": 2183.667,
     "dist_from_52w_high": 28.1,
@@ -214,8 +214,8 @@
       "Kakinada mega-facility commercial batch commencement",
       "EBITDA margins reverting to historical 38-40% band"
     ],
-    "cmp": 12158.5,
-    "day_change_pct": -1.73,
+    "cmp": 12134.0,
+    "day_change_pct": -0.2,
     "fifty_two_week_high": 11824.0,
     "fifty_two_week_low": 5647.5,
     "dist_from_52w_high": 5.7,
@@ -240,8 +240,8 @@
       "Institutional and FPI commodity participation growth",
       "New electricity and base metal index derivative launches"
     ],
-    "cmp": 4100.7,
-    "day_change_pct": -0.69,
+    "cmp": 3990.0,
+    "day_change_pct": -2.7,
     "baseline_conviction": 8.4,
     "conviction_source": "Live Auto-Synced"
   },
@@ -312,8 +312,8 @@
       "Railway Kavach collision avoidance electronics rollout",
       "Defense export orders expansion to Southeast Asia and Middle East"
     ],
-    "cmp": 410.65,
-    "day_change_pct": 1.06,
+    "cmp": 419.55,
+    "day_change_pct": 2.17,
     "baseline_conviction": 9.0,
     "conviction_source": "Live Auto-Synced"
   },
@@ -335,8 +335,8 @@
       "IT Hardware PLI 2.0 contract executions",
       "Operating leverage in high-volume smartphone segment"
     ],
-    "cmp": 13049.0,
-    "day_change_pct": 0.95,
+    "cmp": 13300.0,
+    "day_change_pct": 1.92,
     "fifty_two_week_high": 15775.0,
     "fifty_two_week_low": 9600.0,
     "dist_from_52w_high": 17.1,
@@ -361,8 +361,8 @@
       "Export agreements with friendly foreign nations (SE Asia / Africa)",
       "Fifth-generation AMCA fighter jet development milestone"
     ],
-    "cmp": 5274.2,
-    "day_change_pct": -0.08,
+    "cmp": 5410.0,
+    "day_change_pct": 2.57,
     "fifty_two_week_high": 5149.9,
     "fifty_two_week_low": 3479.1,
     "dist_from_52w_high": 8.2,
@@ -387,8 +387,8 @@
       "Airline and airport digital modernization deals",
       "BFSI generative AI testing contracts scale"
     ],
-    "cmp": 2099.9,
-    "day_change_pct": -1.42,
+    "cmp": 2082.0,
+    "day_change_pct": -0.85,
     "baseline_conviction": 7.4,
     "conviction_source": "Live Auto-Synced"
   },
@@ -410,8 +410,8 @@
       "BFSI tech modernization spending rebound",
       "High margin software IP solutions ramp-up"
     ],
-    "cmp": 6441.5,
-    "day_change_pct": -1.29,
+    "cmp": 6290.0,
+    "day_change_pct": -2.35,
     "baseline_conviction": 8.0,
     "conviction_source": "Live Auto-Synced"
   },
@@ -433,8 +433,8 @@
       "Surge in IPO listings driving corporate fee revenues",
       "Insurance electronic depository (e-IA) policy adoption"
     ],
-    "cmp": 1478.0,
-    "day_change_pct": 0.02,
+    "cmp": 1462.6,
+    "day_change_pct": -1.04,
     "baseline_conviction": 6.6,
     "conviction_source": "Live Auto-Synced"
   },
@@ -449,15 +449,15 @@
     "target_1y": 1150.0,
     "stop_loss": 880.0,
     "risk_reward": "1:2.9",
-    "cio_conviction": 7.4,
+    "cio_conviction": 7.5,
     "institutional_thesis": "Duopoly registrar and transfer agent (RTA) for Indian mutual funds, pensions, and alternatives. Direct beneficiary of structural growth in Indian household SIPs and corporate IPO registries. Asset-light balance sheet with zero debt, 30.6% ROCE, and rapid expansion into Southeast Asia / Middle East asset servicing.",
     "catalysts": [
       "International asset management outsourcing expansion",
       "Record new mutual fund folio and SIP inflows",
       "Alternative Investment Fund (AIF) administration fees growth"
     ],
-    "cmp": 980.0,
-    "day_change_pct": -1.11,
+    "cmp": 973.6,
+    "day_change_pct": -0.65,
     "baseline_conviction": 7.2,
     "conviction_source": "Live Auto-Synced"
   },
@@ -479,8 +479,8 @@
       "Execution of new electric two-wheeler and three-wheeler motor orders",
       "North America and Europe supply agreement expansions"
     ],
-    "cmp": 918.9,
-    "day_change_pct": -0.15,
+    "cmp": 942.5,
+    "day_change_pct": 2.57,
     "baseline_conviction": 6.8,
     "conviction_source": "Live Auto-Synced"
   }

@@ -6,23 +6,23 @@
   "inflection_score": 7.9,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "33867",
-    "current_price": "1835",
-    "stock_pe": "29.9",
+    "market_cap_cr": "33975",
+    "current_price": "1841",
+    "stock_pe": "30",
     "book_value": "247",
     "dividend_yield_pct": "1.51",
     "roce_pct": "17.5",
     "roe_pct": "27.4",
     "debt_to_equity": "2.91",
     "face_value": "2",
-    "pb_ratio": "7.43",
-    "market_cap_num": 33867.0,
-    "current_price_num": 1835.0,
-    "pe_num": 29.9,
+    "pb_ratio": "7.45",
+    "market_cap_num": 33975.0,
+    "current_price_num": 1841.0,
+    "pe_num": 30.0,
     "book_value_num": 247.0,
     "roce_num": 17.5,
     "roe_num": 27.4,
-    "pb_num": 7.43,
+    "pb_num": 7.45,
     "peg_ratio": "0.59",
     "peg_num": 0.59
   },
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 10.0,
     "roe_3y": 28.0,
     "roe_5y": 24.0,
-    "price_cagr_3y": 42.0,
+    "price_cagr_3y": 43.0,
     "price_cagr_5y": null
   },
   "inflection": {
@@ -84,6 +84,6 @@
     "Elevated Leverage (D/E: 2.91x)",
     "Weak Operating Cash Conversion (3Y CFO/PAT: -1.90x)",
     "High Promoter Pledge Risk (62.8%)",
-    "Stock is trading at 7.44 times its book value"
+    "Stock is trading at 7.47 times its book value"
   ]
 }

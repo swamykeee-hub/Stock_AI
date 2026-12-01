@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "322714",
-    "current_price": "12158",
-    "stock_pe": "94.4",
+    "market_cap_cr": "329117",
+    "current_price": "12134",
+    "stock_pe": "96.3",
     "book_value": "678",
     "dividend_yield_pct": "0.25",
     "roce_pct": "22",
     "roe_pct": "16.5",
     "debt_to_equity": "0.00",
     "face_value": "2",
-    "pb_ratio": "17.93",
-    "market_cap_num": 322714.0,
-    "current_price_num": 12158.0,
-    "pe_num": 94.4,
+    "pb_ratio": "17.90",
+    "market_cap_num": 329117.0,
+    "current_price_num": 12134.0,
+    "pe_num": 96.3,
     "book_value_num": 678.0,
     "roce_num": 22.0,
     "roe_num": 16.5,
-    "pb_num": 17.93,
-    "peg_ratio": "1.48",
-    "peg_num": 1.48
+    "pb_num": 17.9,
+    "peg_ratio": "1.51",
+    "peg_num": 1.51
   },
   "ranges": {
     "sales_cagr_3y": 11.0,
@@ -36,7 +36,7 @@
     "roe_3y": 15.0,
     "roe_5y": 17.0,
     "price_cagr_3y": 47.0,
-    "price_cagr_5y": 21.0
+    "price_cagr_5y": 20.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 35.0,
@@ -81,7 +81,7 @@
     "Explosive Quarterly PAT Surge (+63.6% YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 17.6 times its book value",
+    "Stock is trading at 17.9 times its book value",
     "The company has delivered a poor sales growth of 8.67% over past five years."
   ]
 }
