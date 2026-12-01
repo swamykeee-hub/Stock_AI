@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "139531",
-    "current_price": "222",
-    "stock_pe": "51.8",
+    "market_cap_cr": "140805",
+    "current_price": "224",
+    "stock_pe": "52.3",
     "book_value": "18.4",
     "dividend_yield_pct": "0",
     "roce_pct": "37.3",
     "roe_pct": "28.8",
     "debt_to_equity": "0.01",
     "face_value": "2",
-    "pb_ratio": "12.07",
-    "market_cap_num": 139531.0,
-    "current_price_num": 222.0,
-    "pe_num": 51.8,
+    "pb_ratio": "12.17",
+    "market_cap_num": 140805.0,
+    "current_price_num": 224.0,
+    "pe_num": 52.3,
     "book_value_num": 18.4,
     "roce_num": 37.3,
     "roe_num": 28.8,
-    "pb_num": 12.07,
-    "peg_ratio": "0.78",
-    "peg_num": 0.78
+    "pb_num": 12.17,
+    "peg_ratio": "0.79",
+    "peg_num": 0.79
   },
   "ranges": {
     "sales_cagr_3y": 60.0,
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -0.03x)",
-    "Stock is trading at 12.1 times its book value",
+    "Stock is trading at 12.2 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend"
   ]
 }
