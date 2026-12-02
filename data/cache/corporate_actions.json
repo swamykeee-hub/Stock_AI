@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01 18:03:49",
+  "timestamp": "2026-12-02 08:48:06",
   "dividends": [
     {
       "stock_name": "Patanjali Foods",
@@ -10,27 +10,45 @@
       "cmp": "\u20b9399.90",
       "estimated_yield": "0.31%",
       "announcement_date": "26/11/2026"
+    },
+    {
+      "stock_name": "Bambino Agro",
+      "symbol": "BAI02",
+      "event_type": "Dividend - Final",
+      "ex_date": "23/12/2026",
+      "dividend_amount": "\u20b91.60",
+      "cmp": "\u20b9227.80",
+      "estimated_yield": "0.7%",
+      "announcement_date": "12/08/2026"
     }
   ],
   "earnings": [
     {
-      "date": "17 Nov",
-      "stock_name": "Core4 Engineers",
-      "symbol": "CORE4",
+      "date": "2 Dec",
+      "stock_name": "A F Enterprises",
+      "symbol": "AFE01",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b982.90",
-      "market_cap": "\u20b9171 Cr"
-    },
-    {
-      "date": "18 Nov",
-      "stock_name": "Tata Consumer Products",
-      "symbol": "TATACONSUM",
-      "result_type": "Board Meeting / Results",
-      "ltp": "\u20b9942.50",
-      "market_cap": "\u20b987,500 Cr"
+      "ltp": "\u20b91.77",
+      "market_cap": "\u20b93.43 Cr"
     }
   ],
   "splits_and_actions": [
+    {
+      "stock_name": "S P Apparels",
+      "symbol": "A09",
+      "action_type": "Stock Split",
+      "ex_date": "10/12/2026",
+      "ratio": "10:2",
+      "announcement_date": "11/08/2026"
+    },
+    {
+      "stock_name": "Kapston Service",
+      "symbol": "KFM",
+      "action_type": "Stock Split",
+      "ex_date": "10/12/2026",
+      "ratio": "5:1",
+      "announcement_date": "20/10/2026"
+    },
     {
       "stock_name": "Bosch",
       "symbol": "MIC",
@@ -40,5 +58,5 @@
       "announcement_date": "06/11/2026"
     }
   ],
-  "total_events": 4
+  "total_events": 6
 }

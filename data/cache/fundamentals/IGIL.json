@@ -6,9 +6,9 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "20329",
+    "market_cap_cr": "20353",
     "current_price": "471",
-    "stock_pe": "30.5",
+    "stock_pe": "30.6",
     "book_value": "40.5",
     "dividend_yield_pct": "0.54",
     "roce_pct": "69.2",
@@ -16,9 +16,9 @@
     "debt_to_equity": "0.09",
     "face_value": "2",
     "pb_ratio": "11.63",
-    "market_cap_num": 20329.0,
+    "market_cap_num": 20353.0,
     "current_price_num": 471.0,
-    "pe_num": 30.5,
+    "pe_num": 30.6,
     "book_value_num": 40.5,
     "roce_num": 69.2,
     "roe_num": 55.8,
@@ -81,7 +81,7 @@
     "Sharp Margin Inflection (OPM +300 bps YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 11.7 times its book value",
+    "Stock is trading at 11.6 times its book value",
     "Working capital days have increased from -103 days to 113 days"
   ]
 }

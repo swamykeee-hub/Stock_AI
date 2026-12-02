@@ -6,25 +6,25 @@
   "inflection_score": 7.3,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "13131",
-    "current_price": "368",
-    "stock_pe": "29.6",
+    "market_cap_cr": "12959",
+    "current_price": "363",
+    "stock_pe": "29.2",
     "book_value": "268",
     "dividend_yield_pct": "0",
     "roce_pct": "6.99",
     "roe_pct": "4.17",
     "debt_to_equity": "0.58",
     "face_value": "10",
-    "pb_ratio": "1.37",
-    "market_cap_num": 13131.0,
-    "current_price_num": 368.0,
-    "pe_num": 29.6,
+    "pb_ratio": "1.35",
+    "market_cap_num": 12959.0,
+    "current_price_num": 363.0,
+    "pe_num": 29.2,
     "book_value_num": 268.0,
     "roce_num": 6.99,
     "roe_num": 4.17,
-    "pb_num": 1.37,
-    "peg_ratio": "0.37",
-    "peg_num": 0.37
+    "pb_num": 1.35,
+    "peg_ratio": "0.36",
+    "peg_num": 0.36
   },
   "ranges": {
     "sales_cagr_3y": 2.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 62.0,
     "roe_3y": 2.0,
     "roe_5y": 2.0,
-    "price_cagr_3y": 0.0,
+    "price_cagr_3y": -1.0,
     "price_cagr_5y": -7.0
   },
   "inflection": {
@@ -77,7 +77,7 @@
     "Cash Generative Profits (CFO/EBITDA: 84%)",
     "Explosive Quarterly PAT Surge (+80.6% YoY)",
     "Expanding ROCE Efficiency (+3.0% YoY)",
-    "Deep GARP Value (PEG: 0.37x)"
+    "Deep GARP Value (PEG: 0.36x)"
   ],
   "red_flags": [
     "Sub-par ROCE (7.0%)",
