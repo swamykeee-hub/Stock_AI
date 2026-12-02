@@ -6,25 +6,25 @@
   "inflection_score": 4.5,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "46862",
-    "current_price": "2424",
-    "stock_pe": "32.9",
+    "market_cap_cr": "46306",
+    "current_price": "2395",
+    "stock_pe": "32.5",
     "book_value": "603",
-    "dividend_yield_pct": "0.83",
+    "dividend_yield_pct": "0.84",
     "roce_pct": "11.2",
     "roe_pct": "10.4",
     "debt_to_equity": "0.52",
     "face_value": "2",
-    "pb_ratio": "4.02",
-    "market_cap_num": 46862.0,
-    "current_price_num": 2424.0,
-    "pe_num": 32.9,
+    "pb_ratio": "3.97",
+    "market_cap_num": 46306.0,
+    "current_price_num": 2395.0,
+    "pe_num": 32.5,
     "book_value_num": 603.0,
     "roce_num": 11.2,
     "roe_num": 10.4,
-    "pb_num": 4.02,
-    "peg_ratio": "4.51",
-    "peg_num": 4.51
+    "pb_num": 3.97,
+    "peg_ratio": "4.45",
+    "peg_num": 4.45
   },
   "ranges": {
     "sales_cagr_3y": 4.0,
@@ -80,8 +80,8 @@
   ],
   "red_flags": [
     "Operating Margin Compression (-300 bps YoY)",
-    "Expensive Valuation vs Growth (PEG: 4.51x)",
-    "Stock is trading at 4.02 times its book value",
+    "Expensive Valuation vs Growth (PEG: 4.45x)",
+    "Stock is trading at 4.00 times its book value",
     "Company has a low return on equity of 13.8% over last 3 years."
   ]
 }
