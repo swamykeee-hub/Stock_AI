@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02 15:40:31",
+  "timestamp": "2026-12-02 15:44:23",
   "indices": {
     "NIFTY 50": {
       "value": 25670.0,
@@ -7,9 +7,9 @@
       "percent": -0.86
     },
     "SENSEX": {
-      "value": 84250.08,
-      "change": -233.0,
-      "percent": -0.28
+      "value": 83621.22,
+      "change": -861.86,
+      "percent": -1.02
     },
     "BANK NIFTY": {
       "value": 63785.55,
@@ -17,9 +17,9 @@
       "percent": -0.6
     },
     "INDIA VIX": {
-      "value": 16.08,
-      "change": 0.3,
-      "percent": 1.93
+      "value": 16.09,
+      "change": 0.32,
+      "percent": 2.05
     },
     "NIFTY 100": {
       "value": 26566.35,
@@ -95,13 +95,13 @@
         "change_pct": 0.46
       },
       "FTSE 100": {
-        "price": 10818.36,
-        "change": 32.97,
-        "change_pct": 0.31
+        "price": 10816.52,
+        "change": 31.13,
+        "change_pct": 0.29
       },
       "DAX": {
-        "price": 25581.94,
-        "change": 23.14,
+        "price": 25582.43,
+        "change": 23.63,
         "change_pct": 0.09
       },
       "Hang Seng": {
@@ -112,9 +112,9 @@
     },
     "macro": {
       "Brent Crude ($/bbl)": {
-        "price": 96.31,
-        "change": 1.52,
-        "change_pct": 1.6
+        "price": 96.35,
+        "change": 1.56,
+        "change_pct": 1.65
       },
       "US 10-Yr Yield (%)": {
         "price": 5.05,
@@ -122,8 +122,8 @@
         "change_pct": 2.66
       },
       "US Dollar Index (DXY)": {
-        "price": 104.75,
-        "change": 0.03,
+        "price": 104.74,
+        "change": 0.02,
         "change_pct": 0.02
       },
       "Gold 24K (\u20b9/10g)": {
@@ -145,14 +145,14 @@
         "source": "GoodReturns"
       },
       "Gold ($/oz)": {
-        "price": 3648.7,
-        "change": 21.0,
-        "change_pct": 0.58
+        "price": 3650.3,
+        "change": 22.6,
+        "change_pct": 0.62
       },
       "Silver ($/oz)": {
-        "price": 43.85,
-        "change": 0.58,
-        "change_pct": 1.34
+        "price": 43.88,
+        "change": 0.61,
+        "change_pct": 1.4
       },
       "USD / INR": {
         "price": 92.98,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 5.05%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-02 15:40:46"
+    "timestamp": "2026-12-02 15:44:42"
   },
   "market_regime": {
     "nifty_cmp": 25893.25,
@@ -22137,7 +22137,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-02 15:41:23",
+    "timestamp": "2026-12-02 15:45:13",
     "fii_dii_latest": {
       "date": "2026-12-01",
       "formatted_date": "Tue 01 Dec, 2026",
@@ -22390,7 +22390,7 @@
     "total_events": 6
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-02 15:41:23",
+    "timestamp": "2026-12-02 15:45:15",
     "total_picks_tracked": 51,
     "win_rate_pct": 70.6,
     "resolved_trades_count": 17,
@@ -22793,7 +22793,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-02 15:41:23",
+    "timestamp": "2026-12-02 15:45:15",
     "top_gainers": [
       {
         "symbol": "HEGAM",
@@ -23117,22 +23117,22 @@
         "volume": "38,484"
       },
       {
-        "symbol": "NAM-INDIA",
-        "name": "Nippon",
-        "price": "\u20b9952.00",
-        "price_raw": "952.00",
-        "change_pct": "-3.32%",
-        "change_val": "-32.70",
-        "high": "986.95",
-        "low": "950.10",
-        "volume": "1,253,398"
+        "symbol": "OLAELEC",
+        "name": "Ola Electric",
+        "price": "\u20b929.48",
+        "price_raw": "29.48",
+        "change_pct": "-3.28%",
+        "change_val": "-1.00",
+        "high": "30.40",
+        "low": "29.40",
+        "volume": "51,119,508"
       }
     ]
   },
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-02 15:41:23 IST",
+    "checked_at": "2026-12-02 15:45:15 IST",
     "healthy_count": 5,
     "total_feeds": 5,
     "feeds": [
@@ -23140,15 +23140,15 @@
         "feed": "Yahoo NSE Quotes",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6s ago",
-        "updated_at": "02-Dec 15:41 IST",
+        "age": "5s ago",
+        "updated_at": "02-Dec 15:45 IST",
         "detail": "14 indices, 131 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6.4h ago",
+        "age": "6.5h ago",
         "updated_at": "02-Dec 09:16 IST",
         "detail": "8/8 Live NAVs"
       },
@@ -23156,8 +23156,8 @@
         "feed": "FII/DII & Nifty PCR",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "0s ago",
-        "updated_at": "02-Dec 15:41 IST",
+        "age": "1s ago",
+        "updated_at": "02-Dec 15:45 IST",
         "detail": "PCR 0.68 (LIVE)"
       },
       {
@@ -23165,14 +23165,14 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "02-Dec 15:41 IST",
+        "updated_at": "02-Dec 15:45 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
         "feed": "Corporate Actions",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6.4h ago",
+        "age": "6.5h ago",
         "updated_at": "02-Dec 09:17 IST",
         "detail": "6 events tracked"
       }
