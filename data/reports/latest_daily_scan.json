@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02 09:01:19",
+  "timestamp": "2026-12-02 09:05:06",
   "indices": {
     "NIFTY 50": {
       "value": 25893.25,
@@ -105,16 +105,16 @@
         "change_pct": 0.73
       },
       "Hang Seng": {
-        "price": 22485.72,
-        "change": -315.17,
+        "price": 22486.7,
+        "change": -314.19,
         "change_pct": -1.38
       }
     },
     "macro": {
       "Brent Crude ($/bbl)": {
-        "price": 92.28,
-        "change": 0.1,
-        "change_pct": 0.11
+        "price": 92.4,
+        "change": 0.22,
+        "change_pct": 0.24
       },
       "US 10-Yr Yield (%)": {
         "price": 5.05,
@@ -122,8 +122,8 @@
         "change_pct": 2.66
       },
       "US Dollar Index (DXY)": {
-        "price": 104.76,
-        "change": 0.04,
+        "price": 104.77,
+        "change": 0.05,
         "change_pct": 0.04
       },
       "Gold 24K (\u20b9/10g)": {
@@ -145,26 +145,26 @@
         "source": "GoodReturns"
       },
       "Gold ($/oz)": {
-        "price": 3598.2,
-        "change": -29.5,
-        "change_pct": -0.81
+        "price": 3599.4,
+        "change": -28.3,
+        "change_pct": -0.78
       },
       "Silver ($/oz)": {
-        "price": 42.59,
-        "change": -0.68,
-        "change_pct": -1.58
+        "price": 42.63,
+        "change": -0.64,
+        "change_pct": -1.47
       },
       "USD / INR": {
-        "price": 92.71,
-        "change": 0.22,
-        "change_pct": 0.24
+        "price": 92.75,
+        "change": 0.26,
+        "change_pct": 0.28
       }
     },
     "fund_manager_takeaways": [
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 5.05%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-02 09:01:35"
+    "timestamp": "2026-12-02 09:05:22"
   },
   "market_regime": {
     "nifty_cmp": 25893.25,
@@ -22091,7 +22091,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-02 09:02:05",
+    "timestamp": "2026-12-02 09:05:52",
     "fii_dii_latest": {
       "date": "2026-12-01",
       "formatted_date": "Tue 01 Dec, 2026",
@@ -22344,7 +22344,7 @@
     "total_events": 6
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-02 09:02:06",
+    "timestamp": "2026-12-02 09:05:52",
     "total_picks_tracked": 51,
     "win_rate_pct": 68.8,
     "resolved_trades_count": 16,
@@ -22747,7 +22747,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-02 09:02:06",
+    "timestamp": "2026-12-02 09:05:52",
     "top_gainers": [
       {
         "symbol": "FIRSTCRY",
@@ -22826,7 +22826,7 @@
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-02 09:02:06 IST",
+    "checked_at": "2026-12-02 09:05:52 IST",
     "healthy_count": 5,
     "total_feeds": 5,
     "feeds": [
@@ -22834,15 +22834,15 @@
         "feed": "Yahoo NSE Quotes",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "4s ago",
-        "updated_at": "02-Dec 09:02 IST",
+        "age": "3s ago",
+        "updated_at": "02-Dec 09:05 IST",
         "detail": "14 indices, 131 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "14m ago",
+        "age": "18m ago",
         "updated_at": "02-Dec 08:47 IST",
         "detail": "8/8 Live NAVs"
       },
@@ -22851,7 +22851,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "02-Dec 09:02 IST",
+        "updated_at": "02-Dec 09:05 IST",
         "detail": "PCR 0.9 (LIVE)"
       },
       {
@@ -22859,14 +22859,14 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "02-Dec 09:02 IST",
+        "updated_at": "02-Dec 09:05 IST",
         "detail": "5 gainers / 5 losers"
       },
       {
         "feed": "Corporate Actions",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "13m ago",
+        "age": "17m ago",
         "updated_at": "02-Dec 08:48 IST",
         "detail": "6 events tracked"
       }
