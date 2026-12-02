@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02 15:36:43",
+  "timestamp": "2026-12-02 15:40:31",
   "indices": {
     "NIFTY 50": {
       "value": 25670.0,
@@ -7,9 +7,9 @@
       "percent": -0.86
     },
     "SENSEX": {
-      "value": 82006.64,
-      "change": -2476.44,
-      "percent": -2.93
+      "value": 84250.08,
+      "change": -233.0,
+      "percent": -0.28
     },
     "BANK NIFTY": {
       "value": 63785.55,
@@ -17,9 +17,9 @@
       "percent": -0.6
     },
     "INDIA VIX": {
-      "value": 15.95,
-      "change": 0.18,
-      "percent": 1.14
+      "value": 16.08,
+      "change": 0.3,
+      "percent": 1.93
     },
     "NIFTY 100": {
       "value": 26566.35,
@@ -95,14 +95,14 @@
         "change_pct": 0.46
       },
       "FTSE 100": {
-        "price": 10813.34,
-        "change": 27.95,
-        "change_pct": 0.26
+        "price": 10818.36,
+        "change": 32.97,
+        "change_pct": 0.31
       },
       "DAX": {
-        "price": 25579.28,
-        "change": 20.48,
-        "change_pct": 0.08
+        "price": 25581.94,
+        "change": 23.14,
+        "change_pct": 0.09
       },
       "Hang Seng": {
         "price": 22663.35,
@@ -112,9 +112,9 @@
     },
     "macro": {
       "Brent Crude ($/bbl)": {
-        "price": 96.32,
-        "change": 1.53,
-        "change_pct": 1.61
+        "price": 96.31,
+        "change": 1.52,
+        "change_pct": 1.6
       },
       "US 10-Yr Yield (%)": {
         "price": 5.05,
@@ -122,8 +122,8 @@
         "change_pct": 2.66
       },
       "US Dollar Index (DXY)": {
-        "price": 104.74,
-        "change": 0.02,
+        "price": 104.75,
+        "change": 0.03,
         "change_pct": 0.02
       },
       "Gold 24K (\u20b9/10g)": {
@@ -145,14 +145,14 @@
         "source": "GoodReturns"
       },
       "Gold ($/oz)": {
-        "price": 3646.3,
-        "change": 18.6,
-        "change_pct": 0.51
+        "price": 3648.7,
+        "change": 21.0,
+        "change_pct": 0.58
       },
       "Silver ($/oz)": {
-        "price": 43.8,
-        "change": 0.53,
-        "change_pct": 1.23
+        "price": 43.85,
+        "change": 0.58,
+        "change_pct": 1.34
       },
       "USD / INR": {
         "price": 92.98,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 5.05%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-02 15:36:59"
+    "timestamp": "2026-12-02 15:40:46"
   },
   "market_regime": {
     "nifty_cmp": 25893.25,
@@ -22137,7 +22137,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-02 15:37:30",
+    "timestamp": "2026-12-02 15:41:23",
     "fii_dii_latest": {
       "date": "2026-12-01",
       "formatted_date": "Tue 01 Dec, 2026",
@@ -22317,15 +22317,15 @@
       }
     ],
     "derivatives": {
-      "pcr": 0.69,
-      "total_call_oi": 2420341,
-      "total_put_oi": 1667263,
+      "pcr": 0.68,
+      "total_call_oi": 2409588,
+      "total_put_oi": 1645335,
       "max_pain_strike": 25700.0,
       "status": "LIVE"
     },
     "smart_money_sentiment": "OVERSOLD_BOUNCE",
     "sentiment_badge": "\ud83d\udfe1 OVERSOLD / REVERSAL WATCH",
-    "sentiment_rationale": "Nifty PCR is deeply oversold at 0.69. Call heavy positioning historically leads to sharp short-covering rallies once support holds."
+    "sentiment_rationale": "Nifty PCR is deeply oversold at 0.68. Call heavy positioning historically leads to sharp short-covering rallies once support holds."
   },
   "corporate_actions": {
     "timestamp": "2026-12-02 09:17:36",
@@ -22390,7 +22390,7 @@
     "total_events": 6
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-02 15:37:31",
+    "timestamp": "2026-12-02 15:41:23",
     "total_picks_tracked": 51,
     "win_rate_pct": 70.6,
     "resolved_trades_count": 17,
@@ -22793,7 +22793,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-02 15:37:31",
+    "timestamp": "2026-12-02 15:41:23",
     "top_gainers": [
       {
         "symbol": "HEGAM",
@@ -23132,7 +23132,7 @@
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-02 15:37:31 IST",
+    "checked_at": "2026-12-02 15:41:23 IST",
     "healthy_count": 5,
     "total_feeds": 5,
     "feeds": [
@@ -23140,8 +23140,8 @@
         "feed": "Yahoo NSE Quotes",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "3s ago",
-        "updated_at": "02-Dec 15:37 IST",
+        "age": "6s ago",
+        "updated_at": "02-Dec 15:41 IST",
         "detail": "14 indices, 131 picks"
       },
       {
@@ -23157,22 +23157,22 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "02-Dec 15:37 IST",
-        "detail": "PCR 0.69 (LIVE)"
+        "updated_at": "02-Dec 15:41 IST",
+        "detail": "PCR 0.68 (LIVE)"
       },
       {
         "feed": "NSE Movers Feed",
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "02-Dec 15:37 IST",
+        "updated_at": "02-Dec 15:41 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
         "feed": "Corporate Actions",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6.3h ago",
+        "age": "6.4h ago",
         "updated_at": "02-Dec 09:17 IST",
         "detail": "6 events tracked"
       }
