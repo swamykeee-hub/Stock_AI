@@ -6,23 +6,23 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "326224",
-    "current_price": "1334",
-    "stock_pe": "20.8",
+    "market_cap_cr": "322059",
+    "current_price": "1322",
+    "stock_pe": "20.5",
     "book_value": "463",
-    "dividend_yield_pct": "0.53",
+    "dividend_yield_pct": "0.54",
     "roce_pct": "11",
     "roe_pct": "10.2",
     "debt_to_equity": "0.62",
     "face_value": "1",
-    "pb_ratio": "2.88",
-    "market_cap_num": 326224.0,
-    "current_price_num": 1334.0,
-    "pe_num": 20.8,
+    "pb_ratio": "2.86",
+    "market_cap_num": 322059.0,
+    "current_price_num": 1322.0,
+    "pe_num": 20.5,
     "book_value_num": 463.0,
     "roce_num": 11.0,
     "roe_num": 10.2,
-    "pb_num": 2.88,
+    "pb_num": 2.86,
     "peg_ratio": "0.09",
     "peg_num": 0.09
   },
@@ -36,7 +36,7 @@
     "roe_3y": 9.0,
     "roe_5y": 13.0,
     "price_cagr_3y": 18.0,
-    "price_cagr_5y": 16.0
+    "price_cagr_5y": 15.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 21.0,
@@ -81,7 +81,7 @@
     "Expanding ROCE Efficiency (+3.0% YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 2.88 times its book value",
+    "Stock is trading at 2.84 times its book value",
     "Company has a low return on equity of 8.97% over last 3 years.",
     "Earnings include an other income of Rs.19,430 Cr."
   ]

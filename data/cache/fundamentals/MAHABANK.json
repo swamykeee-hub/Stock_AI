@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "76069",
-    "current_price": "98.9",
-    "stock_pe": "9.5",
+    "market_cap_cr": "76546",
+    "current_price": "99.6",
+    "stock_pe": "9.56",
     "book_value": "48.6",
-    "dividend_yield_pct": "2.22",
+    "dividend_yield_pct": "2.21",
     "roce_pct": "6.03",
     "roe_pct": "22.6",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "2.03",
-    "market_cap_num": 76069.0,
-    "current_price_num": 98.9,
-    "pe_num": 9.5,
+    "pb_ratio": "2.05",
+    "market_cap_num": 76546.0,
+    "current_price_num": 99.6,
+    "pe_num": 9.56,
     "book_value_num": 48.6,
     "roce_num": 6.03,
     "roe_num": 22.6,
-    "pb_num": 2.03,
-    "peg_ratio": "0.24",
-    "peg_num": 0.24
+    "pb_num": 2.05,
+    "peg_ratio": "0.25",
+    "peg_num": 0.25
   },
   "ranges": {
     "sales_cagr_3y": 23.0,
@@ -78,7 +78,7 @@
     "Sharp Margin Inflection (OPM +400 bps YoY)",
     "Multi-Year Profit Compounding (3Y CAGR: +39%)",
     "Smart Money Accumulation (FII+DII +7.8% over 4Q)",
-    "Deep GARP Value (PEG: 0.24x)"
+    "Deep GARP Value (PEG: 0.25x)"
   ],
   "red_flags": [
     "Sub-par ROCE (6.0%)",

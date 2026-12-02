@@ -6,23 +6,23 @@
   "inflection_score": 7.5,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "305974",
-    "current_price": "420",
-    "stock_pe": "47.8",
+    "market_cap_cr": "305220",
+    "current_price": "418",
+    "stock_pe": "47.7",
     "book_value": "35.9",
     "dividend_yield_pct": "0.6",
     "roce_pct": "36.4",
     "roe_pct": "27.5",
     "debt_to_equity": "0.00",
     "face_value": "1",
-    "pb_ratio": "11.70",
-    "market_cap_num": 305974.0,
-    "current_price_num": 420.0,
-    "pe_num": 47.8,
+    "pb_ratio": "11.64",
+    "market_cap_num": 305220.0,
+    "current_price_num": 418.0,
+    "pe_num": 47.7,
     "book_value_num": 35.9,
     "roce_num": 36.4,
     "roe_num": 27.5,
-    "pb_num": 11.7,
+    "pb_num": 11.64,
     "peg_ratio": "1.77",
     "peg_num": 1.77
   },
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 12.0,
     "roe_3y": 28.0,
     "roe_5y": 26.0,
-    "price_cagr_3y": 42.0,
-    "price_cagr_5y": 44.0
+    "price_cagr_3y": 41.0,
+    "price_cagr_5y": 43.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 27.0,
@@ -81,7 +81,7 @@
     "Reasonable GARP Multiple (PEG: 1.77x)"
   ],
   "red_flags": [
-    "Stock is trading at 11.7 times its book value",
+    "Stock is trading at 11.6 times its book value",
     "Company has high debtors of 170 days.",
     "Working capital days have increased from 79.4 days to 135 days"
   ]
