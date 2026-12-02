@@ -6,25 +6,25 @@
   "inflection_score": 4.1,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "58088",
-    "current_price": "6812",
-    "stock_pe": "118",
+    "market_cap_cr": "57551",
+    "current_price": "6748",
+    "stock_pe": "116",
     "book_value": "515",
     "dividend_yield_pct": "0.06",
     "roce_pct": "18.2",
     "roe_pct": "13.6",
     "debt_to_equity": "0.23",
     "face_value": "10",
-    "pb_ratio": "13.23",
-    "market_cap_num": 58088.0,
-    "current_price_num": 6812.0,
-    "pe_num": 118.0,
+    "pb_ratio": "13.10",
+    "market_cap_num": 57551.0,
+    "current_price_num": 6748.0,
+    "pe_num": 116.0,
     "book_value_num": 515.0,
     "roce_num": 18.2,
     "roe_num": 13.6,
-    "pb_num": 13.23,
-    "peg_ratio": "13.11",
-    "peg_num": 13.11
+    "pb_num": 13.1,
+    "peg_ratio": "12.89",
+    "peg_num": 12.89
   },
   "ranges": {
     "sales_cagr_3y": 0.0,
@@ -83,7 +83,7 @@
   "red_flags": [
     "Operating Margin Compression (-1200 bps YoY)",
     "Quarterly Earnings Contraction (-30.4% YoY)",
-    "Expensive Valuation vs Growth (PEG: 13.11x)",
+    "Expensive Valuation vs Growth (PEG: 12.89x)",
     "Stock is trading at 13.2 times its book value"
   ]
 }

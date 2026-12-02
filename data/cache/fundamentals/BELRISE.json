@@ -6,25 +6,25 @@
   "inflection_score": 8.1,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "23800",
-    "current_price": "246",
-    "stock_pe": "43.8",
+    "market_cap_cr": "23468",
+    "current_price": "243",
+    "stock_pe": "43.2",
     "book_value": "73.7",
     "dividend_yield_pct": "0",
     "roce_pct": "14.5",
     "roe_pct": "12.6",
     "debt_to_equity": "0.20",
     "face_value": "5",
-    "pb_ratio": "3.34",
-    "market_cap_num": 23800.0,
-    "current_price_num": 246.0,
-    "pe_num": 43.8,
+    "pb_ratio": "3.30",
+    "market_cap_num": 23468.0,
+    "current_price_num": 243.0,
+    "pe_num": 43.2,
     "book_value_num": 73.7,
     "roce_num": 14.5,
     "roe_num": 12.6,
-    "pb_num": 3.34,
-    "peg_ratio": "1.71",
-    "peg_num": 1.71
+    "pb_num": 3.3,
+    "peg_ratio": "1.69",
+    "peg_num": 1.69
   },
   "ranges": {
     "sales_cagr_3y": 13.0,
@@ -78,7 +78,7 @@
     "Cash Generative Profits (CFO/EBITDA: 90%)",
     "Smart Money Accumulation (FII+DII +13.8% over 4Q)",
     "Expanding ROCE Efficiency (+1.0% YoY)",
-    "Reasonable GARP Multiple (PEG: 1.71x)"
+    "Reasonable GARP Multiple (PEG: 1.69x)"
   ],
   "red_flags": [
     "Stock is trading at 3.34 times its book value",

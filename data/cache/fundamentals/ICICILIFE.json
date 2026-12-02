@@ -6,25 +6,25 @@
   "inflection_score": 9.8,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "72259",
-    "current_price": "498",
-    "stock_pe": "41.1",
+    "market_cap_cr": "70038",
+    "current_price": "483",
+    "stock_pe": "39.8",
     "book_value": "101",
     "dividend_yield_pct": "0.34",
     "roce_pct": "8.38",
     "roe_pct": "10",
     "debt_to_equity": "0.18",
     "face_value": "10",
-    "pb_ratio": "4.93",
-    "market_cap_num": 72259.0,
-    "current_price_num": 498.0,
-    "pe_num": 41.1,
+    "pb_ratio": "4.78",
+    "market_cap_num": 70038.0,
+    "current_price_num": 483.0,
+    "pe_num": 39.8,
     "book_value_num": 101.0,
     "roce_num": 8.38,
     "roe_num": 10.0,
-    "pb_num": 4.93,
-    "peg_ratio": "1.21",
-    "peg_num": 1.21
+    "pb_num": 4.78,
+    "peg_ratio": "1.17",
+    "peg_num": 1.17
   },
   "ranges": {
     "sales_cagr_3y": 9.0,
@@ -56,9 +56,9 @@
     "roce_latest_tbl_pct": 8.0,
     "roce_prev_pct": 9.0,
     "roce_delta_pct": -1.0,
-    "cwip_cr": -0.0,
+    "cwip_cr": 0.0,
     "cwip_growth_pct": -100.0,
-    "cwip_to_fixed_assets_pct": -0.0,
+    "cwip_to_fixed_assets_pct": 0.0,
     "cfo_latest_cr": -5341.0,
     "fcf_latest_cr": -5461.0,
     "cfo_ebitda_pct": -326.0,
@@ -78,12 +78,12 @@
     "Sharp Margin Inflection (OPM +330 bps YoY)",
     "Multi-Year Profit Compounding (3Y CAGR: +25%)",
     "Promoter Stake Increased (+1.98%)",
-    "Reasonable GARP Multiple (PEG: 1.21x)"
+    "Reasonable GARP Multiple (PEG: 1.17x)"
   ],
   "red_flags": [
     "Sub-par ROCE (8.4%)",
     "Weak Operating Cash Conversion (3Y CFO/PAT: -6.05x)",
-    "Stock is trading at 4.88 times its book value",
+    "Stock is trading at 4.83 times its book value",
     "The company has delivered a poor sales growth of -5.27% over past five years."
   ]
 }

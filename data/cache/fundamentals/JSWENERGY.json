@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "87677",
-    "current_price": "478",
-    "stock_pe": "37.2",
+    "market_cap_cr": "90776",
+    "current_price": "495",
+    "stock_pe": "38.5",
     "book_value": "200",
-    "dividend_yield_pct": "0.42",
+    "dividend_yield_pct": "0.4",
     "roce_pct": "8.16",
     "roe_pct": "7.57",
     "debt_to_equity": "2.25",
     "face_value": "10",
-    "pb_ratio": "2.39",
-    "market_cap_num": 87677.0,
-    "current_price_num": 478.0,
-    "pe_num": 37.2,
+    "pb_ratio": "2.48",
+    "market_cap_num": 90776.0,
+    "current_price_num": 495.0,
+    "pe_num": 38.5,
     "book_value_num": 200.0,
     "roce_num": 8.16,
     "roe_num": 7.57,
-    "pb_num": 2.39,
-    "peg_ratio": "0.97",
-    "peg_num": 0.97
+    "pb_num": 2.48,
+    "peg_ratio": "1.00",
+    "peg_num": 1.0
   },
   "ranges": {
     "sales_cagr_3y": 22.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 17.0,
     "roe_3y": 8.0,
     "roe_5y": 8.0,
-    "price_cagr_3y": 4.0,
+    "price_cagr_3y": 6.0,
     "price_cagr_5y": 9.0
   },
   "inflection": {
@@ -78,7 +78,7 @@
     "Smart Money Accumulation (FII+DII +3.9% over 4Q)",
     "Expanding ROCE Efficiency (+2.0% YoY)",
     "Capex Capacity Runway Active (CWIP: \u20b915,283 Cr)",
-    "Deep GARP Value (PEG: 0.97x)"
+    "Deep GARP Value (PEG: 1.00x)"
   ],
   "red_flags": [
     "Sub-par ROCE (8.2%)",

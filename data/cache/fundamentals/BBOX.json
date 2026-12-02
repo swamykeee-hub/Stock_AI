@@ -6,25 +6,25 @@
   "inflection_score": 9.1,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "15707",
-    "current_price": "884",
-    "stock_pe": "52.1",
+    "market_cap_cr": "16534",
+    "current_price": "931",
+    "stock_pe": "54.9",
     "book_value": "79.7",
     "dividend_yield_pct": "0.11",
     "roce_pct": "21.6",
     "roe_pct": "25.7",
     "debt_to_equity": "1.10",
     "face_value": "2",
-    "pb_ratio": "11.09",
-    "market_cap_num": 15707.0,
-    "current_price_num": 884.0,
-    "pe_num": 52.1,
+    "pb_ratio": "11.68",
+    "market_cap_num": 16534.0,
+    "current_price_num": 931.0,
+    "pe_num": 54.9,
     "book_value_num": 79.7,
     "roce_num": 21.6,
     "roe_num": 25.7,
-    "pb_num": 11.09,
-    "peg_ratio": "0.65",
-    "peg_num": 0.65
+    "pb_num": 11.68,
+    "peg_ratio": "0.69",
+    "peg_num": 0.69
   },
   "ranges": {
     "sales_cagr_3y": 0.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 11.0,
     "roe_3y": 35.0,
     "roe_5y": 32.0,
-    "price_cagr_3y": 50.0,
+    "price_cagr_3y": 53.0,
     "price_cagr_5y": 37.0
   },
   "inflection": {
@@ -78,12 +78,12 @@
     "Superior ROE: 25.7%",
     "Multi-Year Profit Compounding (3Y CAGR: +80%)",
     "Smart Money Accumulation (FII+DII +2.9% over 4Q)",
-    "Deep GARP Value (PEG: 0.65x)"
+    "Deep GARP Value (PEG: 0.69x)"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 1.10x)",
     "Weak Operating Cash Conversion (3Y CFO/PAT: 0.22x)",
-    "Stock is trading at 11.0 times its book value",
+    "Stock is trading at 11.6 times its book value",
     "The company has delivered a poor sales growth of 6.23% over past five years."
   ]
 }

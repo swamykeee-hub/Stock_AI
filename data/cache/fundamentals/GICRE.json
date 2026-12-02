@@ -6,25 +6,25 @@
   "inflection_score": 5.4,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "60404",
-    "current_price": "344",
-    "stock_pe": "7.41",
+    "market_cap_cr": "59123",
+    "current_price": "337",
+    "stock_pe": "7.26",
     "book_value": "397",
-    "dividend_yield_pct": "3.85",
+    "dividend_yield_pct": "3.92",
     "roce_pct": "17.6",
     "roe_pct": "13.7",
     "debt_to_equity": "0.00",
     "face_value": "5",
-    "pb_ratio": "0.87",
-    "market_cap_num": 60404.0,
-    "current_price_num": 344.0,
-    "pe_num": 7.41,
+    "pb_ratio": "0.85",
+    "market_cap_num": 59123.0,
+    "current_price_num": 337.0,
+    "pe_num": 7.26,
     "book_value_num": 397.0,
     "roce_num": 17.6,
     "roe_num": 13.7,
-    "pb_num": 0.87,
-    "peg_ratio": "0.74",
-    "peg_num": 0.74
+    "pb_num": 0.85,
+    "peg_ratio": "0.73",
+    "peg_num": 0.73
   },
   "ranges": {
     "sales_cagr_3y": 4.0,
@@ -78,7 +78,7 @@
     "Fortress Balance Sheet (D/E: 0.00x)",
     "Smart Money Accumulation (FII+DII +4.9% over 4Q)",
     "Expanding ROCE Efficiency (+2.0% YoY)",
-    "Deep GARP Value (PEG: 0.74x)"
+    "Deep GARP Value (PEG: 0.73x)"
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -0.09x)",
