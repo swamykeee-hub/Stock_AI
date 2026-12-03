@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03 09:17:37",
+  "timestamp": "2026-12-03 09:20:53",
   "fii_dii_latest": {
     "date": "2026-12-02",
     "formatted_date": "Wed 02 Dec, 2026",
@@ -179,13 +179,13 @@
     }
   ],
   "derivatives": {
-    "pcr": 0.71,
-    "total_call_oi": 2360214,
-    "total_put_oi": 1687317,
+    "pcr": 0.72,
+    "total_call_oi": 2394768,
+    "total_put_oi": 1716739,
     "max_pain_strike": 25700.0,
     "status": "LIVE"
   },
   "smart_money_sentiment": "BALANCED",
   "sentiment_badge": "\ud83d\udd35 BALANCED / RANGE-BOUND",
-  "sentiment_rationale": "Nifty PCR is balanced at 0.71 around Max Pain strike (25700.0). Institutions active with FII 1,288.40 Cr and DII 2,268.03 Cr."
+  "sentiment_rationale": "Nifty PCR is balanced at 0.72 around Max Pain strike (25700.0). Institutions active with FII 1,288.40 Cr and DII 2,268.03 Cr."
 }
