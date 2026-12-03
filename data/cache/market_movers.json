@@ -1,104 +1,115 @@
 {
-  "timestamp": "2026-12-03 11:19:28",
+  "timestamp": "2026-12-03 11:23:22",
   "top_gainers": [
     {
       "symbol": "THERMAX",
       "name": "Thermax",
-      "price": "\u20b92,961.90",
-      "price_raw": "2961.90",
-      "change_pct": "+10.47%",
-      "change_val": "280.70",
+      "price": "\u20b92,950.10",
+      "price_raw": "2950.10",
+      "change_pct": "+10.03%",
+      "change_val": "268.90",
       "high": "2,971.40",
       "low": "2,715.00",
-      "volume": "2,337,545"
+      "volume": "2,392,887"
     },
     {
       "symbol": "COHANCE",
       "name": "Cohance Life",
-      "price": "\u20b9526.00",
-      "price_raw": "526.00",
-      "change_pct": "+8.20%",
-      "change_val": "39.85",
+      "price": "\u20b9525.75",
+      "price_raw": "525.75",
+      "change_pct": "+8.15%",
+      "change_val": "39.60",
       "high": "529.90",
       "low": "489.50",
-      "volume": "9,185,959"
+      "volume": "9,221,662"
     },
     {
       "symbol": "NETWEB",
       "name": "Netweb",
-      "price": "\u20b94,465.00",
-      "price_raw": "4465.00",
-      "change_pct": "+6.35%",
-      "change_val": "266.50",
+      "price": "\u20b94,468.20",
+      "price_raw": "4468.20",
+      "change_pct": "+6.42%",
+      "change_val": "269.70",
       "high": "4,484.30",
       "low": "4,220.00",
-      "volume": "1,232,238"
-    },
-    {
-      "symbol": "CYIENT",
-      "name": "Cyient",
-      "price": "\u20b91,295.50",
-      "price_raw": "1295.50",
-      "change_pct": "+5.69%",
-      "change_val": "69.70",
-      "high": "1,353.20",
-      "low": "1,256.00",
-      "volume": "3,415,677"
-    },
-    {
-      "symbol": "MEESHO",
-      "name": "Meesho",
-      "price": "\u20b9273.15",
-      "price_raw": "273.15",
-      "change_pct": "+5.59%",
-      "change_val": "14.45",
-      "high": "274.80",
-      "low": "255.75",
-      "volume": "12,128,557"
+      "volume": "1,240,766"
     },
     {
       "symbol": "URBANCO",
       "name": "Urban Company",
-      "price": "\u20b9194.70",
-      "price_raw": "194.70",
-      "change_pct": "+5.21%",
-      "change_val": "9.64",
-      "high": "195.00",
+      "price": "\u20b9196.10",
+      "price_raw": "196.10",
+      "change_pct": "+5.97%",
+      "change_val": "11.04",
+      "high": "196.25",
       "low": "184.27",
-      "volume": "10,356,556"
+      "volume": "11,177,262"
+    },
+    {
+      "symbol": "CYIENT",
+      "name": "Cyient",
+      "price": "\u20b91,298.40",
+      "price_raw": "1298.40",
+      "change_pct": "+5.92%",
+      "change_val": "72.60",
+      "high": "1,353.20",
+      "low": "1,256.00",
+      "volume": "3,452,456"
     },
     {
       "symbol": "FORTIS",
       "name": "Fortis Health",
-      "price": "\u20b9847.50",
-      "price_raw": "847.50",
-      "change_pct": "+5.15%",
-      "change_val": "41.50",
-      "high": "848.50",
+      "price": "\u20b9848.55",
+      "price_raw": "848.55",
+      "change_pct": "+5.28%",
+      "change_val": "42.55",
+      "high": "849.50",
       "low": "810.00",
-      "volume": "1,897,830"
-    },
-    {
-      "symbol": "FSL",
-      "name": "Firstsource Sol",
-      "price": "\u20b9285.25",
-      "price_raw": "285.25",
-      "change_pct": "+4.72%",
-      "change_val": "12.85",
-      "high": "286.30",
-      "low": "273.15",
-      "volume": "1,318,064"
+      "volume": "1,961,059"
     },
     {
       "symbol": "UNOMINDA",
       "name": "UNO Minda",
-      "price": "\u20b91,440.90",
-      "price_raw": "1440.90",
-      "change_pct": "+4.41%",
-      "change_val": "60.90",
-      "high": "1,444.60",
+      "price": "\u20b91,445.90",
+      "price_raw": "1445.90",
+      "change_pct": "+4.78%",
+      "change_val": "65.90",
+      "high": "1,446.30",
       "low": "1,385.10",
-      "volume": "1,766,625"
+      "volume": "1,806,952"
+    },
+    {
+      "symbol": "MEESHO",
+      "name": "Meesho",
+      "price": "\u20b9270.55",
+      "price_raw": "270.55",
+      "change_pct": "+4.58%",
+      "change_val": "11.85",
+      "high": "274.80",
+      "low": "255.75",
+      "volume": "12,879,563"
+    },
+    {
+      "symbol": "FSL",
+      "name": "Firstsource Sol",
+      "price": "\u20b9284.45",
+      "price_raw": "284.45",
+      "change_pct": "+4.42%",
+      "change_val": "12.05",
+      "high": "286.30",
+      "low": "273.15",
+      "volume": "1,322,517"
+    },
+    {
+      "symbol": "ENRIN",
+      "name": "Siemens Energy",
+      "price": "\u20b93,465.00",
+      "price_raw": "3465.00",
+      "change_pct": "+4.37%",
+      "change_val": "145.00",
+      "high": "3,474.50",
+      "low": "3,336.80",
+      "volume": "918,777"
     },
     {
       "symbol": "APARINDS",
@@ -107,132 +118,121 @@
       "price_raw": "15655.00",
       "change_pct": "+4.30%",
       "change_val": "645.00",
-      "high": "15,690.00",
+      "high": "15,729.00",
       "low": "15,000.00",
-      "volume": "142,041"
+      "volume": "149,376"
     },
     {
       "symbol": "KAYNES",
       "name": "Kaynes Tech",
-      "price": "\u20b92,820.10",
-      "price_raw": "2820.10",
-      "change_pct": "+4.22%",
-      "change_val": "114.10",
+      "price": "\u20b92,812.00",
+      "price_raw": "2812.00",
+      "change_pct": "+3.92%",
+      "change_val": "106.00",
       "high": "2,858.00",
       "low": "2,725.00",
-      "volume": "1,349,990"
-    },
-    {
-      "symbol": "ENRIN",
-      "name": "Siemens Energy",
-      "price": "\u20b93,459.10",
-      "price_raw": "3459.10",
-      "change_pct": "+4.19%",
-      "change_val": "139.10",
-      "high": "3,474.50",
-      "low": "3,336.80",
-      "volume": "904,137"
+      "volume": "1,358,472"
     },
     {
       "symbol": "MAXHEALTH",
       "name": "Max Healthcare",
-      "price": "\u20b91,088.90",
-      "price_raw": "1088.90",
-      "change_pct": "+3.90%",
-      "change_val": "40.90",
+      "price": "\u20b91,088.50",
+      "price_raw": "1088.50",
+      "change_pct": "+3.86%",
+      "change_val": "40.50",
       "high": "1,096.00",
       "low": "1,047.00",
-      "volume": "1,621,966"
+      "volume": "1,631,188"
+    },
+    {
+      "symbol": "MCX",
+      "name": "MCX India",
+      "price": "\u20b94,077.00",
+      "price_raw": "4077.00",
+      "change_pct": "+3.74%",
+      "change_val": "147.00",
+      "high": "4,081.70",
+      "low": "3,930.00",
+      "volume": "1,340,101"
     },
     {
       "symbol": "TRITURBINE",
       "name": "Triveni Turbine",
-      "price": "\u20b9475.75",
-      "price_raw": "475.75",
-      "change_pct": "+3.71%",
-      "change_val": "17.00",
+      "price": "\u20b9475.20",
+      "price_raw": "475.20",
+      "change_pct": "+3.59%",
+      "change_val": "16.45",
       "high": "503.85",
       "low": "460.65",
-      "volume": "5,492,004"
-    },
-    {
-      "symbol": "ZENSARTECH",
-      "name": "Zensar Tech",
-      "price": "\u20b9551.45",
-      "price_raw": "551.45",
-      "change_pct": "+3.60%",
-      "change_val": "19.15",
-      "high": "554.00",
-      "low": "532.50",
-      "volume": "560,894"
+      "volume": "5,508,982"
     }
   ],
   "top_losers": [
     {
       "symbol": "CROMPTON",
       "name": "CG Consumer",
-      "price": "\u20b9196.98",
-      "price_raw": "196.98",
-      "change_pct": "-7.00%",
-      "change_val": "-14.82",
+      "price": "\u20b9196.80",
+      "price_raw": "196.80",
+      "change_pct": "-7.08%",
+      "change_val": "-15.00",
       "high": "206.66",
       "low": "194.09",
-      "volume": "13,390,064"
+      "volume": "13,499,676"
     },
     {
       "symbol": "INDIACEM",
       "name": "India Cements",
-      "price": "\u20b9301.00",
-      "price_raw": "301.00",
-      "change_pct": "-4.82%",
-      "change_val": "-15.25",
+      "price": "\u20b9301.35",
+      "price_raw": "301.35",
+      "change_pct": "-4.71%",
+      "change_val": "-14.90",
       "high": "316.60",
-      "low": "300.60",
-      "volume": "336,513"
+      "low": "299.70",
+      "volume": "383,580"
     },
     {
       "symbol": "AFCONS",
       "name": "Afcons Infra",
-      "price": "\u20b9225.64",
-      "price_raw": "225.64",
-      "change_pct": "-4.09%",
-      "change_val": "-9.62",
+      "price": "\u20b9225.89",
+      "price_raw": "225.89",
+      "change_pct": "-3.98%",
+      "change_val": "-9.37",
       "high": "234.00",
       "low": "225.20",
-      "volume": "1,972,624"
+      "volume": "1,992,721"
     },
     {
       "symbol": "CUB",
       "name": "City Union Bank",
-      "price": "\u20b9228.21",
-      "price_raw": "228.21",
-      "change_pct": "-3.59%",
-      "change_val": "-8.49",
+      "price": "\u20b9228.61",
+      "price_raw": "228.61",
+      "change_pct": "-3.42%",
+      "change_val": "-8.09",
       "high": "238.71",
       "low": "226.65",
-      "volume": "2,283,647"
-    },
-    {
-      "symbol": "KALYANKJIL",
-      "name": "Kalyan Jeweller",
-      "price": "\u20b9687.75",
-      "price_raw": "687.75",
-      "change_pct": "-3.26%",
-      "change_val": "-23.20",
-      "high": "722.40",
-      "low": "683.70",
-      "volume": "6,671,408"
+      "volume": "2,297,193"
     },
     {
       "symbol": "HEGAM",
       "name": "HEGAM",
-      "price": "\u20b9364.60",
-      "price_raw": "364.60",
-      "change_pct": "-3.26%",
-      "change_val": "-12.30",
+      "price": "\u20b9364.50",
+      "price_raw": "364.50",
+      "change_pct": "-3.29%",
+      "change_val": "-12.40",
       "high": "379.65",
       "low": "357.20",
-      "volume": "12,948,383"
+      "volume": "13,039,019"
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "name": "Kalyan Jeweller",
+      "price": "\u20b9688.25",
+      "price_raw": "688.25",
+      "change_pct": "-3.19%",
+      "change_val": "-22.70",
+      "high": "722.40",
+      "low": "683.70",
+      "volume": "6,703,601"
     },
     {
       "symbol": "THELEELA",
@@ -243,18 +243,7 @@
       "change_val": "-22.55",
       "high": "721.90",
       "low": "693.70",
-      "volume": "198,837"
-    },
-    {
-      "symbol": "DEVYANI",
-      "name": "Devyani Int",
-      "price": "\u20b9122.76",
-      "price_raw": "122.76",
-      "change_pct": "-2.92%",
-      "change_val": "-3.69",
-      "high": "126.99",
-      "low": "122.00",
-      "volume": "474,421"
+      "volume": "201,283"
     },
     {
       "symbol": "TATAINVEST",
@@ -265,73 +254,84 @@
       "change_val": "-18.05",
       "high": "636.15",
       "low": "617.00",
-      "volume": "283,404"
+      "volume": "283,764"
     },
     {
       "symbol": "SAPPHIRE",
       "name": "Sapphire Foods",
-      "price": "\u20b9203.38",
-      "price_raw": "203.38",
-      "change_pct": "-2.81%",
-      "change_val": "-5.87",
+      "price": "\u20b9203.30",
+      "price_raw": "203.30",
+      "change_pct": "-2.84%",
+      "change_val": "-5.95",
       "high": "208.80",
       "low": "202.81",
-      "volume": "46,040"
+      "volume": "46,100"
+    },
+    {
+      "symbol": "DEVYANI",
+      "name": "Devyani Int",
+      "price": "\u20b9123.00",
+      "price_raw": "123.00",
+      "change_pct": "-2.73%",
+      "change_val": "-3.45",
+      "high": "126.99",
+      "low": "122.00",
+      "volume": "478,321"
     },
     {
       "symbol": "SWIGGY",
       "name": "Swiggy",
-      "price": "\u20b9187.64",
-      "price_raw": "187.64",
-      "change_pct": "-2.79%",
-      "change_val": "-5.38",
+      "price": "\u20b9187.76",
+      "price_raw": "187.76",
+      "change_pct": "-2.73%",
+      "change_val": "-5.26",
       "high": "195.38",
       "low": "187.50",
-      "volume": "7,548,474"
+      "volume": "7,589,039"
     },
     {
       "symbol": "CENTRALBK",
       "name": "Central Bank",
-      "price": "\u20b932.65",
-      "price_raw": "32.65",
-      "change_pct": "-2.65%",
-      "change_val": "-0.89",
+      "price": "\u20b932.66",
+      "price_raw": "32.66",
+      "change_pct": "-2.62%",
+      "change_val": "-0.88",
       "high": "33.69",
       "low": "32.62",
-      "volume": "4,912,756"
+      "volume": "4,931,996"
     },
     {
       "symbol": "POLICYBZR",
       "name": "PB Fintech",
-      "price": "\u20b91,169.10",
-      "price_raw": "1169.10",
-      "change_pct": "-2.63%",
-      "change_val": "-31.60",
+      "price": "\u20b91,169.40",
+      "price_raw": "1169.40",
+      "change_pct": "-2.61%",
+      "change_val": "-31.30",
       "high": "1,200.00",
       "low": "1,157.20",
-      "volume": "711,896"
+      "volume": "716,476"
     },
     {
       "symbol": "ICICILIFE",
       "name": "ICICI Life Insu",
-      "price": "\u20b9476.60",
-      "price_raw": "476.60",
-      "change_pct": "-2.52%",
-      "change_val": "-12.30",
+      "price": "\u20b9476.65",
+      "price_raw": "476.65",
+      "change_pct": "-2.51%",
+      "change_val": "-12.25",
       "high": "487.30",
       "low": "473.95",
-      "volume": "287,006"
+      "volume": "288,212"
     },
     {
       "symbol": "PNBHOUSING",
       "name": "PNB Housing Fin",
-      "price": "\u20b91,130.90",
-      "price_raw": "1130.90",
-      "change_pct": "-2.51%",
-      "change_val": "-29.10",
+      "price": "\u20b91,132.40",
+      "price_raw": "1132.40",
+      "change_pct": "-2.38%",
+      "change_val": "-27.60",
       "high": "1,161.50",
       "low": "1,123.10",
-      "volume": "91,790"
+      "volume": "93,731"
     }
   ]
 }
