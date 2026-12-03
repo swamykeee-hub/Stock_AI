@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "141909",
-    "current_price": "226",
-    "stock_pe": "52.7",
+    "market_cap_cr": "143446",
+    "current_price": "229",
+    "stock_pe": "53.2",
     "book_value": "18.4",
     "dividend_yield_pct": "0",
     "roce_pct": "37.3",
     "roe_pct": "28.8",
     "debt_to_equity": "0.01",
     "face_value": "2",
-    "pb_ratio": "12.28",
-    "market_cap_num": 141909.0,
-    "current_price_num": 226.0,
-    "pe_num": 52.7,
+    "pb_ratio": "12.45",
+    "market_cap_num": 143446.0,
+    "current_price_num": 229.0,
+    "pe_num": 53.2,
     "book_value_num": 18.4,
     "roce_num": 37.3,
     "roe_num": 28.8,
-    "pb_num": 12.28,
-    "peg_ratio": "0.80",
-    "peg_num": 0.8
+    "pb_num": 12.45,
+    "peg_ratio": "0.81",
+    "peg_num": 0.81
   },
   "ranges": {
     "sales_cagr_3y": 60.0,
@@ -56,9 +56,9 @@
     "roce_latest_tbl_pct": 37.0,
     "roce_prev_pct": 63.0,
     "roce_delta_pct": -26.0,
-    "cwip_cr": 0.0,
+    "cwip_cr": -0.0,
     "cwip_growth_pct": 0.0,
-    "cwip_to_fixed_assets_pct": 0.0,
+    "cwip_to_fixed_assets_pct": -0.0,
     "cfo_latest_cr": -21.0,
     "fcf_latest_cr": -33.0,
     "cfo_ebitda_pct": 26.0,
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -0.03x)",
-    "Stock is trading at 12.2 times its book value",
+    "Stock is trading at 12.3 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend"
   ]
 }
