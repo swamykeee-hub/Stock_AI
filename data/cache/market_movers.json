@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03 15:32:53",
+  "timestamp": "2026-12-03 15:36:58",
   "top_gainers": [
     {
       "symbol": "KAYNES",
@@ -35,6 +35,17 @@
       "volume": "5,961,000"
     },
     {
+      "symbol": "COHANCE",
+      "name": "Cohance Life",
+      "price": "\u20b9520.45",
+      "price_raw": "520.45",
+      "change_pct": "+7.06%",
+      "change_val": "34.30",
+      "high": "534.35",
+      "low": "489.50",
+      "volume": "16,724,276"
+    },
+    {
       "symbol": "NETWEB",
       "name": "Netweb",
       "price": "\u20b94,478.40",
@@ -46,17 +57,6 @@
       "volume": "2,111,620"
     },
     {
-      "symbol": "COHANCE",
-      "name": "Cohance Life",
-      "price": "\u20b9518.10",
-      "price_raw": "518.10",
-      "change_pct": "+6.57%",
-      "change_val": "31.95",
-      "high": "534.35",
-      "low": "489.50",
-      "volume": "16,724,276"
-    },
-    {
       "symbol": "MAXHEALTH",
       "name": "Max Healthcare",
       "price": "\u20b91,110.00",
@@ -66,6 +66,17 @@
       "high": "1,110.00",
       "low": "1,047.00",
       "volume": "3,760,349"
+    },
+    {
+      "symbol": "URBANCO",
+      "name": "Urban Company",
+      "price": "\u20b9195.89",
+      "price_raw": "195.89",
+      "change_pct": "+5.85%",
+      "change_val": "10.83",
+      "high": "201.09",
+      "low": "184.27",
+      "volume": "42,313,669"
     },
     {
       "symbol": "FIRSTCRY",
@@ -90,26 +101,26 @@
       "volume": "2,814,169"
     },
     {
-      "symbol": "URBANCO",
-      "name": "Urban Company",
-      "price": "\u20b9194.80",
-      "price_raw": "194.80",
-      "change_pct": "+5.26%",
-      "change_val": "9.74",
-      "high": "201.09",
-      "low": "184.27",
-      "volume": "42,313,669"
-    },
-    {
       "symbol": "RAINBOW",
       "name": "Rainbow Child",
-      "price": "\u20b91,335.20",
-      "price_raw": "1335.20",
-      "change_pct": "+4.95%",
-      "change_val": "63.00",
+      "price": "\u20b91,341.90",
+      "price_raw": "1341.90",
+      "change_pct": "+5.48%",
+      "change_val": "69.70",
       "high": "1,360.00",
       "low": "1,272.20",
       "volume": "253,896"
+    },
+    {
+      "symbol": "THERMAX",
+      "name": "Thermax",
+      "price": "\u20b92,815.90",
+      "price_raw": "2815.90",
+      "change_pct": "+5.02%",
+      "change_val": "134.70",
+      "high": "2,971.40",
+      "low": "2,715.00",
+      "volume": "4,639,274"
     },
     {
       "symbol": "APARINDS",
@@ -121,17 +132,6 @@
       "high": "15,729.00",
       "low": "15,000.00",
       "volume": "279,482"
-    },
-    {
-      "symbol": "THERMAX",
-      "name": "Thermax",
-      "price": "\u20b92,800.00",
-      "price_raw": "2800.00",
-      "change_pct": "+4.43%",
-      "change_val": "118.80",
-      "high": "2,971.40",
-      "low": "2,715.00",
-      "volume": "4,639,274"
     },
     {
       "symbol": "GPIL",
@@ -156,15 +156,15 @@
       "volume": "1,114,153"
     },
     {
-      "symbol": "ABBOTINDIA",
-      "name": "Abbott India",
-      "price": "\u20b928,470.00",
-      "price_raw": "28470.00",
-      "change_pct": "+4.06%",
-      "change_val": "1,110.00",
-      "high": "28,620.00",
-      "low": "27,400.00",
-      "volume": "15,125"
+      "symbol": "TRITURBINE",
+      "name": "Triveni Turbine",
+      "price": "\u20b9478.80",
+      "price_raw": "478.80",
+      "change_pct": "+4.37%",
+      "change_val": "20.05",
+      "high": "503.85",
+      "low": "460.65",
+      "volume": "7,156,705"
     }
   ],
   "top_losers": [
