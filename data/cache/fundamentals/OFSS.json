@@ -6,23 +6,23 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "85681",
-    "current_price": "9700",
-    "stock_pe": "24",
+    "market_cap_cr": "85075",
+    "current_price": "9761",
+    "stock_pe": "23.8",
     "book_value": "883",
-    "dividend_yield_pct": "4.12",
+    "dividend_yield_pct": "4.1",
     "roce_pct": "45.3",
     "roe_pct": "32.6",
     "debt_to_equity": "0.00",
     "face_value": "5",
-    "pb_ratio": "10.99",
-    "market_cap_num": 85681.0,
-    "current_price_num": 9700.0,
-    "pe_num": 24.0,
+    "pb_ratio": "11.05",
+    "market_cap_num": 85075.0,
+    "current_price_num": 9761.0,
+    "pe_num": 23.8,
     "book_value_num": 883.0,
     "roce_num": 45.3,
     "roe_num": 32.6,
-    "pb_num": 10.99,
+    "pb_num": 11.05,
     "peg_ratio": "0.48",
     "peg_num": 0.48
   },
@@ -36,7 +36,7 @@
     "roe_3y": 30.0,
     "roe_5y": 29.0,
     "price_cagr_3y": 34.0,
-    "price_cagr_5y": 18.0
+    "price_cagr_5y": 19.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 7.0,
@@ -81,7 +81,7 @@
     "Sharp Margin Inflection (OPM +700 bps YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 11.0 times its book value",
+    "Stock is trading at 11.1 times its book value",
     "The company has delivered a poor sales growth of 9.01% over past five years."
   ]
 }

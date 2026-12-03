@@ -6,9 +6,9 @@
   "inflection_score": 9.2,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "688535",
-    "current_price": "1086",
-    "stock_pe": "31.5",
+    "market_cap_cr": "687774",
+    "current_price": "1085",
+    "stock_pe": "31.4",
     "book_value": "198",
     "dividend_yield_pct": "0.5",
     "roce_pct": "10.9",
@@ -16,15 +16,15 @@
     "debt_to_equity": "N/A",
     "face_value": "1",
     "pb_ratio": "5.48",
-    "market_cap_num": 688535.0,
-    "current_price_num": 1086.0,
-    "pe_num": 31.5,
+    "market_cap_num": 687774.0,
+    "current_price_num": 1085.0,
+    "pe_num": 31.4,
     "book_value_num": 198.0,
     "roce_num": 10.9,
     "roe_num": 18.2,
     "pb_num": 5.48,
-    "peg_ratio": "1.10",
-    "peg_num": 1.1
+    "peg_ratio": "1.09",
+    "peg_num": 1.09
   },
   "ranges": {
     "sales_cagr_3y": 26.0,
@@ -75,14 +75,14 @@
   },
   "strengths": [
     "Expanding Operating Margins (+200 bps)",
-    "Reasonable GARP Multiple (PEG: 1.10x)",
+    "Reasonable GARP Multiple (PEG: 1.09x)",
     "Company has delivered good profit growth of 34.2% CAGR over last 5 years",
     "Company has been maintaining a healthy dividend payout of 18.6%",
     "Company's median sales growth is 29.4% of last 10 years"
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -4.08x)",
-    "Stock is trading at 5.49 times its book value",
+    "Stock is trading at 5.48 times its book value",
     "Company has low interest coverage ratio.",
     "Company might be capitalizing the interest cost"
   ]

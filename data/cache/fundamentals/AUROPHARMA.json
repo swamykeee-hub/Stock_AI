@@ -6,25 +6,25 @@
   "inflection_score": 9.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "106566",
-    "current_price": "1852",
-    "stock_pe": "26.3",
+    "market_cap_cr": "105294",
+    "current_price": "1830",
+    "stock_pe": "25.9",
     "book_value": "685",
     "dividend_yield_pct": "0.38",
     "roce_pct": "12.9",
     "roe_pct": "10.1",
     "debt_to_equity": "0.22",
     "face_value": "1",
-    "pb_ratio": "2.70",
-    "market_cap_num": 106566.0,
-    "current_price_num": 1852.0,
-    "pe_num": 26.3,
+    "pb_ratio": "2.67",
+    "market_cap_num": 105294.0,
+    "current_price_num": 1830.0,
+    "pe_num": 25.9,
     "book_value_num": 685.0,
     "roce_num": 12.9,
     "roe_num": 10.1,
-    "pb_num": 2.7,
-    "peg_ratio": "0.81",
-    "peg_num": 0.81
+    "pb_num": 2.67,
+    "peg_ratio": "0.80",
+    "peg_num": 0.8
   },
   "ranges": {
     "sales_cagr_3y": 11.0,
@@ -78,10 +78,10 @@
     "Cash Generative Profits (CFO/EBITDA: 107%)",
     "Multi-Year Profit Compounding (3Y CAGR: +23%)",
     "Capex Capacity Runway Active (CWIP: \u20b93,487 Cr)",
-    "Deep GARP Value (PEG: 0.81x)"
+    "Deep GARP Value (PEG: 0.80x)"
   ],
   "red_flags": [
-    "Stock is trading at 2.70 times its book value",
+    "Stock is trading at 2.67 times its book value",
     "The company has delivered a poor sales growth of 6.32% over past five years.",
     "Company has a low return on equity of 10.8% over last 3 years.",
     "Company might be capitalizing the interest cost"

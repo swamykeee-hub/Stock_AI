@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02 18:02:54",
+  "timestamp": "2026-12-03 08:48:24",
   "dividends": [
     {
       "stock_name": "Patanjali Foods",
@@ -17,19 +17,19 @@
       "event_type": "Dividend - Final",
       "ex_date": "23/12/2026",
       "dividend_amount": "\u20b91.60",
-      "cmp": "\u20b9225.00",
+      "cmp": "\u20b9225.05",
       "estimated_yield": "0.71%",
       "announcement_date": "12/08/2026"
     }
   ],
   "earnings": [
     {
-      "date": "2 Dec",
-      "stock_name": "A F Enterprises",
-      "symbol": "AFE01",
+      "date": "3 Dec",
+      "stock_name": "Alexander Stamps  And Coin",
+      "symbol": "JLF",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b91.78",
-      "market_cap": "\u20b93.45 Cr"
+      "ltp": "\u20b97.70",
+      "market_cap": "\u20b97.17 Cr"
     }
   ],
   "splits_and_actions": [
@@ -50,6 +50,14 @@
       "announcement_date": "20/10/2026"
     },
     {
+      "stock_name": "JOJO",
+      "symbol": "TP09",
+      "action_type": "Stock Split",
+      "ex_date": "11/12/2026",
+      "ratio": "5:1",
+      "announcement_date": "26/10/2026"
+    },
+    {
       "stock_name": "Bosch",
       "symbol": "MIC",
       "action_type": "Stock Split",
@@ -58,5 +66,5 @@
       "announcement_date": "06/11/2026"
     }
   ],
-  "total_events": 6
+  "total_events": 7
 }

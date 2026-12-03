@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "40302",
-    "current_price": "290",
-    "stock_pe": "10.9",
+    "market_cap_cr": "39384",
+    "current_price": "283",
+    "stock_pe": "10.6",
     "book_value": "198",
-    "dividend_yield_pct": "2.59",
+    "dividend_yield_pct": "2.65",
     "roce_pct": "8.72",
     "roe_pct": "12.3",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "1.46",
-    "market_cap_num": 40302.0,
-    "current_price_num": 290.0,
-    "pe_num": 10.9,
+    "pb_ratio": "1.43",
+    "market_cap_num": 39384.0,
+    "current_price_num": 283.0,
+    "pe_num": 10.6,
     "book_value_num": 198.0,
     "roce_num": 8.72,
     "roe_num": 12.3,
-    "pb_num": 1.46,
-    "peg_ratio": "0.18",
-    "peg_num": 0.18
+    "pb_num": 1.43,
+    "peg_ratio": "0.17",
+    "peg_num": 0.17
   },
   "ranges": {
     "sales_cagr_3y": 18.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 50.0,
     "roe_3y": 11.0,
     "roe_5y": 11.0,
-    "price_cagr_3y": 3.0,
+    "price_cagr_3y": 2.0,
     "price_cagr_5y": 13.0
   },
   "inflection": {
@@ -76,7 +76,7 @@
   "strengths": [
     "Sharp Margin Inflection (OPM +600 bps YoY)",
     "Explosive Quarterly PAT Surge (+61.0% YoY)",
-    "Deep GARP Value (PEG: 0.18x)",
+    "Deep GARP Value (PEG: 0.17x)",
     "Company has been maintaining a healthy dividend payout of 37.4%"
   ],
   "red_flags": [
