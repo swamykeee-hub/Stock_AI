@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03 15:35:53",
+  "timestamp": "2026-12-03 15:39:59",
   "indices": {
     "NIFTY 50": {
       "value": 25648.5,
@@ -7,9 +7,9 @@
       "percent": -0.08
     },
     "SENSEX": {
-      "value": 82769.67,
-      "change": -861.02,
-      "percent": -1.03
+      "value": 83055.26,
+      "change": -575.43,
+      "percent": -0.69
     },
     "BANK NIFTY": {
       "value": 63275.7,
@@ -17,9 +17,9 @@
       "percent": -0.8
     },
     "INDIA VIX": {
-      "value": 15.24,
-      "change": -0.85,
-      "percent": -5.3
+      "value": 15.33,
+      "change": -0.77,
+      "percent": -4.75
     },
     "NIFTY 100": {
       "value": 26546.6,
@@ -95,14 +95,14 @@
         "change_pct": 1.61
       },
       "FTSE 100": {
-        "price": 10965.76,
-        "change": 41.66,
-        "change_pct": 0.38
+        "price": 10956.57,
+        "change": 32.47,
+        "change_pct": 0.3
       },
       "DAX": {
-        "price": 25892.97,
-        "change": 91.73,
-        "change_pct": 0.36
+        "price": 25848.37,
+        "change": 47.13,
+        "change_pct": 0.18
       },
       "Hang Seng": {
         "price": 22536.62,
@@ -112,9 +112,9 @@
     },
     "macro": {
       "Brent Crude ($/bbl)": {
-        "price": 91.45,
-        "change": -1.21,
-        "change_pct": -1.31
+        "price": 91.21,
+        "change": -1.45,
+        "change_pct": -1.56
       },
       "US 10-Yr Yield (%)": {
         "price": 5.08,
@@ -122,9 +122,9 @@
         "change_pct": 0.43
       },
       "US Dollar Index (DXY)": {
-        "price": 104.92,
-        "change": 0.08,
-        "change_pct": 0.08
+        "price": 104.87,
+        "change": 0.04,
+        "change_pct": 0.04
       },
       "Gold 24K (\u20b9/10g)": {
         "price": 128240.0,
@@ -145,14 +145,14 @@
         "source": "GoodReturns"
       },
       "Gold ($/oz)": {
-        "price": 3715.0,
-        "change": 35.5,
-        "change_pct": 0.96
+        "price": 3725.5,
+        "change": 46.0,
+        "change_pct": 1.25
       },
       "Silver ($/oz)": {
-        "price": 45.93,
-        "change": 1.21,
-        "change_pct": 2.69
+        "price": 46.06,
+        "change": 1.34,
+        "change_pct": 3.0
       },
       "USD / INR": {
         "price": 92.96,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 5.08%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-03 15:36:25"
+    "timestamp": "2026-12-03 15:40:15"
   },
   "market_regime": {
     "nifty_cmp": 25804.4,
@@ -22259,7 +22259,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-03 15:36:59",
+    "timestamp": "2026-12-03 15:40:46",
     "fii_dii_latest": {
       "date": "2026-12-02",
       "formatted_date": "Wed 02 Dec, 2026",
@@ -22440,8 +22440,8 @@
     ],
     "derivatives": {
       "pcr": 0.75,
-      "total_call_oi": 2568551,
-      "total_put_oi": 1920459,
+      "total_call_oi": 2566132,
+      "total_put_oi": 1928320,
       "max_pain_strike": 25700.0,
       "status": "LIVE"
     },
@@ -22520,7 +22520,7 @@
     "total_events": 7
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-03 15:36:59",
+    "timestamp": "2026-12-03 15:40:47",
     "total_picks_tracked": 52,
     "win_rate_pct": 73.7,
     "resolved_trades_count": 19,
@@ -22923,7 +22923,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-03 15:36:58",
+    "timestamp": "2026-12-03 15:40:47",
     "top_gainers": [
       {
         "symbol": "KAYNES",
@@ -23262,7 +23262,7 @@
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-03 15:36:59 IST",
+    "checked_at": "2026-12-03 15:40:47 IST",
     "healthy_count": 5,
     "total_feeds": 5,
     "feeds": [
@@ -23270,15 +23270,15 @@
         "feed": "Yahoo NSE Quotes",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6s ago",
-        "updated_at": "03-Dec 15:36 IST",
+        "age": "4s ago",
+        "updated_at": "03-Dec 15:40 IST",
         "detail": "14 indices, 130 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6.3h ago",
+        "age": "6.4h ago",
         "updated_at": "03-Dec 09:16 IST",
         "detail": "8/8 Live NAVs"
       },
@@ -23286,8 +23286,8 @@
         "feed": "FII/DII & Nifty PCR",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "0s ago",
-        "updated_at": "03-Dec 15:36 IST",
+        "age": "1s ago",
+        "updated_at": "03-Dec 15:40 IST",
         "detail": "PCR 0.75 (LIVE)"
       },
       {
@@ -23295,14 +23295,14 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "03-Dec 15:36 IST",
+        "updated_at": "03-Dec 15:40 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
         "feed": "Corporate Actions",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6.3h ago",
+        "age": "6.4h ago",
         "updated_at": "03-Dec 09:17 IST",
         "detail": "7 events tracked"
       }
