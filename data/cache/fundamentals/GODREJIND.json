@@ -6,23 +6,23 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "36110",
-    "current_price": "1072",
-    "stock_pe": "54.3",
+    "market_cap_cr": "35442",
+    "current_price": "1052",
+    "stock_pe": "53.3",
     "book_value": "72.1",
     "dividend_yield_pct": "0",
     "roce_pct": "5.79",
     "roe_pct": "-7.28",
     "debt_to_equity": "4.73",
     "face_value": "1",
-    "pb_ratio": "14.87",
-    "market_cap_num": 36110.0,
-    "current_price_num": 1072.0,
-    "pe_num": 54.3,
+    "pb_ratio": "14.59",
+    "market_cap_num": 35442.0,
+    "current_price_num": 1052.0,
+    "pe_num": 53.3,
     "book_value_num": 72.1,
     "roce_num": 5.79,
     "roe_num": -7.28,
-    "pb_num": 14.87,
+    "pb_num": 14.59,
     "peg_ratio": "0.00",
     "peg_num": 0.0
   },
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 72211.0,
     "roe_3y": -4.0,
     "roe_5y": 0.0,
-    "price_cagr_3y": 19.0,
-    "price_cagr_5y": 14.0
+    "price_cagr_3y": 18.0,
+    "price_cagr_5y": 13.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 31.0,
@@ -83,7 +83,7 @@
   "red_flags": [
     "Sub-par ROCE (5.8%)",
     "Elevated Leverage (D/E: 4.73x)",
-    "Stock is trading at 15.0 times its book value",
+    "Stock is trading at 14.8 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend"
   ]
 }

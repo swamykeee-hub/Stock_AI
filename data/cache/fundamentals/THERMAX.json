@@ -6,25 +6,25 @@
   "inflection_score": 5.8,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "32033",
-    "current_price": "2688",
-    "stock_pe": "58.8",
+    "market_cap_cr": "33489",
+    "current_price": "2811",
+    "stock_pe": "61.4",
     "book_value": "460",
-    "dividend_yield_pct": "0.52",
+    "dividend_yield_pct": "0.5",
     "roce_pct": "13.9",
     "roe_pct": "12",
     "debt_to_equity": "0.53",
     "face_value": "2",
-    "pb_ratio": "5.84",
-    "market_cap_num": 32033.0,
-    "current_price_num": 2688.0,
-    "pe_num": 58.8,
+    "pb_ratio": "6.11",
+    "market_cap_num": 33489.0,
+    "current_price_num": 2811.0,
+    "pe_num": 61.4,
     "book_value_num": 460.0,
     "roce_num": 13.9,
     "roe_num": 12.0,
-    "pb_num": 5.84,
-    "peg_ratio": "5.35",
-    "peg_num": 5.35
+    "pb_num": 6.11,
+    "peg_ratio": "5.58",
+    "peg_num": 5.58
   },
   "ranges": {
     "sales_cagr_3y": 10.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": -8.0,
     "roe_3y": 13.0,
     "roe_5y": 12.0,
-    "price_cagr_3y": 1.0,
+    "price_cagr_3y": 0.0,
     "price_cagr_5y": 9.0
   },
   "inflection": {
@@ -78,7 +78,7 @@
     "Capex Capacity Runway Active (CWIP: \u20b91,798 Cr)"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 5.35x)",
+    "Expensive Valuation vs Growth (PEG: 5.58x)",
     "Company has a low return on equity of 12.6% over last 3 years.",
     "Earnings include an other income of Rs.328 Cr."
   ]

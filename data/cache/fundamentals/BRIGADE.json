@@ -6,9 +6,9 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "20066",
+    "market_cap_cr": "20069",
     "current_price": "615",
-    "stock_pe": "28.2",
+    "stock_pe": "28.1",
     "book_value": "219",
     "dividend_yield_pct": "0.32",
     "roce_pct": "10.5",
@@ -16,15 +16,15 @@
     "debt_to_equity": "0.92",
     "face_value": "10",
     "pb_ratio": "2.81",
-    "market_cap_num": 20066.0,
+    "market_cap_num": 20069.0,
     "current_price_num": 615.0,
-    "pe_num": 28.2,
+    "pe_num": 28.1,
     "book_value_num": 219.0,
     "roce_num": 10.5,
     "roe_num": 10.5,
     "pb_num": 2.81,
-    "peg_ratio": "0.81",
-    "peg_num": 0.81
+    "peg_ratio": "0.80",
+    "peg_num": 0.8
   },
   "ranges": {
     "sales_cagr_3y": 18.0,
@@ -77,12 +77,12 @@
     "Sharp Margin Inflection (OPM +1100 bps YoY)",
     "Multi-Year Profit Compounding (3Y CAGR: +35%)",
     "Capex Capacity Runway Active (CWIP: \u20b9376 Cr)",
-    "Deep GARP Value (PEG: 0.81x)",
+    "Deep GARP Value (PEG: 0.80x)",
     "Company has delivered good profit growth of 89.0% CAGR over last 5 years"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 0.92x)",
-    "Stock is trading at 2.82 times its book value",
+    "Stock is trading at 2.81 times its book value",
     "Company has a low return on equity of 12.5% over last 3 years.",
     "Company might be capitalizing the interest cost"
   ]

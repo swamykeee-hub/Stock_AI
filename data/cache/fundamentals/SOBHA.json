@@ -6,25 +6,25 @@
   "inflection_score": 5.7,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "14456",
-    "current_price": "1352",
-    "stock_pe": "75.7",
+    "market_cap_cr": "14232",
+    "current_price": "1331",
+    "stock_pe": "74.5",
     "book_value": "443",
-    "dividend_yield_pct": "0.44",
+    "dividend_yield_pct": "0.45",
     "roce_pct": "6.86",
     "roe_pct": "4.16",
     "debt_to_equity": "0.33",
     "face_value": "10",
-    "pb_ratio": "3.05",
-    "market_cap_num": 14456.0,
-    "current_price_num": 1352.0,
-    "pe_num": 75.7,
+    "pb_ratio": "3.00",
+    "market_cap_num": 14232.0,
+    "current_price_num": 1331.0,
+    "pe_num": 74.5,
     "book_value_num": 443.0,
     "roce_num": 6.86,
     "roe_num": 4.16,
-    "pb_num": 3.05,
-    "peg_ratio": "2.61",
-    "peg_num": 2.61
+    "pb_num": 3.0,
+    "peg_ratio": "2.57",
+    "peg_num": 2.57
   },
   "ranges": {
     "sales_cagr_3y": 16.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 29.0,
     "roe_3y": 3.0,
     "roe_5y": 4.0,
-    "price_cagr_3y": 14.0,
+    "price_cagr_3y": 13.0,
     "price_cagr_5y": 11.0
   },
   "inflection": {
@@ -83,7 +83,7 @@
   "red_flags": [
     "Sub-par ROCE (6.9%)",
     "Quarterly Earnings Contraction (-54.8% YoY)",
-    "Stock is trading at 3.06 times its book value",
+    "Stock is trading at 3.02 times its book value",
     "Company has a low return on equity of 3.15% over last 3 years."
   ]
 }

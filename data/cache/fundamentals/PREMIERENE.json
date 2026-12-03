@@ -6,23 +6,23 @@
   "inflection_score": 8.3,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "37351",
-    "current_price": "823",
-    "stock_pe": "21.1",
+    "market_cap_cr": "37401",
+    "current_price": "824",
+    "stock_pe": "21.2",
     "book_value": "114",
     "dividend_yield_pct": "0.12",
     "roce_pct": "32.7",
     "roe_pct": "41.5",
     "debt_to_equity": "0.72",
     "face_value": "1",
-    "pb_ratio": "7.22",
-    "market_cap_num": 37351.0,
-    "current_price_num": 823.0,
-    "pe_num": 21.1,
+    "pb_ratio": "7.23",
+    "market_cap_num": 37401.0,
+    "current_price_num": 824.0,
+    "pe_num": 21.2,
     "book_value_num": 114.0,
     "roce_num": 32.7,
     "roe_num": 41.5,
-    "pb_num": 7.22,
+    "pb_num": 7.23,
     "peg_ratio": "0.06",
     "peg_num": 0.06
   },
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Operating Margin Compression (-300 bps YoY)",
-    "Stock is trading at 7.26 times its book value",
+    "Stock is trading at 7.27 times its book value",
     "Company might be capitalizing the interest cost"
   ]
 }
