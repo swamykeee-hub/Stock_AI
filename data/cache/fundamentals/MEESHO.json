@@ -6,8 +6,8 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "119823",
-    "current_price": "259",
+    "market_cap_cr": "122648",
+    "current_price": "265",
     "stock_pe": "",
     "book_value": "9.09",
     "dividend_yield_pct": "0",
@@ -15,14 +15,14 @@
     "roe_pct": "-46.2",
     "debt_to_equity": "0.01",
     "face_value": "1",
-    "pb_ratio": "28.49",
-    "market_cap_num": 119823.0,
-    "current_price_num": 259.0,
+    "pb_ratio": "29.15",
+    "market_cap_num": 122648.0,
+    "current_price_num": 265.0,
     "pe_num": null,
     "book_value_num": 9.09,
     "roce_num": -40.0,
     "roe_num": -46.2,
-    "pb_num": 28.49,
+    "pb_num": 29.15,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -81,7 +81,7 @@
   ],
   "red_flags": [
     "Sub-par ROCE (-40.0%)",
-    "Stock is trading at 28.5 times its book value",
+    "Stock is trading at 29.1 times its book value",
     "Company has low interest coverage ratio.",
     "Promoter holding is low: 16.3%"
   ]

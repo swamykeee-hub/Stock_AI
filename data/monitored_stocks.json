@@ -4,10 +4,10 @@
     "name": "Rubicon Research Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b91769.97 \u2014 \u20b91934.62)",
-    "entry_trigger": 1925.0,
-    "target_3m": 2156.0,
-    "target_1y": 2541.0,
+    "monitoring_status": "Auto-Discovered Entry (\u20b91769.97 \u2014 \u20b91934.93)",
+    "entry_trigger": 1925.3,
+    "target_3m": 2156.34,
+    "target_1y": 2541.4,
     "stop_loss": 1670.51,
     "risk_reward": "1:0.91",
     "cio_conviction": 9.5,
@@ -19,7 +19,7 @@
       "Superior ROE: 27.0%",
       "Cash Generative Profits (CFO/EBITDA: 78%)"
     ],
-    "cmp": 1925.0,
+    "cmp": 1925.3,
     "day_change_pct": -2.36
   },
   {
@@ -31,8 +31,8 @@
     "entry_trigger": 4585.0,
     "target_3m": 5135.2,
     "target_1y": 6052.2,
-    "stop_loss": 4379.33,
-    "risk_reward": "1:2.68",
+    "stop_loss": 4367.63,
+    "risk_reward": "1:2.53",
     "cio_conviction": 9.4,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -43,53 +43,53 @@
       "Fortress Balance Sheet (D/E: 0.11x)"
     ],
     "cmp": 4585.0,
-    "day_change_pct": -0.11
+    "day_change_pct": -0.17
   },
   {
     "symbol": "HONASA",
     "name": "Honasa Consumer Ltd.",
     "sector": "Fast Moving Consumer Goods",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b9511.13 \u2014 \u20b9551.74)",
-    "entry_trigger": 549.0,
-    "target_3m": 614.88,
-    "target_1y": 724.68,
-    "stop_loss": 482.32,
-    "risk_reward": "1:0.99",
+    "monitoring_status": "Auto-Discovered Entry (\u20b9507.53 \u2014 \u20b9550.74)",
+    "entry_trigger": 548.0,
+    "target_3m": 613.76,
+    "target_1y": 723.36,
+    "stop_loss": 479.98,
+    "risk_reward": "1:0.97",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +103.1%, ROCE 19.2%, OPM +400 bps, Qtr PAT +87.2% YoY, and FII+DII 4Q accumulation +3.6%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +102.7%, ROCE 19.2%, OPM +400 bps, Qtr PAT +87.2% YoY, and FII+DII 4Q accumulation +3.6%.",
     "catalysts": [
       "Strong Capital Return (ROCE: 19.2%)",
       "Fortress Balance Sheet (D/E: 0.09x)",
       "Cash Generative Profits (CFO/EBITDA: 85%)"
     ],
-    "cmp": 549.0,
-    "day_change_pct": 1.69
+    "cmp": 548.0,
+    "day_change_pct": 2.83
   },
   {
     "symbol": "ACUTAAS",
     "name": "Acutaas Chemicals Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b93937.4 \u2014 \u20b94207.43)",
-    "entry_trigger": 4186.5,
-    "target_3m": 4688.88,
-    "target_1y": 5526.18,
-    "stop_loss": 3655.55,
-    "risk_reward": "1:0.95",
+    "monitoring_status": "Auto-Discovered Entry (\u20b93913.02 \u2014 \u20b94210.95)",
+    "entry_trigger": 4190.0,
+    "target_3m": 4692.8,
+    "target_1y": 5530.8,
+    "stop_loss": 3636.29,
+    "risk_reward": "1:0.91",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +154.0%, ROCE 31.6%, OPM +900 bps, Qtr PAT +70.8% YoY, and FII+DII 4Q accumulation +2.6%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +154.2%, ROCE 31.6%, OPM +900 bps, Qtr PAT +70.8% YoY, and FII+DII 4Q accumulation +2.6%.",
     "catalysts": [
       "Elite Capital Efficiency (ROCE: 31.6%)",
       "Superior ROE: 24.0%",
       "Fortress Balance Sheet (D/E: 0.01x)"
     ],
-    "cmp": 4186.5,
-    "day_change_pct": 1.33
+    "cmp": 4190.0,
+    "day_change_pct": 0.49
   },
   {
     "symbol": "LAURUSLABS",
@@ -110,8 +110,8 @@
       "US FDA non-critical inspection clearance",
       "Non-ARV API diversification"
     ],
-    "cmp": 2544.4,
-    "day_change_pct": -0.72,
+    "cmp": 2553.0,
+    "day_change_pct": 2.07,
     "fifty_two_week_high": 2488.0,
     "fifty_two_week_low": 917.95,
     "dist_from_52w_high": 6.0,
@@ -136,7 +136,7 @@
       "Monetization of StAR MF platform transaction fees",
       "New commodity and interest rate derivative product rollouts"
     ],
-    "cmp": 4074.0,
+    "cmp": 4078.6,
     "day_change_pct": 2.74,
     "fifty_two_week_high": 4446.8,
     "fifty_two_week_low": 2377.4,
@@ -162,7 +162,7 @@
       "Star Bazaar grocery retail turning EBITDA positive",
       "Rapid store addition pace accelerating market share"
     ],
-    "cmp": 3419.0,
+    "cmp": 3445.0,
     "day_change_pct": -0.14,
     "fifty_two_week_high": 4417.8,
     "fifty_two_week_low": 2183.667,
@@ -214,7 +214,7 @@
       "Institutional and FPI commodity participation growth",
       "New electricity and base metal index derivative launches"
     ],
-    "cmp": 4066.1,
+    "cmp": 4070.0,
     "day_change_pct": 3.56,
     "baseline_conviction": 8.4,
     "conviction_source": "Live Auto-Synced"
@@ -237,7 +237,7 @@
       "Kakinada mega-facility commercial batch commencement",
       "EBITDA margins reverting to historical 38-40% band"
     ],
-    "cmp": 12600.0,
+    "cmp": 12681.0,
     "day_change_pct": 1.86,
     "fifty_two_week_high": 11824.0,
     "fifty_two_week_low": 5647.5,
@@ -312,7 +312,7 @@
       "Railway Kavach collision avoidance electronics rollout",
       "Defense export orders expansion to Southeast Asia and Middle East"
     ],
-    "cmp": 422.5,
+    "cmp": 424.2,
     "day_change_pct": 1.6,
     "baseline_conviction": 9.0,
     "conviction_source": "Live Auto-Synced"
@@ -335,7 +335,7 @@
       "IT Hardware PLI 2.0 contract executions",
       "Operating leverage in high-volume smartphone segment"
     ],
-    "cmp": 13070.0,
+    "cmp": 13200.0,
     "day_change_pct": 0.1,
     "fifty_two_week_high": 15775.0,
     "fifty_two_week_low": 9600.0,
@@ -361,7 +361,7 @@
       "Export agreements with friendly foreign nations (SE Asia / Africa)",
       "Fifth-generation AMCA fighter jet development milestone"
     ],
-    "cmp": 5472.0,
+    "cmp": 5470.0,
     "day_change_pct": 0.18,
     "fifty_two_week_high": 5149.9,
     "fifty_two_week_low": 3479.1,
@@ -387,7 +387,7 @@
       "Airline and airport digital modernization deals",
       "BFSI generative AI testing contracts scale"
     ],
-    "cmp": 2067.9,
+    "cmp": 2065.0,
     "day_change_pct": 0.1,
     "baseline_conviction": 7.4,
     "conviction_source": "Live Auto-Synced"
@@ -410,7 +410,7 @@
       "BFSI tech modernization spending rebound",
       "High margin software IP solutions ramp-up"
     ],
-    "cmp": 6147.0,
+    "cmp": 6148.0,
     "day_change_pct": -0.57,
     "baseline_conviction": 8.0,
     "conviction_source": "Live Auto-Synced"
@@ -479,7 +479,7 @@
       "Execution of new electric two-wheeler and three-wheeler motor orders",
       "North America and Europe supply agreement expansions"
     ],
-    "cmp": 963.25,
+    "cmp": 969.0,
     "day_change_pct": 3.18,
     "baseline_conviction": 6.8,
     "conviction_source": "Live Auto-Synced"
