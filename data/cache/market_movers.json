@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 15:35:08",
+  "timestamp": "2026-12-04 15:39:03",
   "top_gainers": [
     {
       "symbol": "OLAELEC",
@@ -213,17 +213,6 @@
       "volume": "477,331"
     },
     {
-      "symbol": "KIRLOSENG",
-      "name": "Kirloskar Oil",
-      "price": "\u20b91,779.80",
-      "price_raw": "1779.80",
-      "change_pct": "-3.35%",
-      "change_val": "-61.70",
-      "high": "1,837.20",
-      "low": "1,762.70",
-      "volume": "536,639"
-    },
-    {
       "symbol": "KAJARIACER",
       "name": "Kajaria Ceramic",
       "price": "\u20b91,207.20",
@@ -233,6 +222,17 @@
       "high": "1,250.30",
       "low": "1,200.20",
       "volume": "183,328"
+    },
+    {
+      "symbol": "KIRLOSENG",
+      "name": "Kirloskar Oil",
+      "price": "\u20b91,779.80",
+      "price_raw": "1779.80",
+      "change_pct": "-3.35%",
+      "change_val": "-61.70",
+      "high": "1,837.20",
+      "low": "1,762.70",
+      "volume": "536,639"
     },
     {
       "symbol": "CPPLUS",

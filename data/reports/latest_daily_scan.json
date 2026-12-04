@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 15:34:12",
+  "timestamp": "2026-12-04 15:38:08",
   "indices": {
     "NIFTY 50": {
       "value": 25698.9,
@@ -7,9 +7,9 @@
       "percent": 0.2
     },
     "SENSEX": {
-      "value": 83885.32,
-      "change": 517.95,
-      "percent": 0.62
+      "value": 83567.49,
+      "change": 200.12,
+      "percent": 0.24
     },
     "BANK NIFTY": {
       "value": 64118.75,
@@ -95,14 +95,14 @@
         "change_pct": -2.7
       },
       "FTSE 100": {
-        "price": 10983.83,
-        "change": 57.31,
-        "change_pct": 0.53
+        "price": 10977.47,
+        "change": 50.95,
+        "change_pct": 0.47
       },
       "DAX": {
-        "price": 25838.45,
-        "change": 25.77,
-        "change_pct": 0.1
+        "price": 25833.2,
+        "change": 20.52,
+        "change_pct": 0.08
       },
       "Hang Seng": {
         "price": 22272.52,
@@ -112,9 +112,9 @@
     },
     "macro": {
       "Brent Crude ($/bbl)": {
-        "price": 91.0,
-        "change": -1.94,
-        "change_pct": -2.09
+        "price": 91.02,
+        "change": -1.92,
+        "change_pct": -2.07
       },
       "US 10-Yr Yield (%)": {
         "price": 5.08,
@@ -122,9 +122,9 @@
         "change_pct": -0.0
       },
       "US Dollar Index (DXY)": {
-        "price": 105.23,
-        "change": 0.2,
-        "change_pct": 0.19
+        "price": 105.21,
+        "change": 0.17,
+        "change_pct": 0.17
       },
       "Gold 24K (\u20b9/10g)": {
         "price": 127150.0,
@@ -145,14 +145,14 @@
         "source": "GoodReturns"
       },
       "Gold ($/oz)": {
-        "price": 3661.3,
-        "change": -109.6,
-        "change_pct": -2.91
+        "price": 3662.1,
+        "change": -108.8,
+        "change_pct": -2.88
       },
       "Silver ($/oz)": {
-        "price": 43.41,
-        "change": -2.98,
-        "change_pct": -6.42
+        "price": 43.4,
+        "change": -2.99,
+        "change_pct": -6.44
       },
       "USD / INR": {
         "price": 92.97,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 5.08%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-04 15:34:32"
+    "timestamp": "2026-12-04 15:38:29"
   },
   "market_regime": {
     "nifty_cmp": 25597.15,
@@ -22341,7 +22341,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-04 15:35:07",
+    "timestamp": "2026-12-04 15:39:02",
     "fii_dii_latest": {
       "date": "2026-12-03",
       "formatted_date": "Thu 03 Dec, 2026",
@@ -22521,15 +22521,15 @@
       }
     ],
     "derivatives": {
-      "pcr": 0.92,
-      "total_call_oi": 2912723,
-      "total_put_oi": 2691721,
+      "pcr": 0.91,
+      "total_call_oi": 2902857,
+      "total_put_oi": 2640008,
       "max_pain_strike": 25700.0,
       "status": "LIVE"
     },
     "smart_money_sentiment": "BALANCED",
     "sentiment_badge": "\ud83d\udd35 BALANCED / RANGE-BOUND",
-    "sentiment_rationale": "Nifty PCR is balanced at 0.92 around Max Pain strike (25700.0). Institutions active with FII -1,096.08 Cr and DII 18.03 Cr."
+    "sentiment_rationale": "Nifty PCR is balanced at 0.91 around Max Pain strike (25700.0). Institutions active with FII -1,096.08 Cr and DII 18.03 Cr."
   },
   "corporate_actions": {
     "timestamp": "2026-12-04 09:18:30",
@@ -22602,7 +22602,7 @@
     "total_events": 7
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-04 15:35:08",
+    "timestamp": "2026-12-04 15:39:03",
     "total_picks_tracked": 52,
     "win_rate_pct": 70.0,
     "resolved_trades_count": 20,
@@ -23005,7 +23005,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-04 15:35:08",
+    "timestamp": "2026-12-04 15:39:03",
     "top_gainers": [
       {
         "symbol": "OLAELEC",
@@ -23219,17 +23219,6 @@
         "volume": "477,331"
       },
       {
-        "symbol": "KIRLOSENG",
-        "name": "Kirloskar Oil",
-        "price": "\u20b91,779.80",
-        "price_raw": "1779.80",
-        "change_pct": "-3.35%",
-        "change_val": "-61.70",
-        "high": "1,837.20",
-        "low": "1,762.70",
-        "volume": "536,639"
-      },
-      {
         "symbol": "KAJARIACER",
         "name": "Kajaria Ceramic",
         "price": "\u20b91,207.20",
@@ -23239,6 +23228,17 @@
         "high": "1,250.30",
         "low": "1,200.20",
         "volume": "183,328"
+      },
+      {
+        "symbol": "KIRLOSENG",
+        "name": "Kirloskar Oil",
+        "price": "\u20b91,779.80",
+        "price_raw": "1779.80",
+        "change_pct": "-3.35%",
+        "change_val": "-61.70",
+        "high": "1,837.20",
+        "low": "1,762.70",
+        "volume": "536,639"
       },
       {
         "symbol": "CPPLUS",
@@ -23344,7 +23344,7 @@
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-04 15:35:08 IST",
+    "checked_at": "2026-12-04 15:39:03 IST",
     "healthy_count": 5,
     "total_feeds": 5,
     "feeds": [
@@ -23353,14 +23353,14 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "3s ago",
-        "updated_at": "04-Dec 15:35 IST",
+        "updated_at": "04-Dec 15:39 IST",
         "detail": "14 indices, 133 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6.3h ago",
+        "age": "6.4h ago",
         "updated_at": "04-Dec 09:17 IST",
         "detail": "8/8 Live NAVs"
       },
@@ -23369,15 +23369,15 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "1s ago",
-        "updated_at": "04-Dec 15:35 IST",
-        "detail": "PCR 0.92 (LIVE)"
+        "updated_at": "04-Dec 15:39 IST",
+        "detail": "PCR 0.91 (LIVE)"
       },
       {
         "feed": "NSE Movers Feed",
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "04-Dec 15:35 IST",
+        "updated_at": "04-Dec 15:39 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
