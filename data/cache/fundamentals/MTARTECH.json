@@ -6,8 +6,8 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "21666",
-    "current_price": "7044",
+    "market_cap_cr": "21572",
+    "current_price": "7013",
     "stock_pe": "159",
     "book_value": "267",
     "dividend_yield_pct": "0",
@@ -15,14 +15,14 @@
     "roe_pct": "12.4",
     "debt_to_equity": "0.46",
     "face_value": "10",
-    "pb_ratio": "26.38",
-    "market_cap_num": 21666.0,
-    "current_price_num": 7044.0,
+    "pb_ratio": "26.27",
+    "market_cap_num": 21572.0,
+    "current_price_num": 7013.0,
     "pe_num": 159.0,
     "book_value_num": 267.0,
     "roce_num": 15.1,
     "roe_num": 12.4,
-    "pb_num": 26.38,
+    "pb_num": 26.27,
     "peg_ratio": "0.45",
     "peg_num": 0.45
   },
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 130.0,
     "roe_3y": 10.0,
     "roe_5y": 11.0,
-    "price_cagr_3y": 46.0,
+    "price_cagr_3y": 45.0,
     "price_cagr_5y": 26.0
   },
   "inflection": {
@@ -81,7 +81,7 @@
     "Smart Money Accumulation (FII+DII +13.9% over 4Q)"
   ],
   "red_flags": [
-    "Stock is trading at 26.0 times its book value",
+    "Stock is trading at 26.4 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Company has a low return on equity of 9.52% over last 3 years.",
     "Debtor days have increased from 115 to 140 days."

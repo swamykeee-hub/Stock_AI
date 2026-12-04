@@ -6,25 +6,25 @@
   "inflection_score": 6.6,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "116337",
-    "current_price": "4830",
-    "stock_pe": "43.6",
+    "market_cap_cr": "118040",
+    "current_price": "4901",
+    "stock_pe": "44.2",
     "book_value": "176",
-    "dividend_yield_pct": "1.87",
+    "dividend_yield_pct": "1.9",
     "roce_pct": "56",
     "roe_pct": "53.5",
     "debt_to_equity": "0.62",
     "face_value": "1",
-    "pb_ratio": "27.44",
-    "market_cap_num": 116337.0,
-    "current_price_num": 4830.0,
-    "pe_num": 43.6,
+    "pb_ratio": "27.85",
+    "market_cap_num": 118040.0,
+    "current_price_num": 4901.0,
+    "pe_num": 44.2,
     "book_value_num": 176.0,
     "roce_num": 56.0,
     "roe_num": 53.5,
-    "pb_num": 27.44,
-    "peg_ratio": "2.91",
-    "peg_num": 2.91
+    "pb_num": 27.85,
+    "peg_ratio": "2.95",
+    "peg_num": 2.95
   },
   "ranges": {
     "sales_cagr_3y": 6.0,
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 15.0,
     "roe_3y": 54.0,
     "roe_5y": 56.0,
-    "price_cagr_3y": 0.0,
-    "price_cagr_5y": 7.0
+    "price_cagr_3y": -1.0,
+    "price_cagr_5y": 6.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 16.0,
@@ -81,7 +81,7 @@
     "Capex Capacity Runway Active (CWIP: \u20b957 Cr)"
   ],
   "red_flags": [
-    "Stock is trading at 27.3 times its book value",
+    "Stock is trading at 27.5 times its book value",
     "The company has delivered a poor sales growth of 7.83% over past five years."
   ]
 }

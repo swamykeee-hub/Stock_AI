@@ -6,23 +6,23 @@
   "inflection_score": 7.3,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "77886",
-    "current_price": "2628",
-    "stock_pe": "33",
+    "market_cap_cr": "77640",
+    "current_price": "2619",
+    "stock_pe": "32.9",
     "book_value": "516",
     "dividend_yield_pct": "0.34",
     "roce_pct": "14.6",
     "roe_pct": "14.3",
     "debt_to_equity": "0.35",
     "face_value": "10",
-    "pb_ratio": "5.09",
-    "market_cap_num": 77886.0,
-    "current_price_num": 2628.0,
-    "pe_num": 33.0,
+    "pb_ratio": "5.08",
+    "market_cap_num": 77640.0,
+    "current_price_num": 2619.0,
+    "pe_num": 32.9,
     "book_value_num": 516.0,
     "roce_num": 14.6,
     "roe_num": 14.3,
-    "pb_num": 5.09,
+    "pb_num": 5.08,
     "peg_ratio": "0.72",
     "peg_num": 0.72
   },
@@ -79,7 +79,7 @@
     "Deep GARP Value (PEG: 0.72x)"
   ],
   "red_flags": [
-    "Stock is trading at 4.99 times its book value",
+    "Stock is trading at 5.07 times its book value",
     "Company has a low return on equity of 12.4% over last 3 years.",
     "Company might be capitalizing the interest cost"
   ]

@@ -6,25 +6,25 @@
   "inflection_score": 6.0,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "134081",
-    "current_price": "3765",
-    "stock_pe": "87.9",
+    "market_cap_cr": "130707",
+    "current_price": "3670",
+    "stock_pe": "85.6",
     "book_value": "444",
-    "dividend_yield_pct": "0.48",
+    "dividend_yield_pct": "0.49",
     "roce_pct": "21.4",
     "roe_pct": "19.2",
     "debt_to_equity": "0.02",
     "face_value": "2",
-    "pb_ratio": "8.48",
-    "market_cap_num": 134081.0,
-    "current_price_num": 3765.0,
-    "pe_num": 87.9,
+    "pb_ratio": "8.27",
+    "market_cap_num": 130707.0,
+    "current_price_num": 3670.0,
+    "pe_num": 85.6,
     "book_value_num": 444.0,
     "roce_num": 21.4,
     "roe_num": 19.2,
-    "pb_num": 8.48,
-    "peg_ratio": "12.56",
-    "peg_num": 12.56
+    "pb_num": 8.27,
+    "peg_ratio": "12.23",
+    "peg_num": 12.23
   },
   "ranges": {
     "sales_cagr_3y": 1.0,
@@ -82,8 +82,8 @@
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: 0.33x)",
-    "Expensive Valuation vs Growth (PEG: 12.56x)",
-    "Stock is trading at 8.40 times its book value",
+    "Expensive Valuation vs Growth (PEG: 12.23x)",
+    "Stock is trading at 8.27 times its book value",
     "The company has delivered a poor sales growth of 10.7% over past five years."
   ]
 }

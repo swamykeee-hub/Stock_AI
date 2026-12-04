@@ -6,17 +6,17 @@
   "inflection_score": 4.5,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "16510",
+    "market_cap_cr": "16550",
     "current_price": "125",
     "stock_pe": "10.6",
     "book_value": "94.1",
-    "dividend_yield_pct": "4.91",
+    "dividend_yield_pct": "4.82",
     "roce_pct": "10.9",
     "roe_pct": "12",
     "debt_to_equity": "1.80",
     "face_value": "1",
     "pb_ratio": "1.33",
-    "market_cap_num": 16510.0,
+    "market_cap_num": 16550.0,
     "current_price_num": 125.0,
     "pe_num": 10.6,
     "book_value_num": 94.1,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 7.0,
     "roe_3y": 12.0,
     "roe_5y": 12.0,
-    "price_cagr_3y": 5.0,
+    "price_cagr_3y": 2.0,
     "price_cagr_5y": 7.0
   },
   "inflection": {
@@ -76,7 +76,7 @@
   "strengths": [
     "Cash Generative Profits (CFO/EBITDA: 124%)",
     "Reasonable GARP Multiple (PEG: 1.51x)",
-    "Stock is providing a good dividend yield of 4.77%.",
+    "Stock is providing a good dividend yield of 4.84%.",
     "Company has been maintaining a healthy dividend payout of 46.4%"
   ],
   "red_flags": [
