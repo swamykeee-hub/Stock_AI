@@ -6,25 +6,25 @@
   "inflection_score": 4.6,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "200301",
-    "current_price": "801",
-    "stock_pe": "43.6",
+    "market_cap_cr": "198037",
+    "current_price": "799",
+    "stock_pe": "43.1",
     "book_value": "184",
     "dividend_yield_pct": "1",
     "roce_pct": "6.32",
     "roe_pct": "9.61",
     "debt_to_equity": "0.01",
     "face_value": "2",
-    "pb_ratio": "4.35",
-    "market_cap_num": 200301.0,
-    "current_price_num": 801.0,
-    "pe_num": 43.6,
+    "pb_ratio": "4.34",
+    "market_cap_num": 198037.0,
+    "current_price_num": 799.0,
+    "pe_num": 43.1,
     "book_value_num": 184.0,
     "roce_num": 6.32,
     "roe_num": 9.61,
-    "pb_num": 4.35,
-    "peg_ratio": "1.56",
-    "peg_num": 1.56
+    "pb_num": 4.34,
+    "peg_ratio": "1.54",
+    "peg_num": 1.54
   },
   "ranges": {
     "sales_cagr_3y": 13.0,
@@ -77,13 +77,13 @@
     "Fortress Balance Sheet (D/E: 0.01x)",
     "Cash Generative Profits (CFO/EBITDA: 484%)",
     "Multi-Year Profit Compounding (3Y CAGR: +28%)",
-    "Reasonable GARP Multiple (PEG: 1.56x)",
+    "Reasonable GARP Multiple (PEG: 1.54x)",
     "Company has reduced debt."
   ],
   "red_flags": [
     "Sub-par ROCE (6.3%)",
     "Operating Margin Compression (-1520 bps YoY)",
-    "Stock is trading at 4.34 times its book value",
+    "Stock is trading at 4.32 times its book value",
     "The company has delivered a poor sales growth of 8.64% over past five years."
   ]
 }
