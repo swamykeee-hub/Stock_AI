@@ -6,25 +6,25 @@
   "inflection_score": 7.3,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "17112",
-    "current_price": "766",
-    "stock_pe": "71.4",
+    "market_cap_cr": "17231",
+    "current_price": "772",
+    "stock_pe": "71.9",
     "book_value": "81",
     "dividend_yield_pct": "0",
     "roce_pct": "17.9",
     "roe_pct": "16.1",
     "debt_to_equity": "0.67",
     "face_value": "10",
-    "pb_ratio": "9.46",
-    "market_cap_num": 17112.0,
-    "current_price_num": 766.0,
-    "pe_num": 71.4,
+    "pb_ratio": "9.53",
+    "market_cap_num": 17231.0,
+    "current_price_num": 772.0,
+    "pe_num": 71.9,
     "book_value_num": 81.0,
     "roce_num": 17.9,
     "roe_num": 16.1,
-    "pb_num": 9.46,
-    "peg_ratio": "1.35",
-    "peg_num": 1.35
+    "pb_num": 9.53,
+    "peg_ratio": "1.36",
+    "peg_num": 1.36
   },
   "ranges": {
     "sales_cagr_3y": 43.0,
@@ -76,14 +76,14 @@
   "strengths": [
     "Strong Capital Return (ROCE: 17.9%)",
     "Multi-Year Profit Compounding (3Y CAGR: +53%)",
-    "Reasonable GARP Multiple (PEG: 1.35x)",
+    "Reasonable GARP Multiple (PEG: 1.36x)",
     "Company is expected to give good quarter",
     "Company has delivered good profit growth of 67.0% CAGR over last 5 years"
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -1.34x)",
     "Institutional Distribution (FII+DII -3.0% over 4Q)",
-    "Stock is trading at 9.46 times its book value",
+    "Stock is trading at 9.52 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend"
   ]
 }

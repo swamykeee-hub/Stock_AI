@@ -6,23 +6,23 @@
   "inflection_score": 7.6,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "290454",
-    "current_price": "1813",
-    "stock_pe": "26.9",
+    "market_cap_cr": "291255",
+    "current_price": "1818",
+    "stock_pe": "27",
     "book_value": "524",
     "dividend_yield_pct": "0.08",
     "roce_pct": "10.6",
     "roe_pct": "13.2",
     "debt_to_equity": "5.91",
     "face_value": "1",
-    "pb_ratio": "3.46",
-    "market_cap_num": 290454.0,
-    "current_price_num": 1813.0,
-    "pe_num": 26.9,
+    "pb_ratio": "3.47",
+    "market_cap_num": 291255.0,
+    "current_price_num": 1818.0,
+    "pe_num": 27.0,
     "book_value_num": 524.0,
     "roce_num": 10.6,
     "roe_num": 13.2,
-    "pb_num": 3.46,
+    "pb_num": 3.47,
     "peg_ratio": "1.06",
     "peg_num": 1.06
   },
@@ -81,7 +81,7 @@
   "red_flags": [
     "Elevated Leverage (D/E: 5.91x)",
     "Weak Operating Cash Conversion (3Y CFO/PAT: -3.46x)",
-    "Stock is trading at 3.46 times its book value",
+    "Stock is trading at 3.47 times its book value",
     "Company has low interest coverage ratio."
   ]
 }

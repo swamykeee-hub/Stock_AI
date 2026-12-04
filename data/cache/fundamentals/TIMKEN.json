@@ -6,9 +6,9 @@
   "inflection_score": 7.2,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "23164",
-    "current_price": "3080",
-    "stock_pe": "51.1",
+    "market_cap_cr": "23192",
+    "current_price": "3083",
+    "stock_pe": "51.2",
     "book_value": "417",
     "dividend_yield_pct": "0.08",
     "roce_pct": "19",
@@ -16,9 +16,9 @@
     "debt_to_equity": "0.00",
     "face_value": "10",
     "pb_ratio": "7.39",
-    "market_cap_num": 23164.0,
-    "current_price_num": 3080.0,
-    "pe_num": 51.1,
+    "market_cap_num": 23192.0,
+    "current_price_num": 3083.0,
+    "pe_num": 51.2,
     "book_value_num": 417.0,
     "roce_num": 19.0,
     "roe_num": 14.3,
@@ -81,7 +81,7 @@
     "Reasonable GARP Multiple (PEG: 1.78x)"
   ],
   "red_flags": [
-    "Stock is trading at 7.39 times its book value",
+    "Stock is trading at 7.40 times its book value",
     "Promoter holding has decreased over last 3 years: -6.65%"
   ]
 }

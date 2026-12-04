@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "14912",
-    "current_price": "804",
-    "stock_pe": "76.5",
+    "market_cap_cr": "15175",
+    "current_price": "818",
+    "stock_pe": "77.8",
     "book_value": "194",
-    "dividend_yield_pct": "0.25",
+    "dividend_yield_pct": "0.24",
     "roce_pct": "5.6",
     "roe_pct": "2.51",
     "debt_to_equity": "0.64",
     "face_value": "2",
-    "pb_ratio": "4.14",
-    "market_cap_num": 14912.0,
-    "current_price_num": 804.0,
-    "pe_num": 76.5,
+    "pb_ratio": "4.22",
+    "market_cap_num": 15175.0,
+    "current_price_num": 818.0,
+    "pe_num": 77.8,
     "book_value_num": 194.0,
     "roce_num": 5.6,
     "roe_num": 2.51,
-    "pb_num": 4.14,
-    "peg_ratio": "0.77",
-    "peg_num": 0.77
+    "pb_num": 4.22,
+    "peg_ratio": "0.78",
+    "peg_num": 0.78
   },
   "ranges": {
     "sales_cagr_3y": 10.0,
@@ -78,12 +78,12 @@
     "Sharp Margin Inflection (OPM +500 bps YoY)",
     "Explosive Quarterly PAT Surge (+100.0% YoY)",
     "Capex Capacity Runway Active (CWIP: \u20b9484 Cr)",
-    "Deep GARP Value (PEG: 0.77x)"
+    "Deep GARP Value (PEG: 0.78x)"
   ],
   "red_flags": [
     "Sub-par ROCE (5.6%)",
     "Institutional Distribution (FII+DII -3.4% over 4Q)",
-    "Stock is trading at 4.15 times its book value",
+    "Stock is trading at 4.22 times its book value",
     "Promoter holding has decreased over last quarter: -2.47%"
   ]
 }
