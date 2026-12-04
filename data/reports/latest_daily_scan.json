@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 15:38:08",
+  "timestamp": "2026-12-04 15:42:03",
   "indices": {
     "NIFTY 50": {
       "value": 25698.9,
@@ -7,9 +7,9 @@
       "percent": 0.2
     },
     "SENSEX": {
-      "value": 83567.49,
-      "change": 200.12,
-      "percent": 0.24
+      "value": 83780.04,
+      "change": 412.67,
+      "percent": 0.49
     },
     "BANK NIFTY": {
       "value": 64118.75,
@@ -17,9 +17,9 @@
       "percent": 1.33
     },
     "INDIA VIX": {
-      "value": 15.01,
-      "change": -0.3,
-      "percent": -1.98
+      "value": 15.02,
+      "change": -0.29,
+      "percent": -1.93
     },
     "NIFTY 100": {
       "value": 26590.95,
@@ -95,14 +95,14 @@
         "change_pct": -2.7
       },
       "FTSE 100": {
-        "price": 10977.47,
-        "change": 50.95,
-        "change_pct": 0.47
+        "price": 10978.87,
+        "change": 52.35,
+        "change_pct": 0.48
       },
       "DAX": {
-        "price": 25833.2,
-        "change": 20.52,
-        "change_pct": 0.08
+        "price": 25836.26,
+        "change": 23.58,
+        "change_pct": 0.09
       },
       "Hang Seng": {
         "price": 22272.52,
@@ -112,9 +112,9 @@
     },
     "macro": {
       "Brent Crude ($/bbl)": {
-        "price": 91.02,
-        "change": -1.92,
-        "change_pct": -2.07
+        "price": 91.11,
+        "change": -1.83,
+        "change_pct": -1.97
       },
       "US 10-Yr Yield (%)": {
         "price": 5.08,
@@ -122,9 +122,9 @@
         "change_pct": -0.0
       },
       "US Dollar Index (DXY)": {
-        "price": 105.21,
-        "change": 0.17,
-        "change_pct": 0.17
+        "price": 105.24,
+        "change": 0.2,
+        "change_pct": 0.19
       },
       "Gold 24K (\u20b9/10g)": {
         "price": 127150.0,
@@ -145,14 +145,14 @@
         "source": "GoodReturns"
       },
       "Gold ($/oz)": {
-        "price": 3662.1,
-        "change": -108.8,
-        "change_pct": -2.88
+        "price": 3663.4,
+        "change": -107.5,
+        "change_pct": -2.85
       },
       "Silver ($/oz)": {
-        "price": 43.4,
-        "change": -2.99,
-        "change_pct": -6.44
+        "price": 43.38,
+        "change": -3.0,
+        "change_pct": -6.46
       },
       "USD / INR": {
         "price": 92.97,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 5.08%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-04 15:38:29"
+    "timestamp": "2026-12-04 15:42:19"
   },
   "market_regime": {
     "nifty_cmp": 25597.15,
@@ -22341,7 +22341,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-04 15:39:02",
+    "timestamp": "2026-12-04 15:43:02",
     "fii_dii_latest": {
       "date": "2026-12-03",
       "formatted_date": "Thu 03 Dec, 2026",
@@ -22522,8 +22522,8 @@
     ],
     "derivatives": {
       "pcr": 0.91,
-      "total_call_oi": 2902857,
-      "total_put_oi": 2640008,
+      "total_call_oi": 2882327,
+      "total_put_oi": 2620182,
       "max_pain_strike": 25700.0,
       "status": "LIVE"
     },
@@ -22602,7 +22602,7 @@
     "total_events": 7
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-04 15:39:03",
+    "timestamp": "2026-12-04 15:43:02",
     "total_picks_tracked": 52,
     "win_rate_pct": 70.0,
     "resolved_trades_count": 20,
@@ -23005,7 +23005,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-04 15:39:03",
+    "timestamp": "2026-12-04 15:43:02",
     "top_gainers": [
       {
         "symbol": "OLAELEC",
@@ -23241,17 +23241,6 @@
         "volume": "536,639"
       },
       {
-        "symbol": "CPPLUS",
-        "name": "Aditya Infotech",
-        "price": "\u20b94,194.00",
-        "price_raw": "4194.00",
-        "change_pct": "-3.14%",
-        "change_val": "-135.90",
-        "high": "4,341.00",
-        "low": "4,159.90",
-        "volume": "116,742"
-      },
-      {
         "symbol": "DIXON",
         "name": "Dixon Technolog",
         "price": "\u20b912,785.00",
@@ -23261,6 +23250,17 @@
         "high": "13,139.00",
         "low": "12,580.00",
         "volume": "625,912"
+      },
+      {
+        "symbol": "CPPLUS",
+        "name": "Aditya Infotech",
+        "price": "\u20b94,194.00",
+        "price_raw": "4194.00",
+        "change_pct": "-3.14%",
+        "change_val": "-135.90",
+        "high": "4,341.00",
+        "low": "4,159.90",
+        "volume": "116,742"
       },
       {
         "symbol": "JKCEMENT",
@@ -23344,7 +23344,7 @@
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-04 15:39:03 IST",
+    "checked_at": "2026-12-04 15:43:02 IST",
     "healthy_count": 5,
     "total_feeds": 5,
     "feeds": [
@@ -23352,8 +23352,8 @@
         "feed": "Yahoo NSE Quotes",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "3s ago",
-        "updated_at": "04-Dec 15:39 IST",
+        "age": "4s ago",
+        "updated_at": "04-Dec 15:42 IST",
         "detail": "14 indices, 133 picks"
       },
       {
@@ -23368,8 +23368,8 @@
         "feed": "FII/DII & Nifty PCR",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "1s ago",
-        "updated_at": "04-Dec 15:39 IST",
+        "age": "0s ago",
+        "updated_at": "04-Dec 15:43 IST",
         "detail": "PCR 0.91 (LIVE)"
       },
       {
@@ -23377,14 +23377,14 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "04-Dec 15:39 IST",
+        "updated_at": "04-Dec 15:43 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
         "feed": "Corporate Actions",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6.3h ago",
+        "age": "6.4h ago",
         "updated_at": "04-Dec 09:18 IST",
         "detail": "7 events tracked"
       }
