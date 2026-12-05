@@ -6,25 +6,25 @@
   "inflection_score": 4.2,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "120279",
-    "current_price": "1206",
-    "stock_pe": "26.6",
+    "market_cap_cr": "118503",
+    "current_price": "1188",
+    "stock_pe": "26.2",
     "book_value": "279",
     "dividend_yield_pct": "0.08",
     "roce_pct": "21.1",
     "roe_pct": "21.2",
     "debt_to_equity": "0.50",
     "face_value": "1",
-    "pb_ratio": "4.32",
-    "market_cap_num": 120279.0,
-    "current_price_num": 1206.0,
-    "pe_num": 26.6,
+    "pb_ratio": "4.26",
+    "market_cap_num": 118503.0,
+    "current_price_num": 1188.0,
+    "pe_num": 26.2,
     "book_value_num": 279.0,
     "roce_num": 21.1,
     "roe_num": 21.2,
-    "pb_num": 4.32,
-    "peg_ratio": "0.83",
-    "peg_num": 0.83
+    "pb_num": 4.26,
+    "peg_ratio": "0.82",
+    "peg_num": 0.82
   },
   "ranges": {
     "sales_cagr_3y": 16.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": -10.0,
     "roe_3y": 21.0,
     "roe_5y": 21.0,
-    "price_cagr_3y": 24.0,
+    "price_cagr_3y": 23.0,
     "price_cagr_5y": 21.0
   },
   "inflection": {
@@ -78,7 +78,7 @@
     "Superior ROE: 21.2%",
     "Cash Generative Profits (CFO/EBITDA: 44%)",
     "Multi-Year Profit Compounding (3Y CAGR: +32%)",
-    "Deep GARP Value (PEG: 0.83x)"
+    "Deep GARP Value (PEG: 0.82x)"
   ],
   "red_flags": [
     "Operating Margin Compression (-900 bps YoY)",
