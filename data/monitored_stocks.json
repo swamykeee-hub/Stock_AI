@@ -50,12 +50,12 @@
     "name": "Acutaas Chemicals Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b93937.4 \u2014 \u20b94200.8)",
+    "monitoring_status": "Auto-Discovered Entry (\u20b93958.51 \u2014 \u20b94200.8)",
     "entry_trigger": 4179.9,
     "target_3m": 4681.49,
     "target_1y": 5517.47,
-    "stop_loss": 3655.54,
-    "risk_reward": "1:0.96",
+    "stop_loss": 3673.65,
+    "risk_reward": "1:0.99",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -66,7 +66,7 @@
       "Fortress Balance Sheet (D/E: 0.01x)"
     ],
     "cmp": 4179.9,
-    "day_change_pct": 1.33
+    "day_change_pct": -0.24
   },
   {
     "symbol": "ENGINERSIN",
@@ -411,7 +411,7 @@
       "High margin software IP solutions ramp-up"
     ],
     "cmp": 6160.0,
-    "day_change_pct": -0.57,
+    "day_change_pct": 0.2,
     "baseline_conviction": 8.0,
     "conviction_source": "Live Auto-Synced"
   },
@@ -436,7 +436,7 @@
     "cmp": 1434.0,
     "day_change_pct": 0.26,
     "baseline_conviction": 6.6,
-    "conviction_source": "Core Curated"
+    "conviction_source": "Live Auto-Synced"
   },
   {
     "symbol": "KFINTECH",
@@ -480,7 +480,7 @@
       "North America and Europe supply agreement expansions"
     ],
     "cmp": 958.5,
-    "day_change_pct": 3.18,
+    "day_change_pct": -1.08,
     "baseline_conviction": 6.8,
     "conviction_source": "Live Auto-Synced"
   }

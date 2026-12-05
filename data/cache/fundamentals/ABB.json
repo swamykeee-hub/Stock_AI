@@ -6,23 +6,23 @@
   "inflection_score": 7.4,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "157571",
-    "current_price": "7436",
+    "market_cap_cr": "157723",
+    "current_price": "7443",
     "stock_pe": "100",
     "book_value": "441",
-    "dividend_yield_pct": "0.54",
+    "dividend_yield_pct": "0.53",
     "roce_pct": "29.9",
     "roe_pct": "22.4",
     "debt_to_equity": "0.02",
     "face_value": "2",
-    "pb_ratio": "16.86",
-    "market_cap_num": 157571.0,
-    "current_price_num": 7436.0,
+    "pb_ratio": "16.88",
+    "market_cap_num": 157723.0,
+    "current_price_num": 7443.0,
     "pe_num": 100.0,
     "book_value_num": 441.0,
     "roce_num": 29.9,
     "roe_num": 22.4,
-    "pb_num": 16.86,
+    "pb_num": 16.88,
     "peg_ratio": "12.05",
     "peg_num": 12.05
   },
@@ -35,7 +35,7 @@
     "profit_growth_ttm": -9.0,
     "roe_3y": null,
     "roe_5y": null,
-    "price_cagr_3y": 15.0,
+    "price_cagr_3y": 16.0,
     "price_cagr_5y": 29.0
   },
   "inflection": {
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Expensive Valuation vs Growth (PEG: 12.05x)",
-    "Stock is trading at 16.7 times its book value",
+    "Stock is trading at 16.9 times its book value",
     "Earnings include an other income of Rs.1,796 Cr."
   ]
 }

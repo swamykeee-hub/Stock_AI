@@ -6,25 +6,25 @@
   "inflection_score": 8.7,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "48532",
-    "current_price": "1406",
-    "stock_pe": "4452",
+    "market_cap_cr": "48589",
+    "current_price": "1408",
+    "stock_pe": "4458",
     "book_value": "196",
     "dividend_yield_pct": "0",
     "roce_pct": "0.05",
     "roe_pct": "0",
     "debt_to_equity": "0.00",
     "face_value": "2",
-    "pb_ratio": "7.17",
-    "market_cap_num": 48532.0,
-    "current_price_num": 1406.0,
-    "pe_num": 4452.0,
+    "pb_ratio": "7.18",
+    "market_cap_num": 48589.0,
+    "current_price_num": 1408.0,
+    "pe_num": 4458.0,
     "book_value_num": 196.0,
     "roce_num": 0.05,
     "roe_num": 0.0,
-    "pb_num": 7.17,
-    "peg_ratio": "21.40",
-    "peg_num": 21.4
+    "pb_num": 7.18,
+    "peg_ratio": "21.43",
+    "peg_num": 21.43
   },
   "ranges": {
     "sales_cagr_3y": -24.0,
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 208.0,
     "roe_3y": 0.0,
     "roe_5y": 0.0,
-    "price_cagr_3y": 10.0,
-    "price_cagr_5y": 7.0
+    "price_cagr_3y": 11.0,
+    "price_cagr_5y": 8.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 10.8,
@@ -83,7 +83,7 @@
   "red_flags": [
     "Sub-par ROCE (0.1%)",
     "High Promoter Pledge Risk (43.7%)",
-    "Stock is trading at 7.05 times its book value",
+    "Stock is trading at 7.20 times its book value",
     "The company has delivered a poor sales growth of -39.0% over past five years."
   ]
 }

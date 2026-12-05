@@ -6,25 +6,25 @@
   "inflection_score": 5.3,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "29014",
-    "current_price": "3967",
-    "stock_pe": "32.4",
+    "market_cap_cr": "28666",
+    "current_price": "3920",
+    "stock_pe": "32",
     "book_value": "447",
-    "dividend_yield_pct": "0.91",
+    "dividend_yield_pct": "0.92",
     "roce_pct": "32.6",
     "roe_pct": "25.8",
     "debt_to_equity": "0.10",
     "face_value": "1",
-    "pb_ratio": "8.87",
-    "market_cap_num": 29014.0,
-    "current_price_num": 3967.0,
-    "pe_num": 32.4,
+    "pb_ratio": "8.77",
+    "market_cap_num": 28666.0,
+    "current_price_num": 3920.0,
+    "pe_num": 32.0,
     "book_value_num": 447.0,
     "roce_num": 32.6,
     "roe_num": 25.8,
-    "pb_num": 8.87,
-    "peg_ratio": "1.62",
-    "peg_num": 1.62
+    "pb_num": 8.77,
+    "peg_ratio": "1.60",
+    "peg_num": 1.6
   },
   "ranges": {
     "sales_cagr_3y": 10.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 20.0,
     "roe_3y": 28.0,
     "roe_5y": 29.0,
-    "price_cagr_3y": -2.0,
+    "price_cagr_3y": -3.0,
     "price_cagr_5y": 6.0
   },
   "inflection": {
@@ -78,9 +78,9 @@
     "Superior ROE: 25.8%",
     "Fortress Balance Sheet (D/E: 0.10x)",
     "Cash Generative Profits (CFO/EBITDA: 96%)",
-    "Reasonable GARP Multiple (PEG: 1.62x)"
+    "Reasonable GARP Multiple (PEG: 1.60x)"
   ],
   "red_flags": [
-    "Stock is trading at 8.87 times its book value"
+    "Stock is trading at 8.76 times its book value"
   ]
 }

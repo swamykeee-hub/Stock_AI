@@ -6,25 +6,25 @@
   "inflection_score": 8.1,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "23424",
-    "current_price": "242",
-    "stock_pe": "43.1",
+    "market_cap_cr": "23467",
+    "current_price": "243",
+    "stock_pe": "43.2",
     "book_value": "73.7",
     "dividend_yield_pct": "0",
     "roce_pct": "14.5",
     "roe_pct": "12.6",
     "debt_to_equity": "0.20",
     "face_value": "5",
-    "pb_ratio": "3.28",
-    "market_cap_num": 23424.0,
-    "current_price_num": 242.0,
-    "pe_num": 43.1,
+    "pb_ratio": "3.30",
+    "market_cap_num": 23467.0,
+    "current_price_num": 243.0,
+    "pe_num": 43.2,
     "book_value_num": 73.7,
     "roce_num": 14.5,
     "roe_num": 12.6,
-    "pb_num": 3.28,
-    "peg_ratio": "1.68",
-    "peg_num": 1.68
+    "pb_num": 3.3,
+    "peg_ratio": "1.69",
+    "peg_num": 1.69
   },
   "ranges": {
     "sales_cagr_3y": 13.0,
@@ -78,10 +78,10 @@
     "Cash Generative Profits (CFO/EBITDA: 90%)",
     "Smart Money Accumulation (FII+DII +13.8% over 4Q)",
     "Expanding ROCE Efficiency (+1.0% YoY)",
-    "Reasonable GARP Multiple (PEG: 1.68x)"
+    "Reasonable GARP Multiple (PEG: 1.69x)"
   ],
   "red_flags": [
-    "Stock is trading at 3.30 times its book value",
+    "Stock is trading at 3.29 times its book value",
     "Promoter holding has decreased over last quarter: -5.32%",
     "Company has a low return on equity of 13.3% over last 3 years."
   ]

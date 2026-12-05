@@ -6,7 +6,7 @@
   "inflection_score": 4.5,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "45543",
+    "market_cap_cr": "45559",
     "current_price": "2357",
     "stock_pe": "32",
     "book_value": "603",
@@ -16,7 +16,7 @@
     "debt_to_equity": "0.52",
     "face_value": "2",
     "pb_ratio": "3.91",
-    "market_cap_num": 45543.0,
+    "market_cap_num": 45559.0,
     "current_price_num": 2357.0,
     "pe_num": 32.0,
     "book_value_num": 603.0,
@@ -36,7 +36,7 @@
     "roe_3y": 14.0,
     "roe_5y": 15.0,
     "price_cagr_3y": -3.0,
-    "price_cagr_5y": 1.0
+    "price_cagr_5y": 2.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 45.0,
@@ -81,7 +81,7 @@
   "red_flags": [
     "Operating Margin Compression (-300 bps YoY)",
     "Expensive Valuation vs Growth (PEG: 4.38x)",
-    "Stock is trading at 3.89 times its book value",
+    "Stock is trading at 3.91 times its book value",
     "Company has a low return on equity of 13.8% over last 3 years."
   ]
 }

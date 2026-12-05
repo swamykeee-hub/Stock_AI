@@ -1,22 +1,22 @@
 # Daily Indian Market AI Intelligence Briefing
-**Generated:** 2026-12-05 09:15:03 | **Powered by Stock AI Agent (CIO Intelligence)**
+**Generated:** 2026-12-05 18:00:02 | **Powered by Stock AI Agent (CIO Intelligence)**
 
 ---
 ## 1. Domestic & Global Market Overview
 ### Domestic Indices
 | Index | Value | Change (%) |
 | :--- | :--- | :--- |
-| **NIFTY 50** | 25698.9 | +0.11% |
-| **SENSEX** | 83796.94 | +0.20% |
-| **BANK NIFTY** | 64118.75 | +0.52% |
-| **INDIA VIX** | 15.06 | -6.46% |
-| **NIFTY 100** | 26590.95 | +0.09% |
-| **NIFTY 200** | 14556.2 | +0.06% |
-| **NIFTY IT** | 32923.9 | +1.16% |
-| **NIFTY PHARMA** | 29840.55 | +0.77% |
-| **NIFTY FMCG** | 49210.1 | +0.62% |
-| **NIFTY AUTO** | 27954.1 | -0.87% |
-| **NIFTY METAL** | 11801.2 | -0.80% |
+| **NIFTY 50** | 25698.9 | +0.20% |
+| **SENSEX** | 83796.94 | +0.52% |
+| **BANK NIFTY** | 64118.75 | +1.33% |
+| **INDIA VIX** | 15.06 | -1.63% |
+| **NIFTY 100** | 26590.95 | +0.17% |
+| **NIFTY 200** | 14556.2 | +0.13% |
+| **NIFTY IT** | 32923.9 | +1.94% |
+| **NIFTY PHARMA** | 29840.55 | -0.17% |
+| **NIFTY FMCG** | 49210.1 | +0.84% |
+| **NIFTY AUTO** | 27954.1 | -0.62% |
+| **NIFTY METAL** | 11801.2 | -0.19% |
 | **NIFTY PRIVATE BANK** | 31846.1 | +1.44% |
 | **NIFTY FIN-SERVICES** | 30532.65 | +0.23% |
 | **NIFTY AI CATALYSTS** | 1001.96 | -0.41% |
@@ -24,14 +24,14 @@
 ### Global Macro & Commodities
 | Commodity / Index | Price | Change (%) |
 | :--- | :--- | :--- |
-| **Brent Crude ($/bbl)** | 91.44 | -1.61% |
+| **Brent Crude ($/bbl)** | 91.63 | -1.41% |
 | **US 10-Yr Yield (%)** | 5.02 | -1.06% |
-| **US Dollar Index (DXY)** | 104.9 | -0.14% |
-| **Gold 24K (₹/10g)** | 127140.0 | -0.01% |
-| **Gold 22K (₹/10g)** | 116540.0 | -0.01% |
-| **Silver (₹/kg)** | 174900.0 | -0.06% |
-| **Gold ($/oz)** | 3820.1 | +1.30% |
-| **Silver ($/oz)** | 46.5 | +0.25% |
+| **US Dollar Index (DXY)** | 104.94 | +0.04% |
+| **Gold 24K (₹/10g)** | 132000.0 | +3.81% |
+| **Gold 22K (₹/10g)** | 121000.0 | +3.82% |
+| **Silver (₹/kg)** | 175000.0 | +0.00% |
+| **Gold ($/oz)** | 3783.3 | +0.33% |
+| **Silver ($/oz)** | 46.12 | -0.56% |
 | **USD / INR** | 92.98 | +0.11% |
 
 ## 2. Multi-Timeframe Super-Trend & Momentum Leaders (3M / 1Y / 3Y)
@@ -53,7 +53,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **RUBICON** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹1789.05 — ₹1986.88) | ₹1977.0 | ₹2214.24 | ₹2609.64 | ₹1681.49 |
 | **RADICO** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹4507.61 — ₹4622.6) | ₹4599.6 | ₹5151.55 | ₹6071.47 | ₹4392.38 |
-| **ACUTAAS** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹3937.4 — ₹4200.8) | ₹4179.9 | ₹4681.49 | ₹5517.47 | ₹3655.54 |
+| **ACUTAAS** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹3958.51 — ₹4200.8) | ₹4179.9 | ₹4681.49 | ₹5517.47 | ₹3673.65 |
 | **ENGINERSIN** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹293.12 — ₹300.6) | ₹299.1 | ₹334.99 | ₹394.81 | ₹278.67 |
 | **LAURUSLABS** | Turnaround Growth & 52W Breakout | Active Breakout / Buy on Dip (₹2,280 - ₹2,320) | ₹2592.0 | ₹2650.0 | ₹3200.0 | ₹2180.0 |
 | **BSE** | Market Share Re-Rating & Derivative Boom | Pullback Buy Zone near 20-EMA | ₹4121.4 | ₹4400.0 | ₹5200.0 | ₹3520.0 |
@@ -79,8 +79,8 @@
 | **EMCURE** | ₹2213.0 | 9.4/10 | 24.64 | ₹2478.56 | ₹2080.18 | 1:2.0 |
 | **RADICO** | ₹4599.6 | 9.4/10 | 49.56 | ₹5151.55 | ₹4392.38 | 1:2.66 |
 | **MCX** | ₹4112.3 | 9.3/10 | 66.24 | ₹4605.78 | ₹3462.74 | 1:0.76 |
-| **ACE** | ₹1324.0 | 9.3/10 | 77.21 | ₹1482.88 | ₹1161.12 | 1:0.98 |
-| **ACUTAAS** | ₹4179.9 | 9.3/10 | 63.62 | ₹4681.49 | ₹3655.54 | 1:0.96 |
+| **ACE** | ₹1324.0 | 9.3/10 | 76.74 | ₹1482.88 | ₹1166.59 | 1:1.01 |
+| **ACUTAAS** | ₹4179.9 | 9.3/10 | 60.37 | ₹4681.49 | ₹3673.65 | 1:0.99 |
 | **ENGINERSIN** | ₹299.1 | 9.3/10 | 40.96 | ₹334.99 | ₹278.67 | 1:1.76 |
 | **BSE** | ₹4121.4 | 9.3/10 | 60.13 | ₹4615.97 | ₹3623.9 | 1:0.99 |
 
@@ -97,15 +97,15 @@
 | IPO Name | Status | Price Band | GMP (%) | Verdict |
 | :--- | :--- | :--- | :--- | :--- |
 | **A J Packaging** | Closed | ₹175.00 - ₹180.00 | +4.4% | ℹ️ CAUTIOUS / LONG TERM ONLY |
-| **Matangi Rubber** | Closed | ₹163.00 - ₹172.00 | +13.7% | ℹ️ CAUTIOUS / LONG TERM ONLY |
+| **Matangi Rubber** | Closed | ₹163.00 - ₹172.00 | +12.8% | ℹ️ CAUTIOUS / LONG TERM ONLY |
 | **Monomark Engineering** | Closed | ₹60.00 - ₹65.00 | +30.8% | 🔥 STRONG APPLY (High Listing Gain) |
-| **Swara Baby Products** | Closed | ₹105.00 - ₹111.00 | +0.2% | ℹ️ CAUTIOUS / LONG TERM ONLY |
+| **Swara Baby Products** | Closed | ₹105.00 - ₹111.00 | +0.8% | ℹ️ CAUTIOUS / LONG TERM ONLY |
 | **Vishwas Refoils & Consumer** | Open | ₹85.00 - ₹90.00 | +3.3% | ℹ️ CAUTIOUS / LONG TERM ONLY |
 | **Encube Ethicals** | Open | ₹625.00 - ₹657.00 | +34.2% | 🔥 STRONG APPLY (High Listing Gain) |
 | **Integris Medtech** | Open | ₹450.00 - ₹473.00 | +3.2% | ℹ️ CAUTIOUS / LONG TERM ONLY |
 | **Shree Balajee Tapes & Packaging** | Open | ₹114.00 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
 | **Travelstack Tech** | Open | ₹166.00 - ₹175.00 | +1.4% | ℹ️ CAUTIOUS / LONG TERM ONLY |
-| **Tmc Transformers** | Open | ₹611.00 - ₹642.00 | +4.4% | ℹ️ CAUTIOUS / LONG TERM ONLY |
+| **Tmc Transformers** | Open | ₹611.00 - ₹642.00 | +4.9% | ℹ️ CAUTIOUS / LONG TERM ONLY |
 | **Cloud Interiors** | Upcoming | ₹64.00 - ₹66.00 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
 | **Yogiraj Powertech** | Upcoming | ₹81.00 | +4.9% | ℹ️ CAUTIOUS / LONG TERM ONLY |
 | **Shreyas Fabtech** | Upcoming | ₹66.00 - ₹70.00 | +2.9% | ℹ️ CAUTIOUS / LONG TERM ONLY |
@@ -114,12 +114,13 @@
 | **Mother Agri Food** | Upcoming | ₹40.00 - ₹42.00 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
 | **Milestone Gears** | Upcoming | ₹211.00 - ₹222.00 | +4.5% | ℹ️ CAUTIOUS / LONG TERM ONLY |
 | **Sobo Films** | Upcoming | ₹81.00 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
-| **InCred Holdings** | Upcoming | TBA | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
+| **InCred Holdings** | Upcoming | ₹123.00 - ₹130.00 | +3.1% | ℹ️ CAUTIOUS / LONG TERM ONLY |
 | **Veritas Finance** | Upcoming | ₹333.00 - ₹351.00 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
 | **Aditya Creative Ornaments** | Upcoming | ₹101.00 - ₹106.00 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
 | **Lalbaba Engineering** | Upcoming | TBA | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
+| **Social Worth Technologies** | Upcoming | TBA | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
 | **Hindustan Coca Cola** | Upcoming | TBA | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
-| **Airpro Technology** | Recently Listed | ₹99.00 | +-100.0% | 🔴 DISCOUNT LISTING |
+| **Airpro Technology** | Recently Listed | ₹99.00 | +0.0% | 🔴 DISCOUNT LISTING |
 | **Foodlink F&B Holdings** | Recently Listed | ₹191.00 | +0.5% | ✅ POSITIVE LISTING |
 | **Shree Siddhivinayak Greentech Industries** | Recently Listed | ₹142.00 | +-0.7% | 🔴 DISCOUNT LISTING |
 | **Watrana Rentals** | Recently Listed | ₹245.00 | +-0.8% | 🔴 DISCOUNT LISTING |

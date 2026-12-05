@@ -6,25 +6,25 @@
   "inflection_score": 8.8,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "30249",
+    "market_cap_cr": "30257",
     "current_price": "151",
-    "stock_pe": "6.78",
+    "stock_pe": "6.79",
     "book_value": "115",
-    "dividend_yield_pct": "4.01",
+    "dividend_yield_pct": "4",
     "roce_pct": "8.41",
     "roe_pct": "20",
     "debt_to_equity": "N/A",
     "face_value": "10",
     "pb_ratio": "1.31",
-    "market_cap_num": 30249.0,
+    "market_cap_num": 30257.0,
     "current_price_num": 151.0,
-    "pe_num": 6.78,
+    "pe_num": 6.79,
     "book_value_num": 115.0,
     "roce_num": 8.41,
     "roe_num": 20.0,
     "pb_num": 1.31,
-    "peg_ratio": "0.11",
-    "peg_num": 0.11
+    "peg_ratio": "0.12",
+    "peg_num": 0.12
   },
   "ranges": {
     "sales_cagr_3y": 23.0,
@@ -77,8 +77,8 @@
     "Superior ROE: 20.0%",
     "Multi-Year Profit Compounding (3Y CAGR: +33%)",
     "Capex Capacity Runway Active (CWIP: \u20b928 Cr)",
-    "Deep GARP Value (PEG: 0.11x)",
-    "Stock is providing a good dividend yield of 4.01%."
+    "Deep GARP Value (PEG: 0.12x)",
+    "Stock is providing a good dividend yield of 4.00%."
   ],
   "red_flags": [
     "Sub-par ROCE (8.4%)",

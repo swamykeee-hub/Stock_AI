@@ -6,25 +6,25 @@
   "inflection_score": 9.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "16732",
-    "current_price": "2591",
-    "stock_pe": "122",
+    "market_cap_cr": "16807",
+    "current_price": "2602",
+    "stock_pe": "123",
     "book_value": "247",
     "dividend_yield_pct": "0",
     "roce_pct": "11.9",
     "roe_pct": "9.09",
     "debt_to_equity": "0.36",
     "face_value": "2",
-    "pb_ratio": "10.49",
-    "market_cap_num": 16732.0,
-    "current_price_num": 2591.0,
-    "pe_num": 122.0,
+    "pb_ratio": "10.53",
+    "market_cap_num": 16807.0,
+    "current_price_num": 2602.0,
+    "pe_num": 123.0,
     "book_value_num": 247.0,
     "roce_num": 11.9,
     "roe_num": 9.09,
-    "pb_num": 10.49,
-    "peg_ratio": "0.81",
-    "peg_num": 0.81
+    "pb_num": 10.53,
+    "peg_ratio": "0.82",
+    "peg_num": 0.82
   },
   "ranges": {
     "sales_cagr_3y": 34.0,
@@ -78,7 +78,7 @@
     "Multi-Year Profit Compounding (3Y CAGR: +150%)",
     "Promoter Stake Increased (+0.42%)",
     "Capex Capacity Runway Active (CWIP: \u20b9212 Cr)",
-    "Deep GARP Value (PEG: 0.81x)"
+    "Deep GARP Value (PEG: 0.82x)"
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -0.26x)",
