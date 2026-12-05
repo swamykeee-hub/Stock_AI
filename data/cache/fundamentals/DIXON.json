@@ -6,25 +6,25 @@
   "inflection_score": 6.4,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "80860",
-    "current_price": "13200",
-    "stock_pe": "52.1",
+    "market_cap_cr": "78255",
+    "current_price": "12785",
+    "stock_pe": "50.5",
     "book_value": "961",
     "dividend_yield_pct": "0.08",
     "roce_pct": "29.2",
     "roe_pct": "25.2",
     "debt_to_equity": "0.21",
     "face_value": "2",
-    "pb_ratio": "13.74",
-    "market_cap_num": 80860.0,
-    "current_price_num": 13200.0,
-    "pe_num": 52.1,
+    "pb_ratio": "13.30",
+    "market_cap_num": 78255.0,
+    "current_price_num": 12785.0,
+    "pe_num": 50.5,
     "book_value_num": 961.0,
     "roce_num": 29.2,
     "roe_num": 25.2,
-    "pb_num": 13.74,
-    "peg_ratio": "0.93",
-    "peg_num": 0.93
+    "pb_num": 13.3,
+    "peg_ratio": "0.90",
+    "peg_num": 0.9
   },
   "ranges": {
     "sales_cagr_3y": 59.0,
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 20.0,
     "roe_3y": 27.0,
     "roe_5y": 26.0,
-    "price_cagr_3y": 30.0,
-    "price_cagr_5y": 21.0
+    "price_cagr_3y": 29.0,
+    "price_cagr_5y": 20.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 47.0,
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Quarterly Earnings Contraction (-44.9% YoY)",
-    "Stock is trading at 13.6 times its book value",
+    "Stock is trading at 13.3 times its book value",
     "Earnings include an other income of Rs.838 Cr.",
     "Promoter holding has decreased over last 3 years: -5.30%"
   ]

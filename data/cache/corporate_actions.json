@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 18:03:16",
+  "timestamp": "2026-12-05 08:48:35",
   "dividends": [
     {
       "stock_name": "Patanjali Foods",
@@ -24,12 +24,28 @@
   ],
   "earnings": [
     {
-      "date": "4 Dec",
-      "stock_name": "Victory Electric Vehicles International",
-      "symbol": "VEV",
+      "date": "5 Dec",
+      "stock_name": "SpiceJet",
+      "symbol": "ML04",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b911.40",
-      "market_cap": "\u20b927.46 Cr"
+      "ltp": "\u20b98.46",
+      "market_cap": "\u20b91084.31 Cr"
+    },
+    {
+      "date": "5 Dec",
+      "stock_name": "RB Denims",
+      "symbol": "RD03",
+      "result_type": "Q2 FY26-27",
+      "ltp": "\u20b98.08",
+      "market_cap": "\u20b9218.1 Cr"
+    },
+    {
+      "date": "5 Dec",
+      "stock_name": "Mitshi India",
+      "symbol": "DPC",
+      "result_type": "Q2 FY26-27",
+      "ltp": "\u20b911.00",
+      "market_cap": "\u20b99.68 Cr"
     }
   ],
   "splits_and_actions": [
@@ -66,5 +82,5 @@
       "announcement_date": "06/11/2026"
     }
   ],
-  "total_events": 7
+  "total_events": 9
 }

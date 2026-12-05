@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 18:03:22",
+  "timestamp": "2026-12-05 08:48:40",
   "top_gainers": [
     {
       "symbol": "OLAELEC",
@@ -268,6 +268,17 @@
       "volume": "48,547"
     },
     {
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTechCement",
+      "price": "\u20b911,869.00",
+      "price_raw": "11869.00",
+      "change_pct": "-2.90%",
+      "change_val": "-354.00",
+      "high": "12,248.00",
+      "low": "11,869.00",
+      "volume": "366,088"
+    },
+    {
       "symbol": "GVT&D",
       "name": "GE Vernova TD",
       "price": "\u20b94,268.00",
@@ -321,17 +332,6 @@
       "high": "24,795.00",
       "low": "23,965.00",
       "volume": "12,985"
-    },
-    {
-      "symbol": "CEATLTD",
-      "name": "Ceat",
-      "price": "\u20b93,464.20",
-      "price_raw": "3464.20",
-      "change_pct": "-2.77%",
-      "change_val": "-98.60",
-      "high": "3,578.00",
-      "low": "3,452.10",
-      "volume": "59,749"
     }
   ]
 }
