@@ -1,5 +1,5 @@
 # Daily Indian Market AI Intelligence Briefing
-**Generated:** 2026-12-06 09:15:02 | **Powered by Stock AI Agent (CIO Intelligence)**
+**Generated:** 2026-12-06 18:00:02 | **Powered by Stock AI Agent (CIO Intelligence)**
 
 ---
 ## 1. Domestic & Global Market Overview
@@ -87,11 +87,11 @@
 ## 5. Curated Mutual Fund Recommendations & Rationale
 | Fund Name | Category | 1Y Return | 3Y CAGR | 5Y CAGR | Sharpe | Key Rationale |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Parag Parikh Flexi Cap Fund** | Flexi Cap | +1.9% | +12.8% | +12.6% | 0.63 | The undisputed gold standard for core equity wealth compounding in India. Manager Rajeev T... |
-| **HDFC Flexi Cap Fund** | Flexi Cap | +7.0% | +16.0% | +18.6% | 0.77 | Roshi Jain's contrarian and cash-flow-driven stock-picking has established this fund as an... |
-| **Motilal Oswal Midcap Fund** | Mid Cap | +4.6% | +16.6% | +20.1% | 0.56 | High active-share, concentrated mid-cap strategy targeting businesses at the inflection po... |
-| **Kotak Mid Cap Fund (Emerging Equity)** | Mid Cap | +5.6% | +14.5% | +15.7% | 0.49 | Resilient mid-cap compounder focusing rigorously on dominant economic moats, clean governa... |
-| **Nippon India Small Cap Fund** | Small Cap | +10.1% | +11.8% | +17.9% | 0.32 | India's largest battle-hardened small-cap wealth multiplier maintaining hyper-diversificat... |
+| **Parag Parikh Flexi Cap Fund** | Flexi Cap | +1.5% | +12.1% | +12.5% | 0.56 | The undisputed gold standard for core equity wealth compounding in India. Manager Rajeev T... |
+| **HDFC Flexi Cap Fund** | Flexi Cap | +7.3% | +15.8% | +18.7% | 0.76 | Roshi Jain's contrarian and cash-flow-driven stock-picking has established this fund as an... |
+| **Motilal Oswal Midcap Fund** | Mid Cap | +4.1% | +16.5% | +20.1% | 0.55 | High active-share, concentrated mid-cap strategy targeting businesses at the inflection po... |
+| **Kotak Mid Cap Fund (Emerging Equity)** | Mid Cap | +4.8% | +14.2% | +15.6% | 0.47 | Resilient mid-cap compounder focusing rigorously on dominant economic moats, clean governa... |
+| **Nippon India Small Cap Fund** | Small Cap | +10.1% | +11.7% | +17.9% | 0.31 | India's largest battle-hardened small-cap wealth multiplier maintaining hyper-diversificat... |
 
 ## 6. Indian IPO Updates & GMP
 | IPO Name | Status | Price Band | GMP (%) | Verdict |

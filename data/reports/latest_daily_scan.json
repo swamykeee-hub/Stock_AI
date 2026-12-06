@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06 09:15:02",
+  "timestamp": "2026-12-06 18:00:02",
   "indices": {
     "NIFTY 50": {
       "value": 25698.9,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 5.02%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-06 09:15:13"
+    "timestamp": "2026-12-06 18:00:13"
   },
   "market_regime": {
     "nifty_cmp": 25698.9,
@@ -227,7 +227,7 @@
         "month_pct": -6.3
       }
     ],
-    "timestamp": "2026-12-06 09:15:17"
+    "timestamp": "2026-12-06 18:00:16"
   },
   "top_momentum_stocks": [
     {
@@ -7066,6 +7066,67 @@
       ]
     },
     {
+      "symbol": "CDSL",
+      "name": "Central Depository Services (India) Ltd.",
+      "sector": "Financial Services",
+      "mcap_tier": "Mid/Small-Cap Alpha",
+      "mcap_cr": 29971.0,
+      "archetype": "\ud83d\ude80 Multibagger Inflection (Laurus-Type)",
+      "archetype_short": "Laurus-Type Inflection",
+      "cmp": 1434.0,
+      "change_pct": 0.26,
+      "ret_3m": 3.2,
+      "ret_6m": 4.6,
+      "ret_1y": -4.4,
+      "ret_3y": 56.1,
+      "rs_vs_nifty_6m": -2.4,
+      "tech_score": 6.0,
+      "fund_score": 9.0,
+      "quality_score": 10.0,
+      "inflection_score": 10.0,
+      "conviction_score": 9.0,
+      "roce_pct": 32.0,
+      "roe_pct": 24.5,
+      "pe": 59.4,
+      "peg_ratio": 2.52,
+      "debt_to_equity": 0.0,
+      "opm_latest_pct": 58.0,
+      "opm_expansion_bps": 300.0,
+      "qtr_sales_yoy_pct": 24.0,
+      "qtr_pat_yoy_pct": 23.6,
+      "cfo_ebitda_pct": 107.0,
+      "inst_4q_delta_pct": 0.71,
+      "sales_cagr_3y": 27.0,
+      "profit_cagr_3y": 18.0,
+      "rsi": 47.24,
+      "weekly_rsi": 52.9,
+      "ema_20": 1409.5,
+      "ema_50": 1366.35,
+      "ema_200": 1350.97,
+      "ema_40w": 1355.43,
+      "volume_surge": 0.69,
+      "weekly_vol_surge": 0.22,
+      "is_vcp_tight": true,
+      "distance_from_52w_high_pct": 8.4,
+      "suggested_entry": "\u20b91402.45 \u2014 \u20b91441.17",
+      "stop_loss": 1345.85,
+      "target_1": 1606.08,
+      "target_2": 1892.88,
+      "risk_reward": "1:1.95",
+      "bullish_signals": [
+        "Price trading above 20-Day EMA (Short-term Bullish)",
+        "20 EMA above 50 EMA (Medium-term Bullish Trend)",
+        "Price above 200-Day EMA (Long-term Bull Market structure)",
+        "\ud83d\udcc8 Positive Trend"
+      ],
+      "fundamental_strengths": [
+        "Elite Capital Efficiency (ROCE: 32.0%)",
+        "Superior ROE: 24.5%",
+        "Fortress Balance Sheet (D/E: 0.00x)",
+        "Cash Generative Profits (CFO/EBITDA: 107%)"
+      ]
+    },
+    {
       "symbol": "KPRMILL",
       "name": "K.P.R. Mill Ltd.",
       "sector": "Textiles",
@@ -11147,67 +11208,6 @@
       ]
     },
     {
-      "symbol": "ZENSARTECH",
-      "name": "Zensar Technolgies Ltd.",
-      "sector": "Information Technology",
-      "mcap_tier": "Mid/Small-Cap Alpha",
-      "mcap_cr": 12720.0,
-      "archetype": "\ud83c\udfdb\ufe0f High-ROCE Compounder",
-      "archetype_short": "High-ROCE Compounder",
-      "cmp": 558.5,
-      "change_pct": 1.28,
-      "ret_3m": 28.0,
-      "ret_6m": 24.7,
-      "ret_1y": -24.7,
-      "ret_3y": -9.9,
-      "rs_vs_nifty_6m": 17.7,
-      "tech_score": 7.0,
-      "fund_score": 7.6,
-      "quality_score": 9.1,
-      "inflection_score": 5.5,
-      "conviction_score": 7.5,
-      "roce_pct": 22.8,
-      "roe_pct": 17.4,
-      "pe": 15.8,
-      "peg_ratio": 0.46,
-      "debt_to_equity": 0.01,
-      "opm_latest_pct": 16.0,
-      "opm_expansion_bps": 100.0,
-      "qtr_sales_yoy_pct": 12.0,
-      "qtr_pat_yoy_pct": 4.4,
-      "cfo_ebitda_pct": 105.0,
-      "inst_4q_delta_pct": -3.62,
-      "sales_cagr_3y": 5.0,
-      "profit_cagr_3y": 34.0,
-      "rsi": 52.82,
-      "weekly_rsi": 66.8,
-      "ema_20": 536.2,
-      "ema_50": 516.15,
-      "ema_200": 532.59,
-      "ema_40w": 533.76,
-      "volume_surge": 0.79,
-      "weekly_vol_surge": 0.07,
-      "is_vcp_tight": true,
-      "distance_from_52w_high_pct": 25.8,
-      "suggested_entry": "\u20b9533.52 \u2014 \u20b9561.29",
-      "stop_loss": 508.41,
-      "target_1": 625.52,
-      "target_2": 737.22,
-      "risk_reward": "1:1.34",
-      "bullish_signals": [
-        "Price trading above 20-Day EMA (Short-term Bullish)",
-        "20 EMA above 50 EMA (Medium-term Bullish Trend)",
-        "Price above 200-Day EMA (Long-term Bull Market structure)",
-        "RSI at 52.8 in optimal bullish expansion territory (50-68)"
-      ],
-      "fundamental_strengths": [
-        "Strong Capital Return (ROCE: 22.8%)",
-        "Fortress Balance Sheet (D/E: 0.01x)",
-        "Cash Generative Profits (CFO/EBITDA: 105%)",
-        "Multi-Year Profit Compounding (3Y CAGR: +34%)"
-      ]
-    },
-    {
       "symbol": "ABCAPITAL",
       "name": "Aditya Birla Capital Ltd.",
       "sector": "Financial Services",
@@ -12118,66 +12118,6 @@
         "Superior ROE: 51.8%",
         "Fortress Balance Sheet (D/E: 0.10x)",
         "Cash Generative Profits (CFO/EBITDA: 92%)"
-      ]
-    },
-    {
-      "symbol": "ZYDUSLIFE",
-      "name": "Zydus Lifesciences Ltd.",
-      "sector": "Healthcare",
-      "mcap_tier": "Large-Cap Core",
-      "mcap_cr": 118503.0,
-      "archetype": "\ud83d\udd25 VCP Stage-2 Breakout",
-      "archetype_short": "VCP Breakout",
-      "cmp": 1188.0,
-      "change_pct": -1.48,
-      "ret_3m": 2.4,
-      "ret_6m": 10.9,
-      "ret_1y": 29.2,
-      "ret_3y": 74.7,
-      "rs_vs_nifty_6m": 3.9,
-      "tech_score": 4.5,
-      "fund_score": 7.2,
-      "quality_score": 9.1,
-      "inflection_score": 4.2,
-      "conviction_score": 7.2,
-      "roce_pct": 21.1,
-      "roe_pct": 21.2,
-      "pe": 26.2,
-      "peg_ratio": 0.82,
-      "debt_to_equity": 0.5,
-      "opm_latest_pct": 24.0,
-      "opm_expansion_bps": -900.0,
-      "qtr_sales_yoy_pct": 29.0,
-      "qtr_pat_yoy_pct": -25.1,
-      "cfo_ebitda_pct": 44.0,
-      "inst_4q_delta_pct": 0.13,
-      "sales_cagr_3y": 16.0,
-      "profit_cagr_3y": 32.0,
-      "rsi": 49.53,
-      "weekly_rsi": 57.7,
-      "ema_20": 1193.06,
-      "ema_50": 1178.0,
-      "ema_200": 1093.76,
-      "ema_40w": 1103.79,
-      "volume_surge": 0.47,
-      "weekly_vol_surge": 0.09,
-      "is_vcp_tight": true,
-      "distance_from_52w_high_pct": 6.2,
-      "suggested_entry": "\u20b91164.24 \u2014 \u20b91193.94",
-      "stop_loss": 1139.24,
-      "target_1": 1330.56,
-      "target_2": 1568.16,
-      "risk_reward": "1:2.92",
-      "bullish_signals": [
-        "20 EMA above 50 EMA (Medium-term Bullish Trend)",
-        "Price above 200-Day EMA (Long-term Bull Market structure)",
-        "\ud83c\udfaf Near Breakout Zone"
-      ],
-      "fundamental_strengths": [
-        "Strong Capital Return (ROCE: 21.1%)",
-        "Superior ROE: 21.2%",
-        "Cash Generative Profits (CFO/EBITDA: 44%)",
-        "Multi-Year Profit Compounding (3Y CAGR: +32%)"
       ]
     },
     {
@@ -20224,21 +20164,21 @@
       "factor_score": 5.3
     },
     {
-      "symbol": "TRITURBINE",
-      "name": "Triveni Turbine Ltd.",
-      "sector": "Capital Goods",
-      "cmp": 478.7,
-      "h52": 787.6,
-      "dist_52w": 39.2,
-      "ret_3m": -15.7,
-      "ret_1y": -9.4,
+      "symbol": "HYUNDAI",
+      "name": "Hyundai Motor India Ltd.",
+      "sector": "Automobile and Auto Components",
+      "cmp": 1930.0,
+      "h52": 2366.8,
+      "dist_52w": 18.5,
+      "ret_3m": -12.6,
+      "ret_1y": -16.7,
       "pe": 0.0,
       "pb": 0.0,
       "peg": null,
       "mcap_cr": 0.0,
       "debt_to_equity": null,
-      "vol_surge": 0.26,
-      "vol_trend_4w": 1.1,
+      "vol_surge": 0.29,
+      "vol_trend_4w": 1.11,
       "flag_vol": true,
       "promoter_pct": 0.0,
       "promoter_qoq_delta": 0.0,
@@ -20270,21 +20210,21 @@
       "factor_score": 5.3
     },
     {
-      "symbol": "HYUNDAI",
-      "name": "Hyundai Motor India Ltd.",
-      "sector": "Automobile and Auto Components",
-      "cmp": 1930.0,
-      "h52": 2366.8,
-      "dist_52w": 18.5,
-      "ret_3m": -12.6,
-      "ret_1y": -16.7,
+      "symbol": "TRITURBINE",
+      "name": "Triveni Turbine Ltd.",
+      "sector": "Capital Goods",
+      "cmp": 478.7,
+      "h52": 787.6,
+      "dist_52w": 39.2,
+      "ret_3m": -15.7,
+      "ret_1y": -9.4,
       "pe": 0.0,
       "pb": 0.0,
       "peg": null,
       "mcap_cr": 0.0,
       "debt_to_equity": null,
-      "vol_surge": 0.29,
-      "vol_trend_4w": 1.11,
+      "vol_surge": 0.26,
+      "vol_trend_4w": 1.1,
       "flag_vol": true,
       "promoter_pct": 0.0,
       "promoter_qoq_delta": 0.0,
@@ -22258,7 +22198,7 @@
       "cmp": 1434.0,
       "day_change_pct": 0.26,
       "baseline_conviction": 6.6,
-      "conviction_source": "Core Curated",
+      "conviction_source": "Live Auto-Synced",
       "fifty_two_week_high": 1565.9,
       "fifty_two_week_low": 1116.3,
       "dist_from_52w_high": 8.4
@@ -22329,10 +22269,10 @@
       "expense_ratio_pct": 0.63,
       "fund_manager": "Rajeev Thakkar & Raunak Onkar",
       "benchmark": "NIFTY 500 TRI",
-      "return_1y": 1.9,
-      "return_3y_cagr": 12.8,
-      "return_5y_cagr": 12.6,
-      "sharpe_ratio": 0.63,
+      "return_1y": 1.5,
+      "return_3y_cagr": 12.1,
+      "return_5y_cagr": 12.5,
+      "sharpe_ratio": 0.56,
       "alpha": 4.85,
       "beta": 0.76,
       "top_holdings": [
@@ -22345,8 +22285,8 @@
       ],
       "cio_rationale": "The undisputed gold standard for core equity wealth compounding in India. Manager Rajeev Thakkar exercises legendary discipline with a value-oriented 'Growth at Reasonable Price' (GARP) philosophy. The fund uniquely holds a ~15-20% allocation in global mega-cap tech cash machines (Alphabet, Microsoft) acting as a natural currency hedge against INR depreciation.",
       "suitable_for": "Core long-term SIP portfolio for all conservative and aggressive equity investors.",
-      "nav": 96.51,
-      "nav_date": "02-Dec-2026",
+      "nav": 96.36,
+      "nav_date": "04-Dec-2026",
       "is_live_nav": true
     },
     {
@@ -22361,10 +22301,10 @@
       "expense_ratio_pct": 0.81,
       "fund_manager": "Roshi Jain",
       "benchmark": "NIFTY 500 TRI",
-      "return_1y": 7.0,
-      "return_3y_cagr": 16.0,
-      "return_5y_cagr": 18.6,
-      "sharpe_ratio": 0.77,
+      "return_1y": 7.3,
+      "return_3y_cagr": 15.8,
+      "return_5y_cagr": 18.7,
+      "sharpe_ratio": 0.76,
       "alpha": 6.12,
       "beta": 0.94,
       "top_holdings": [
@@ -22377,8 +22317,8 @@
       ],
       "cio_rationale": "Roshi Jain's contrarian and cash-flow-driven stock-picking has established this fund as an alpha juggernaut. Capitalizes on market mispricings in domestic private banks, manufacturing capex, and healthcare turnaround plays.",
       "suitable_for": "Investors seeking aggressive alpha from cyclical turnaround and value-unlocking themes.",
-      "nav": 2430.9,
-      "nav_date": "03-Dec-2026",
+      "nav": 2438.96,
+      "nav_date": "04-Dec-2026",
       "is_live_nav": true
     },
     {
@@ -22393,10 +22333,10 @@
       "expense_ratio_pct": 0.68,
       "fund_manager": "Niket Shah",
       "benchmark": "NIFTY Midcap 150 TRI",
-      "return_1y": 4.6,
-      "return_3y_cagr": 16.6,
+      "return_1y": 4.1,
+      "return_3y_cagr": 16.5,
       "return_5y_cagr": 20.1,
-      "sharpe_ratio": 0.56,
+      "sharpe_ratio": 0.55,
       "alpha": 9.4,
       "beta": 0.98,
       "top_holdings": [
@@ -22409,8 +22349,8 @@
       ],
       "cio_rationale": "High active-share, concentrated mid-cap strategy targeting businesses at the inflection point of exponential earnings growth. Heavily participated in multibaggers like Trent, Dixon, Persistent Systems, and healthcare leaders.",
       "suitable_for": "Aggressive growth investors wanting direct institutional exposure to explosive midcap market leaders.",
-      "nav": 122.55,
-      "nav_date": "03-Dec-2026",
+      "nav": 122.29,
+      "nav_date": "04-Dec-2026",
       "is_live_nav": true
     },
     {
@@ -22425,10 +22365,10 @@
       "expense_ratio_pct": 0.72,
       "fund_manager": "Harsha Upadhyaya & Atul Bhole",
       "benchmark": "NIFTY Midcap 150 TRI",
-      "return_1y": 5.6,
-      "return_3y_cagr": 14.5,
-      "return_5y_cagr": 15.7,
-      "sharpe_ratio": 0.49,
+      "return_1y": 4.8,
+      "return_3y_cagr": 14.2,
+      "return_5y_cagr": 15.6,
+      "sharpe_ratio": 0.47,
       "alpha": 4.6,
       "beta": 0.82,
       "top_holdings": [
@@ -22440,8 +22380,8 @@
       ],
       "cio_rationale": "Resilient mid-cap compounder focusing rigorously on dominant economic moats, clean governance, and high ROCE (>18%) across domestic capital goods and precision industrial manufacturing.",
       "suitable_for": "Long-term wealth builders seeking midcap compounding with controlled drawdown risk.",
-      "nav": 166.29,
-      "nav_date": "03-Dec-2026",
+      "nav": 165.19,
+      "nav_date": "04-Dec-2026",
       "is_live_nav": true
     },
     {
@@ -22457,9 +22397,9 @@
       "fund_manager": "Samir Rachh & Kinjal Desai",
       "benchmark": "NIFTY Smallcap 250 TRI",
       "return_1y": 10.1,
-      "return_3y_cagr": 11.8,
+      "return_3y_cagr": 11.7,
       "return_5y_cagr": 17.9,
-      "sharpe_ratio": 0.32,
+      "sharpe_ratio": 0.31,
       "alpha": 7.8,
       "beta": 0.88,
       "top_holdings": [
@@ -22471,8 +22411,8 @@
       ],
       "cio_rationale": "India's largest battle-hardened small-cap wealth multiplier maintaining hyper-diversification across emerging businesses, capturing bottom-up leaders 18-24 months before institutional coverage initiates.",
       "suitable_for": "Disciplined monthly SIP investors looking to build generational wealth over 7 to 10 year horizons.",
-      "nav": 206.11,
-      "nav_date": "03-Dec-2026",
+      "nav": 205.73,
+      "nav_date": "04-Dec-2026",
       "is_live_nav": true
     },
     {
@@ -22487,10 +22427,10 @@
       "expense_ratio_pct": 0.64,
       "fund_manager": "Sandeep Tandon & Sanjeev Sharma",
       "benchmark": "NIFTY Smallcap 250 TRI",
-      "return_1y": 12.2,
-      "return_3y_cagr": 13.0,
-      "return_5y_cagr": 18.1,
-      "sharpe_ratio": 0.37,
+      "return_1y": 12.0,
+      "return_3y_cagr": 12.7,
+      "return_5y_cagr": 18.0,
+      "sharpe_ratio": 0.35,
       "alpha": 10.85,
       "beta": 1.12,
       "top_holdings": [
@@ -22502,8 +22442,8 @@
       ],
       "cio_rationale": "Operates on Quant AMC's proprietary VLRT framework (Valuation, Liquidity, Risk appetite, Timing), dynamically rotating capital into high-velocity momentum sectors during bull expansions.",
       "suitable_for": "High-risk tolerance investors comfortable with quantitative factor rotation.",
-      "nav": 310.14,
-      "nav_date": "03-Dec-2026",
+      "nav": 309.07,
+      "nav_date": "04-Dec-2026",
       "is_live_nav": true
     },
     {
@@ -22518,10 +22458,10 @@
       "expense_ratio_pct": 0.95,
       "fund_manager": "Sailesh Raj Bhan",
       "benchmark": "BSE Healthcare TRI",
-      "return_1y": 19.6,
-      "return_3y_cagr": 18.3,
-      "return_5y_cagr": 16.3,
-      "sharpe_ratio": 0.9,
+      "return_1y": 18.3,
+      "return_3y_cagr": 18.1,
+      "return_5y_cagr": 16.2,
+      "sharpe_ratio": 0.88,
       "alpha": 5.4,
       "beta": 0.79,
       "top_holdings": [
@@ -22534,8 +22474,8 @@
       ],
       "cio_rationale": "Direct sectoral vehicle capturing the multi-year secular bull run in Indian CDMO, API manufacturing, and formulations benefiting from China+1 outsourcing and specialty launches.",
       "suitable_for": "Tactical thematic investors wanting focused participation in the pharmaceutical and CDMO supercycle.",
-      "nav": 687.65,
-      "nav_date": "03-Dec-2026",
+      "nav": 683.71,
+      "nav_date": "04-Dec-2026",
       "is_live_nav": true
     },
     {
@@ -22550,10 +22490,10 @@
       "expense_ratio_pct": 0.92,
       "fund_manager": "Ihab Dalwai",
       "benchmark": "NIFTY Infrastructure TRI",
-      "return_1y": 0.6,
-      "return_3y_cagr": 13.3,
-      "return_5y_cagr": 20.9,
-      "sharpe_ratio": 0.42,
+      "return_1y": 0.4,
+      "return_3y_cagr": 12.8,
+      "return_5y_cagr": 20.8,
+      "sharpe_ratio": 0.39,
       "alpha": 11.2,
       "beta": 0.96,
       "top_holdings": [
@@ -22566,13 +22506,13 @@
       ],
       "cio_rationale": "Riding India's massive National Infrastructure Pipeline, power transmission, railways, and defense fabrication backed by record multi-year capex order books.",
       "suitable_for": "Investors seeking high-octane growth driven by domestic industrial capex revitalization.",
-      "nav": 214.83,
-      "nav_date": "03-Dec-2026",
+      "nav": 214.12,
+      "nav_date": "04-Dec-2026",
       "is_live_nav": true
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-06 09:17:33",
+    "timestamp": "2026-12-06 18:03:11",
     "fii_dii_latest": {
       "date": "2026-12-04",
       "formatted_date": "Fri 04 Dec, 2026",
@@ -22763,7 +22703,7 @@
     "sentiment_rationale": "Nifty PCR is balanced at 0.9 around Max Pain strike (25700.0). Institutions active with FII -456.31 Cr and DII 743.19 Cr."
   },
   "corporate_actions": {
-    "timestamp": "2026-12-06 09:17:40",
+    "timestamp": "2026-12-06 18:03:15",
     "dividends": [
       {
         "stock_name": "Steel City Secu",
@@ -22861,7 +22801,7 @@
     "total_events": 10
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-06 09:17:42",
+    "timestamp": "2026-12-06 18:03:17",
     "total_picks_tracked": 52,
     "win_rate_pct": 70.0,
     "resolved_trades_count": 20,
@@ -23264,7 +23204,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-06 09:17:44",
+    "timestamp": "2026-12-06 18:03:19",
     "top_gainers": [
       {
         "symbol": "OLAELEC",
@@ -23603,7 +23543,7 @@
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-06 09:17:44 IST",
+    "checked_at": "2026-12-06 18:03:19 IST",
     "healthy_count": 5,
     "total_feeds": 5,
     "feeds": [
@@ -23611,24 +23551,24 @@
         "feed": "Yahoo NSE Quotes",
         "status": "CACHED",
         "color": "#38bdf8",
-        "age": "28m ago",
-        "updated_at": "06-Dec 08:49 IST",
-        "detail": "14 indices, 133 picks"
+        "age": "8.8h ago",
+        "updated_at": "06-Dec 09:17 IST",
+        "detail": "14 indices, 134 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
         "age": "1m ago",
-        "updated_at": "06-Dec 09:16 IST",
+        "updated_at": "06-Dec 18:02 IST",
         "detail": "8/8 Live NAVs"
       },
       {
         "feed": "FII/DII & Nifty PCR",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "10s ago",
-        "updated_at": "06-Dec 09:17 IST",
+        "age": "7s ago",
+        "updated_at": "06-Dec 18:03 IST",
         "detail": "PCR 0.9 (LIVE)"
       },
       {
@@ -23636,7 +23576,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "06-Dec 09:17 IST",
+        "updated_at": "06-Dec 18:03 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
@@ -23644,7 +23584,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "4s ago",
-        "updated_at": "06-Dec 09:17 IST",
+        "updated_at": "06-Dec 18:03 IST",
         "detail": "10 events tracked"
       }
     ]
