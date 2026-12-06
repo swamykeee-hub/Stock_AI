@@ -1,6 +1,16 @@
 {
-  "timestamp": "2026-12-05 18:05:36",
+  "timestamp": "2026-12-06 08:49:23",
   "dividends": [
+    {
+      "stock_name": "Steel City Secu",
+      "symbol": "SCS09",
+      "event_type": "Dividend - Interim",
+      "ex_date": "09/12/2026",
+      "dividend_amount": "\u20b91.00",
+      "cmp": "\u20b986.29",
+      "estimated_yield": "1.16%",
+      "announcement_date": "27/11/2026"
+    },
     {
       "stock_name": "Patanjali Foods",
       "symbol": "RSI",
@@ -10,6 +20,16 @@
       "cmp": "\u20b9393.00",
       "estimated_yield": "0.32%",
       "announcement_date": "26/11/2026"
+    },
+    {
+      "stock_name": "Milkfood",
+      "symbol": "M04",
+      "event_type": "Dividend - Interim",
+      "ex_date": "11/12/2026",
+      "dividend_amount": "\u20b91.25",
+      "cmp": "\u20b9107.47",
+      "estimated_yield": "1.16%",
+      "announcement_date": "04/12/2026"
     },
     {
       "stock_name": "Bambino Agro",
@@ -24,28 +44,20 @@
   ],
   "earnings": [
     {
-      "date": "5 Dec",
-      "stock_name": "SpiceJet",
-      "symbol": "ML04",
+      "date": "17 Nov",
+      "stock_name": "Core4 Engineers",
+      "symbol": "CORE4",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b98.46",
-      "market_cap": "\u20b91084.31 Cr"
+      "ltp": "\u20b982.90",
+      "market_cap": "\u20b9171 Cr"
     },
     {
-      "date": "5 Dec",
-      "stock_name": "RB Denims",
-      "symbol": "RD03",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b98.08",
-      "market_cap": "\u20b9218.1 Cr"
-    },
-    {
-      "date": "5 Dec",
-      "stock_name": "Mitshi India",
-      "symbol": "DPC",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b911.00",
-      "market_cap": "\u20b99.68 Cr"
+      "date": "18 Nov",
+      "stock_name": "Tata Consumer Products",
+      "symbol": "TATACONSUM",
+      "result_type": "Board Meeting / Results",
+      "ltp": "\u20b9942.50",
+      "market_cap": "\u20b987,500 Cr"
     }
   ],
   "splits_and_actions": [
@@ -82,5 +94,5 @@
       "announcement_date": "06/11/2026"
     }
   ],
-  "total_events": 9
+  "total_events": 10
 }

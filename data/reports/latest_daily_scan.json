@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05 18:00:02",
+  "timestamp": "2026-12-06 08:45:03",
   "indices": {
     "NIFTY 50": {
       "value": 25698.9,
@@ -128,14 +128,14 @@
       },
       "Gold 24K (\u20b9/10g)": {
         "price": 132000.0,
-        "change": 4850.0,
-        "change_pct": 3.81,
+        "change": 0.0,
+        "change_pct": 0.0,
         "source": "GoodReturns"
       },
       "Gold 22K (\u20b9/10g)": {
         "price": 121000.0,
-        "change": 4450.0,
-        "change_pct": 3.82,
+        "change": 0.0,
+        "change_pct": 0.0,
         "source": "GoodReturns"
       },
       "Silver (\u20b9/kg)": {
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 5.02%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-05 18:00:12"
+    "timestamp": "2026-12-06 08:45:14"
   },
   "market_regime": {
     "nifty_cmp": 25698.9,
@@ -227,7 +227,7 @@
         "month_pct": -6.3
       }
     ],
-    "timestamp": "2026-12-05 18:00:16"
+    "timestamp": "2026-12-06 08:45:17"
   },
   "top_momentum_stocks": [
     {
@@ -6094,7 +6094,7 @@
       "name": "Multi Commodity Exchange of India Ltd.",
       "sector": "Financial Services",
       "mcap_tier": "Large-Cap Core",
-      "mcap_cr": 104961.0,
+      "mcap_cr": 104860.0,
       "archetype": "\ud83d\ude80 Multibagger Inflection (Laurus-Type)",
       "archetype_short": "Laurus-Type Inflection",
       "cmp": 4112.3,
@@ -6111,7 +6111,7 @@
       "conviction_score": 9.3,
       "roce_pct": 71.4,
       "roe_pct": 56.3,
-      "pe": 58.4,
+      "pe": 58.3,
       "peg_ratio": 0.37,
       "debt_to_equity": 0.0,
       "opm_latest_pct": 76.0,
@@ -7558,7 +7558,7 @@
       "name": "Coforge Ltd.",
       "sector": "Information Technology",
       "mcap_tier": "Large-Cap Core",
-      "mcap_cr": 94197.0,
+      "mcap_cr": 94028.0,
       "archetype": "\ud83d\udd25 VCP Stage-2 Breakout",
       "archetype_short": "VCP Breakout",
       "cmp": 2122.0,
@@ -7575,7 +7575,7 @@
       "conviction_score": 8.9,
       "roce_pct": 23.5,
       "roe_pct": 21.4,
-      "pe": 43.4,
+      "pe": 43.3,
       "peg_ratio": 0.47,
       "debt_to_equity": 0.27,
       "opm_latest_pct": 20.0,
@@ -7863,7 +7863,7 @@
       "name": "Divi's Laboratories Ltd.",
       "sector": "Healthcare",
       "mcap_tier": "Large-Cap Core",
-      "mcap_cr": 341724.0,
+      "mcap_cr": 340888.0,
       "archetype": "\ud83d\ude80 Multibagger Inflection (Laurus-Type)",
       "archetype_short": "Laurus-Type Inflection",
       "cmp": 12841.0,
@@ -7880,7 +7880,7 @@
       "conviction_score": 8.6,
       "roce_pct": 22.0,
       "roe_pct": 16.5,
-      "pe": 100.0,
+      "pe": 99.8,
       "peg_ratio": 1.57,
       "debt_to_equity": 0.0,
       "opm_latest_pct": 43.0,
@@ -11456,7 +11456,7 @@
       "name": "Hindustan Aeronautics Ltd.",
       "sector": "Capital Goods",
       "mcap_tier": "Large-Cap Core",
-      "mcap_cr": 364883.0,
+      "mcap_cr": 364616.0,
       "archetype": "\ud83c\udfdb\ufe0f High-ROCE Compounder",
       "archetype_short": "High-ROCE Compounder",
       "cmp": 5452.0,
@@ -11473,7 +11473,7 @@
       "conviction_score": 7.4,
       "roce_pct": 32.0,
       "roe_pct": 24.0,
-      "pe": 38.1,
+      "pe": 38.0,
       "peg_ratio": 2.38,
       "debt_to_equity": 0.0,
       "opm_latest_pct": 23.0,
@@ -11639,7 +11639,7 @@
       "name": "Cyient Ltd.",
       "sector": "Information Technology",
       "mcap_tier": "Mid/Small-Cap Alpha",
-      "mcap_cr": 14796.0,
+      "mcap_cr": 14808.0,
       "archetype": "\u26a1 Stage-2 Momentum Breakout",
       "archetype_short": "Stage-2 Breakout",
       "cmp": 1335.7,
@@ -11821,8 +11821,8 @@
       "symbol": "SONACOMS",
       "name": "Sona BLW Precision Forgings Ltd.",
       "sector": "Automobile and Auto Components",
-      "mcap_tier": "Large-Cap Core",
-      "mcap_cr": 60088.0,
+      "mcap_tier": "Mid/Small-Cap Alpha",
+      "mcap_cr": 59989.0,
       "archetype": "\u26a1 Stage-2 Momentum Breakout",
       "archetype_short": "Stage-2 Breakout",
       "cmp": 958.5,
@@ -11839,7 +11839,7 @@
       "conviction_score": 7.2,
       "roce_pct": 14.2,
       "roe_pct": 11.3,
-      "pe": 77.4,
+      "pe": 77.3,
       "peg_ratio": 2.48,
       "debt_to_equity": 0.1,
       "opm_latest_pct": 23.0,
@@ -13881,7 +13881,7 @@
       "name": "DLF Ltd.",
       "sector": "Realty",
       "mcap_tier": "Large-Cap Core",
-      "mcap_cr": 198037.0,
+      "mcap_cr": 197777.0,
       "archetype": "\ud83d\udd25 VCP Stage-2 Breakout",
       "archetype_short": "VCP Breakout",
       "cmp": 799.0,
@@ -13898,7 +13898,7 @@
       "conviction_score": 6.3,
       "roce_pct": 6.32,
       "roe_pct": 9.61,
-      "pe": 43.1,
+      "pe": 43.0,
       "peg_ratio": 1.54,
       "debt_to_equity": 0.01,
       "opm_latest_pct": 1.8,
@@ -14238,10 +14238,10 @@
       "dist_52w": 2.9,
       "ret_3m": 15.3,
       "ret_1y": 15.0,
-      "pe": 43.4,
+      "pe": 43.3,
       "pb": 4.2,
       "peg": 0.47,
-      "mcap_cr": 94197.0,
+      "mcap_cr": 94028.0,
       "debt_to_equity": 0.27,
       "vol_surge": 0.21,
       "vol_trend_4w": 1.49,
@@ -14376,10 +14376,10 @@
       "dist_52w": 0.2,
       "ret_3m": 26.1,
       "ret_1y": 99.5,
-      "pe": 58.4,
+      "pe": 58.3,
       "pb": 29.8,
       "peg": 0.37,
-      "mcap_cr": 104961.0,
+      "mcap_cr": 104860.0,
       "debt_to_equity": 0.0,
       "vol_surge": 0.2,
       "vol_trend_4w": 0.9,
@@ -17090,10 +17090,10 @@
       "dist_52w": 0.7,
       "ret_3m": 37.0,
       "ret_1y": 98.2,
-      "pe": 100.0,
+      "pe": 99.8,
       "pb": 18.94,
       "peg": 1.57,
-      "mcap_cr": 341724.0,
+      "mcap_cr": 340888.0,
       "debt_to_equity": 0.0,
       "vol_surge": 0.23,
       "vol_trend_4w": 0.91,
@@ -19336,21 +19336,21 @@
       "factor_score": 5.7
     },
     {
-      "symbol": "JWL",
-      "name": "Jupiter Wagons Ltd.",
+      "symbol": "APLAPOLLO",
+      "name": "APL Apollo Tubes Ltd.",
       "sector": "Capital Goods",
-      "cmp": 204.7,
-      "h52": 358.25,
-      "dist_52w": 42.9,
-      "ret_3m": -11.1,
-      "ret_1y": -21.3,
+      "cmp": 1587.7,
+      "h52": 2312.3,
+      "dist_52w": 31.3,
+      "ret_3m": -30.1,
+      "ret_1y": -12.8,
       "pe": 0.0,
       "pb": 0.0,
       "peg": null,
       "mcap_cr": 0.0,
       "debt_to_equity": null,
-      "vol_surge": 0.07,
-      "vol_trend_4w": 3.04,
+      "vol_surge": 0.38,
+      "vol_trend_4w": 3.74,
       "flag_vol": true,
       "promoter_pct": 0.0,
       "promoter_qoq_delta": 0.0,
@@ -19382,21 +19382,21 @@
       "factor_score": 5.7
     },
     {
-      "symbol": "APLAPOLLO",
-      "name": "APL Apollo Tubes Ltd.",
+      "symbol": "JWL",
+      "name": "Jupiter Wagons Ltd.",
       "sector": "Capital Goods",
-      "cmp": 1587.7,
-      "h52": 2312.3,
-      "dist_52w": 31.3,
-      "ret_3m": -30.1,
-      "ret_1y": -12.8,
+      "cmp": 204.7,
+      "h52": 358.25,
+      "dist_52w": 42.9,
+      "ret_3m": -11.1,
+      "ret_1y": -21.3,
       "pe": 0.0,
       "pb": 0.0,
       "peg": null,
       "mcap_cr": 0.0,
       "debt_to_equity": null,
-      "vol_surge": 0.38,
-      "vol_trend_4w": 3.74,
+      "vol_surge": 0.07,
+      "vol_trend_4w": 3.04,
       "flag_vol": true,
       "promoter_pct": 0.0,
       "promoter_qoq_delta": 0.0,
@@ -20164,21 +20164,21 @@
       "factor_score": 5.3
     },
     {
-      "symbol": "TRITURBINE",
-      "name": "Triveni Turbine Ltd.",
-      "sector": "Capital Goods",
-      "cmp": 478.7,
-      "h52": 787.6,
-      "dist_52w": 39.2,
-      "ret_3m": -15.7,
-      "ret_1y": -9.4,
+      "symbol": "HYUNDAI",
+      "name": "Hyundai Motor India Ltd.",
+      "sector": "Automobile and Auto Components",
+      "cmp": 1930.0,
+      "h52": 2366.8,
+      "dist_52w": 18.5,
+      "ret_3m": -12.6,
+      "ret_1y": -16.7,
       "pe": 0.0,
       "pb": 0.0,
       "peg": null,
       "mcap_cr": 0.0,
       "debt_to_equity": null,
-      "vol_surge": 0.26,
-      "vol_trend_4w": 1.1,
+      "vol_surge": 0.29,
+      "vol_trend_4w": 1.11,
       "flag_vol": true,
       "promoter_pct": 0.0,
       "promoter_qoq_delta": 0.0,
@@ -20210,21 +20210,21 @@
       "factor_score": 5.3
     },
     {
-      "symbol": "HYUNDAI",
-      "name": "Hyundai Motor India Ltd.",
-      "sector": "Automobile and Auto Components",
-      "cmp": 1930.0,
-      "h52": 2366.8,
-      "dist_52w": 18.5,
-      "ret_3m": -12.6,
-      "ret_1y": -16.7,
+      "symbol": "TRITURBINE",
+      "name": "Triveni Turbine Ltd.",
+      "sector": "Capital Goods",
+      "cmp": 478.7,
+      "h52": 787.6,
+      "dist_52w": 39.2,
+      "ret_3m": -15.7,
+      "ret_1y": -9.4,
       "pe": 0.0,
       "pb": 0.0,
       "peg": null,
       "mcap_cr": 0.0,
       "debt_to_equity": null,
-      "vol_surge": 0.29,
-      "vol_trend_4w": 1.11,
+      "vol_surge": 0.26,
+      "vol_trend_4w": 1.1,
       "flag_vol": true,
       "promoter_pct": 0.0,
       "promoter_qoq_delta": 0.0,
@@ -20448,10 +20448,10 @@
       "dist_52w": 1.1,
       "ret_3m": 18.6,
       "ret_1y": 92.9,
-      "pe": 77.4,
+      "pe": 77.3,
       "pb": 9.3,
       "peg": 2.48,
-      "mcap_cr": 60088.0,
+      "mcap_cr": 59989.0,
       "debt_to_equity": 0.1,
       "vol_surge": 0.06,
       "vol_trend_4w": 0.68,
@@ -22512,7 +22512,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-05 18:05:33",
+    "timestamp": "2026-12-06 08:49:20",
     "fii_dii_latest": {
       "date": "2026-12-04",
       "formatted_date": "Fri 04 Dec, 2026",
@@ -22692,19 +22692,29 @@
       }
     ],
     "derivatives": {
-      "pcr": 0.0,
-      "total_call_oi": 0,
-      "total_put_oi": 0,
-      "max_pain_strike": 18550.0,
+      "pcr": 0.9,
+      "total_call_oi": 2850304,
+      "total_put_oi": 2572741,
+      "max_pain_strike": 25700.0,
       "status": "LIVE"
     },
-    "smart_money_sentiment": "OVERSOLD_BOUNCE",
-    "sentiment_badge": "\ud83d\udfe1 OVERSOLD / REVERSAL WATCH",
-    "sentiment_rationale": "Nifty PCR is deeply oversold at 0.0. Call heavy positioning historically leads to sharp short-covering rallies once support holds."
+    "smart_money_sentiment": "BALANCED",
+    "sentiment_badge": "\ud83d\udd35 BALANCED / RANGE-BOUND",
+    "sentiment_rationale": "Nifty PCR is balanced at 0.9 around Max Pain strike (25700.0). Institutions active with FII -456.31 Cr and DII 743.19 Cr."
   },
   "corporate_actions": {
-    "timestamp": "2026-12-05 18:05:36",
+    "timestamp": "2026-12-06 08:49:23",
     "dividends": [
+      {
+        "stock_name": "Steel City Secu",
+        "symbol": "SCS09",
+        "event_type": "Dividend - Interim",
+        "ex_date": "09/12/2026",
+        "dividend_amount": "\u20b91.00",
+        "cmp": "\u20b986.29",
+        "estimated_yield": "1.16%",
+        "announcement_date": "27/11/2026"
+      },
       {
         "stock_name": "Patanjali Foods",
         "symbol": "RSI",
@@ -22714,6 +22724,16 @@
         "cmp": "\u20b9393.00",
         "estimated_yield": "0.32%",
         "announcement_date": "26/11/2026"
+      },
+      {
+        "stock_name": "Milkfood",
+        "symbol": "M04",
+        "event_type": "Dividend - Interim",
+        "ex_date": "11/12/2026",
+        "dividend_amount": "\u20b91.25",
+        "cmp": "\u20b9107.47",
+        "estimated_yield": "1.16%",
+        "announcement_date": "04/12/2026"
       },
       {
         "stock_name": "Bambino Agro",
@@ -22728,28 +22748,20 @@
     ],
     "earnings": [
       {
-        "date": "5 Dec",
-        "stock_name": "SpiceJet",
-        "symbol": "ML04",
+        "date": "17 Nov",
+        "stock_name": "Core4 Engineers",
+        "symbol": "CORE4",
         "result_type": "Q2 FY26-27",
-        "ltp": "\u20b98.46",
-        "market_cap": "\u20b91084.31 Cr"
+        "ltp": "\u20b982.90",
+        "market_cap": "\u20b9171 Cr"
       },
       {
-        "date": "5 Dec",
-        "stock_name": "RB Denims",
-        "symbol": "RD03",
-        "result_type": "Q2 FY26-27",
-        "ltp": "\u20b98.08",
-        "market_cap": "\u20b9218.1 Cr"
-      },
-      {
-        "date": "5 Dec",
-        "stock_name": "Mitshi India",
-        "symbol": "DPC",
-        "result_type": "Q2 FY26-27",
-        "ltp": "\u20b911.00",
-        "market_cap": "\u20b99.68 Cr"
+        "date": "18 Nov",
+        "stock_name": "Tata Consumer Products",
+        "symbol": "TATACONSUM",
+        "result_type": "Board Meeting / Results",
+        "ltp": "\u20b9942.50",
+        "market_cap": "\u20b987,500 Cr"
       }
     ],
     "splits_and_actions": [
@@ -22786,10 +22798,10 @@
         "announcement_date": "06/11/2026"
       }
     ],
-    "total_events": 9
+    "total_events": 10
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-05 18:05:39",
+    "timestamp": "2026-12-06 08:49:25",
     "total_picks_tracked": 52,
     "win_rate_pct": 70.0,
     "resolved_trades_count": 20,
@@ -23192,7 +23204,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-05 18:05:41",
+    "timestamp": "2026-12-06 08:49:28",
     "top_gainers": [
       {
         "symbol": "OLAELEC",
@@ -23531,40 +23543,40 @@
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-05 18:05:41 IST",
-    "healthy_count": 5,
+    "checked_at": "2026-12-06 08:49:28 IST",
+    "healthy_count": 4,
     "total_feeds": 5,
     "feeds": [
       {
         "feed": "Yahoo NSE Quotes",
-        "status": "CACHED",
-        "color": "#38bdf8",
-        "age": "8.8h ago",
-        "updated_at": "05-Dec 09:17 IST",
-        "detail": "14 indices, 134 picks"
+        "status": "STALE",
+        "color": "#f59e0b",
+        "age": "14.7h ago",
+        "updated_at": "05-Dec 18:05 IST",
+        "detail": "14 indices, 133 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
         "age": "1m ago",
-        "updated_at": "05-Dec 18:04 IST",
+        "updated_at": "06-Dec 08:48 IST",
         "detail": "8/8 Live NAVs"
       },
       {
         "feed": "FII/DII & Nifty PCR",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "8s ago",
-        "updated_at": "05-Dec 18:05 IST",
-        "detail": "PCR 0.0 (LIVE)"
+        "age": "7s ago",
+        "updated_at": "06-Dec 08:49 IST",
+        "detail": "PCR 0.9 (LIVE)"
       },
       {
         "feed": "NSE Movers Feed",
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "05-Dec 18:05 IST",
+        "updated_at": "06-Dec 08:49 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
@@ -23572,8 +23584,8 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "4s ago",
-        "updated_at": "05-Dec 18:05 IST",
-        "detail": "9 events tracked"
+        "updated_at": "06-Dec 08:49 IST",
+        "detail": "10 events tracked"
       }
     ]
   }
