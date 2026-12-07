@@ -1,40 +1,42 @@
 {
   "schema_version": 3,
-  "is_consolidated": true,
-  "score": 6.6,
-  "quality_score": 6.7,
-  "inflection_score": 7.3,
-  "valuation_score": 5.0,
+  "is_consolidated": false,
+  "score": 9.2,
+  "quality_score": 10.0,
+  "inflection_score": 8.9,
+  "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "\u20b9 Cr.",
-    "current_price": "\u20b9",
-    "stock_pe": "",
-    "book_value": "\u20b9",
-    "dividend_yield_pct": "%",
-    "roce_pct": "%",
-    "roe_pct": "%",
+    "market_cap_cr": "143790",
+    "current_price": "32260",
+    "stock_pe": "115",
+    "book_value": "1291",
+    "dividend_yield_pct": "0.02",
+    "roce_pct": "29.4",
+    "roe_pct": "21.9",
     "debt_to_equity": "0.01",
-    "face_value": "\u20b9",
-    "pb_ratio": "N/A",
-    "market_cap_num": null,
-    "current_price_num": null,
-    "pe_num": null,
-    "book_value_num": null,
-    "roce_num": null,
-    "roe_num": null,
-    "peg_ratio": "N/A"
+    "face_value": "2",
+    "pb_ratio": "24.99",
+    "market_cap_num": 143790.0,
+    "current_price_num": 32260.0,
+    "pe_num": 115.0,
+    "book_value_num": 1291.0,
+    "roce_num": 29.4,
+    "roe_num": 21.9,
+    "pb_num": 24.99,
+    "peg_ratio": "0.94",
+    "peg_num": 0.94
   },
   "ranges": {
-    "sales_cagr_3y": null,
-    "sales_cagr_5y": null,
-    "sales_growth_ttm": null,
-    "profit_cagr_3y": null,
-    "profit_cagr_5y": null,
-    "profit_growth_ttm": null,
-    "roe_3y": null,
-    "roe_5y": null,
-    "price_cagr_3y": null,
-    "price_cagr_5y": null
+    "sales_cagr_3y": 22.0,
+    "sales_cagr_5y": 19.0,
+    "sales_growth_ttm": 52.0,
+    "profit_cagr_3y": 122.0,
+    "profit_cagr_5y": 54.0,
+    "profit_growth_ttm": 74.0,
+    "roe_3y": 18.0,
+    "roe_5y": 17.0,
+    "price_cagr_3y": 88.0,
+    "price_cagr_5y": 65.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 64.0,
@@ -72,11 +74,14 @@
     "public_4q_delta_pct": -0.9
   },
   "strengths": [
+    "Elite Capital Efficiency (ROCE: 29.4%)",
+    "Superior ROE: 21.9%",
     "Fortress Balance Sheet (D/E: 0.01x)",
     "Cash Generative Profits (CFO/EBITDA: 138%)",
-    "Expanding ROCE Efficiency (+10.0% YoY)"
+    "Multi-Year Profit Compounding (3Y CAGR: +122%)"
   ],
   "red_flags": [
-    "Standard market & execution risks apply"
+    "Stock is trading at 25.0 times its book value",
+    "Promoter holding has decreased over last 3 years: -3.69%"
   ]
 }

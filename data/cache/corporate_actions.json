@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06 18:03:15",
+  "timestamp": "2026-12-07 08:50:20",
   "dividends": [
     {
       "stock_name": "Steel City Secu",
@@ -44,20 +44,12 @@
   ],
   "earnings": [
     {
-      "date": "17 Nov",
-      "stock_name": "Core4 Engineers",
-      "symbol": "CORE4",
+      "date": "7 Dec",
+      "stock_name": "HAMPTON SKY REALTY",
+      "symbol": "RI12",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b982.90",
-      "market_cap": "\u20b9171 Cr"
-    },
-    {
-      "date": "18 Nov",
-      "stock_name": "Tata Consumer Products",
-      "symbol": "TATACONSUM",
-      "result_type": "Board Meeting / Results",
-      "ltp": "\u20b9942.50",
-      "market_cap": "\u20b987,500 Cr"
+      "ltp": "\u20b96.97",
+      "market_cap": "\u20b9191.12 Cr"
     }
   ],
   "splits_and_actions": [
@@ -94,5 +86,5 @@
       "announcement_date": "06/11/2026"
     }
   ],
-  "total_events": 10
+  "total_events": 9
 }
