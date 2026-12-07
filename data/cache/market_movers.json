@@ -1,77 +1,194 @@
 {
-  "timestamp": "2026-12-07 09:13:29",
+  "timestamp": "2026-12-07 09:17:56",
   "top_gainers": [
     {
-      "symbol": "FIRSTCRY",
-      "name": "Brainbees Solutions",
-      "price": "\u20b9178.97",
-      "change_pct": "+12.85%",
-      "change_val": "+20.38"
+      "symbol": "BSOFT",
+      "name": "Birlasoft",
+      "price": "\u20b9300.35",
+      "price_raw": "300.35",
+      "change_pct": "+4.58%",
+      "change_val": "13.15",
+      "high": "300.70",
+      "low": "289.30",
+      "volume": "326,009"
     },
     {
-      "symbol": "SIGNATURE",
-      "name": "SignatureGlobal",
-      "price": "\u20b9835.60",
-      "change_pct": "+9.12%",
-      "change_val": "+69.80"
+      "symbol": "REDINGTON",
+      "name": "Redington",
+      "price": "\u20b9324.25",
+      "price_raw": "324.25",
+      "change_pct": "+4.53%",
+      "change_val": "14.05",
+      "high": "324.50",
+      "low": "312.00",
+      "volume": "352,351"
     },
     {
-      "symbol": "WELSPUNLIV",
-      "name": "Welspun Living",
-      "price": "\u20b9265.62",
-      "change_pct": "+7.45%",
-      "change_val": "+18.40"
+      "symbol": "HEXT",
+      "name": "Hexaware Tech",
+      "price": "\u20b9499.35",
+      "price_raw": "499.35",
+      "change_pct": "+4.48%",
+      "change_val": "21.40",
+      "high": "500.95",
+      "low": "483.85",
+      "volume": "67,087"
     },
     {
-      "symbol": "DFP",
-      "name": "Deepak Fertilizers",
-      "price": "\u20b91,443.70",
-      "change_pct": "+6.80%",
-      "change_val": "+91.80"
+      "symbol": "MANAPPURAM",
+      "name": "Manappuram Fin",
+      "price": "\u20b9277.25",
+      "price_raw": "277.25",
+      "change_pct": "+3.90%",
+      "change_val": "10.40",
+      "high": "277.75",
+      "low": "268.65",
+      "volume": "1,658,034"
     },
     {
-      "symbol": "LAURUSLABS",
-      "name": "Laurus Labs",
-      "price": "\u20b92,338.00",
-      "change_pct": "+4.80%",
-      "change_val": "+107.00"
+      "symbol": "INTELLECT",
+      "name": "Intellect Desig",
+      "price": "\u20b9546.00",
+      "price_raw": "546.00",
+      "change_pct": "+2.93%",
+      "change_val": "15.55",
+      "high": "546.80",
+      "low": "531.85",
+      "volume": "31,424"
+    },
+    {
+      "symbol": "TATAELXSI",
+      "name": "Tata Elxsi",
+      "price": "\u20b93,921.00",
+      "price_raw": "3921.00",
+      "change_pct": "+2.91%",
+      "change_val": "111.00",
+      "high": "3,959.00",
+      "low": "3,812.00",
+      "volume": "56,898"
+    },
+    {
+      "symbol": "NEWGEN",
+      "name": "Newgen Software",
+      "price": "\u20b9422.60",
+      "price_raw": "422.60",
+      "change_pct": "+2.88%",
+      "change_val": "11.85",
+      "high": "423.20",
+      "low": "409.10",
+      "volume": "86,262"
+    },
+    {
+      "symbol": "COFORGE",
+      "name": "COFORGE",
+      "price": "\u20b92,181.70",
+      "price_raw": "2181.70",
+      "change_pct": "+2.81%",
+      "change_val": "59.70",
+      "high": "2,182.50",
+      "low": "2,133.00",
+      "volume": "204,094"
+    },
+    {
+      "symbol": "HINDZINC",
+      "name": "Hind Zinc",
+      "price": "\u20b9550.70",
+      "price_raw": "550.70",
+      "change_pct": "+2.34%",
+      "change_val": "12.60",
+      "high": "551.15",
+      "low": "543.95",
+      "volume": "151,141"
+    },
+    {
+      "symbol": "TCS",
+      "name": "TCS",
+      "price": "\u20b92,596.60",
+      "price_raw": "2596.60",
+      "change_pct": "+1.99%",
+      "change_val": "50.60",
+      "high": "2,597.00",
+      "low": "2,555.50",
+      "volume": "243,903"
+    },
+    {
+      "symbol": "GRANULES",
+      "name": "Granules India",
+      "price": "\u20b9838.65",
+      "price_raw": "838.65",
+      "change_pct": "+1.83%",
+      "change_val": "15.10",
+      "high": "839.70",
+      "low": "823.55",
+      "volume": "63,018"
+    },
+    {
+      "symbol": "CROMPTON",
+      "name": "CG Consumer",
+      "price": "\u20b9195.37",
+      "price_raw": "195.37",
+      "change_pct": "+1.76%",
+      "change_val": "3.37",
+      "high": "195.55",
+      "low": "192.21",
+      "volume": "177,416"
+    },
+    {
+      "symbol": "AEGISVOPAK",
+      "name": "Aegis Vopak",
+      "price": "\u20b9306.50",
+      "price_raw": "306.50",
+      "change_pct": "+1.73%",
+      "change_val": "5.20",
+      "high": "308.40",
+      "low": "301.30",
+      "volume": "39,085"
+    },
+    {
+      "symbol": "TATATECH",
+      "name": "Tata Tech",
+      "price": "\u20b9721.00",
+      "price_raw": "721.00",
+      "change_pct": "+1.63%",
+      "change_val": "11.55",
+      "high": "721.80",
+      "low": "710.15",
+      "volume": "54,702"
+    },
+    {
+      "symbol": "DRREDDY",
+      "name": "Dr Reddys Labs",
+      "price": "\u20b91,405.40",
+      "price_raw": "1405.40",
+      "change_pct": "+1.58%",
+      "change_val": "21.80",
+      "high": "1,409.80",
+      "low": "1,392.10",
+      "volume": "84,507"
     }
   ],
   "top_losers": [
     {
-      "symbol": "URBANCO",
-      "name": "Urban Company",
-      "price": "\u20b9161.63",
-      "change_pct": "-5.86%",
-      "change_val": "-10.07"
+      "symbol": "CGPOWER",
+      "name": "CG Power",
+      "price": "\u20b9810.95",
+      "price_raw": "810.95",
+      "change_pct": "-0.59%",
+      "change_val": "-4.85",
+      "high": "814.10",
+      "low": "806.80",
+      "volume": "51,343"
     },
     {
-      "symbol": "INDIACEM",
-      "name": "India Cements",
-      "price": "\u20b9321.50",
-      "change_pct": "-4.56%",
-      "change_val": "-15.35"
-    },
-    {
-      "symbol": "CONCORDBIO",
-      "name": "Concord Biotech",
-      "price": "\u20b9554.80",
-      "change_pct": "-4.51%",
-      "change_val": "-26.20"
-    },
-    {
-      "symbol": "APARINDS",
-      "name": "Apar Industries",
-      "price": "\u20b914,171.00",
-      "change_pct": "-4.45%",
-      "change_val": "-660.00"
-    },
-    {
-      "symbol": "SAMMAANCAP",
-      "name": "Sammaan Capital",
-      "price": "\u20b9131.29",
-      "change_pct": "-4.42%",
-      "change_val": "-6.07"
+      "symbol": "MARUTI",
+      "name": "Maruti Suzuki",
+      "price": "\u20b913,512.00",
+      "price_raw": "13512.00",
+      "change_pct": "-0.07%",
+      "change_val": "-9.00",
+      "high": "13,547.00",
+      "low": "13,464.00",
+      "volume": "5,173"
     }
   ]
 }
