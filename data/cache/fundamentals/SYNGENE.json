@@ -6,23 +6,23 @@
   "inflection_score": 2.3,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "18072",
-    "current_price": "448",
-    "stock_pe": "68",
+    "market_cap_cr": "18851",
+    "current_price": "467",
+    "stock_pe": "70.9",
     "book_value": "120",
-    "dividend_yield_pct": "0.28",
+    "dividend_yield_pct": "0.27",
     "roce_pct": "9.99",
     "roe_pct": "7.78",
     "debt_to_equity": "0.10",
     "face_value": "10",
-    "pb_ratio": "3.73",
-    "market_cap_num": 18072.0,
-    "current_price_num": 448.0,
-    "pe_num": 68.0,
+    "pb_ratio": "3.89",
+    "market_cap_num": 18851.0,
+    "current_price_num": 467.0,
+    "pe_num": 70.9,
     "book_value_num": 120.0,
     "roce_num": 9.99,
     "roe_num": 7.78,
-    "pb_num": 3.73,
+    "pb_num": 3.89,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -34,8 +34,8 @@
     "profit_growth_ttm": -43.0,
     "roe_3y": 10.0,
     "roe_5y": 11.0,
-    "price_cagr_3y": -15.0,
-    "price_cagr_5y": -6.0
+    "price_cagr_3y": -14.0,
+    "price_cagr_5y": -5.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": -9.0,
@@ -80,7 +80,7 @@
   "red_flags": [
     "Operating Margin Compression (-400 bps YoY)",
     "Quarterly Earnings Contraction (-52.2% YoY)",
-    "Stock is trading at 3.72 times its book value",
+    "Stock is trading at 3.88 times its book value",
     "The company has delivered a poor sales growth of 11.4% over past five years."
   ]
 }

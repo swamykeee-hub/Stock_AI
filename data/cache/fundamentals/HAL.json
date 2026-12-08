@@ -6,8 +6,8 @@
   "inflection_score": 5.1,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "364616",
-    "current_price": "5452",
+    "market_cap_cr": "364148",
+    "current_price": "5445",
     "stock_pe": "38",
     "book_value": "658",
     "dividend_yield_pct": "0.83",
@@ -15,14 +15,14 @@
     "roe_pct": "24",
     "debt_to_equity": "0.00",
     "face_value": "5",
-    "pb_ratio": "8.29",
-    "market_cap_num": 364616.0,
-    "current_price_num": 5452.0,
+    "pb_ratio": "8.28",
+    "market_cap_num": 364148.0,
+    "current_price_num": 5445.0,
     "pe_num": 38.0,
     "book_value_num": 658.0,
     "roce_num": 32.0,
     "roe_num": 24.0,
-    "pb_num": 8.29,
+    "pb_num": 8.28,
     "peg_ratio": "2.38",
     "peg_num": 2.38
   },
@@ -81,7 +81,7 @@
     "Company has reduced debt."
   ],
   "red_flags": [
-    "Stock is trading at 8.29 times its book value",
+    "Stock is trading at 8.28 times its book value",
     "The company has delivered a poor sales growth of 7.78% over past five years.",
     "Earnings include an other income of Rs.4,087 Cr.",
     "Working capital days have increased from 153 days to 301 days"

@@ -6,25 +6,25 @@
   "inflection_score": 4.5,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "507289",
-    "current_price": "2159",
-    "stock_pe": "45.3",
+    "market_cap_cr": "523465",
+    "current_price": "2228",
+    "stock_pe": "46.7",
     "book_value": "208",
-    "dividend_yield_pct": "1.92",
+    "dividend_yield_pct": "1.84",
     "roce_pct": "28.4",
     "roe_pct": "31",
     "debt_to_equity": "0.03",
     "face_value": "1",
-    "pb_ratio": "10.38",
-    "market_cap_num": 507289.0,
-    "current_price_num": 2159.0,
-    "pe_num": 45.3,
+    "pb_ratio": "10.71",
+    "market_cap_num": 523465.0,
+    "current_price_num": 2228.0,
+    "pe_num": 46.7,
     "book_value_num": 208.0,
     "roce_num": 28.4,
     "roe_num": 31.0,
-    "pb_num": 10.38,
-    "peg_ratio": "3.24",
-    "peg_num": 3.24
+    "pb_num": 10.71,
+    "peg_ratio": "3.34",
+    "peg_num": 3.34
   },
   "ranges": {
     "sales_cagr_3y": 2.0,
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 5.0,
     "roe_3y": 24.0,
     "roe_5y": 22.0,
-    "price_cagr_3y": -5.0,
-    "price_cagr_5y": -1.0
+    "price_cagr_3y": -3.0,
+    "price_cagr_5y": 0.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 14.0,
@@ -81,8 +81,8 @@
     "Company is almost debt free."
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 3.24x)",
-    "Stock is trading at 10.3 times its book value",
+    "Expensive Valuation vs Growth (PEG: 3.34x)",
+    "Stock is trading at 10.7 times its book value",
     "The company has delivered a poor sales growth of 6.51% over past five years.",
     "Earnings include an other income of Rs.4,826 Cr."
   ]

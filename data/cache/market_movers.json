@@ -1,337 +1,77 @@
 {
-  "timestamp": "2026-12-07 18:03:08",
+  "timestamp": "2026-12-08 08:51:03",
   "top_gainers": [
     {
-      "symbol": "INTELLECT",
-      "name": "Intellect Desig",
-      "price": "\u20b9589.70",
-      "price_raw": "589.70",
-      "change_pct": "+11.17%",
-      "change_val": "59.25",
-      "high": "602.70",
-      "low": "531.85",
-      "volume": "19,903,794"
+      "symbol": "FIRSTCRY",
+      "name": "Brainbees Solutions",
+      "price": "\u20b9178.97",
+      "change_pct": "+12.85%",
+      "change_val": "+20.38"
     },
     {
-      "symbol": "KPITTECH",
-      "name": "KPIT Tech",
-      "price": "\u20b9547.90",
-      "price_raw": "547.90",
-      "change_pct": "+7.14%",
-      "change_val": "36.50",
-      "high": "552.40",
-      "low": "511.00",
-      "volume": "9,978,836"
+      "symbol": "SIGNATURE",
+      "name": "SignatureGlobal",
+      "price": "\u20b9835.60",
+      "change_pct": "+9.12%",
+      "change_val": "+69.80"
     },
     {
-      "symbol": "TATAELXSI",
-      "name": "Tata Elxsi",
-      "price": "\u20b94,071.00",
-      "price_raw": "4071.00",
-      "change_pct": "+6.85%",
-      "change_val": "261.00",
-      "high": "4,155.00",
-      "low": "3,812.00",
-      "volume": "3,382,710"
+      "symbol": "WELSPUNLIV",
+      "name": "Welspun Living",
+      "price": "\u20b9265.62",
+      "change_pct": "+7.45%",
+      "change_val": "+18.40"
     },
     {
-      "symbol": "SWANCORP",
-      "name": "Swan Corp",
-      "price": "\u20b9256.11",
-      "price_raw": "256.11",
-      "change_pct": "+6.84%",
-      "change_val": "16.40",
-      "high": "260.50",
-      "low": "236.21",
-      "volume": "9,084,069"
-    },
-    {
-      "symbol": "JUBLPHARMA",
-      "name": "Jubilant Pharmo",
-      "price": "\u20b91,015.55",
-      "price_raw": "1015.55",
-      "change_pct": "+6.66%",
-      "change_val": "63.45",
-      "high": "1,019.00",
-      "low": "949.00",
-      "volume": "251,345"
-    },
-    {
-      "symbol": "COHANCE",
-      "name": "Cohance Life",
-      "price": "\u20b9549.35",
-      "price_raw": "549.35",
-      "change_pct": "+6.55%",
-      "change_val": "33.75",
-      "high": "556.50",
-      "low": "517.65",
-      "volume": "4,745,793"
-    },
-    {
-      "symbol": "SAILIFE",
-      "name": "Sai Life Sci",
-      "price": "\u20b91,982.30",
-      "price_raw": "1982.30",
-      "change_pct": "+6.30%",
-      "change_val": "117.50",
-      "high": "1,995.00",
-      "low": "1,865.80",
-      "volume": "1,771,260"
-    },
-    {
-      "symbol": "KARURVYSYA",
-      "name": "Karur Vysya",
-      "price": "\u20b9348.00",
-      "price_raw": "348.00",
-      "change_pct": "+6.26%",
-      "change_val": "20.50",
-      "high": "350.25",
-      "low": "329.00",
-      "volume": "7,837,243"
+      "symbol": "DFP",
+      "name": "Deepak Fertilizers",
+      "price": "\u20b91,443.70",
+      "change_pct": "+6.80%",
+      "change_val": "+91.80"
     },
     {
       "symbol": "LAURUSLABS",
       "name": "Laurus Labs",
-      "price": "\u20b92,752.00",
-      "price_raw": "2752.00",
-      "change_pct": "+6.17%",
-      "change_val": "160.00",
-      "high": "2,765.00",
-      "low": "2,583.00",
-      "volume": "4,048,098"
-    },
-    {
-      "symbol": "COFORGE",
-      "name": "COFORGE",
-      "price": "\u20b92,252.00",
-      "price_raw": "2252.00",
-      "change_pct": "+6.13%",
-      "change_val": "130.00",
-      "high": "2,252.00",
-      "low": "2,133.00",
-      "volume": "4,625,963"
-    },
-    {
-      "symbol": "JYOTICNC",
-      "name": "Jyoti CNC Auto",
-      "price": "\u20b91,183.50",
-      "price_raw": "1183.50",
-      "change_pct": "+5.74%",
-      "change_val": "64.20",
-      "high": "1,196.00",
-      "low": "1,117.80",
-      "volume": "1,749,594"
-    },
-    {
-      "symbol": "ANTHEM",
-      "name": "Anthem Bioscien",
-      "price": "\u20b91,101.60",
-      "price_raw": "1101.60",
-      "change_pct": "+5.68%",
-      "change_val": "59.20",
-      "high": "1,109.00",
-      "low": "1,035.70",
-      "volume": "1,359,205"
-    },
-    {
-      "symbol": "SONATSOFTW",
-      "name": "Sonata",
-      "price": "\u20b9234.17",
-      "price_raw": "234.17",
-      "change_pct": "+5.49%",
-      "change_val": "12.19",
-      "high": "235.00",
-      "low": "222.90",
-      "volume": "1,777,231"
-    },
-    {
-      "symbol": "DIXON",
-      "name": "Dixon Technolog",
-      "price": "\u20b913,477.00",
-      "price_raw": "13477.00",
-      "change_pct": "+5.41%",
-      "change_val": "692.00",
-      "high": "13,490.00",
-      "low": "12,700.00",
-      "volume": "668,923"
-    },
-    {
-      "symbol": "TECHM",
-      "name": "Tech Mahindra",
-      "price": "\u20b9963.05",
-      "price_raw": "963.05",
-      "change_pct": "+5.38%",
-      "change_val": "49.15",
-      "high": "964.00",
-      "low": "917.00",
-      "volume": "11,016,014"
+      "price": "\u20b92,338.00",
+      "change_pct": "+4.80%",
+      "change_val": "+107.00"
     }
   ],
   "top_losers": [
     {
-      "symbol": "BLUEJET",
-      "name": "Blue Jet",
-      "price": "\u20b9494.25",
-      "price_raw": "494.25",
-      "change_pct": "-5.41%",
-      "change_val": "-28.25",
-      "high": "525.00",
-      "low": "483.00",
-      "volume": "1,380,857"
-    },
-    {
-      "symbol": "OLAELEC",
-      "name": "Ola Electric",
-      "price": "\u20b932.27",
-      "price_raw": "32.27",
-      "change_pct": "-5.39%",
-      "change_val": "-1.84",
-      "high": "33.51",
-      "low": "31.72",
-      "volume": "192,687,379"
-    },
-    {
-      "symbol": "FIRSTCRY",
-      "name": "Brainbees Solu",
-      "price": "\u20b9164.35",
-      "price_raw": "164.35",
-      "change_pct": "-4.80%",
-      "change_val": "-8.29",
-      "high": "170.25",
-      "low": "163.69",
-      "volume": "2,986,932"
-    },
-    {
-      "symbol": "SAREGAMA",
-      "name": "Saregama India",
-      "price": "\u20b9589.35",
-      "price_raw": "589.35",
-      "change_pct": "-4.27%",
-      "change_val": "-26.30",
-      "high": "621.20",
-      "low": "587.65",
-      "volume": "585,486"
-    },
-    {
-      "symbol": "TRITURBINE",
-      "name": "Triveni Turbine",
-      "price": "\u20b9459.60",
-      "price_raw": "459.60",
-      "change_pct": "-4.17%",
-      "change_val": "-20.00",
-      "high": "476.30",
-      "low": "457.30",
-      "volume": "812,419"
-    },
-    {
       "symbol": "URBANCO",
       "name": "Urban Company",
-      "price": "\u20b9189.25",
-      "price_raw": "189.25",
-      "change_pct": "-4.14%",
-      "change_val": "-8.17",
-      "high": "198.39",
-      "low": "188.81",
-      "volume": "5,374,552"
+      "price": "\u20b9161.63",
+      "change_pct": "-5.86%",
+      "change_val": "-10.07"
     },
     {
-      "symbol": "TEJASNET",
-      "name": "Tejas Networks",
-      "price": "\u20b9411.10",
-      "price_raw": "411.10",
-      "change_pct": "-3.88%",
-      "change_val": "-16.60",
-      "high": "430.70",
-      "low": "406.75",
-      "volume": "1,349,547"
+      "symbol": "INDIACEM",
+      "name": "India Cements",
+      "price": "\u20b9321.50",
+      "change_pct": "-4.56%",
+      "change_val": "-15.35"
     },
     {
-      "symbol": "KIRLOSENG",
-      "name": "Kirloskar Oil",
-      "price": "\u20b91,713.90",
-      "price_raw": "1713.90",
-      "change_pct": "-3.70%",
-      "change_val": "-65.90",
-      "high": "1,777.50",
-      "low": "1,703.30",
-      "volume": "228,806"
+      "symbol": "CONCORDBIO",
+      "name": "Concord Biotech",
+      "price": "\u20b9554.80",
+      "change_pct": "-4.51%",
+      "change_val": "-26.20"
     },
     {
-      "symbol": "PTCIL",
-      "name": "PTC Industries",
-      "price": "\u20b926,610.00",
-      "price_raw": "26610.00",
-      "change_pct": "-3.67%",
-      "change_val": "-1,015.00",
-      "high": "27,890.00",
-      "low": "26,435.00",
-      "volume": "28,067"
+      "symbol": "APARINDS",
+      "name": "Apar Industries",
+      "price": "\u20b914,171.00",
+      "change_pct": "-4.45%",
+      "change_val": "-660.00"
     },
     {
-      "symbol": "LODHA",
-      "name": "Lodha Developer",
-      "price": "\u20b91,200.20",
-      "price_raw": "1200.20",
-      "change_pct": "-3.52%",
-      "change_val": "-43.80",
-      "high": "1,235.40",
-      "low": "1,185.00",
-      "volume": "1,405,778"
-    },
-    {
-      "symbol": "BAJAJHLDNG",
-      "name": "Bajaj Holdings",
-      "price": "\u20b911,603.00",
-      "price_raw": "11603.00",
-      "change_pct": "-3.43%",
-      "change_val": "-412.00",
-      "high": "12,015.00",
-      "low": "11,571.00",
-      "volume": "94,313"
-    },
-    {
-      "symbol": "NUVOCO",
-      "name": "Nuvoco Vistas",
-      "price": "\u20b9348.95",
-      "price_raw": "348.95",
-      "change_pct": "-3.36%",
-      "change_val": "-12.15",
-      "high": "360.25",
-      "low": "347.55",
-      "volume": "135,020"
-    },
-    {
-      "symbol": "CEMPRO",
-      "name": "Cemindia Proj",
-      "price": "\u20b91,239.40",
-      "price_raw": "1239.40",
-      "change_pct": "-3.29%",
-      "change_val": "-42.20",
-      "high": "1,288.80",
-      "low": "1,232.30",
-      "volume": "151,446"
-    },
-    {
-      "symbol": "CHENNPETRO",
-      "name": "Chennai Petro",
-      "price": "\u20b91,240.80",
-      "price_raw": "1240.80",
-      "change_pct": "-3.24%",
-      "change_val": "-41.60",
-      "high": "1,276.00",
-      "low": "1,232.20",
-      "volume": "1,016,636"
-    },
-    {
-      "symbol": "PRESTIGE",
-      "name": "Prestige Estate",
-      "price": "\u20b91,752.80",
-      "price_raw": "1752.80",
-      "change_pct": "-3.16%",
-      "change_val": "-57.20",
-      "high": "1,814.90",
-      "low": "1,732.60",
-      "volume": "771,312"
+      "symbol": "SAMMAANCAP",
+      "name": "Sammaan Capital",
+      "price": "\u20b9131.29",
+      "change_pct": "-4.42%",
+      "change_val": "-6.07"
     }
   ]
 }

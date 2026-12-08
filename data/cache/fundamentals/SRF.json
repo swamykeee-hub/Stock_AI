@@ -6,25 +6,25 @@
   "inflection_score": 7.3,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "77156",
-    "current_price": "2603",
-    "stock_pe": "32.7",
+    "market_cap_cr": "77740",
+    "current_price": "2623",
+    "stock_pe": "32.9",
     "book_value": "516",
-    "dividend_yield_pct": "0.35",
+    "dividend_yield_pct": "0.34",
     "roce_pct": "14.6",
     "roe_pct": "14.3",
     "debt_to_equity": "0.35",
     "face_value": "10",
-    "pb_ratio": "5.04",
-    "market_cap_num": 77156.0,
-    "current_price_num": 2603.0,
-    "pe_num": 32.7,
+    "pb_ratio": "5.08",
+    "market_cap_num": 77740.0,
+    "current_price_num": 2623.0,
+    "pe_num": 32.9,
     "book_value_num": 516.0,
     "roce_num": 14.6,
     "roe_num": 14.3,
-    "pb_num": 5.04,
-    "peg_ratio": "0.71",
-    "peg_num": 0.71
+    "pb_num": 5.08,
+    "peg_ratio": "0.72",
+    "peg_num": 0.72
   },
   "ranges": {
     "sales_cagr_3y": 2.0,
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 46.0,
     "roe_3y": 12.0,
     "roe_5y": 16.0,
-    "price_cagr_3y": 2.0,
-    "price_cagr_5y": 5.0
+    "price_cagr_3y": 3.0,
+    "price_cagr_5y": 4.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 35.0,
@@ -76,10 +76,10 @@
   "strengths": [
     "Cash Generative Profits (CFO/EBITDA: 90%)",
     "Expanding ROCE Efficiency (+3.0% YoY)",
-    "Deep GARP Value (PEG: 0.71x)"
+    "Deep GARP Value (PEG: 0.72x)"
   ],
   "red_flags": [
-    "Stock is trading at 5.04 times its book value",
+    "Stock is trading at 5.08 times its book value",
     "Company has a low return on equity of 12.4% over last 3 years.",
     "Company might be capitalizing the interest cost"
   ]

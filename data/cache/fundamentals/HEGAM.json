@@ -6,23 +6,23 @@
   "inflection_score": 7.0,
   "valuation_score": 3.8,
   "metrics": {
-    "market_cap_cr": "11668",
-    "current_price": "354",
-    "stock_pe": "381",
+    "market_cap_cr": "12077",
+    "current_price": "366",
+    "stock_pe": "394",
     "book_value": "63.9",
-    "dividend_yield_pct": "0.96",
+    "dividend_yield_pct": "0.93",
     "roce_pct": "6.04",
     "roe_pct": "4.5",
     "debt_to_equity": "0.00",
     "face_value": "2",
-    "pb_ratio": "5.54",
-    "market_cap_num": 11668.0,
-    "current_price_num": 354.0,
-    "pe_num": 381.0,
+    "pb_ratio": "5.73",
+    "market_cap_num": 12077.0,
+    "current_price_num": 366.0,
+    "pe_num": 394.0,
     "book_value_num": 63.9,
     "roce_num": 6.04,
     "roe_num": 4.5,
-    "pb_num": 5.54,
+    "pb_num": 5.73,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -34,8 +34,8 @@
     "profit_growth_ttm": -83.0,
     "roe_3y": 5.0,
     "roe_5y": 7.0,
-    "price_cagr_3y": 41.0,
-    "price_cagr_5y": 22.0
+    "price_cagr_3y": 43.0,
+    "price_cagr_5y": 23.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 11.0,
@@ -83,6 +83,6 @@
     "Sub-par ROCE (6.0%)",
     "Quarterly Earnings Contraction (-29.3% YoY)",
     "Institutional Distribution (FII+DII -3.4% over 4Q)",
-    "High Multiple Without Acceleration (P/E: 381.0x)"
+    "High Multiple Without Acceleration (P/E: 394.0x)"
   ]
 }

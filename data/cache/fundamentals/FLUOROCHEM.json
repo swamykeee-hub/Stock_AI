@@ -6,25 +6,25 @@
   "inflection_score": 6.5,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "56906",
-    "current_price": "5180",
-    "stock_pe": "83.5",
+    "market_cap_cr": "59290",
+    "current_price": "5397",
+    "stock_pe": "87",
     "book_value": "764",
     "dividend_yield_pct": "0.06",
     "roce_pct": "9.64",
     "roe_pct": "7.82",
     "debt_to_equity": "0.28",
     "face_value": "1",
-    "pb_ratio": "6.78",
-    "market_cap_num": 56906.0,
-    "current_price_num": 5180.0,
-    "pe_num": 83.5,
+    "pb_ratio": "7.06",
+    "market_cap_num": 59290.0,
+    "current_price_num": 5397.0,
+    "pe_num": 87.0,
     "book_value_num": 764.0,
     "roce_num": 9.64,
     "roe_num": 7.82,
-    "pb_num": 6.78,
-    "peg_ratio": "2.45",
-    "peg_num": 2.45
+    "pb_num": 7.06,
+    "peg_ratio": "2.55",
+    "peg_num": 2.55
   },
   "ranges": {
     "sales_cagr_3y": -4.0,
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 1.0,
     "roe_3y": 8.0,
     "roe_5y": 13.0,
-    "price_cagr_3y": 22.0,
-    "price_cagr_5y": 16.0
+    "price_cagr_3y": 24.0,
+    "price_cagr_5y": 17.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 45.0,
@@ -79,7 +79,7 @@
   ],
   "red_flags": [
     "Operating Margin Compression (-300 bps YoY)",
-    "Stock is trading at 6.78 times its book value",
+    "Stock is trading at 7.07 times its book value",
     "Company has a low return on equity of 7.94% over last 3 years.",
     "Company might be capitalizing the interest cost"
   ]

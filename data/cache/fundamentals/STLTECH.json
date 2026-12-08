@@ -6,23 +6,23 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "32717",
-    "current_price": "636",
-    "stock_pe": "71.8",
+    "market_cap_cr": "31130",
+    "current_price": "605",
+    "stock_pe": "68.3",
     "book_value": "68.2",
     "dividend_yield_pct": "0",
     "roce_pct": "6.1",
     "roe_pct": "0.48",
     "debt_to_equity": "0.14",
     "face_value": "2",
-    "pb_ratio": "9.33",
-    "market_cap_num": 32717.0,
-    "current_price_num": 636.0,
-    "pe_num": 71.8,
+    "pb_ratio": "8.87",
+    "market_cap_num": 31130.0,
+    "current_price_num": 605.0,
+    "pe_num": 68.3,
     "book_value_num": 68.2,
     "roce_num": 6.1,
     "roe_num": 0.48,
-    "pb_num": 9.33,
+    "pb_num": 8.87,
     "peg_ratio": "0.06",
     "peg_num": 0.06
   },
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 1212.0,
     "roe_3y": -5.0,
     "roe_5y": 2.0,
-    "price_cagr_3y": 81.0,
-    "price_cagr_5y": 25.0
+    "price_cagr_3y": 78.0,
+    "price_cagr_5y": 23.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 150.0,
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Sub-par ROCE (6.1%)",
-    "Stock is trading at 9.32 times its book value",
+    "Stock is trading at 8.87 times its book value",
     "The company has delivered a poor sales growth of -10.0% over past five years.",
     "Company has a low return on equity of -5.02% over last 3 years."
   ]

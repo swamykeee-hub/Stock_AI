@@ -6,8 +6,8 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "441669",
-    "current_price": "1917",
+    "market_cap_cr": "442936",
+    "current_price": "1922",
     "stock_pe": "32",
     "book_value": "444",
     "dividend_yield_pct": "0.39",
@@ -15,14 +15,14 @@
     "roe_pct": "16.4",
     "debt_to_equity": "0.65",
     "face_value": "2",
-    "pb_ratio": "4.32",
-    "market_cap_num": 441669.0,
-    "current_price_num": 1917.0,
+    "pb_ratio": "4.33",
+    "market_cap_num": 442936.0,
+    "current_price_num": 1922.0,
     "pe_num": 32.0,
     "book_value_num": 444.0,
     "roce_num": 14.1,
     "roe_num": 16.4,
-    "pb_num": 4.32,
+    "pb_num": 4.33,
     "peg_ratio": "1.19",
     "peg_num": 1.19
   },
@@ -36,7 +36,7 @@
     "roe_3y": 18.0,
     "roe_5y": 17.0,
     "price_cagr_3y": 23.0,
-    "price_cagr_5y": 21.0
+    "price_cagr_5y": 20.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 24.0,
@@ -81,7 +81,7 @@
     "Capex Capacity Runway Active (CWIP: \u20b919,266 Cr)"
   ],
   "red_flags": [
-    "Stock is trading at 4.32 times its book value",
+    "Stock is trading at 4.33 times its book value",
     "Tax rate seems low"
   ]
 }

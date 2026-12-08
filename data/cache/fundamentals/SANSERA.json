@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "31849",
-    "current_price": "5100",
-    "stock_pe": "77.9",
+    "market_cap_cr": "32052",
+    "current_price": "5133",
+    "stock_pe": "78.4",
     "book_value": "524",
     "dividend_yield_pct": "0.08",
     "roce_pct": "14.5",
     "roe_pct": "11.8",
     "debt_to_equity": "0.24",
     "face_value": "2",
-    "pb_ratio": "9.73",
-    "market_cap_num": 31849.0,
-    "current_price_num": 5100.0,
-    "pe_num": 77.9,
+    "pb_ratio": "9.80",
+    "market_cap_num": 32052.0,
+    "current_price_num": 5133.0,
+    "pe_num": 78.4,
     "book_value_num": 524.0,
     "roce_num": 14.5,
     "roe_num": 11.8,
-    "pb_num": 9.73,
-    "peg_ratio": "1.22",
-    "peg_num": 1.22
+    "pb_num": 9.8,
+    "peg_ratio": "1.23",
+    "peg_num": 1.23
   },
   "ranges": {
     "sales_cagr_3y": 14.0,
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Institutional Distribution (FII+DII -4.0% over 4Q)",
-    "Stock is trading at 9.73 times its book value",
+    "Stock is trading at 9.79 times its book value",
     "Company has a low return on equity of 12.1% over last 3 years.",
     "Promoter holding has decreased over last 3 years: -6.19%"
   ]

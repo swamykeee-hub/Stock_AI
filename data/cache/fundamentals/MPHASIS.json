@@ -6,25 +6,25 @@
   "inflection_score": 5.5,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "45268",
-    "current_price": "2368",
-    "stock_pe": "22.3",
+    "market_cap_cr": "47409",
+    "current_price": "2480",
+    "stock_pe": "23.4",
     "book_value": "565",
-    "dividend_yield_pct": "2.62",
+    "dividend_yield_pct": "2.5",
     "roce_pct": "22.1",
     "roe_pct": "18.5",
     "debt_to_equity": "0.30",
     "face_value": "10",
-    "pb_ratio": "4.19",
-    "market_cap_num": 45268.0,
-    "current_price_num": 2368.0,
-    "pe_num": 22.3,
+    "pb_ratio": "4.39",
+    "market_cap_num": 47409.0,
+    "current_price_num": 2480.0,
+    "pe_num": 23.4,
     "book_value_num": 565.0,
     "roce_num": 22.1,
     "roe_num": 18.5,
-    "pb_num": 4.19,
-    "peg_ratio": "1.14",
-    "peg_num": 1.14
+    "pb_num": 4.39,
+    "peg_ratio": "1.19",
+    "peg_num": 1.19
   },
   "ranges": {
     "sales_cagr_3y": 5.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 14.0,
     "roe_3y": 18.0,
     "roe_5y": 20.0,
-    "price_cagr_3y": -1.0,
+    "price_cagr_3y": 1.0,
     "price_cagr_5y": -5.0
   },
   "inflection": {
@@ -77,7 +77,7 @@
     "Strong Capital Return (ROCE: 22.1%)",
     "Cash Generative Profits (CFO/EBITDA: 66%)",
     "Smart Money Accumulation (FII+DII +9.7% over 4Q)",
-    "Reasonable GARP Multiple (PEG: 1.14x)",
+    "Reasonable GARP Multiple (PEG: 1.19x)",
     "Company has been maintaining a healthy dividend payout of 64.7%"
   ],
   "red_flags": [

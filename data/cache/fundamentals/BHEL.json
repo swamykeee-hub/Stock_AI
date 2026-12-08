@@ -6,23 +6,23 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "152340",
-    "current_price": "438",
-    "stock_pe": "52.9",
+    "market_cap_cr": "151104",
+    "current_price": "434",
+    "stock_pe": "52.5",
     "book_value": "76.8",
     "dividend_yield_pct": "0.32",
     "roce_pct": "9.14",
     "roe_pct": "6.25",
     "debt_to_equity": "0.22",
     "face_value": "2",
-    "pb_ratio": "5.70",
-    "market_cap_num": 152340.0,
-    "current_price_num": 438.0,
-    "pe_num": 52.9,
+    "pb_ratio": "5.65",
+    "market_cap_num": 151104.0,
+    "current_price_num": 434.0,
+    "pe_num": 52.5,
     "book_value_num": 76.8,
     "roce_num": 9.14,
     "roe_num": 6.25,
-    "pb_num": 5.7,
+    "pb_num": 5.65,
     "peg_ratio": "0.13",
     "peg_num": 0.13
   },
@@ -36,7 +36,7 @@
     "roe_3y": 3.0,
     "roe_5y": 3.0,
     "price_cagr_3y": 35.0,
-    "price_cagr_5y": 48.0
+    "price_cagr_5y": 47.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 24.0,
@@ -81,7 +81,7 @@
     "Multi-Year Profit Compounding (3Y CAGR: +36%)"
   ],
   "red_flags": [
-    "Stock is trading at 5.69 times its book value",
+    "Stock is trading at 5.65 times its book value",
     "Company has a low return on equity of 3.21% over last 3 years.",
     "Promoter holding has decreased over last 3 years: -5.00%"
   ]
