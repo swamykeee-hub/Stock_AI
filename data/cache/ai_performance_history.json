@@ -8,15 +8,15 @@
     "target_1": 3729.15,
     "stop_loss": 3189.34,
     "peak_price": 3394.4,
-    "trough_price": 3283.9,
-    "cmp": 3289.8,
+    "trough_price": 3278.0,
+    "cmp": 3280.4,
     "conviction_score": 9.3,
-    "gain_pct": "-1.2%",
+    "gain_pct": "-1.5%",
     "status": "ACTIVE",
     "sector": "Healthcare",
     "benchmark_entry": 25670.0,
-    "benchmark_cmp": 25921.2,
-    "alpha_vs_nifty_pct": -2.17
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": -2.32
   },
   {
     "symbol": "SAILIFE",
@@ -28,14 +28,14 @@
     "stop_loss": 1620.23,
     "peak_price": 1995.0,
     "trough_price": 1827.0,
-    "cmp": 1961.0,
+    "cmp": 1959.5,
     "conviction_score": 8.9,
     "gain_pct": "+5.9%",
     "status": "ACTIVE",
     "sector": "Healthcare",
     "benchmark_entry": 25893.25,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 5.84
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 5.88
   },
   {
     "symbol": "SHAILY",
@@ -47,14 +47,14 @@
     "stop_loss": 3072.11,
     "peak_price": 3525.0,
     "trough_price": 3332.1,
-    "cmp": 3413.5,
+    "cmp": 3409.0,
     "conviction_score": 9.2,
-    "gain_pct": "-0.4%",
+    "gain_pct": "-0.5%",
     "status": "ACTIVE",
     "sector": "Capital Goods",
     "benchmark_entry": 26150.55,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 0.54
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 0.52
   },
   {
     "symbol": "PRIVISCL",
@@ -66,14 +66,14 @@
     "stop_loss": 3403.39,
     "peak_price": 3925.0,
     "trough_price": 3634.9,
-    "cmp": 3898.0,
+    "cmp": 3905.3,
     "conviction_score": 9.2,
-    "gain_pct": "+5.3%",
+    "gain_pct": "+5.5%",
     "status": "ACTIVE",
     "sector": "Chemicals",
     "benchmark_entry": 26150.55,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 6.19
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 6.51
   },
   {
     "symbol": "NAVINFLUOR",
@@ -85,14 +85,14 @@
     "stop_loss": 8932.59,
     "peak_price": 11289.0,
     "trough_price": 10311.0,
-    "cmp": 11175.0,
+    "cmp": 11220.0,
     "conviction_score": 9.0,
-    "gain_pct": "+7.6%",
+    "gain_pct": "+8.0%",
     "status": "ACTIVE",
     "sector": "Chemicals",
     "benchmark_entry": 26150.55,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 8.45
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 9.0
   },
   {
     "symbol": "AEGISLOG",
@@ -104,14 +104,14 @@
     "stop_loss": 1205.18,
     "peak_price": 1435.4,
     "trough_price": 1209.4,
-    "cmp": 1418.1,
+    "cmp": 1417.9,
     "conviction_score": 9.2,
     "gain_pct": "+9.1%",
     "status": "ACTIVE",
     "sector": "Oil Gas & Consumable Fuels",
     "benchmark_entry": 25607.2,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 7.88
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 7.98
   },
   {
     "symbol": "KFINTECH",
@@ -123,14 +123,14 @@
     "stop_loss": 896.02,
     "peak_price": 1007.95,
     "trough_price": 942.8,
-    "cmp": 970.7,
+    "cmp": 970.75,
     "conviction_score": 8.8,
     "gain_pct": "-2.1%",
     "status": "ACTIVE",
     "sector": "Financial Services",
     "benchmark_entry": 25607.2,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": -3.35
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": -3.23
   },
   {
     "symbol": "TVSMOTOR",
@@ -142,14 +142,14 @@
     "stop_loss": 4212.02,
     "peak_price": 4615.0,
     "trough_price": 4302.0,
-    "cmp": 4367.3,
+    "cmp": 4354.2,
     "conviction_score": 9.4,
-    "gain_pct": "-4.8%",
+    "gain_pct": "-5.1%",
     "status": "ACTIVE",
     "sector": "Automobile and Auto Components",
     "benchmark_entry": 25884.5,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": -4.91
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": -5.07
   },
   {
     "symbol": "GROWW",
@@ -161,14 +161,14 @@
     "stop_loss": 202.23,
     "peak_price": 242.88,
     "trough_price": 218.0,
-    "cmp": 234.53,
+    "cmp": 234.04,
     "conviction_score": 8.9,
-    "gain_pct": "+6.6%",
+    "gain_pct": "+6.4%",
     "status": "ACTIVE",
     "sector": "Financial Services",
     "benchmark_entry": 25884.5,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 6.48
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 6.38
   },
   {
     "symbol": "KAJARIACER",
@@ -180,14 +180,14 @@
     "stop_loss": 1146.26,
     "peak_price": 1255.7,
     "trough_price": 1172.5,
-    "cmp": 1210.8,
+    "cmp": 1208.2,
     "conviction_score": 9.0,
-    "gain_pct": "+0.4%",
+    "gain_pct": "+0.2%",
     "status": "ACTIVE",
     "sector": "Consumer Durables",
     "benchmark_entry": 25819.25,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 0.02
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": -0.07
   },
   {
     "symbol": "GESHIP",
@@ -199,14 +199,14 @@
     "stop_loss": 1457.28,
     "peak_price": 1739.6,
     "trough_price": 1530.0,
-    "cmp": 1726.4,
+    "cmp": 1724.3,
     "conviction_score": 8.8,
-    "gain_pct": "+11.7%",
+    "gain_pct": "+11.6%",
     "status": "ACTIVE",
     "sector": "Services",
     "benchmark_entry": 25915.75,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 11.72
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 11.7
   },
   {
     "symbol": "KPRMILL",
@@ -218,14 +218,14 @@
     "stop_loss": 1111.59,
     "peak_price": 1252.3,
     "trough_price": 1164.1,
-    "cmp": 1233.4,
+    "cmp": 1237.9,
     "conviction_score": 8.8,
-    "gain_pct": "+4.3%",
+    "gain_pct": "+4.6%",
     "status": "ACTIVE",
     "sector": "Textiles",
     "benchmark_entry": 25915.75,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 4.27
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 4.77
   },
   {
     "symbol": "APARINDS",
@@ -237,14 +237,14 @@
     "stop_loss": 13055.22,
     "peak_price": 15874.0,
     "trough_price": 13930.0,
-    "cmp": 15412.0,
+    "cmp": 15369.0,
     "conviction_score": 8.8,
-    "gain_pct": "+9.5%",
+    "gain_pct": "+9.2%",
     "status": "ACTIVE",
     "sector": "Capital Goods",
     "benchmark_entry": 25915.75,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 9.51
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 9.33
   },
   {
     "symbol": "TRENT",
@@ -256,14 +256,14 @@
     "stop_loss": 2956.49,
     "peak_price": 3465.0,
     "trough_price": 3221.0,
-    "cmp": 3325.4,
+    "cmp": 3319.2,
     "conviction_score": 8.8,
-    "gain_pct": "+0.1%",
+    "gain_pct": "-0.1%",
     "status": "ACTIVE",
     "sector": "Consumer Services",
     "benchmark_entry": 25915.75,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 0.13
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 0.07
   },
   {
     "symbol": "KAYNES",
@@ -275,14 +275,14 @@
     "stop_loss": 2657.9,
     "peak_price": 2967.0,
     "trough_price": 2672.4,
-    "cmp": 2749.0,
+    "cmp": 2750.8,
     "conviction_score": 9.0,
-    "gain_pct": "+0.7%",
+    "gain_pct": "+0.8%",
     "status": "ACTIVE",
     "sector": "Aerospace, Defense & OSAT Semiconductor",
     "benchmark_entry": 25910.65,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 0.72
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 0.91
   },
   {
     "symbol": "LAURUSLABS",
@@ -314,14 +314,14 @@
     "stop_loss": 1216.41,
     "peak_price": 1446.3,
     "trough_price": 1353.0,
-    "cmp": 1424.4,
+    "cmp": 1431.7,
     "conviction_score": 8.9,
-    "gain_pct": "+4.0%",
+    "gain_pct": "+4.5%",
     "status": "ACTIVE",
     "sector": "Automobile and Auto Components",
     "benchmark_entry": 25910.65,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 3.99
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 4.64
   },
   {
     "symbol": "COFORGE",
@@ -333,14 +333,14 @@
     "stop_loss": 1924.36,
     "peak_price": 2252.0,
     "trough_price": 1945.6,
-    "cmp": 2231.7,
+    "cmp": 2223.0,
     "conviction_score": 8.9,
-    "gain_pct": "+6.4%",
+    "gain_pct": "+5.9%",
     "status": "ACTIVE",
     "sector": "Information Technology",
     "benchmark_entry": 25910.65,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 6.33
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 6.04
   },
   {
     "symbol": "CUPID",
@@ -372,14 +372,14 @@
     "stop_loss": 3802.34,
     "peak_price": 4430.0,
     "trough_price": 4085.6,
-    "cmp": 4278.2,
+    "cmp": 4272.5,
     "conviction_score": 9.0,
-    "gain_pct": "+3.7%",
+    "gain_pct": "+3.6%",
     "status": "ACTIVE",
     "sector": "Capital Goods",
     "benchmark_entry": 25913.5,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 3.69
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 3.67
   },
   {
     "symbol": "CDSL",
@@ -391,14 +391,14 @@
     "stop_loss": 1320.29,
     "peak_price": 1511.0,
     "trough_price": 1393.0,
-    "cmp": 1420.6,
+    "cmp": 1423.0,
     "conviction_score": 9.0,
-    "gain_pct": "+0.4%",
+    "gain_pct": "+0.6%",
     "status": "ACTIVE",
     "sector": "Financial Services",
     "benchmark_entry": 25913.5,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 0.4
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 0.69
   },
   {
     "symbol": "HEROMOTOCO",
@@ -410,14 +410,14 @@
     "stop_loss": 5235.67,
     "peak_price": 5848.0,
     "trough_price": 5285.0,
-    "cmp": 5451.5,
+    "cmp": 5451.0,
     "conviction_score": 9.0,
     "gain_pct": "-3.3%",
     "status": "ACTIVE",
     "sector": "Automobile and Auto Components",
     "benchmark_entry": 25913.5,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": -3.34
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": -3.23
   },
   {
     "symbol": "IPCALAB",
@@ -449,14 +449,14 @@
     "stop_loss": 3814.54,
     "peak_price": 4525.0,
     "trough_price": 4150.0,
-    "cmp": 4491.6,
+    "cmp": 4484.6,
     "conviction_score": 9.0,
-    "gain_pct": "+7.3%",
+    "gain_pct": "+7.1%",
     "status": "ACTIVE",
     "sector": "Information Technology",
     "benchmark_entry": 25913.5,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 7.26
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 7.21
   },
   {
     "symbol": "HONASA",
@@ -468,14 +468,14 @@
     "stop_loss": 471.28,
     "peak_price": 561.0,
     "trough_price": 507.75,
-    "cmp": 546.0,
+    "cmp": 547.2,
     "conviction_score": 9.1,
-    "gain_pct": "+1.2%",
+    "gain_pct": "+1.4%",
     "status": "ACTIVE",
     "sector": "Fast Moving Consumer Goods",
     "benchmark_entry": 25922.45,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 1.21
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 1.55
   },
   {
     "symbol": "MEDANTA",
@@ -487,14 +487,14 @@
     "stop_loss": 1363.09,
     "peak_price": 1543.4,
     "trough_price": 1408.0,
-    "cmp": 1518.3,
+    "cmp": 1514.4,
     "conviction_score": 9.1,
-    "gain_pct": "-0.2%",
+    "gain_pct": "-0.4%",
     "status": "ACTIVE",
     "sector": "Healthcare",
     "benchmark_entry": 25922.45,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": -0.15
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": -0.28
   },
   {
     "symbol": "SOLARINDS",
@@ -526,14 +526,14 @@
     "stop_loss": 300.39,
     "peak_price": 345.0,
     "trough_price": 321.3,
-    "cmp": 339.15,
+    "cmp": 340.25,
     "conviction_score": 9.1,
-    "gain_pct": "+3.4%",
+    "gain_pct": "+3.8%",
     "status": "ACTIVE",
     "sector": "Oil Gas & Consumable Fuels",
     "benchmark_entry": 25922.45,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 3.44
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 3.89
   },
   {
     "symbol": "DIVISLAB",
@@ -605,14 +605,14 @@
     "stop_loss": 3510.44,
     "peak_price": 4164.8,
     "trough_price": 3754.1,
-    "cmp": 4055.8,
+    "cmp": 4060.2,
     "conviction_score": 9.2,
-    "gain_pct": "+6.6%",
+    "gain_pct": "+6.7%",
     "status": "ACTIVE",
     "sector": "Financial Services",
     "benchmark_entry": 25916.75,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 6.58
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 6.82
   },
   {
     "symbol": "WELCORP",
@@ -644,14 +644,14 @@
     "stop_loss": 3028.18,
     "peak_price": 3533.9,
     "trough_price": 3300.6,
-    "cmp": 3466.6,
+    "cmp": 3469.4,
     "conviction_score": 9.1,
-    "gain_pct": "+4.4%",
+    "gain_pct": "+4.5%",
     "status": "ACTIVE",
     "sector": "Healthcare",
     "benchmark_entry": 25916.75,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 4.4
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 4.6
   },
   {
     "symbol": "MCX",
@@ -683,14 +683,14 @@
     "stop_loss": 4387.83,
     "peak_price": 4808.6,
     "trough_price": 4532.0,
-    "cmp": 4676.7,
+    "cmp": 4671.8,
     "conviction_score": 9.4,
-    "gain_pct": "-0.6%",
+    "gain_pct": "-0.7%",
     "status": "ACTIVE",
     "sector": "Fast Moving Consumer Goods",
     "benchmark_entry": 25904.05,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": -0.67
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": -0.65
   },
   {
     "symbol": "EMCURE",
@@ -702,14 +702,14 @@
     "stop_loss": 2027.81,
     "peak_price": 2403.8,
     "trough_price": 2201.0,
-    "cmp": 2236.0,
+    "cmp": 2222.4,
     "conviction_score": 9.3,
-    "gain_pct": "-3.6%",
+    "gain_pct": "-4.2%",
     "status": "ACTIVE",
     "sector": "Healthcare",
     "benchmark_entry": 25904.05,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": -3.68
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": -4.15
   },
   {
     "symbol": "ENGINERSIN",
@@ -721,14 +721,14 @@
     "stop_loss": 272.84,
     "peak_price": 316.9,
     "trough_price": 287.0,
-    "cmp": 305.65,
+    "cmp": 309.55,
     "conviction_score": 9.3,
-    "gain_pct": "+4.5%",
+    "gain_pct": "+5.9%",
     "status": "ACTIVE",
     "sector": "Construction",
     "benchmark_entry": 25904.05,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 4.5
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 5.96
   },
   {
     "symbol": "ANTHEM",
@@ -760,14 +760,14 @@
     "stop_loss": 3543.25,
     "peak_price": 4359.0,
     "trough_price": 3808.2,
-    "cmp": 4305.1,
+    "cmp": 4317.9,
     "conviction_score": 9.6,
-    "gain_pct": "+10.1%",
+    "gain_pct": "+10.4%",
     "status": "ACTIVE",
     "sector": "Healthcare",
     "benchmark_entry": 25927.75,
-    "benchmark_cmp": 25916.35,
-    "alpha_vs_nifty_pct": 10.15
+    "benchmark_cmp": 25885.15,
+    "alpha_vs_nifty_pct": 10.59
   },
   {
     "symbol": "RUBICON",
@@ -857,12 +857,12 @@
     "target_1": 6200.0,
     "stop_loss": 5150.0,
     "peak_price": 7180.0,
-    "cmp": 3325.4,
-    "gain_pct": "-38.6%",
+    "cmp": 3319.2,
+    "gain_pct": "-38.8%",
     "status": "TARGET_HIT",
     "sector": "Retail & Quick Fashion",
     "trough_price": 3221.0,
-    "benchmark_cmp": 25916.35
+    "benchmark_cmp": 25885.15
   },
   {
     "symbol": "DIXON",
@@ -932,12 +932,12 @@
     "target_1": 5500.0,
     "stop_loss": 4580.0,
     "peak_price": 5680.0,
-    "cmp": 2749.0,
+    "cmp": 2750.8,
     "gain_pct": "-43.3%",
     "status": "TARGET_HIT",
     "sector": "Semiconductors & Electronics",
     "trough_price": 2672.4,
-    "benchmark_cmp": 25916.35
+    "benchmark_cmp": 25885.15
   },
   {
     "symbol": "BOMDYEING",

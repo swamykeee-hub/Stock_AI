@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "115062",
-    "current_price": "420",
-    "stock_pe": "25.8",
+    "market_cap_cr": "113418",
+    "current_price": "414",
+    "stock_pe": "25.4",
     "book_value": "156",
     "dividend_yield_pct": "0",
     "roce_pct": "8.72",
     "roe_pct": "12",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "2.69",
-    "market_cap_num": 115062.0,
-    "current_price_num": 420.0,
-    "pe_num": 25.8,
+    "pb_ratio": "2.65",
+    "market_cap_num": 113418.0,
+    "current_price_num": 414.0,
+    "pe_num": 25.4,
     "book_value_num": 156.0,
     "roce_num": 8.72,
     "roe_num": 12.0,
-    "pb_num": 2.69,
-    "peg_ratio": "0.63",
-    "peg_num": 0.63
+    "pb_num": 2.65,
+    "peg_ratio": "0.62",
+    "peg_num": 0.62
   },
   "ranges": {
     "sales_cagr_3y": 15.0,
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 33.0,
     "roe_3y": 12.0,
     "roe_5y": 15.0,
-    "price_cagr_3y": 37.0,
-    "price_cagr_5y": 29.0
+    "price_cagr_3y": 36.0,
+    "price_cagr_5y": 27.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 32.2,
@@ -78,12 +78,12 @@
     "Explosive Quarterly PAT Surge (+40.8% YoY)",
     "Smart Money Accumulation (FII+DII +2.6% over 4Q)",
     "Promoter Stake Increased (+0.12%)",
-    "Deep GARP Value (PEG: 0.63x)"
+    "Deep GARP Value (PEG: 0.62x)"
   ],
   "red_flags": [
     "Sub-par ROCE (8.7%)",
     "Weak Operating Cash Conversion (3Y CFO/PAT: -8.29x)",
-    "Stock is trading at 2.70 times its book value",
+    "Stock is trading at 2.66 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend"
   ]
 }

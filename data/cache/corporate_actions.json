@@ -1,45 +1,32 @@
 {
-  "timestamp": "2026-12-08 08:50:59",
+  "timestamp": "2026-12-08 09:19:20",
   "dividends": [
     {
-      "stock_name": "Steel City Secu",
-      "symbol": "SCS09",
+      "stock_name": "Power Finance Corp",
+      "symbol": "PFC",
       "event_type": "Dividend - Interim",
-      "ex_date": "09/12/2026",
-      "dividend_amount": "\u20b91.00",
-      "cmp": "\u20b987.99",
-      "estimated_yield": "1.14%",
-      "announcement_date": "27/11/2026"
+      "ex_date": "17/11/2026",
+      "dividend_amount": "\u20b94.10",
+      "cmp": "\u20b9328.70",
+      "estimated_yield": "1.25%"
     },
     {
-      "stock_name": "Patanjali Foods",
-      "symbol": "RSI",
+      "stock_name": "MRF Ltd",
+      "symbol": "MRF",
       "event_type": "Dividend - Interim",
-      "ex_date": "11/12/2026",
-      "dividend_amount": "\u20b91.25",
-      "cmp": "\u20b9400.80",
-      "estimated_yield": "0.31%",
-      "announcement_date": "26/11/2026"
+      "ex_date": "17/11/2026",
+      "dividend_amount": "\u20b93.00",
+      "cmp": "\u20b9128,830.00",
+      "estimated_yield": "0.01%"
     },
     {
-      "stock_name": "Milkfood",
-      "symbol": "M04",
+      "stock_name": "Coal India Ltd",
+      "symbol": "COALINDIA",
       "event_type": "Dividend - Interim",
-      "ex_date": "11/12/2026",
-      "dividend_amount": "\u20b91.25",
-      "cmp": "\u20b9118.98",
-      "estimated_yield": "1.05%",
-      "announcement_date": "04/12/2026"
-    },
-    {
-      "stock_name": "Bambino Agro",
-      "symbol": "BAI02",
-      "event_type": "Dividend - Final",
-      "ex_date": "23/12/2026",
-      "dividend_amount": "\u20b91.60",
-      "cmp": "\u20b9228.30",
-      "estimated_yield": "0.7%",
-      "announcement_date": "12/08/2026"
+      "ex_date": "24/11/2026",
+      "dividend_amount": "\u20b915.75",
+      "cmp": "\u20b9418.50",
+      "estimated_yield": "3.76%"
     }
   ],
   "earnings": [
@@ -48,8 +35,8 @@
       "stock_name": "Crystal Crop Protection",
       "symbol": "CCP02",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9255.58",
-      "market_cap": "\u20b94170.49 Cr"
+      "ltp": "\u20b9257.90",
+      "market_cap": "\u20b94208.35 Cr"
     }
   ],
   "splits_and_actions": [
@@ -86,5 +73,5 @@
       "announcement_date": "06/11/2026"
     }
   ],
-  "total_events": 9
+  "total_events": 8
 }
