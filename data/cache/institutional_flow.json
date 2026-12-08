@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08 09:12:46",
+  "timestamp": "2026-12-08 09:17:05",
   "fii_dii_latest": {
     "date": "2026-12-07",
     "formatted_date": "Mon 07 Dec, 2026",
@@ -179,13 +179,13 @@
     }
   ],
   "derivatives": {
-    "pcr": 1.29,
-    "total_call_oi": 2555073,
-    "total_put_oi": 3300309,
+    "pcr": 1.16,
+    "total_call_oi": 3001684,
+    "total_put_oi": 3489869,
     "max_pain_strike": 25800.0,
     "status": "LIVE"
   },
-  "smart_money_sentiment": "BULLISH_EXPANSION",
-  "sentiment_badge": "\ud83d\udfe2 STRONG BULLISH (SMART ACCUMULATION)",
-  "sentiment_rationale": "FIIs & DIIs are net buyers (\u20b9+4,028.24 Cr) with High PCR (1.29). Aggressive put writing at key support strikes indicates strong bullish bias."
+  "smart_money_sentiment": "BALANCED",
+  "sentiment_badge": "\ud83d\udd35 BALANCED / RANGE-BOUND",
+  "sentiment_rationale": "Nifty PCR is balanced at 1.16 around Max Pain strike (25800.0). Institutions active with FII 683.64 Cr and DII 3,344.60 Cr."
 }

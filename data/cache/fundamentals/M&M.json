@@ -6,25 +6,25 @@
   "inflection_score": 8.9,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "420935",
-    "current_price": "3385",
-    "stock_pe": "21",
+    "market_cap_cr": "419069",
+    "current_price": "3370",
+    "stock_pe": "20.9",
     "book_value": "787",
-    "dividend_yield_pct": "0.97",
+    "dividend_yield_pct": "0.98",
     "roce_pct": "15.1",
     "roe_pct": "20.3",
     "debt_to_equity": "1.57",
     "face_value": "5",
-    "pb_ratio": "4.30",
-    "market_cap_num": 420935.0,
-    "current_price_num": 3385.0,
-    "pe_num": 21.0,
+    "pb_ratio": "4.28",
+    "market_cap_num": 419069.0,
+    "current_price_num": 3370.0,
+    "pe_num": 20.9,
     "book_value_num": 787.0,
     "roce_num": 15.1,
     "roe_num": 20.3,
-    "pb_num": 4.3,
-    "peg_ratio": "0.53",
-    "peg_num": 0.53
+    "pb_num": 4.28,
+    "peg_ratio": "0.52",
+    "peg_num": 0.52
   },
   "ranges": {
     "sales_cagr_3y": 18.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 40.0,
     "roe_3y": 19.0,
     "roe_5y": 18.0,
-    "price_cagr_3y": 27.0,
+    "price_cagr_3y": 26.0,
     "price_cagr_5y": 32.0
   },
   "inflection": {
@@ -78,12 +78,12 @@
     "Superior ROE: 20.3%",
     "Multi-Year Profit Compounding (3Y CAGR: +23%)",
     "Expanding ROCE Efficiency (+1.0% YoY)",
-    "Deep GARP Value (PEG: 0.53x)"
+    "Deep GARP Value (PEG: 0.52x)"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 1.57x)",
     "Weak Operating Cash Conversion (3Y CFO/PAT: 0.20x)",
-    "Stock is trading at 4.30 times its book value",
+    "Stock is trading at 4.28 times its book value",
     "Promoter holding is low: 18.4%"
   ]
 }

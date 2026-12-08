@@ -6,23 +6,23 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "43682",
-    "current_price": "496",
-    "stock_pe": "40.2",
+    "market_cap_cr": "44651",
+    "current_price": "507",
+    "stock_pe": "41.1",
     "book_value": "156",
     "dividend_yield_pct": "0",
     "roce_pct": "7.51",
     "roe_pct": "5.86",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "3.18",
-    "market_cap_num": 43682.0,
-    "current_price_num": 496.0,
-    "pe_num": 40.2,
+    "pb_ratio": "3.25",
+    "market_cap_num": 44651.0,
+    "current_price_num": 507.0,
+    "pe_num": 41.1,
     "book_value_num": 156.0,
     "roce_num": 7.51,
     "roe_num": 5.86,
-    "pb_num": 3.18,
+    "pb_num": 3.25,
     "peg_ratio": "0.10",
     "peg_num": 0.1
   },
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 399.0,
     "roe_3y": 6.0,
     "roe_5y": 6.0,
-    "price_cagr_3y": 6.0,
-    "price_cagr_5y": 18.0
+    "price_cagr_3y": 7.0,
+    "price_cagr_5y": 19.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 70.2,
@@ -63,27 +63,27 @@
     "fcf_latest_cr": -21887.0,
     "cfo_ebitda_pct": null,
     "cfo_to_pat_3y": -18.76,
-    "promoter_pct": 59.01,
-    "promoter_qoq_delta_pct": -0.01,
-    "promoter_4q_delta_pct": -4.95,
+    "promoter_pct": 55.09,
+    "promoter_qoq_delta_pct": -3.92,
+    "promoter_4q_delta_pct": -8.86,
     "promoter_pledge_pct": 0.0,
-    "fii_pct": 11.64,
-    "dii_pct": 17.15,
-    "inst_total_pct": 28.79,
-    "inst_4q_delta_pct": 5.95,
-    "public_4q_delta_pct": -0.38
+    "fii_pct": 17.37,
+    "dii_pct": 16.76,
+    "inst_total_pct": 34.13,
+    "inst_4q_delta_pct": 11.3,
+    "public_4q_delta_pct": -1.84
   },
   "strengths": [
     "Sharp Margin Inflection (OPM +1200 bps YoY)",
     "Explosive Quarterly PAT Surge (+406.8% YoY)",
-    "Smart Money Accumulation (FII+DII +6.0% over 4Q)",
+    "Smart Money Accumulation (FII+DII +11.3% over 4Q)",
     "Deep GARP Value (PEG: 0.10x)",
     "Company is expected to give good quarter"
   ],
   "red_flags": [
     "Sub-par ROCE (7.5%)",
     "Weak Operating Cash Conversion (3Y CFO/PAT: -18.76x)",
-    "Stock is trading at 3.18 times its book value",
+    "Stock is trading at 3.25 times its book value",
     "Company has low interest coverage ratio."
   ]
 }
