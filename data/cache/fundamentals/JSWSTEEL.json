@@ -6,23 +6,23 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "331189",
-    "current_price": "1353",
-    "stock_pe": "21.1",
+    "market_cap_cr": "333052",
+    "current_price": "1359",
+    "stock_pe": "21.2",
     "book_value": "463",
     "dividend_yield_pct": "0.52",
     "roce_pct": "11",
     "roe_pct": "10.2",
     "debt_to_equity": "0.62",
     "face_value": "1",
-    "pb_ratio": "2.92",
-    "market_cap_num": 331189.0,
-    "current_price_num": 1353.0,
-    "pe_num": 21.1,
+    "pb_ratio": "2.94",
+    "market_cap_num": 333052.0,
+    "current_price_num": 1359.0,
+    "pe_num": 21.2,
     "book_value_num": 463.0,
     "roce_num": 11.0,
     "roe_num": 10.2,
-    "pb_num": 2.92,
+    "pb_num": 2.94,
     "peg_ratio": "0.09",
     "peg_num": 0.09
   },
@@ -81,7 +81,7 @@
     "Expanding ROCE Efficiency (+3.0% YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 2.91 times its book value",
+    "Stock is trading at 2.93 times its book value",
     "Company has a low return on equity of 8.97% over last 3 years.",
     "Earnings include an other income of Rs.19,430 Cr."
   ]

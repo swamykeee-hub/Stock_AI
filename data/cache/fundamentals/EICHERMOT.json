@@ -6,23 +6,23 @@
   "inflection_score": 7.7,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "226593",
-    "current_price": "8246",
-    "stock_pe": "37.6",
+    "market_cap_cr": "226916",
+    "current_price": "8229",
+    "stock_pe": "37.7",
     "book_value": "945",
-    "dividend_yield_pct": "0.99",
+    "dividend_yield_pct": "1",
     "roce_pct": "30.5",
     "roe_pct": "24",
     "debt_to_equity": "0.02",
     "face_value": "1",
-    "pb_ratio": "8.73",
-    "market_cap_num": 226593.0,
-    "current_price_num": 8246.0,
-    "pe_num": 37.6,
+    "pb_ratio": "8.71",
+    "market_cap_num": 226916.0,
+    "current_price_num": 8229.0,
+    "pe_num": 37.7,
     "book_value_num": 945.0,
     "roce_num": 30.5,
     "roe_num": 24.0,
-    "pb_num": 8.73,
+    "pb_num": 8.71,
     "peg_ratio": "1.57",
     "peg_num": 1.57
   },
@@ -81,7 +81,7 @@
     "Multi-Year Profit Compounding (3Y CAGR: +24%)"
   ],
   "red_flags": [
-    "Stock is trading at 8.69 times its book value",
+    "Stock is trading at 8.71 times its book value",
     "Earnings include an other income of Rs.2,292 Cr."
   ]
 }
