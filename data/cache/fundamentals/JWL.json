@@ -6,25 +6,25 @@
   "inflection_score": 6.7,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "8916",
-    "current_price": "209",
-    "stock_pe": "51.8",
+    "market_cap_cr": "8847",
+    "current_price": "207",
+    "stock_pe": "51.3",
     "book_value": "71",
     "dividend_yield_pct": "0.48",
     "roce_pct": "9.14",
     "roe_pct": "6.37",
     "debt_to_equity": "0.54",
     "face_value": "10",
-    "pb_ratio": "2.94",
-    "market_cap_num": 8916.0,
-    "current_price_num": 209.0,
-    "pe_num": 51.8,
+    "pb_ratio": "2.92",
+    "market_cap_num": 8847.0,
+    "current_price_num": 207.0,
+    "pe_num": 51.3,
     "book_value_num": 71.0,
     "roce_num": 9.14,
     "roe_num": 6.37,
-    "pb_num": 2.94,
-    "peg_ratio": "3.45",
-    "peg_num": 3.45
+    "pb_num": 2.92,
+    "peg_ratio": "3.42",
+    "peg_num": 3.42
   },
   "ranges": {
     "sales_cagr_3y": 12.0,
@@ -36,7 +36,7 @@
     "roe_3y": 14.0,
     "roe_5y": 14.0,
     "price_cagr_3y": -13.0,
-    "price_cagr_5y": 36.0
+    "price_cagr_5y": 35.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": -2.0,
@@ -79,7 +79,7 @@
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: 0.11x)",
-    "Expensive Valuation vs Growth (PEG: 3.45x)",
+    "Expensive Valuation vs Growth (PEG: 3.42x)",
     "Debtor days have increased from 73.0 to 94.7 days.",
     "Promoter holding has decreased over last 3 years: -4.06%"
   ]
