@@ -6,25 +6,25 @@
   "inflection_score": 5.2,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "199017",
-    "current_price": "201",
-    "stock_pe": "15.1",
+    "market_cap_cr": "200463",
+    "current_price": "202",
+    "stock_pe": "15.2",
     "book_value": "79.7",
-    "dividend_yield_pct": "5.48",
+    "dividend_yield_pct": "5.44",
     "roce_pct": "17.8",
     "roe_pct": "15.5",
     "debt_to_equity": "0.28",
     "face_value": "2",
-    "pb_ratio": "2.52",
-    "market_cap_num": 199017.0,
-    "current_price_num": 201.0,
-    "pe_num": 15.1,
+    "pb_ratio": "2.53",
+    "market_cap_num": 200463.0,
+    "current_price_num": 202.0,
+    "pe_num": 15.2,
     "book_value_num": 79.7,
     "roce_num": 17.8,
     "roe_num": 15.5,
-    "pb_num": 2.52,
-    "peg_ratio": "3.02",
-    "peg_num": 3.02
+    "pb_num": 2.53,
+    "peg_ratio": "3.04",
+    "peg_num": 3.04
   },
   "ranges": {
     "sales_cagr_3y": 1.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": -2.0,
     "roe_3y": 16.0,
     "roe_5y": 16.0,
-    "price_cagr_3y": -2.0,
+    "price_cagr_3y": -1.0,
     "price_cagr_5y": -9.0
   },
   "inflection": {
@@ -77,11 +77,11 @@
     "Strong Capital Return (ROCE: 17.8%)",
     "Cash Generative Profits (CFO/EBITDA: 99%)",
     "Capex Capacity Runway Active (CWIP: \u20b9596 Cr)",
-    "Stock is providing a good dividend yield of 5.48%.",
+    "Stock is providing a good dividend yield of 5.44%.",
     "Company has been maintaining a healthy dividend payout of 46.7%"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 3.02x)",
+    "Expensive Valuation vs Growth (PEG: 3.04x)",
     "The company has delivered a poor sales growth of 8.38% over past five years."
   ]
 }

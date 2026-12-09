@@ -6,25 +6,25 @@
   "inflection_score": 8.2,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "15881",
-    "current_price": "1395",
-    "stock_pe": "88",
+    "market_cap_cr": "16094",
+    "current_price": "1414",
+    "stock_pe": "89.2",
     "book_value": "443",
     "dividend_yield_pct": "0.11",
     "roce_pct": "7.38",
     "roe_pct": "5.55",
     "debt_to_equity": "0.50",
     "face_value": "10",
-    "pb_ratio": "3.15",
-    "market_cap_num": 15881.0,
-    "current_price_num": 1395.0,
-    "pe_num": 88.0,
+    "pb_ratio": "3.19",
+    "market_cap_num": 16094.0,
+    "current_price_num": 1414.0,
+    "pe_num": 89.2,
     "book_value_num": 443.0,
     "roce_num": 7.38,
     "roe_num": 5.55,
-    "pb_num": 3.15,
-    "peg_ratio": "4.63",
-    "peg_num": 4.63
+    "pb_num": 3.19,
+    "peg_ratio": "4.69",
+    "peg_num": 4.69
   },
   "ranges": {
     "sales_cagr_3y": 14.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 19.0,
     "roe_3y": 5.0,
     "roe_5y": 6.0,
-    "price_cagr_3y": 10.0,
+    "price_cagr_3y": 11.0,
     "price_cagr_5y": 11.0
   },
   "inflection": {
@@ -81,7 +81,7 @@
   "red_flags": [
     "Sub-par ROCE (7.4%)",
     "High Promoter Pledge Risk (32.8%)",
-    "Expensive Valuation vs Growth (PEG: 4.63x)",
-    "Stock is trading at 3.15 times its book value"
+    "Expensive Valuation vs Growth (PEG: 4.69x)",
+    "Stock is trading at 3.19 times its book value"
   ]
 }

@@ -6,8 +6,8 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "76942",
-    "current_price": "1937",
+    "market_cap_cr": "80764",
+    "current_price": "2033",
     "stock_pe": "",
     "book_value": "108",
     "dividend_yield_pct": "0",
@@ -15,14 +15,14 @@
     "roe_pct": "-19.9",
     "debt_to_equity": "0.22",
     "face_value": "1",
-    "pb_ratio": "17.94",
-    "market_cap_num": 76942.0,
-    "current_price_num": 1937.0,
+    "pb_ratio": "18.82",
+    "market_cap_num": 80764.0,
+    "current_price_num": 2033.0,
     "pe_num": null,
     "book_value_num": 108.0,
     "roce_num": null,
     "roe_num": -19.9,
-    "pb_num": 17.94,
+    "pb_num": 18.82,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -81,7 +81,7 @@
   ],
   "red_flags": [
     "Institutional Distribution (FII+DII -5.1% over 4Q)",
-    "Stock is trading at 17.9 times its book value",
+    "Stock is trading at 18.8 times its book value",
     "Company has low interest coverage ratio."
   ]
 }
