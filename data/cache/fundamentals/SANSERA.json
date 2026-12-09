@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "32052",
-    "current_price": "5133",
-    "stock_pe": "78.4",
+    "market_cap_cr": "33022",
+    "current_price": "5288",
+    "stock_pe": "80.8",
     "book_value": "524",
     "dividend_yield_pct": "0.08",
     "roce_pct": "14.5",
     "roe_pct": "11.8",
     "debt_to_equity": "0.24",
     "face_value": "2",
-    "pb_ratio": "9.80",
-    "market_cap_num": 32052.0,
-    "current_price_num": 5133.0,
-    "pe_num": 78.4,
+    "pb_ratio": "10.09",
+    "market_cap_num": 33022.0,
+    "current_price_num": 5288.0,
+    "pe_num": 80.8,
     "book_value_num": 524.0,
     "roce_num": 14.5,
     "roe_num": 11.8,
-    "pb_num": 9.8,
-    "peg_ratio": "1.23",
-    "peg_num": 1.23
+    "pb_num": 10.09,
+    "peg_ratio": "1.26",
+    "peg_num": 1.26
   },
   "ranges": {
     "sales_cagr_3y": 14.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 64.0,
     "roe_3y": 12.0,
     "roe_5y": 12.0,
-    "price_cagr_3y": 77.0,
+    "price_cagr_3y": 78.0,
     "price_cagr_5y": 46.0
   },
   "inflection": {
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Institutional Distribution (FII+DII -4.0% over 4Q)",
-    "Stock is trading at 9.79 times its book value",
+    "Stock is trading at 9.90 times its book value",
     "Company has a low return on equity of 12.1% over last 3 years.",
     "Promoter holding has decreased over last 3 years: -6.19%"
   ]

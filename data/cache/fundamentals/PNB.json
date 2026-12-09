@@ -6,23 +6,23 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "174463",
-    "current_price": "152",
-    "stock_pe": "7.63",
+    "market_cap_cr": "172509",
+    "current_price": "150",
+    "stock_pe": "7.55",
     "book_value": "140",
-    "dividend_yield_pct": "1.98",
+    "dividend_yield_pct": "2",
     "roce_pct": "6.13",
     "roe_pct": "13",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "1.09",
-    "market_cap_num": 174463.0,
-    "current_price_num": 152.0,
-    "pe_num": 7.63,
+    "pb_ratio": "1.07",
+    "market_cap_num": 172509.0,
+    "current_price_num": 150.0,
+    "pe_num": 7.55,
     "book_value_num": 140.0,
     "roce_num": 6.13,
     "roe_num": 13.0,
-    "pb_num": 1.09,
+    "pb_num": 1.07,
     "peg_ratio": "0.10",
     "peg_num": 0.1
   },
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 34.0,
     "roe_3y": 12.0,
     "roe_5y": 9.0,
-    "price_cagr_3y": 21.0,
-    "price_cagr_5y": 31.0
+    "price_cagr_3y": 20.0,
+    "price_cagr_5y": 30.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 8.5,
@@ -78,7 +78,7 @@
     "Multi-Year Profit Compounding (3Y CAGR: +76%)",
     "Smart Money Accumulation (FII+DII +1.6% over 4Q)",
     "Deep GARP Value (PEG: 0.10x)",
-    "Stock is trading at 1.08 times its book value"
+    "Stock is trading at 1.07 times its book value"
   ],
   "red_flags": [
     "Sub-par ROCE (6.1%)",

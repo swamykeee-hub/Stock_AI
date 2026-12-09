@@ -1,30 +1,30 @@
 {
   "schema_version": 3,
   "is_consolidated": true,
-  "score": 9.6,
+  "score": 9.4,
   "quality_score": 10.0,
   "inflection_score": 10.0,
-  "valuation_score": 8.0,
+  "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "179758",
-    "current_price": "19865",
-    "stock_pe": "79.4",
+    "market_cap_cr": "183242",
+    "current_price": "20250",
+    "stock_pe": "81",
     "book_value": "848",
-    "dividend_yield_pct": "0.06",
+    "dividend_yield_pct": "0.05",
     "roce_pct": "38.1",
     "roe_pct": "32.6",
     "debt_to_equity": "0.23",
     "face_value": "2",
-    "pb_ratio": "23.43",
-    "market_cap_num": 179758.0,
-    "current_price_num": 19865.0,
-    "pe_num": 79.4,
+    "pb_ratio": "23.88",
+    "market_cap_num": 183242.0,
+    "current_price_num": 20250.0,
+    "pe_num": 81.0,
     "book_value_num": 848.0,
     "roce_num": 38.1,
     "roe_num": 32.6,
-    "pb_num": 23.43,
-    "peg_ratio": "0.99",
-    "peg_num": 0.99
+    "pb_num": 23.88,
+    "peg_ratio": "1.01",
+    "peg_num": 1.01
   },
   "ranges": {
     "sales_cagr_3y": 12.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 71.0,
     "roe_3y": 32.0,
     "roe_5y": 32.0,
-    "price_cagr_3y": 47.0,
+    "price_cagr_3y": 48.0,
     "price_cagr_5y": 49.0
   },
   "inflection": {
@@ -81,7 +81,7 @@
     "Sharp Margin Inflection (OPM +300 bps YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 23.4 times its book value",
+    "Stock is trading at 23.9 times its book value",
     "Working capital days have increased from 49.9 days to 74.4 days"
   ]
 }

@@ -6,9 +6,9 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "119965",
-    "current_price": "1200",
-    "stock_pe": "27.6",
+    "market_cap_cr": "119745",
+    "current_price": "1198",
+    "stock_pe": "27.5",
     "book_value": "253",
     "dividend_yield_pct": "0.35",
     "roce_pct": "16.4",
@@ -16,9 +16,9 @@
     "debt_to_equity": "0.41",
     "face_value": "10",
     "pb_ratio": "4.74",
-    "market_cap_num": 119965.0,
-    "current_price_num": 1200.0,
-    "pe_num": 27.6,
+    "market_cap_num": 119745.0,
+    "current_price_num": 1198.0,
+    "pe_num": 27.5,
     "book_value_num": 253.0,
     "roce_num": 16.4,
     "roe_num": 15.6,
@@ -56,9 +56,9 @@
     "roce_latest_tbl_pct": 16.0,
     "roce_prev_pct": 15.0,
     "roce_delta_pct": 1.0,
-    "cwip_cr": -0.0,
+    "cwip_cr": 0.0,
     "cwip_growth_pct": -100.0,
-    "cwip_to_fixed_assets_pct": -0.0,
+    "cwip_to_fixed_assets_pct": 0.0,
     "cfo_latest_cr": 959.0,
     "fcf_latest_cr": 709.0,
     "cfo_ebitda_pct": 39.0,
@@ -81,7 +81,7 @@
     "Deep GARP Value (PEG: 0.48x)"
   ],
   "red_flags": [
-    "Stock is trading at 4.74 times its book value",
+    "Stock is trading at 4.73 times its book value",
     "Company has a low return on equity of 13.8% over last 3 years.",
     "Promoter holding has decreased over last 3 years: -4.64%"
   ]
