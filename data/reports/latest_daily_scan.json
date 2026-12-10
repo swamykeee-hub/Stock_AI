@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10 15:34:49",
+  "timestamp": "2026-12-10 15:38:32",
   "indices": {
     "NIFTY 50": {
       "value": 25722.0,
@@ -7,9 +7,9 @@
       "percent": -0.93
     },
     "SENSEX": {
-      "value": 84001.57,
-      "change": -510.88,
-      "percent": -0.6
+      "value": 84021.41,
+      "change": -491.05,
+      "percent": -0.58
     },
     "BANK NIFTY": {
       "value": 63888.95,
@@ -17,9 +17,9 @@
       "percent": -0.63
     },
     "INDIA VIX": {
-      "value": 14.55,
-      "change": 0.12,
-      "percent": 0.85
+      "value": 14.56,
+      "change": 0.13,
+      "percent": 0.88
     },
     "NIFTY 100": {
       "value": 26607.4,
@@ -95,14 +95,14 @@
         "change_pct": 0.77
       },
       "FTSE 100": {
-        "price": 10950.38,
-        "change": -27.79,
-        "change_pct": -0.25
+        "price": 10947.65,
+        "change": -30.52,
+        "change_pct": -0.28
       },
       "DAX": {
-        "price": 25885.72,
-        "change": -89.54,
-        "change_pct": -0.34
+        "price": 25872.29,
+        "change": -102.97,
+        "change_pct": -0.4
       },
       "Hang Seng": {
         "price": 22424.43,
@@ -112,9 +112,9 @@
     },
     "macro": {
       "Brent Crude ($/bbl)": {
-        "price": 89.97,
-        "change": 0.27,
-        "change_pct": 0.3
+        "price": 90.11,
+        "change": 0.41,
+        "change_pct": 0.46
       },
       "US 10-Yr Yield (%)": {
         "price": 4.94,
@@ -145,14 +145,14 @@
         "source": "GoodReturns"
       },
       "Gold ($/oz)": {
-        "price": 3782.7,
-        "change": -19.1,
-        "change_pct": -0.5
+        "price": 3784.9,
+        "change": -16.9,
+        "change_pct": -0.45
       },
       "Silver ($/oz)": {
-        "price": 45.2,
-        "change": -0.69,
-        "change_pct": -1.5
+        "price": 45.23,
+        "change": -0.67,
+        "change_pct": -1.45
       },
       "USD / INR": {
         "price": 92.76,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 4.94%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-10 15:35:03"
+    "timestamp": "2026-12-10 15:39:01"
   },
   "market_regime": {
     "nifty_cmp": 25963.35,
@@ -1128,7 +1128,7 @@
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
       "conviction": "High (Tight Volatility Contraction)",
       "day_change": -79.1,
-      "day_change_pct": -1.79
+      "day_change_pct": -1.8
     },
     {
       "symbol": "SIEMENS",
@@ -1524,7 +1524,7 @@
       "trend_status": "\ud83d\udcc8 Positive Trend",
       "conviction": "Moderate",
       "day_change": -14.9,
-      "day_change_pct": -1.36
+      "day_change_pct": -1.37
     },
     {
       "symbol": "360ONE",
@@ -1632,7 +1632,7 @@
       "trend_status": "\ud83d\udcc8 Positive Trend",
       "conviction": "Moderate",
       "day_change": 7.1,
-      "day_change_pct": 1.72
+      "day_change_pct": 1.73
     },
     {
       "symbol": "ULTRACEMCO",
@@ -1776,7 +1776,7 @@
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
       "conviction": "Watchlist / Accumulate",
       "day_change": -13.0,
-      "day_change_pct": -0.32
+      "day_change_pct": -0.31
     },
     {
       "symbol": "NESTLEIND",
@@ -1884,7 +1884,7 @@
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
       "conviction": "High (Tight Volatility Contraction)",
       "day_change": -125.0,
-      "day_change_pct": -1.94
+      "day_change_pct": -1.95
     },
     {
       "symbol": "POWERGRID",
@@ -2244,7 +2244,7 @@
       "trend_status": "\u23f8\ufe0f Base Building",
       "conviction": "Moderate",
       "day_change": -50.0,
-      "day_change_pct": -1.17
+      "day_change_pct": -1.16
     },
     {
       "symbol": "NTPC",
@@ -2388,7 +2388,7 @@
       "trend_status": "\u26a1 Accelerating Momentum",
       "conviction": "High (Medium/Long Term)",
       "day_change": -39.0,
-      "day_change_pct": -2.42
+      "day_change_pct": -2.43
     },
     {
       "symbol": "BHARTIARTL",
@@ -2568,7 +2568,7 @@
       "trend_status": "\u23f8\ufe0f Base Building",
       "conviction": "Moderate",
       "day_change": -39.6,
-      "day_change_pct": -2.43
+      "day_change_pct": -2.42
     },
     {
       "symbol": "THERMAX",
@@ -2676,7 +2676,7 @@
       "trend_status": "\ud83d\udcc8 Positive Trend",
       "conviction": "Moderate",
       "day_change": -18.5,
-      "day_change_pct": -1.49
+      "day_change_pct": -1.5
     },
     {
       "symbol": "ASTRAL",
@@ -2748,7 +2748,7 @@
       "trend_status": "\u23f8\ufe0f Base Building",
       "conviction": "Moderate",
       "day_change": -13.55,
-      "day_change_pct": -3.12
+      "day_change_pct": -3.13
     },
     {
       "symbol": "SRF",
@@ -3072,7 +3072,7 @@
       "trend_status": "\u26a1 Accelerating Momentum",
       "conviction": "High (Medium/Long Term)",
       "day_change": -18.2,
-      "day_change_pct": -0.67
+      "day_change_pct": -0.68
     },
     {
       "symbol": "BRITANNIA",
@@ -3252,7 +3252,7 @@
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
       "conviction": "Turnaround Breakout Watch",
       "day_change": -152.0,
-      "day_change_pct": -3.63
+      "day_change_pct": -3.64
     },
     {
       "symbol": "MAZDOCK",
@@ -4120,7 +4120,7 @@
       "l52": 1570.0,
       "dist_52w": 2.45,
       "day_change": -75.0,
-      "day_change_pct": -1.73,
+      "day_change_pct": -1.72,
       "rsi": 72.76,
       "ema20": 4069.04,
       "ema50": 3797.22,
@@ -4744,7 +4744,7 @@
       "l52": 6451.5,
       "dist_52w": -0.01,
       "day_change": 167.0,
-      "day_change_pct": 1.32,
+      "day_change_pct": 1.33,
       "rsi": 74.35,
       "ema20": 11872.42,
       "ema50": 11325.96,
@@ -5797,7 +5797,7 @@
       "l52": 775.1,
       "dist_52w": 3.81,
       "day_change": -19.0,
-      "day_change_pct": -1.54,
+      "day_change_pct": -1.56,
       "rsi": 61.08,
       "ema20": 1154.24,
       "ema50": 1073.11,
@@ -5992,7 +5992,7 @@
       "l52": 4244.5,
       "dist_52w": 4.53,
       "day_change": -125.0,
-      "day_change_pct": -1.94,
+      "day_change_pct": -1.95,
       "rsi": 69.19,
       "ema20": 6191.19,
       "ema50": 5972.26,
@@ -6460,7 +6460,7 @@
       "l52": 287.2,
       "dist_52w": 4.18,
       "day_change": -4.35,
-      "day_change_pct": -1.04,
+      "day_change_pct": -1.05,
       "rsi": 70.77,
       "ema20": 395.8,
       "ema50": 389.36,
@@ -6616,7 +6616,7 @@
       "l52": 416.55,
       "dist_52w": 4.61,
       "day_change": -7.45,
-      "day_change_pct": -1.2,
+      "day_change_pct": -1.19,
       "rsi": 76.06,
       "ema20": 579.58,
       "ema50": 565.53,
@@ -20599,7 +20599,7 @@
       "base_peg": 1.05,
       "cmp": 3570.0,
       "day_change": 121.4,
-      "day_change_pct": 3.51,
+      "day_change_pct": 3.52,
       "h52": 3615.2,
       "l52": 1770.9,
       "dist_52w": 1.25,
@@ -20650,7 +20650,7 @@
       "base_peg": 0.84,
       "cmp": 4275.0,
       "day_change": -75.0,
-      "day_change_pct": -1.73,
+      "day_change_pct": -1.72,
       "h52": 4377.0,
       "l52": 1570.0,
       "dist_52w": 2.33,
@@ -21466,7 +21466,7 @@
       "base_peg": 0.82,
       "cmp": 3265.5,
       "day_change": -100.9,
-      "day_change_pct": -2.99,
+      "day_change_pct": -3.0,
       "h52": 4150.0,
       "l52": 2113.7,
       "dist_52w": 21.31,
@@ -22351,7 +22351,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-10 15:35:32",
+    "timestamp": "2026-12-10 15:39:35",
     "fii_dii_latest": {
       "date": "2026-12-09",
       "formatted_date": "Wed 09 Dec, 2026",
@@ -22532,8 +22532,8 @@
     ],
     "derivatives": {
       "pcr": 0.63,
-      "total_call_oi": 3277246,
-      "total_put_oi": 2054272,
+      "total_call_oi": 3306980,
+      "total_put_oi": 2077047,
       "max_pain_strike": 25850.0,
       "status": "LIVE"
     },
@@ -22640,7 +22640,7 @@
     "total_events": 10
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-10 15:35:32",
+    "timestamp": "2026-12-10 15:39:35",
     "total_picks_tracked": 52,
     "win_rate_pct": 75.0,
     "resolved_trades_count": 28,
@@ -23047,7 +23047,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-10 15:35:32",
+    "timestamp": "2026-12-10 15:39:35",
     "top_gainers": [
       {
         "symbol": "TRIDENT",
@@ -23091,7 +23091,7 @@
         "change_val": "11.46",
         "high": "196.39",
         "low": "181.87",
-        "volume": "33,238"
+        "volume": "340,555"
       },
       {
         "symbol": "AAVAS",
@@ -23179,7 +23179,7 @@
         "change_val": "49.30",
         "high": "1,621.10",
         "low": "1,556.30",
-        "volume": "50,453"
+        "volume": "50,481"
       },
       {
         "symbol": "THELEELA",
@@ -23201,7 +23201,7 @@
         "change_val": "38.00",
         "high": "1,347.40",
         "low": "1,296.70",
-        "volume": "49,885"
+        "volume": "50,041"
       },
       {
         "symbol": "UCOBANK",
@@ -23258,7 +23258,7 @@
         "change_val": "-2.38",
         "high": "46.70",
         "low": "44.41",
-        "volume": "24,042"
+        "volume": "31,421"
       },
       {
         "symbol": "IGIL",
@@ -23324,7 +23324,7 @@
         "change_val": "-597.00",
         "high": "15,985.00",
         "low": "15,191.00",
-        "volume": "354"
+        "volume": "356"
       },
       {
         "symbol": "SONATSOFTW",
@@ -23368,7 +23368,7 @@
         "change_val": "-152.00",
         "high": "4,148.00",
         "low": "4,004.00",
-        "volume": "1,110"
+        "volume": "1,226"
       },
       {
         "symbol": "RELIANCE",
@@ -23379,14 +23379,14 @@
         "change_val": "-47.90",
         "high": "1,323.50",
         "low": "1,275.00",
-        "volume": "593,236"
+        "volume": "602,715"
       }
     ]
   },
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-10 15:35:32 IST",
+    "checked_at": "2026-12-10 15:39:35 IST",
     "healthy_count": 5,
     "total_feeds": 5,
     "feeds": [
@@ -23394,15 +23394,15 @@
         "feed": "Yahoo NSE Quotes",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "4s ago",
-        "updated_at": "10-Dec 15:35 IST",
+        "age": "2s ago",
+        "updated_at": "10-Dec 15:39 IST",
         "detail": "14 indices, 130 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6.2h ago",
+        "age": "6.3h ago",
         "updated_at": "10-Dec 09:21 IST",
         "detail": "8/8 Live NAVs"
       },
@@ -23411,7 +23411,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "10-Dec 15:35 IST",
+        "updated_at": "10-Dec 15:39 IST",
         "detail": "PCR 0.63 (LIVE)"
       },
       {
@@ -23419,14 +23419,14 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "10-Dec 15:35 IST",
+        "updated_at": "10-Dec 15:39 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
         "feed": "Corporate Actions",
         "status": "CACHED",
         "color": "#38bdf8",
-        "age": "21.5h ago",
+        "age": "21.6h ago",
         "updated_at": "09-Dec 18:03 IST",
         "detail": "10 events tracked"
       }
