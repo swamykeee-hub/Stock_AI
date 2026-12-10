@@ -6,25 +6,25 @@
   "inflection_score": 8.7,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "109341",
-    "current_price": "4275",
-    "stock_pe": "586",
+    "market_cap_cr": "110442",
+    "current_price": "4313",
+    "stock_pe": "591",
     "book_value": "41.9",
     "dividend_yield_pct": "0.23",
     "roce_pct": "%",
     "roe_pct": "18.6",
     "debt_to_equity": "0.89",
     "face_value": "2",
-    "pb_ratio": "102.03",
-    "market_cap_num": 109341.0,
-    "current_price_num": 4275.0,
-    "pe_num": 586.0,
+    "pb_ratio": "102.94",
+    "market_cap_num": 110442.0,
+    "current_price_num": 4313.0,
+    "pe_num": 591.0,
     "book_value_num": 41.9,
     "roce_num": null,
     "roe_num": 18.6,
-    "pb_num": 102.03,
-    "peg_ratio": "13.29",
-    "peg_num": 13.29
+    "pb_num": 102.94,
+    "peg_ratio": "13.40",
+    "peg_num": 13.4
   },
   "ranges": {
     "sales_cagr_3y": null,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": null,
     "roe_3y": null,
     "roe_5y": null,
-    "price_cagr_3y": 115.0,
+    "price_cagr_3y": 116.0,
     "price_cagr_5y": 103.0
   },
   "inflection": {
@@ -78,7 +78,7 @@
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 0.89x)",
-    "Stock is trading at 101 times its book value",
+    "Stock is trading at 104 times its book value",
     "Company has high debtors of 194 days.",
     "Promoter holding has decreased over last 3 years: -24.0%"
   ]
