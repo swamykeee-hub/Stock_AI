@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10 15:30:07",
+  "timestamp": "2026-12-10 15:34:49",
   "indices": {
     "NIFTY 50": {
       "value": 25722.0,
@@ -7,9 +7,9 @@
       "percent": -0.93
     },
     "SENSEX": {
-      "value": 83928.0,
-      "change": -584.45,
-      "percent": -0.69
+      "value": 84001.57,
+      "change": -510.88,
+      "percent": -0.6
     },
     "BANK NIFTY": {
       "value": 63888.95,
@@ -17,9 +17,9 @@
       "percent": -0.63
     },
     "INDIA VIX": {
-      "value": 14.54,
-      "change": 0.11,
-      "percent": 0.74
+      "value": 14.55,
+      "change": 0.12,
+      "percent": 0.85
     },
     "NIFTY 100": {
       "value": 26607.4,
@@ -37,8 +37,8 @@
       "percent": -1.67
     },
     "NIFTY PHARMA": {
-      "value": 30219.0,
-      "change": -173.1,
+      "value": 30217.85,
+      "change": -174.25,
       "percent": -0.57
     },
     "NIFTY FMCG": {
@@ -95,14 +95,14 @@
         "change_pct": 0.77
       },
       "FTSE 100": {
-        "price": 10949.51,
-        "change": -28.66,
-        "change_pct": -0.26
+        "price": 10950.38,
+        "change": -27.79,
+        "change_pct": -0.25
       },
       "DAX": {
-        "price": 25877.75,
-        "change": -97.51,
-        "change_pct": -0.38
+        "price": 25885.72,
+        "change": -89.54,
+        "change_pct": -0.34
       },
       "Hang Seng": {
         "price": 22424.43,
@@ -112,9 +112,9 @@
     },
     "macro": {
       "Brent Crude ($/bbl)": {
-        "price": 89.87,
-        "change": 0.17,
-        "change_pct": 0.19
+        "price": 89.97,
+        "change": 0.27,
+        "change_pct": 0.3
       },
       "US 10-Yr Yield (%)": {
         "price": 4.94,
@@ -123,7 +123,7 @@
       },
       "US Dollar Index (DXY)": {
         "price": 104.81,
-        "change": 0.15,
+        "change": 0.16,
         "change_pct": 0.15
       },
       "Gold 24K (\u20b9/10g)": {
@@ -145,14 +145,14 @@
         "source": "GoodReturns"
       },
       "Gold ($/oz)": {
-        "price": 3788.3,
-        "change": -13.5,
-        "change_pct": -0.35
+        "price": 3782.7,
+        "change": -19.1,
+        "change_pct": -0.5
       },
       "Silver ($/oz)": {
-        "price": 45.3,
-        "change": -0.59,
-        "change_pct": -1.28
+        "price": 45.2,
+        "change": -0.69,
+        "change_pct": -1.5
       },
       "USD / INR": {
         "price": 92.76,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 4.94%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-10 15:30:23"
+    "timestamp": "2026-12-10 15:35:03"
   },
   "market_regime": {
     "nifty_cmp": 25963.35,
@@ -22351,7 +22351,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-10 15:31:48",
+    "timestamp": "2026-12-10 15:35:32",
     "fii_dii_latest": {
       "date": "2026-12-09",
       "formatted_date": "Wed 09 Dec, 2026",
@@ -22532,8 +22532,8 @@
     ],
     "derivatives": {
       "pcr": 0.63,
-      "total_call_oi": 3243306,
-      "total_put_oi": 2036826,
+      "total_call_oi": 3277246,
+      "total_put_oi": 2054272,
       "max_pain_strike": 25850.0,
       "status": "LIVE"
     },
@@ -22640,7 +22640,7 @@
     "total_events": 10
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-10 15:31:48",
+    "timestamp": "2026-12-10 15:35:32",
     "total_picks_tracked": 52,
     "win_rate_pct": 75.0,
     "resolved_trades_count": 28,
@@ -23047,7 +23047,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-10 15:31:48",
+    "timestamp": "2026-12-10 15:35:32",
     "top_gainers": [
       {
         "symbol": "TRIDENT",
@@ -23091,7 +23091,7 @@
         "change_val": "11.46",
         "high": "196.39",
         "low": "181.87",
-        "volume": "21,290"
+        "volume": "33,238"
       },
       {
         "symbol": "AAVAS",
@@ -23179,7 +23179,7 @@
         "change_val": "49.30",
         "high": "1,621.10",
         "low": "1,556.30",
-        "volume": "32,382"
+        "volume": "50,453"
       },
       {
         "symbol": "THELEELA",
@@ -23201,7 +23201,7 @@
         "change_val": "38.00",
         "high": "1,347.40",
         "low": "1,296.70",
-        "volume": "49,452"
+        "volume": "49,885"
       },
       {
         "symbol": "UCOBANK",
@@ -23258,7 +23258,7 @@
         "change_val": "-2.38",
         "high": "46.70",
         "low": "44.41",
-        "volume": "19,463"
+        "volume": "24,042"
       },
       {
         "symbol": "IGIL",
@@ -23324,7 +23324,7 @@
         "change_val": "-597.00",
         "high": "15,985.00",
         "low": "15,191.00",
-        "volume": "344"
+        "volume": "354"
       },
       {
         "symbol": "SONATSOFTW",
@@ -23368,7 +23368,7 @@
         "change_val": "-152.00",
         "high": "4,148.00",
         "low": "4,004.00",
-        "volume": "1,085"
+        "volume": "1,110"
       },
       {
         "symbol": "RELIANCE",
@@ -23379,14 +23379,14 @@
         "change_val": "-47.90",
         "high": "1,323.50",
         "low": "1,275.00",
-        "volume": "589,116"
+        "volume": "593,236"
       }
     ]
   },
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-10 15:31:48 IST",
+    "checked_at": "2026-12-10 15:35:32 IST",
     "healthy_count": 5,
     "total_feeds": 5,
     "feeds": [
@@ -23394,8 +23394,8 @@
         "feed": "Yahoo NSE Quotes",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "5s ago",
-        "updated_at": "10-Dec 15:31 IST",
+        "age": "4s ago",
+        "updated_at": "10-Dec 15:35 IST",
         "detail": "14 indices, 130 picks"
       },
       {
@@ -23411,7 +23411,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "10-Dec 15:31 IST",
+        "updated_at": "10-Dec 15:35 IST",
         "detail": "PCR 0.63 (LIVE)"
       },
       {
@@ -23419,7 +23419,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "10-Dec 15:31 IST",
+        "updated_at": "10-Dec 15:35 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
