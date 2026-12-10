@@ -6,23 +6,23 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "22777",
-    "current_price": "1235",
-    "stock_pe": "36.5",
+    "market_cap_cr": "22925",
+    "current_price": "1243",
+    "stock_pe": "36.7",
     "book_value": "152",
     "dividend_yield_pct": "0.24",
     "roce_pct": "32.8",
     "roe_pct": "27.8",
     "debt_to_equity": "0.35",
     "face_value": "1",
-    "pb_ratio": "8.12",
-    "market_cap_num": 22777.0,
-    "current_price_num": 1235.0,
-    "pe_num": 36.5,
+    "pb_ratio": "8.18",
+    "market_cap_num": 22925.0,
+    "current_price_num": 1243.0,
+    "pe_num": 36.7,
     "book_value_num": 152.0,
     "roce_num": 32.8,
     "roe_num": 27.8,
-    "pb_num": 8.12,
+    "pb_num": 8.18,
     "peg_ratio": "0.54",
     "peg_num": 0.54
   },
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 40.0,
     "roe_3y": 24.0,
     "roe_5y": 19.0,
-    "price_cagr_3y": 63.0,
+    "price_cagr_3y": 64.0,
     "price_cagr_5y": 72.0
   },
   "inflection": {
@@ -81,7 +81,7 @@
     "Smart Money Accumulation (FII+DII +7.6% over 4Q)"
   ],
   "red_flags": [
-    "Stock is trading at 8.09 times its book value",
+    "Stock is trading at 8.19 times its book value",
     "Promoter holding has decreased over last quarter: -4.62%",
     "Company's cost of borrowing seems high"
   ]

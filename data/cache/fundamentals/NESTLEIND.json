@@ -6,23 +6,23 @@
   "inflection_score": 7.8,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "248116",
-    "current_price": "1287",
-    "stock_pe": "62.4",
+    "market_cap_cr": "249023",
+    "current_price": "1291",
+    "stock_pe": "62.6",
     "book_value": "30",
     "dividend_yield_pct": "0.93",
     "roce_pct": "85.3",
     "roe_pct": "74.2",
     "debt_to_equity": "0.08",
     "face_value": "1",
-    "pb_ratio": "42.90",
-    "market_cap_num": 248116.0,
-    "current_price_num": 1287.0,
-    "pe_num": 62.4,
+    "pb_ratio": "43.03",
+    "market_cap_num": 249023.0,
+    "current_price_num": 1291.0,
+    "pe_num": 62.6,
     "book_value_num": 30.0,
     "roce_num": 85.3,
     "roe_num": 74.2,
-    "pb_num": 42.9,
+    "pb_num": 43.03,
     "peg_ratio": "1.74",
     "peg_num": 1.74
   },
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 35.0,
     "roe_3y": 90.0,
     "roe_5y": null,
-    "price_cagr_3y": 2.0,
+    "price_cagr_3y": 1.0,
     "price_cagr_5y": 6.0
   },
   "inflection": {
@@ -81,6 +81,6 @@
     "Expanding Operating Margins (+200 bps)"
   ],
   "red_flags": [
-    "Stock is trading at 43.6 times its book value"
+    "Stock is trading at 43.3 times its book value"
   ]
 }

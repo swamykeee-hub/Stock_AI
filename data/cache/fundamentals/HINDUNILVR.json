@@ -6,25 +6,25 @@
   "inflection_score": 4.5,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "529433",
-    "current_price": "2253",
-    "stock_pe": "48",
+    "market_cap_cr": "525298",
+    "current_price": "2236",
+    "stock_pe": "47.6",
     "book_value": "210",
-    "dividend_yield_pct": "1.82",
+    "dividend_yield_pct": "1.84",
     "roce_pct": "28.1",
     "roe_pct": "31",
     "debt_to_equity": "0.03",
     "face_value": "1",
-    "pb_ratio": "10.73",
-    "market_cap_num": 529433.0,
-    "current_price_num": 2253.0,
-    "pe_num": 48.0,
+    "pb_ratio": "10.65",
+    "market_cap_num": 525298.0,
+    "current_price_num": 2236.0,
+    "pe_num": 47.6,
     "book_value_num": 210.0,
     "roce_num": 28.1,
     "roe_num": 31.0,
-    "pb_num": 10.73,
-    "peg_ratio": "3.20",
-    "peg_num": 3.2
+    "pb_num": 10.65,
+    "peg_ratio": "3.17",
+    "peg_num": 3.17
   },
   "ranges": {
     "sales_cagr_3y": 2.0,
@@ -81,8 +81,8 @@
     "Company is almost debt free."
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 3.20x)",
-    "Stock is trading at 10.7 times its book value",
+    "Expensive Valuation vs Growth (PEG: 3.17x)",
+    "Stock is trading at 10.6 times its book value",
     "The company has delivered a poor sales growth of 6.14% over past five years.",
     "Earnings include an other income of Rs.5,492 Cr."
   ]

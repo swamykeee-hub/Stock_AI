@@ -6,25 +6,25 @@
   "inflection_score": 3.6,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "34511",
-    "current_price": "123",
-    "stock_pe": "17.5",
+    "market_cap_cr": "33964",
+    "current_price": "121",
+    "stock_pe": "17.3",
     "book_value": "51",
-    "dividend_yield_pct": "1.1",
+    "dividend_yield_pct": "1.11",
     "roce_pct": "8.69",
     "roe_pct": "15.6",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "2.41",
-    "market_cap_num": 34511.0,
-    "current_price_num": 123.0,
-    "pe_num": 17.5,
+    "pb_ratio": "2.37",
+    "market_cap_num": 33964.0,
+    "current_price_num": 121.0,
+    "pe_num": 17.3,
     "book_value_num": 51.0,
     "roce_num": 8.69,
     "roe_num": 15.6,
-    "pb_num": 2.41,
-    "peg_ratio": "1.25",
-    "peg_num": 1.25
+    "pb_num": 2.37,
+    "peg_ratio": "1.24",
+    "peg_num": 1.24
   },
   "ranges": {
     "sales_cagr_3y": null,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 14.0,
     "roe_3y": 16.0,
     "roe_5y": null,
-    "price_cagr_3y": 20.0,
+    "price_cagr_3y": 13.0,
     "price_cagr_5y": null
   },
   "inflection": {
@@ -74,7 +74,7 @@
     "public_4q_delta_pct": -0.61
   },
   "strengths": [
-    "Reasonable GARP Multiple (PEG: 1.25x)"
+    "Reasonable GARP Multiple (PEG: 1.24x)"
   ],
   "red_flags": [
     "Sub-par ROCE (8.7%)",

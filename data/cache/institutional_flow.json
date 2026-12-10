@@ -1,17 +1,28 @@
 {
-  "timestamp": "2026-12-09 18:03:01",
+  "timestamp": "2026-12-10 09:26:49",
   "fii_dii_latest": {
-    "date": "2026-12-08",
-    "formatted_date": "Tue 08 Dec, 2026",
-    "fii_cash_net": "-10,230.39",
-    "dii_cash_net": "14,879.40",
-    "fii_index_futures": "357.31",
-    "fii_index_options": "-874.71",
-    "fii_stock_futures": "658.17",
-    "nifty_close": "25,935.35",
-    "nifty_change_pct": "0.05"
+    "date": "2026-12-09",
+    "formatted_date": "Wed 09 Dec, 2026",
+    "fii_cash_net": "3,412.23",
+    "dii_cash_net": "-654.44",
+    "fii_index_futures": "-188.11",
+    "fii_index_options": "-7,177.47",
+    "fii_stock_futures": "-110.22",
+    "nifty_close": "25,963.35",
+    "nifty_change_pct": "0.11"
   },
   "fii_dii_history": [
+    {
+      "date": "2026-12-09",
+      "formatted_date": "Wed 09 Dec, 2026",
+      "fii_cash_net": "3,412.23",
+      "dii_cash_net": "-654.44",
+      "fii_index_futures": "-188.11",
+      "fii_index_options": "-7,177.47",
+      "fii_stock_futures": "-110.22",
+      "nifty_close": "25,963.35",
+      "nifty_change_pct": "0.11"
+    },
     {
       "date": "2026-12-08",
       "formatted_date": "Tue 08 Dec, 2026",
@@ -165,27 +176,16 @@
       "fii_stock_futures": "-1,454.41",
       "nifty_close": "25,227.95",
       "nifty_change_pct": "-0.63"
-    },
-    {
-      "date": "2026-11-17",
-      "formatted_date": "Tue 17 Nov, 2026",
-      "fii_cash_net": "4,195.38",
-      "dii_cash_net": "196.93",
-      "fii_index_futures": "-1,392.37",
-      "fii_index_options": "35,139.21",
-      "fii_stock_futures": "860.11",
-      "nifty_close": "25,387.40",
-      "nifty_change_pct": "0.38"
     }
   ],
   "derivatives": {
-    "pcr": 0.9,
-    "total_call_oi": 1937252,
-    "total_put_oi": 1734811,
-    "max_pain_strike": 26000.0,
+    "pcr": 0.91,
+    "total_call_oi": 2108827,
+    "total_put_oi": 1909420,
+    "max_pain_strike": 25950.0,
     "status": "LIVE"
   },
   "smart_money_sentiment": "BALANCED",
   "sentiment_badge": "\ud83d\udd35 BALANCED / RANGE-BOUND",
-  "sentiment_rationale": "Nifty PCR is balanced at 0.9 around Max Pain strike (26000.0). Institutions active with FII -10,230.39 Cr and DII 14,879.40 Cr."
+  "sentiment_rationale": "Nifty PCR is balanced at 0.91 around Max Pain strike (25950.0). Institutions active with FII 3,412.23 Cr and DII -654.44 Cr."
 }
