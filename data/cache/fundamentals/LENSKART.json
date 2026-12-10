@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "125437",
-    "current_price": "721",
-    "stock_pe": "160",
+    "market_cap_cr": "124315",
+    "current_price": "715",
+    "stock_pe": "159",
     "book_value": "53.6",
     "dividend_yield_pct": "0",
     "roce_pct": "8.08",
     "roe_pct": "6.55",
     "debt_to_equity": "0.37",
     "face_value": "2",
-    "pb_ratio": "13.45",
-    "market_cap_num": 125437.0,
-    "current_price_num": 721.0,
-    "pe_num": 160.0,
+    "pb_ratio": "13.34",
+    "market_cap_num": 124315.0,
+    "current_price_num": 715.0,
+    "pe_num": 159.0,
     "book_value_num": 53.6,
     "roce_num": 8.08,
     "roe_num": 6.55,
-    "pb_num": 13.45,
-    "peg_ratio": "1.28",
-    "peg_num": 1.28
+    "pb_num": 13.34,
+    "peg_ratio": "1.27",
+    "peg_num": 1.27
   },
   "ranges": {
     "sales_cagr_3y": 33.0,
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Sub-par ROCE (8.1%)",
-    "Stock is trading at 13.5 times its book value",
+    "Stock is trading at 13.3 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Promoter holding is low: 17.5%"
   ]

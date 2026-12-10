@@ -6,9 +6,9 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "106132",
+    "market_cap_cr": "106047",
     "current_price": "370",
-    "stock_pe": "320",
+    "stock_pe": "319",
     "book_value": "5.78",
     "dividend_yield_pct": "0",
     "roce_pct": "17.2",
@@ -16,9 +16,9 @@
     "debt_to_equity": "0.92",
     "face_value": "1",
     "pb_ratio": "64.01",
-    "market_cap_num": 106132.0,
+    "market_cap_num": 106047.0,
     "current_price_num": 370.0,
-    "pe_num": 320.0,
+    "pe_num": 319.0,
     "book_value_num": 5.78,
     "roce_num": 17.2,
     "roe_num": 15.3,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 217.0,
     "roe_3y": 8.0,
     "roe_5y": 6.0,
-    "price_cagr_3y": 29.0,
+    "price_cagr_3y": 30.0,
     "price_cagr_5y": 1.0
   },
   "inflection": {
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 0.92x)",
-    "Stock is trading at 64.1 times its book value",
+    "Stock is trading at 64.2 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Company has a low return on equity of 7.75% over last 3 years."
   ]

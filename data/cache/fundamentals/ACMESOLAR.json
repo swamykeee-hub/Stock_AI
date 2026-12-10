@@ -6,7 +6,7 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "28264",
+    "market_cap_cr": "28243",
     "current_price": "400",
     "stock_pe": "37.6",
     "book_value": "118",
@@ -16,7 +16,7 @@
     "debt_to_equity": "3.30",
     "face_value": "2",
     "pb_ratio": "3.39",
-    "market_cap_num": 28264.0,
+    "market_cap_num": 28243.0,
     "current_price_num": 400.0,
     "pe_num": 37.6,
     "book_value_num": 118.0,
@@ -83,7 +83,7 @@
   "red_flags": [
     "Sub-par ROCE (8.9%)",
     "Elevated Leverage (D/E: 3.30x)",
-    "Stock is trading at 3.40 times its book value",
+    "Stock is trading at 3.38 times its book value",
     "Company has low interest coverage ratio."
   ]
 }

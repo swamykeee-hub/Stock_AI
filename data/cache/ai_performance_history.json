@@ -1,5 +1,24 @@
 [
   {
+    "symbol": "FSL",
+    "setup_name": "Laurus-Type Inflection",
+    "source": "BullishScanner",
+    "entry_date": "2026-12-10",
+    "entry_price": 294.75,
+    "target_1": 330.12,
+    "stop_loss": 277.11,
+    "peak_price": 302.6,
+    "trough_price": 293.05,
+    "cmp": 294.35,
+    "conviction_score": 9.0,
+    "gain_pct": "-0.1%",
+    "status": "ACTIVE",
+    "sector": "Services",
+    "benchmark_entry": 25719.45,
+    "benchmark_cmp": 25719.45,
+    "alpha_vs_nifty_pct": -0.14
+  },
+  {
     "symbol": "AJANTPHARM",
     "setup_name": "Laurus-Type Inflection",
     "source": "BullishScanner",
@@ -9,14 +28,14 @@
     "stop_loss": 3189.34,
     "peak_price": 3394.4,
     "trough_price": 3214.4,
-    "cmp": 3265.4,
+    "cmp": 3315.9,
     "conviction_score": 9.3,
-    "gain_pct": "-1.9%",
+    "gain_pct": "-0.4%",
     "status": "ACTIVE",
     "sector": "Healthcare",
     "benchmark_entry": 25670.0,
-    "benchmark_cmp": 25963.35,
-    "alpha_vs_nifty_pct": -3.07
+    "benchmark_cmp": 25719.45,
+    "alpha_vs_nifty_pct": -0.6
   },
   {
     "symbol": "SAILIFE",

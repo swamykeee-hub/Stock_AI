@@ -1,24 +1,14 @@
 {
-  "timestamp": "2026-12-09 18:03:04",
+  "timestamp": "2026-12-10 18:02:39",
   "dividends": [
-    {
-      "stock_name": "Steel City Secu",
-      "symbol": "SCS09",
-      "event_type": "Dividend - Interim",
-      "ex_date": "09/12/2026",
-      "dividend_amount": "\u20b91.00",
-      "cmp": "\u20b984.94",
-      "estimated_yield": "1.18%",
-      "announcement_date": "27/11/2026"
-    },
     {
       "stock_name": "Patanjali Foods",
       "symbol": "RSI",
       "event_type": "Dividend - Interim",
       "ex_date": "11/12/2026",
       "dividend_amount": "\u20b91.25",
-      "cmp": "\u20b9397.10",
-      "estimated_yield": "0.31%",
+      "cmp": "\u20b9394.55",
+      "estimated_yield": "0.32%",
       "announcement_date": "26/11/2026"
     },
     {
@@ -27,8 +17,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "11/12/2026",
       "dividend_amount": "\u20b91.25",
-      "cmp": "\u20b9131.51",
-      "estimated_yield": "0.95%",
+      "cmp": "\u20b9125.72",
+      "estimated_yield": "0.99%",
       "announcement_date": "04/12/2026"
     },
     {
@@ -37,27 +27,27 @@
       "event_type": "Dividend - Final",
       "ex_date": "23/12/2026",
       "dividend_amount": "\u20b91.60",
-      "cmp": "\u20b9239.60",
-      "estimated_yield": "0.67%",
+      "cmp": "\u20b9237.00",
+      "estimated_yield": "0.68%",
       "announcement_date": "12/08/2026"
     }
   ],
   "earnings": [
     {
-      "date": "9 Dec",
-      "stock_name": "Maruti Interior Products",
-      "symbol": "MIP02",
+      "date": "10 Dec",
+      "stock_name": "Vikas Lifecare",
+      "symbol": "VIKAS54265",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b932.50",
-      "market_cap": "\u20b9196.3 Cr"
+      "ltp": "\u20b91.16",
+      "market_cap": "\u20b9215.49 Cr"
     },
     {
-      "date": "9 Dec",
-      "stock_name": "Shayona Engineering",
-      "symbol": "SEL12",
+      "date": "10 Dec",
+      "stock_name": "Dipna Pharmachem",
+      "symbol": "DP14",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9222.55",
-      "market_cap": "\u20b986.62 Cr"
+      "ltp": "\u20b94.42",
+      "market_cap": "\u20b911.62 Cr"
     }
   ],
   "splits_and_actions": [
@@ -94,5 +84,5 @@
       "announcement_date": "06/11/2026"
     }
   ],
-  "total_events": 10
+  "total_events": 9
 }
