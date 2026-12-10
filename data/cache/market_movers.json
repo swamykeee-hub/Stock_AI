@@ -1,104 +1,126 @@
 {
-  "timestamp": "2026-12-10 13:07:19",
+  "timestamp": "2026-12-10 13:11:07",
   "top_gainers": [
     {
       "symbol": "TRIDENT",
       "name": "Trident",
-      "price": "\u20b927.93",
-      "price_raw": "27.93",
-      "change_pct": "+10.57%",
-      "change_val": "2.67",
+      "price": "\u20b927.98",
+      "price_raw": "27.98",
+      "change_pct": "+10.77%",
+      "change_val": "2.72",
       "high": "28.58",
       "low": "25.21",
-      "volume": "289,751,071"
+      "volume": "291,423,812"
     },
     {
       "symbol": "KEC",
       "name": "KEC Intl",
-      "price": "\u20b9322.30",
-      "price_raw": "322.30",
-      "change_pct": "+9.81%",
-      "change_val": "28.80",
+      "price": "\u20b9319.05",
+      "price_raw": "319.05",
+      "change_pct": "+8.71%",
+      "change_val": "25.55",
       "high": "324.60",
       "low": "292.30",
-      "volume": "15,088,812"
+      "volume": "16,013,736"
     },
     {
       "symbol": "JUBLPHARMA",
       "name": "Jubilant Pharmo",
-      "price": "\u20b91,066.05",
-      "price_raw": "1066.05",
-      "change_pct": "+7.55%",
-      "change_val": "74.85",
+      "price": "\u20b91,063.00",
+      "price_raw": "1063.00",
+      "change_pct": "+7.24%",
+      "change_val": "71.80",
       "high": "1,085.00",
       "low": "991.95",
-      "volume": "828,968"
+      "volume": "841,319"
     },
     {
       "symbol": "CENTRALBK",
       "name": "Central Bank",
-      "price": "\u20b936.19",
-      "price_raw": "36.19",
-      "change_pct": "+6.54%",
-      "change_val": "2.22",
+      "price": "\u20b936.15",
+      "price_raw": "36.15",
+      "change_pct": "+6.42%",
+      "change_val": "2.18",
       "high": "36.44",
       "low": "33.85",
-      "volume": "53,583,112"
+      "volume": "54,201,452"
     },
     {
       "symbol": "SWIGGY",
       "name": "Swiggy",
-      "price": "\u20b9193.63",
-      "price_raw": "193.63",
-      "change_pct": "+6.21%",
-      "change_val": "11.32",
+      "price": "\u20b9192.95",
+      "price_raw": "192.95",
+      "change_pct": "+5.84%",
+      "change_val": "10.64",
       "high": "196.39",
       "low": "181.87",
-      "volume": "63,952,559"
-    },
-    {
-      "symbol": "IOB",
-      "name": "IOB",
-      "price": "\u20b932.12",
-      "price_raw": "32.12",
-      "change_pct": "+4.80%",
-      "change_val": "1.47",
-      "high": "32.45",
-      "low": "30.36",
-      "volume": "17,632,729"
+      "volume": "65,072,893"
     },
     {
       "symbol": "AAVAS",
       "name": "AAVAS Financier",
-      "price": "\u20b91,101.80",
-      "price_raw": "1101.80",
-      "change_pct": "+4.18%",
-      "change_val": "44.20",
-      "high": "1,110.00",
+      "price": "\u20b91,111.90",
+      "price_raw": "1111.90",
+      "change_pct": "+5.13%",
+      "change_val": "54.30",
+      "high": "1,116.10",
       "low": "1,058.00",
-      "volume": "181,753"
+      "volume": "207,786"
+    },
+    {
+      "symbol": "IOB",
+      "name": "IOB",
+      "price": "\u20b932.04",
+      "price_raw": "32.04",
+      "change_pct": "+4.54%",
+      "change_val": "1.39",
+      "high": "32.45",
+      "low": "30.36",
+      "volume": "17,860,056"
     },
     {
       "symbol": "UCOBANK",
       "name": "UCO Bank",
-      "price": "\u20b924.85",
-      "price_raw": "24.85",
-      "change_pct": "+4.11%",
-      "change_val": "0.98",
+      "price": "\u20b924.80",
+      "price_raw": "24.80",
+      "change_pct": "+3.90%",
+      "change_val": "0.93",
       "high": "25.04",
       "low": "23.73",
-      "volume": "20,724,231"
+      "volume": "20,908,011"
+    },
+    {
+      "symbol": "TRITURBINE",
+      "name": "Triveni Turbine",
+      "price": "\u20b9471.70",
+      "price_raw": "471.70",
+      "change_pct": "+3.77%",
+      "change_val": "17.15",
+      "high": "473.15",
+      "low": "454.60",
+      "volume": "2,382,681"
     },
     {
       "symbol": "PIDILITIND",
       "name": "Pidilite Ind",
-      "price": "\u20b91,617.00",
-      "price_raw": "1617.00",
-      "change_pct": "+3.65%",
-      "change_val": "57.00",
-      "high": "1,617.00",
+      "price": "\u20b91,616.70",
+      "price_raw": "1616.70",
+      "change_pct": "+3.63%",
+      "change_val": "56.70",
+      "high": "1,617.40",
       "low": "1,556.30",
-      "volume": "1,032,755"
+      "volume": "1,050,173"
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "name": "Adani Energy",
+      "price": "\u20b91,336.40",
+      "price_raw": "1336.40",
+      "change_pct": "+3.60%",
+      "change_val": "46.40",
+      "high": "1,339.00",
+      "low": "1,296.70",
+      "volume": "1,565,050"
     },
     {
       "symbol": "BAJAJHLDNG",
@@ -109,229 +131,207 @@
       "change_val": "408.00",
       "high": "11,895.00",
       "low": "11,486.00",
-      "volume": "54,799"
+      "volume": "54,967"
     },
     {
       "symbol": "MMTC",
       "name": "MMTC",
-      "price": "\u20b953.14",
-      "price_raw": "53.14",
-      "change_pct": "+3.55%",
-      "change_val": "1.82",
+      "price": "\u20b953.11",
+      "price_raw": "53.11",
+      "change_pct": "+3.49%",
+      "change_val": "1.79",
       "high": "55.38",
       "low": "51.32",
-      "volume": "12,159,450"
+      "volume": "12,168,896"
     },
     {
       "symbol": "EIHOTEL",
       "name": "EIH",
-      "price": "\u20b9361.55",
-      "price_raw": "361.55",
-      "change_pct": "+3.46%",
-      "change_val": "12.10",
+      "price": "\u20b9360.85",
+      "price_raw": "360.85",
+      "change_pct": "+3.26%",
+      "change_val": "11.40",
       "high": "369.00",
       "low": "346.25",
-      "volume": "787,429"
-    },
-    {
-      "symbol": "ADANIENSOL",
-      "name": "Adani Energy",
-      "price": "\u20b91,333.30",
-      "price_raw": "1333.30",
-      "change_pct": "+3.36%",
-      "change_val": "43.30",
-      "high": "1,339.00",
-      "low": "1,296.70",
-      "volume": "1,550,275"
+      "volume": "807,889"
     },
     {
       "symbol": "CGCL",
       "name": "Capri Global",
-      "price": "\u20b9237.65",
-      "price_raw": "237.65",
-      "change_pct": "+3.16%",
-      "change_val": "7.28",
+      "price": "\u20b9237.89",
+      "price_raw": "237.89",
+      "change_pct": "+3.26%",
+      "change_val": "7.52",
       "high": "241.00",
       "low": "226.80",
-      "volume": "6,337,409"
-    },
-    {
-      "symbol": "BIOCON",
-      "name": "Biocon",
-      "price": "\u20b9406.30",
-      "price_raw": "406.30",
-      "change_pct": "+3.00%",
-      "change_val": "11.85",
-      "high": "406.90",
-      "low": "393.05",
-      "volume": "5,469,884"
+      "volume": "6,366,523"
     }
   ],
   "top_losers": [
     {
       "symbol": "JSWINFRA",
       "name": "JSW Infra",
-      "price": "\u20b9328.80",
-      "price_raw": "328.80",
-      "change_pct": "-5.68%",
-      "change_val": "-19.80",
+      "price": "\u20b9329.80",
+      "price_raw": "329.80",
+      "change_pct": "-5.39%",
+      "change_val": "-18.80",
       "high": "353.20",
       "low": "328.15",
-      "volume": "4,644,142"
+      "volume": "4,684,609"
     },
     {
       "symbol": "BSOFT",
       "name": "Birlasoft",
-      "price": "\u20b9297.40",
-      "price_raw": "297.40",
-      "change_pct": "-4.30%",
-      "change_val": "-13.35",
+      "price": "\u20b9297.15",
+      "price_raw": "297.15",
+      "change_pct": "-4.38%",
+      "change_val": "-13.60",
       "high": "310.75",
       "low": "293.00",
-      "volume": "4,378,079"
+      "volume": "4,416,642"
     },
     {
       "symbol": "SAGILITY",
       "name": "Sagility",
-      "price": "\u20b944.95",
-      "price_raw": "44.95",
-      "change_pct": "-4.22%",
-      "change_val": "-1.98",
+      "price": "\u20b944.93",
+      "price_raw": "44.93",
+      "change_pct": "-4.26%",
+      "change_val": "-2.00",
       "high": "46.70",
-      "low": "44.95",
-      "volume": "16,576,206"
+      "low": "44.86",
+      "volume": "17,079,329"
     },
     {
       "symbol": "SAIL",
       "name": "SAIL",
-      "price": "\u20b9155.72",
-      "price_raw": "155.72",
-      "change_pct": "-4.02%",
-      "change_val": "-6.53",
+      "price": "\u20b9155.69",
+      "price_raw": "155.69",
+      "change_pct": "-4.04%",
+      "change_val": "-6.56",
       "high": "156.70",
       "low": "152.81",
-      "volume": "60,860,356"
+      "volume": "61,571,562"
     },
     {
       "symbol": "GESHIP",
       "name": "GE Shipping",
-      "price": "\u20b91,656.70",
-      "price_raw": "1656.70",
-      "change_pct": "-4.01%",
-      "change_val": "-69.20",
+      "price": "\u20b91,657.10",
+      "price_raw": "1657.10",
+      "change_pct": "-3.99%",
+      "change_val": "-68.80",
       "high": "1,720.50",
       "low": "1,655.60",
-      "volume": "382,145"
+      "volume": "384,112"
     },
     {
       "symbol": "SUNTV",
       "name": "Sun TV Network",
-      "price": "\u20b9617.30",
-      "price_raw": "617.30",
-      "change_pct": "-3.82%",
-      "change_val": "-24.55",
+      "price": "\u20b9617.10",
+      "price_raw": "617.10",
+      "change_pct": "-3.86%",
+      "change_val": "-24.75",
       "high": "642.35",
       "low": "616.50",
-      "volume": "238,878"
+      "volume": "241,160"
     },
     {
       "symbol": "IGIL",
       "name": "IGIL",
-      "price": "\u20b9469.40",
-      "price_raw": "469.40",
-      "change_pct": "-3.68%",
-      "change_val": "-17.95",
+      "price": "\u20b9468.65",
+      "price_raw": "468.65",
+      "change_pct": "-3.84%",
+      "change_val": "-18.70",
       "high": "490.90",
       "low": "468.15",
-      "volume": "649,740"
+      "volume": "692,359"
     },
     {
       "symbol": "TATAELXSI",
       "name": "Tata Elxsi",
-      "price": "\u20b94,038.00",
-      "price_raw": "4038.00",
-      "change_pct": "-3.40%",
-      "change_val": "-142.00",
+      "price": "\u20b94,035.30",
+      "price_raw": "4035.30",
+      "change_pct": "-3.46%",
+      "change_val": "-144.70",
       "high": "4,148.00",
       "low": "4,004.00",
-      "volume": "638,444"
+      "volume": "639,946"
     },
     {
       "symbol": "WELCORP",
       "name": "Welspun Corp",
-      "price": "\u20b92,295.40",
-      "price_raw": "2295.40",
-      "change_pct": "-3.32%",
-      "change_val": "-78.90",
+      "price": "\u20b92,296.10",
+      "price_raw": "2296.10",
+      "change_pct": "-3.29%",
+      "change_val": "-78.20",
       "high": "2,387.30",
       "low": "2,291.80",
-      "volume": "219,074"
+      "volume": "221,669"
     },
     {
       "symbol": "JINDALSAW",
       "name": "Jindal Saw",
-      "price": "\u20b9232.40",
-      "price_raw": "232.40",
-      "change_pct": "-3.23%",
-      "change_val": "-7.76",
+      "price": "\u20b9232.34",
+      "price_raw": "232.34",
+      "change_pct": "-3.26%",
+      "change_val": "-7.82",
       "high": "241.01",
-      "low": "232.40",
-      "volume": "408,869"
+      "low": "232.06",
+      "volume": "412,501"
     },
     {
       "symbol": "NEWGEN",
       "name": "Newgen Software",
-      "price": "\u20b9424.95",
-      "price_raw": "424.95",
-      "change_pct": "-3.12%",
-      "change_val": "-13.70",
+      "price": "\u20b9424.90",
+      "price_raw": "424.90",
+      "change_pct": "-3.13%",
+      "change_val": "-13.75",
       "high": "435.60",
       "low": "424.50",
-      "volume": "305,078"
-    },
-    {
-      "symbol": "IKS",
-      "name": "Inventurus Know",
-      "price": "\u20b91,590.80",
-      "price_raw": "1590.80",
-      "change_pct": "-3.02%",
-      "change_val": "-49.60",
-      "high": "1,644.60",
-      "low": "1,586.10",
-      "volume": "43,003"
-    },
-    {
-      "symbol": "GLAND",
-      "name": "Gland",
-      "price": "\u20b93,387.50",
-      "price_raw": "3387.50",
-      "change_pct": "-2.93%",
-      "change_val": "-102.40",
-      "high": "3,523.20",
-      "low": "3,385.60",
-      "volume": "92,875"
+      "volume": "307,810"
     },
     {
       "symbol": "SONATSOFTW",
       "name": "Sonata",
-      "price": "\u20b9233.46",
-      "price_raw": "233.46",
-      "change_pct": "-2.84%",
-      "change_val": "-6.82",
+      "price": "\u20b9233.08",
+      "price_raw": "233.08",
+      "change_pct": "-3.00%",
+      "change_val": "-7.20",
       "high": "239.50",
       "low": "232.15",
-      "volume": "596,540"
+      "volume": "603,853"
     },
     {
-      "symbol": "MEESHO",
-      "name": "Meesho",
-      "price": "\u20b9266.40",
-      "price_raw": "266.40",
-      "change_pct": "-2.83%",
-      "change_val": "-7.75",
-      "high": "271.00",
-      "low": "265.10",
-      "volume": "6,404,104"
+      "symbol": "IKS",
+      "name": "Inventurus Know",
+      "price": "\u20b91,591.30",
+      "price_raw": "1591.30",
+      "change_pct": "-2.99%",
+      "change_val": "-49.10",
+      "high": "1,644.60",
+      "low": "1,586.10",
+      "volume": "43,862"
+    },
+    {
+      "symbol": "GLAND",
+      "name": "Gland",
+      "price": "\u20b93,389.60",
+      "price_raw": "3389.60",
+      "change_pct": "-2.87%",
+      "change_val": "-100.30",
+      "high": "3,523.20",
+      "low": "3,385.30",
+      "volume": "94,690"
+    },
+    {
+      "symbol": "HEXT",
+      "name": "Hexaware Tech",
+      "price": "\u20b9496.50",
+      "price_raw": "496.50",
+      "change_pct": "-2.87%",
+      "change_val": "-14.65",
+      "high": "516.35",
+      "low": "496.15",
+      "volume": "191,672"
     }
   ]
 }
