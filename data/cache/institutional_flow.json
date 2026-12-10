@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10 11:37:34",
+  "timestamp": "2026-12-10 11:41:19",
   "fii_dii_latest": {
     "date": "2026-12-09",
     "formatted_date": "Wed 09 Dec, 2026",
@@ -180,8 +180,8 @@
   ],
   "derivatives": {
     "pcr": 0.78,
-    "total_call_oi": 2785350,
-    "total_put_oi": 2164472,
+    "total_call_oi": 2788524,
+    "total_put_oi": 2172626,
     "max_pain_strike": 25900.0,
     "status": "LIVE"
   },
