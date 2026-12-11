@@ -1,42 +1,40 @@
 {
   "schema_version": 3,
-  "is_consolidated": false,
-  "score": 5.6,
-  "quality_score": 4.1,
-  "inflection_score": 6.1,
-  "valuation_score": 8.0,
+  "is_consolidated": true,
+  "score": 4.1,
+  "quality_score": 3.3,
+  "inflection_score": 4.5,
+  "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "10323",
-    "current_price": "775",
-    "stock_pe": "8.95",
-    "book_value": "482",
-    "dividend_yield_pct": "1.94",
-    "roce_pct": "9.14",
-    "roe_pct": "19.7",
+    "market_cap_cr": "\u20b9 Cr.",
+    "current_price": "\u20b9",
+    "stock_pe": "",
+    "book_value": "\u20b9",
+    "dividend_yield_pct": "%",
+    "roce_pct": "%",
+    "roe_pct": "%",
     "debt_to_equity": "N/A",
-    "face_value": "2",
-    "pb_ratio": "1.61",
-    "market_cap_num": 10323.0,
-    "current_price_num": 775.0,
-    "pe_num": 8.95,
-    "book_value_num": 482.0,
-    "roce_num": 9.14,
-    "roe_num": 19.7,
-    "pb_num": 1.61,
-    "peg_ratio": "0.36",
-    "peg_num": 0.36
+    "face_value": "\u20b9",
+    "pb_ratio": "N/A",
+    "market_cap_num": null,
+    "current_price_num": null,
+    "pe_num": null,
+    "book_value_num": null,
+    "roce_num": null,
+    "roe_num": null,
+    "peg_ratio": "N/A"
   },
   "ranges": {
-    "sales_cagr_3y": 15.0,
-    "sales_cagr_5y": 16.0,
-    "sales_growth_ttm": 8.0,
-    "profit_cagr_3y": 20.0,
-    "profit_cagr_5y": 19.0,
-    "profit_growth_ttm": 25.0,
-    "roe_3y": 19.0,
-    "roe_5y": 19.0,
-    "price_cagr_3y": 0.0,
-    "price_cagr_5y": 5.0
+    "sales_cagr_3y": null,
+    "sales_cagr_5y": null,
+    "sales_growth_ttm": null,
+    "profit_cagr_3y": null,
+    "profit_cagr_5y": null,
+    "profit_growth_ttm": null,
+    "roe_3y": null,
+    "roe_5y": null,
+    "price_cagr_3y": null,
+    "price_cagr_5y": null
   },
   "inflection": {
     "qtr_sales_yoy_pct": 7.8,
@@ -74,13 +72,9 @@
     "public_4q_delta_pct": 0.43
   },
   "strengths": [
-    "Multi-Year Profit Compounding (3Y CAGR: +20%)",
-    "Deep GARP Value (PEG: 0.36x)",
-    "Company has delivered good profit growth of 18.9% CAGR over last 5 years"
+    "Established market presence"
   ],
   "red_flags": [
-    "Weak Operating Cash Conversion (3Y CFO/PAT: -2.87x)",
-    "Company has low interest coverage ratio.",
-    "Company might be capitalizing the interest cost"
+    "Weak Operating Cash Conversion (3Y CFO/PAT: -2.87x)"
   ]
 }
