@@ -6,25 +6,25 @@
   "inflection_score": 9.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "43194",
-    "current_price": "2032",
-    "stock_pe": "113",
+    "market_cap_cr": "42818",
+    "current_price": "2014",
+    "stock_pe": "112",
     "book_value": "127",
     "dividend_yield_pct": "0",
     "roce_pct": "19.6",
     "roe_pct": "15.4",
     "debt_to_equity": "0.23",
     "face_value": "1",
-    "pb_ratio": "16.00",
-    "market_cap_num": 43194.0,
-    "current_price_num": 2032.0,
-    "pe_num": 113.0,
+    "pb_ratio": "15.86",
+    "market_cap_num": 42818.0,
+    "current_price_num": 2014.0,
+    "pe_num": 112.0,
     "book_value_num": 127.0,
     "roce_num": 19.6,
     "roe_num": 15.4,
-    "pb_num": 16.0,
-    "peg_ratio": "0.50",
-    "peg_num": 0.5
+    "pb_num": 15.86,
+    "peg_ratio": "0.49",
+    "peg_num": 0.49
   },
   "ranges": {
     "sales_cagr_3y": 22.0,
@@ -81,7 +81,7 @@
     "Expanding ROCE Efficiency (+6.0% YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 16.1 times its book value",
+    "Stock is trading at 15.9 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Company has a low return on equity of 12.7% over last 3 years.",
     "Working capital days have increased from 49.2 days to 69.8 days"

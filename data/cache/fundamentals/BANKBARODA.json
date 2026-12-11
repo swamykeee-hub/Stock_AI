@@ -6,23 +6,23 @@
   "inflection_score": 4.8,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "152452",
-    "current_price": "295",
-    "stock_pe": "6.43",
+    "market_cap_cr": "155529",
+    "current_price": "301",
+    "stock_pe": "6.56",
     "book_value": "338",
-    "dividend_yield_pct": "2.88",
+    "dividend_yield_pct": "2.83",
     "roce_pct": "5.63",
     "roe_pct": "12.7",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "0.87",
-    "market_cap_num": 152452.0,
-    "current_price_num": 295.0,
-    "pe_num": 6.43,
+    "pb_ratio": "0.89",
+    "market_cap_num": 155529.0,
+    "current_price_num": 301.0,
+    "pe_num": 6.56,
     "book_value_num": 338.0,
     "roce_num": 5.63,
     "roe_num": 12.7,
-    "pb_num": 0.87,
+    "pb_num": 0.89,
     "peg_ratio": "0.21",
     "peg_num": 0.21
   },
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 23.0,
     "roe_3y": 15.0,
     "roe_5y": 14.0,
-    "price_cagr_3y": 11.0,
+    "price_cagr_3y": 12.0,
     "price_cagr_5y": 26.0
   },
   "inflection": {
@@ -75,7 +75,7 @@
   },
   "strengths": [
     "Deep GARP Value (PEG: 0.21x)",
-    "Stock is trading at 0.87 times its book value",
+    "Stock is trading at 0.88 times its book value",
     "Company has been maintaining a healthy dividend payout of 21.3%"
   ],
   "red_flags": [

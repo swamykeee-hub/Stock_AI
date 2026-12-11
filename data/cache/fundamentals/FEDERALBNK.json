@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "87818",
-    "current_price": "354",
-    "stock_pe": "16.9",
+    "market_cap_cr": "85562",
+    "current_price": "346",
+    "stock_pe": "16.5",
     "book_value": "173",
-    "dividend_yield_pct": "0.34",
+    "dividend_yield_pct": "0.35",
     "roce_pct": "6.39",
     "roe_pct": "11.6",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "2.05",
-    "market_cap_num": 87818.0,
-    "current_price_num": 354.0,
-    "pe_num": 16.9,
+    "pb_ratio": "2.00",
+    "market_cap_num": 85562.0,
+    "current_price_num": 346.0,
+    "pe_num": 16.5,
     "book_value_num": 173.0,
     "roce_num": 6.39,
     "roe_num": 11.6,
-    "pb_num": 2.05,
-    "peg_ratio": "0.32",
-    "peg_num": 0.32
+    "pb_num": 2.0,
+    "peg_ratio": "0.31",
+    "peg_num": 0.31
   },
   "ranges": {
     "sales_cagr_3y": 19.0,
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 32.0,
     "roe_3y": 13.0,
     "roe_5y": 13.0,
-    "price_cagr_3y": 32.0,
-    "price_cagr_5y": 31.0
+    "price_cagr_3y": 31.0,
+    "price_cagr_5y": 30.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 16.2,
@@ -77,7 +77,7 @@
     "Sharp Margin Inflection (OPM +300 bps YoY)",
     "Explosive Quarterly PAT Surge (+53.3% YoY)",
     "Smart Money Accumulation (FII+DII +2.6% over 4Q)",
-    "Deep GARP Value (PEG: 0.32x)"
+    "Deep GARP Value (PEG: 0.31x)"
   ],
   "red_flags": [
     "Sub-par ROCE (6.4%)",

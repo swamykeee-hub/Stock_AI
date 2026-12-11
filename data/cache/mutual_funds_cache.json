@@ -11,10 +11,10 @@
     "expense_ratio_pct": 0.63,
     "fund_manager": "Rajeev Thakkar & Raunak Onkar",
     "benchmark": "NIFTY 500 TRI",
-    "return_1y": 2.7,
-    "return_3y_cagr": 12.1,
-    "return_5y_cagr": 12.0,
-    "sharpe_ratio": 0.56,
+    "return_1y": 2.2,
+    "return_3y_cagr": 12.0,
+    "return_5y_cagr": 11.9,
+    "sharpe_ratio": 0.55,
     "alpha": 4.85,
     "beta": 0.76,
     "top_holdings": [
@@ -27,8 +27,8 @@
     ],
     "cio_rationale": "The undisputed gold standard for core equity wealth compounding in India. Manager Rajeev Thakkar exercises legendary discipline with a value-oriented 'Growth at Reasonable Price' (GARP) philosophy. The fund uniquely holds a ~15-20% allocation in global mega-cap tech cash machines (Alphabet, Microsoft) acting as a natural currency hedge against INR depreciation.",
     "suitable_for": "Core long-term SIP portfolio for all conservative and aggressive equity investors.",
-    "nav": 97.13,
-    "nav_date": "09-Dec-2026",
+    "nav": 96.55,
+    "nav_date": "10-Dec-2026",
     "is_live_nav": true
   },
   {
@@ -200,10 +200,10 @@
     "expense_ratio_pct": 0.95,
     "fund_manager": "Sailesh Raj Bhan",
     "benchmark": "BSE Healthcare TRI",
-    "return_1y": 21.6,
-    "return_3y_cagr": 18.9,
-    "return_5y_cagr": 16.5,
-    "sharpe_ratio": 0.94,
+    "return_1y": 46.5,
+    "return_3y_cagr": 24.2,
+    "return_5y_cagr": 23.8,
+    "sharpe_ratio": 1.58,
     "alpha": 5.4,
     "beta": 0.79,
     "top_holdings": [
@@ -215,10 +215,7 @@
       "Lupin"
     ],
     "cio_rationale": "Direct sectoral vehicle capturing the multi-year secular bull run in Indian CDMO, API manufacturing, and formulations benefiting from China+1 outsourcing and specialty launches.",
-    "suitable_for": "Tactical thematic investors wanting focused participation in the pharmaceutical and CDMO supercycle.",
-    "nav": 690.16,
-    "nav_date": "10-Dec-2026",
-    "is_live_nav": true
+    "suitable_for": "Tactical thematic investors wanting focused participation in the pharmaceutical and CDMO supercycle."
   },
   {
     "id": "icici_infra",

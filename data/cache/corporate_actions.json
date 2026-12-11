@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10 18:02:39",
+  "timestamp": "2026-12-11 18:04:32",
   "dividends": [
     {
       "stock_name": "Patanjali Foods",
@@ -7,8 +7,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "11/12/2026",
       "dividend_amount": "\u20b91.25",
-      "cmp": "\u20b9394.55",
-      "estimated_yield": "0.32%",
+      "cmp": "\u20b9333.50",
+      "estimated_yield": "0.37%",
       "announcement_date": "26/11/2026"
     },
     {
@@ -17,8 +17,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "11/12/2026",
       "dividend_amount": "\u20b91.25",
-      "cmp": "\u20b9125.72",
-      "estimated_yield": "0.99%",
+      "cmp": "\u20b9123.60",
+      "estimated_yield": "1.01%",
       "announcement_date": "04/12/2026"
     },
     {
@@ -27,46 +27,30 @@
       "event_type": "Dividend - Final",
       "ex_date": "23/12/2026",
       "dividend_amount": "\u20b91.60",
-      "cmp": "\u20b9237.00",
-      "estimated_yield": "0.68%",
+      "cmp": "\u20b9243.15",
+      "estimated_yield": "0.66%",
       "announcement_date": "12/08/2026"
     }
   ],
   "earnings": [
     {
-      "date": "10 Dec",
-      "stock_name": "Vikas Lifecare",
-      "symbol": "VIKAS54265",
+      "date": "17 Nov",
+      "stock_name": "Core4 Engineers",
+      "symbol": "CORE4",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b91.16",
-      "market_cap": "\u20b9215.49 Cr"
+      "ltp": "\u20b982.90",
+      "market_cap": "\u20b9171 Cr"
     },
     {
-      "date": "10 Dec",
-      "stock_name": "Dipna Pharmachem",
-      "symbol": "DP14",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b94.42",
-      "market_cap": "\u20b911.62 Cr"
+      "date": "18 Nov",
+      "stock_name": "Tata Consumer Products",
+      "symbol": "TATACONSUM",
+      "result_type": "Board Meeting / Results",
+      "ltp": "\u20b9942.50",
+      "market_cap": "\u20b987,500 Cr"
     }
   ],
   "splits_and_actions": [
-    {
-      "stock_name": "S P Apparels",
-      "symbol": "A09",
-      "action_type": "Stock Split",
-      "ex_date": "10/12/2026",
-      "ratio": "10:2",
-      "announcement_date": "11/08/2026"
-    },
-    {
-      "stock_name": "Kapston Service",
-      "symbol": "KFM",
-      "action_type": "Stock Split",
-      "ex_date": "10/12/2026",
-      "ratio": "5:1",
-      "announcement_date": "20/10/2026"
-    },
     {
       "stock_name": "JOJO",
       "symbol": "TP09",
@@ -74,6 +58,14 @@
       "ex_date": "11/12/2026",
       "ratio": "5:1",
       "announcement_date": "26/10/2026"
+    },
+    {
+      "stock_name": "Mittal Life Sty",
+      "symbol": "MLS",
+      "action_type": "Stock Split",
+      "ex_date": "15/12/2026",
+      "ratio": "1:10",
+      "announcement_date": "25/06/2026"
     },
     {
       "stock_name": "Bosch",
@@ -84,5 +76,5 @@
       "announcement_date": "06/11/2026"
     }
   ],
-  "total_events": 9
+  "total_events": 8
 }
