@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11 15:31:51",
+  "timestamp": "2026-12-11 15:36:04",
   "top_gainers": [
     {
       "symbol": "SWIGGY",
@@ -10,7 +10,7 @@
       "change_val": "24.20",
       "high": "219.72",
       "low": "191.50",
-      "volume": "10,167"
+      "volume": "23,030"
     },
     {
       "symbol": "CRAFTSMAN",
@@ -54,7 +54,7 @@
       "change_val": "9.60",
       "high": "204.39",
       "low": "190.40",
-      "volume": "28,944"
+      "volume": "29,705"
     },
     {
       "symbol": "JUBLPHARMA",
@@ -98,7 +98,7 @@
       "change_val": "163.00",
       "high": "4,493.70",
       "low": "4,272.60",
-      "volume": "6,093"
+      "volume": "6,238"
     },
     {
       "symbol": "SWANCORP",
@@ -153,7 +153,7 @@
       "change_val": "8.20",
       "high": "269.90",
       "low": "253.85",
-      "volume": "174,553"
+      "volume": "199,495"
     },
     {
       "symbol": "JSWENERGY",
@@ -164,7 +164,7 @@
       "change_val": "15.10",
       "high": "496.50",
       "low": "460.00",
-      "volume": "13,118"
+      "volume": "9,338"
     }
   ],
   "top_losers": [
@@ -177,7 +177,7 @@
       "change_val": "-242.90",
       "high": "1,575.90",
       "low": "1,342.80",
-      "volume": "0"
+      "volume": "35,892"
     },
     {
       "symbol": "PATANJALI",
@@ -188,7 +188,7 @@
       "change_val": "-60.15",
       "high": "397.40",
       "low": "322.75",
-      "volume": "0"
+      "volume": "26,248"
     },
     {
       "symbol": "TRIDENT",
@@ -210,7 +210,7 @@
       "change_val": "-182.90",
       "high": "4,200.00",
       "low": "4,090.00",
-      "volume": "0"
+      "volume": "16,020"
     },
     {
       "symbol": "WELCORP",
@@ -246,17 +246,6 @@
       "volume": "612,017"
     },
     {
-      "symbol": "APARINDS",
-      "name": "Apar Ind",
-      "price": "\u20b914,738.00",
-      "price_raw": "14738.00",
-      "change_pct": "-3.50%",
-      "change_val": "-534.00",
-      "high": "15,201.00",
-      "low": "14,685.00",
-      "volume": "0"
-    },
-    {
       "symbol": "FIVESTAR",
       "name": "Five-Star Busin",
       "price": "\u20b9356.00",
@@ -268,6 +257,17 @@
       "volume": "1,771,293"
     },
     {
+      "symbol": "APARINDS",
+      "name": "Apar Ind",
+      "price": "\u20b914,738.00",
+      "price_raw": "14738.00",
+      "change_pct": "-3.50%",
+      "change_val": "-534.00",
+      "high": "15,201.00",
+      "low": "14,685.00",
+      "volume": "467"
+    },
+    {
       "symbol": "POWERINDIA",
       "name": "Hitachi Energy",
       "price": "\u20b930,530.00",
@@ -276,7 +276,7 @@
       "change_val": "-1,020.00",
       "high": "30,870.00",
       "low": "30,070.00",
-      "volume": "0"
+      "volume": "1,443"
     },
     {
       "symbol": "CPPLUS",
@@ -301,17 +301,6 @@
       "volume": "3,912,507"
     },
     {
-      "symbol": "MUTHOOTFIN",
-      "name": "Muthoot Finance",
-      "price": "\u20b92,489.00",
-      "price_raw": "2489.00",
-      "change_pct": "-3.05%",
-      "change_val": "-78.30",
-      "high": "2,512.70",
-      "low": "2,463.60",
-      "volume": "0"
-    },
-    {
       "symbol": "KPITTECH",
       "name": "KPIT Tech",
       "price": "\u20b9558.70",
@@ -320,7 +309,18 @@
       "change_val": "-17.60",
       "high": "573.50",
       "low": "558.65",
-      "volume": "0"
+      "volume": "4,044"
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "name": "Muthoot Finance",
+      "price": "\u20b92,489.00",
+      "price_raw": "2489.00",
+      "change_pct": "-3.05%",
+      "change_val": "-78.30",
+      "high": "2,512.70",
+      "low": "2,463.60",
+      "volume": "13,067"
     },
     {
       "symbol": "DRREDDY",
@@ -331,7 +331,7 @@
       "change_val": "-42.10",
       "high": "1,420.10",
       "low": "1,366.80",
-      "volume": "0"
+      "volume": "86,134"
     }
   ]
 }
