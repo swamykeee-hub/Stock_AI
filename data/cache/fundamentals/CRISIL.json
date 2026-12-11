@@ -6,25 +6,25 @@
   "inflection_score": 5.3,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "28577",
-    "current_price": "3908",
-    "stock_pe": "48.8",
+    "market_cap_cr": "28301",
+    "current_price": "3870",
+    "stock_pe": "48.4",
     "book_value": "280",
-    "dividend_yield_pct": "0.92",
+    "dividend_yield_pct": "0.93",
     "roce_pct": "31.9",
     "roe_pct": "30.2",
     "debt_to_equity": "0.14",
     "face_value": "1",
-    "pb_ratio": "13.96",
-    "market_cap_num": 28577.0,
-    "current_price_num": 3908.0,
-    "pe_num": 48.8,
+    "pb_ratio": "13.82",
+    "market_cap_num": 28301.0,
+    "current_price_num": 3870.0,
+    "pe_num": 48.4,
     "book_value_num": 280.0,
     "roce_num": 31.9,
     "roe_num": 30.2,
-    "pb_num": 13.96,
-    "peg_ratio": "2.87",
-    "peg_num": 2.87
+    "pb_num": 13.82,
+    "peg_ratio": "2.85",
+    "peg_num": 2.85
   },
   "ranges": {
     "sales_cagr_3y": 8.0,
@@ -81,7 +81,7 @@
     "Company has a good return on equity (ROE) track record: 3 Years ROE 37.5%"
   ],
   "red_flags": [
-    "Stock is trading at 13.9 times its book value",
+    "Stock is trading at 13.8 times its book value",
     "Tax rate seems low",
     "Earnings include an other income of Rs.532 Cr."
   ]

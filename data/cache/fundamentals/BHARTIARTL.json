@@ -6,23 +6,23 @@
   "inflection_score": 9.7,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "1263022",
-    "current_price": "2024",
-    "stock_pe": "61.2",
+    "market_cap_cr": "1239772",
+    "current_price": "1986",
+    "stock_pe": "60.1",
     "book_value": "300",
-    "dividend_yield_pct": "1.18",
+    "dividend_yield_pct": "1.21",
     "roce_pct": "12.7",
     "roe_pct": "10.7",
     "debt_to_equity": "0.76",
     "face_value": "5",
-    "pb_ratio": "6.75",
-    "market_cap_num": 1263022.0,
-    "current_price_num": 2024.0,
-    "pe_num": 61.2,
+    "pb_ratio": "6.62",
+    "market_cap_num": 1239772.0,
+    "current_price_num": 1986.0,
+    "pe_num": 60.1,
     "book_value_num": 300.0,
     "roce_num": 12.7,
     "roe_num": 10.7,
-    "pb_num": 6.75,
+    "pb_num": 6.62,
     "peg_ratio": "0.26",
     "peg_num": 0.26
   },
@@ -35,7 +35,7 @@
     "profit_growth_ttm": -15.0,
     "roe_3y": 10.0,
     "roe_5y": 6.0,
-    "price_cagr_3y": 27.0,
+    "price_cagr_3y": 26.0,
     "price_cagr_5y": 23.0
   },
   "inflection": {
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 0.76x)",
-    "Stock is trading at 6.76 times its book value",
+    "Stock is trading at 6.66 times its book value",
     "Company has a low return on equity of 9.88% over last 3 years.",
     "Promoter holding has decreased over last 3 years: -4.68%"
   ]

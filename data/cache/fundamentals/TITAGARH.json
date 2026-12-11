@@ -6,25 +6,25 @@
   "inflection_score": 9.5,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "9719",
-    "current_price": "722",
-    "stock_pe": "40.6",
+    "market_cap_cr": "9598",
+    "current_price": "713",
+    "stock_pe": "40.1",
     "book_value": "193",
     "dividend_yield_pct": "0.14",
     "roce_pct": "12.1",
     "roe_pct": "7.86",
     "debt_to_equity": "0.33",
     "face_value": "2",
-    "pb_ratio": "3.74",
-    "market_cap_num": 9719.0,
-    "current_price_num": 722.0,
-    "pe_num": 40.6,
+    "pb_ratio": "3.69",
+    "market_cap_num": 9598.0,
+    "current_price_num": 713.0,
+    "pe_num": 40.1,
     "book_value_num": 193.0,
     "roce_num": 12.1,
     "roe_num": 7.86,
-    "pb_num": 3.74,
-    "peg_ratio": "1.19",
-    "peg_num": 1.19
+    "pb_num": 3.69,
+    "peg_ratio": "1.18",
+    "peg_num": 1.18
   },
   "ranges": {
     "sales_cagr_3y": 4.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": -13.0,
     "roe_3y": 12.0,
     "roe_5y": 11.0,
-    "price_cagr_3y": -12.0,
+    "price_cagr_3y": -11.0,
     "price_cagr_5y": 51.0
   },
   "inflection": {
@@ -77,7 +77,7 @@
     "Cash Generative Profits (CFO/EBITDA: 103%)",
     "Sharp Margin Inflection (OPM +300 bps YoY)",
     "Smart Money Accumulation (FII+DII +5.0% over 4Q)",
-    "Reasonable GARP Multiple (PEG: 1.19x)",
+    "Reasonable GARP Multiple (PEG: 1.18x)",
     "Company's median sales growth is 25.3% of last 10 years"
   ],
   "red_flags": [

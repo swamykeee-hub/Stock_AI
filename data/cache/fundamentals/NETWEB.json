@@ -1,39 +1,41 @@
 {
   "schema_version": 3,
-  "is_consolidated": true,
-  "score": 7.5,
-  "quality_score": 6.7,
+  "is_consolidated": false,
+  "score": 9.6,
+  "quality_score": 10.0,
   "inflection_score": 10.0,
-  "valuation_score": 5.0,
+  "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "\u20b9 Cr.",
-    "current_price": "\u20b9",
-    "stock_pe": "",
-    "book_value": "\u20b9",
-    "dividend_yield_pct": "%",
-    "roce_pct": "%",
-    "roe_pct": "%",
+    "market_cap_cr": "25568",
+    "current_price": "4301",
+    "stock_pe": "69.9",
+    "book_value": "354",
+    "dividend_yield_pct": "0.07",
+    "roce_pct": "37.5",
+    "roe_pct": "32.8",
     "debt_to_equity": "0.16",
-    "face_value": "\u20b9",
-    "pb_ratio": "N/A",
-    "market_cap_num": null,
-    "current_price_num": null,
-    "pe_num": null,
-    "book_value_num": null,
-    "roce_num": null,
-    "roe_num": null,
-    "peg_ratio": "N/A"
+    "face_value": "2",
+    "pb_ratio": "12.15",
+    "market_cap_num": 25568.0,
+    "current_price_num": 4301.0,
+    "pe_num": 69.9,
+    "book_value_num": 354.0,
+    "roce_num": 37.5,
+    "roe_num": 32.8,
+    "pb_num": 12.15,
+    "peg_ratio": "0.20",
+    "peg_num": 0.2
   },
   "ranges": {
-    "sales_cagr_3y": null,
-    "sales_cagr_5y": null,
-    "sales_growth_ttm": null,
-    "profit_cagr_3y": null,
-    "profit_cagr_5y": null,
-    "profit_growth_ttm": null,
-    "roe_3y": null,
-    "roe_5y": null,
-    "price_cagr_3y": null,
+    "sales_cagr_3y": 70.0,
+    "sales_cagr_5y": 73.0,
+    "sales_growth_ttm": 175.0,
+    "profit_cagr_3y": 64.0,
+    "profit_cagr_5y": 90.0,
+    "profit_growth_ttm": 173.0,
+    "roe_3y": 29.0,
+    "roe_5y": 32.0,
+    "price_cagr_3y": 54.0,
     "price_cagr_5y": null
   },
   "inflection": {
@@ -72,13 +74,14 @@
     "public_4q_delta_pct": 4.52
   },
   "strengths": [
+    "Elite Capital Efficiency (ROCE: 37.5%)",
+    "Superior ROE: 32.8%",
     "Fortress Balance Sheet (D/E: 0.16x)",
     "Cash Generative Profits (CFO/EBITDA: 84%)",
-    "Explosive Quarterly PAT Surge (+341.9% YoY)",
-    "Smart Money Accumulation (FII+DII +2.3% over 4Q)",
-    "Expanding ROCE Efficiency (+5.0% YoY)"
+    "Explosive Quarterly PAT Surge (+341.9% YoY)"
   ],
   "red_flags": [
-    "Standard market & execution risks apply"
+    "Stock is trading at 12.4 times its book value",
+    "Promoter holding has decreased over last quarter: -2.82%"
   ]
 }

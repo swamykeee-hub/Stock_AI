@@ -6,25 +6,25 @@
   "inflection_score": 5.3,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "91907",
-    "current_price": "898",
-    "stock_pe": "58.6",
+    "market_cap_cr": "91441",
+    "current_price": "893",
+    "stock_pe": "58.3",
     "book_value": "73.5",
     "dividend_yield_pct": "2.24",
     "roce_pct": "20.3",
     "roe_pct": "18.7",
     "debt_to_equity": "0.46",
     "face_value": "1",
-    "pb_ratio": "12.22",
-    "market_cap_num": 91907.0,
-    "current_price_num": 898.0,
-    "pe_num": 58.6,
+    "pb_ratio": "12.15",
+    "market_cap_num": 91441.0,
+    "current_price_num": 893.0,
+    "pe_num": 58.3,
     "book_value_num": 73.5,
     "roce_num": 20.3,
     "roe_num": 18.7,
-    "pb_num": 12.22,
-    "peg_ratio": "2.93",
-    "peg_num": 2.93
+    "pb_num": 12.15,
+    "peg_ratio": "2.92",
+    "peg_num": 2.92
   },
   "ranges": {
     "sales_cagr_3y": 7.0,
@@ -80,7 +80,7 @@
     "Company has been maintaining a healthy dividend payout of 187%"
   ],
   "red_flags": [
-    "Stock is trading at 12.2 times its book value",
+    "Stock is trading at 12.1 times its book value",
     "The company has delivered a poor sales growth of 8.66% over past five years.",
     "Promoter holding has decreased over last 3 years: -10.2%"
   ]

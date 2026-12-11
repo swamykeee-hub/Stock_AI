@@ -6,23 +6,23 @@
   "inflection_score": 5.6,
   "valuation_score": 3.8,
   "metrics": {
-    "market_cap_cr": "20471",
-    "current_price": "2458",
-    "stock_pe": "125",
+    "market_cap_cr": "19854",
+    "current_price": "2384",
+    "stock_pe": "122",
     "book_value": "345",
-    "dividend_yield_pct": "0.7",
+    "dividend_yield_pct": "0.72",
     "roce_pct": "7.66",
     "roe_pct": "4.85",
     "debt_to_equity": "0.22",
     "face_value": "5",
-    "pb_ratio": "7.12",
-    "market_cap_num": 20471.0,
-    "current_price_num": 2458.0,
-    "pe_num": 125.0,
+    "pb_ratio": "6.91",
+    "market_cap_num": 19854.0,
+    "current_price_num": 2384.0,
+    "pe_num": 122.0,
     "book_value_num": 345.0,
     "roce_num": 7.66,
     "roe_num": 4.85,
-    "pb_num": 7.12,
+    "pb_num": 6.91,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -34,7 +34,7 @@
     "profit_growth_ttm": -45.0,
     "roe_3y": 9.0,
     "roe_5y": 8.0,
-    "price_cagr_3y": 26.0,
+    "price_cagr_3y": 24.0,
     "price_cagr_5y": 25.0
   },
   "inflection": {
@@ -82,7 +82,7 @@
   "red_flags": [
     "Sub-par ROCE (7.7%)",
     "Quarterly Earnings Contraction (-31.2% YoY)",
-    "High Multiple Without Acceleration (P/E: 125.0x)",
-    "Stock is trading at 7.08 times its book value"
+    "High Multiple Without Acceleration (P/E: 122.0x)",
+    "Stock is trading at 6.99 times its book value"
   ]
 }

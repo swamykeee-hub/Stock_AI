@@ -6,25 +6,25 @@
   "inflection_score": 7.3,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "26687",
-    "current_price": "1423",
-    "stock_pe": "198",
+    "market_cap_cr": "26210",
+    "current_price": "1397",
+    "stock_pe": "194",
     "book_value": "418",
-    "dividend_yield_pct": "0.63",
+    "dividend_yield_pct": "0.64",
     "roce_pct": "2.07",
     "roe_pct": "1.75",
     "debt_to_equity": "0.03",
     "face_value": "2",
-    "pb_ratio": "3.40",
-    "market_cap_num": 26687.0,
-    "current_price_num": 1423.0,
-    "pe_num": 198.0,
+    "pb_ratio": "3.34",
+    "market_cap_num": 26210.0,
+    "current_price_num": 1397.0,
+    "pe_num": 194.0,
     "book_value_num": 418.0,
     "roce_num": 2.07,
     "roe_num": 1.75,
-    "pb_num": 3.4,
-    "peg_ratio": "27.89",
-    "peg_num": 27.89
+    "pb_num": 3.34,
+    "peg_ratio": "27.32",
+    "peg_num": 27.32
   },
   "ranges": {
     "sales_cagr_3y": 40.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 3.0,
     "roe_3y": 2.0,
     "roe_5y": 2.0,
-    "price_cagr_3y": -15.0,
+    "price_cagr_3y": -16.0,
     "price_cagr_5y": -6.0
   },
   "inflection": {
@@ -82,8 +82,8 @@
   ],
   "red_flags": [
     "Sub-par ROCE (2.1%)",
-    "Expensive Valuation vs Growth (PEG: 27.89x)",
-    "Stock is trading at 3.40 times its book value",
+    "Expensive Valuation vs Growth (PEG: 27.32x)",
+    "Stock is trading at 3.35 times its book value",
     "Tax rate seems low"
   ]
 }

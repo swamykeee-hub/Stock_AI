@@ -6,25 +6,25 @@
   "inflection_score": 7.2,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "22442",
-    "current_price": "2984",
-    "stock_pe": "51.5",
+    "market_cap_cr": "22285",
+    "current_price": "2963",
+    "stock_pe": "51.1",
     "book_value": "423",
     "dividend_yield_pct": "0.08",
     "roce_pct": "18.3",
     "roe_pct": "13.7",
     "debt_to_equity": "0.00",
     "face_value": "10",
-    "pb_ratio": "7.05",
-    "market_cap_num": 22442.0,
-    "current_price_num": 2984.0,
-    "pe_num": 51.5,
+    "pb_ratio": "7.00",
+    "market_cap_num": 22285.0,
+    "current_price_num": 2963.0,
+    "pe_num": 51.1,
     "book_value_num": 423.0,
     "roce_num": 18.3,
     "roe_num": 13.7,
-    "pb_num": 7.05,
-    "peg_ratio": "1.70",
-    "peg_num": 1.7
+    "pb_num": 7.0,
+    "peg_ratio": "1.69",
+    "peg_num": 1.69
   },
   "ranges": {
     "sales_cagr_3y": 7.0,
@@ -78,10 +78,10 @@
     "Fortress Balance Sheet (D/E: 0.00x)",
     "Cash Generative Profits (CFO/EBITDA: 94%)",
     "Capex Capacity Runway Active (CWIP: \u20b9192 Cr)",
-    "Reasonable GARP Multiple (PEG: 1.70x)"
+    "Reasonable GARP Multiple (PEG: 1.69x)"
   ],
   "red_flags": [
-    "Stock is trading at 7.05 times its book value",
+    "Stock is trading at 7.06 times its book value",
     "Promoter holding has decreased over last 3 years: -6.65%"
   ]
 }

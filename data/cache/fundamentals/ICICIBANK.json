@@ -6,25 +6,25 @@
   "inflection_score": 7.6,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "1198808",
-    "current_price": "1668",
-    "stock_pe": "20.3",
+    "market_cap_cr": "1186051",
+    "current_price": "1650",
+    "stock_pe": "20.1",
     "book_value": "540",
     "dividend_yield_pct": "0.72",
     "roce_pct": "7.18",
     "roe_pct": "15.9",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "3.09",
-    "market_cap_num": 1198808.0,
-    "current_price_num": 1668.0,
-    "pe_num": 20.3,
+    "pb_ratio": "3.06",
+    "market_cap_num": 1186051.0,
+    "current_price_num": 1650.0,
+    "pe_num": 20.1,
     "book_value_num": 540.0,
     "roce_num": 7.18,
     "roe_num": 15.9,
-    "pb_num": 3.09,
-    "peg_ratio": "0.95",
-    "peg_num": 0.95
+    "pb_num": 3.06,
+    "peg_ratio": "0.94",
+    "peg_num": 0.94
   },
   "ranges": {
     "sales_cagr_3y": 17.0,
@@ -75,12 +75,12 @@
   },
   "strengths": [
     "Expanding Operating Margins (+200 bps)",
-    "Deep GARP Value (PEG: 0.95x)"
+    "Deep GARP Value (PEG: 0.94x)"
   ],
   "red_flags": [
     "Sub-par ROCE (7.2%)",
     "Institutional Distribution (FII+DII -14.2% over 4Q)",
-    "Stock is trading at 3.08 times its book value",
+    "Stock is trading at 3.07 times its book value",
     "Company has low interest coverage ratio."
   ]
 }

@@ -6,25 +6,25 @@
   "inflection_score": 6.4,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "12174",
-    "current_price": "128",
-    "stock_pe": "91.2",
+    "market_cap_cr": "12084",
+    "current_price": "127",
+    "stock_pe": "90.5",
     "book_value": "17.2",
-    "dividend_yield_pct": "0.32",
+    "dividend_yield_pct": "0.31",
     "roce_pct": "8.35",
     "roe_pct": "8.11",
     "debt_to_equity": "0.15",
     "face_value": "10",
-    "pb_ratio": "7.44",
-    "market_cap_num": 12174.0,
-    "current_price_num": 128.0,
-    "pe_num": 91.2,
+    "pb_ratio": "7.38",
+    "market_cap_num": 12084.0,
+    "current_price_num": 127.0,
+    "pe_num": 90.5,
     "book_value_num": 17.2,
     "roce_num": 8.35,
     "roe_num": 8.11,
-    "pb_num": 7.44,
-    "peg_ratio": "7.60",
-    "peg_num": 7.6
+    "pb_num": 7.38,
+    "peg_ratio": "7.54",
+    "peg_num": 7.54
   },
   "ranges": {
     "sales_cagr_3y": 11.0,
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Sub-par ROCE (8.3%)",
-    "Expensive Valuation vs Growth (PEG: 7.60x)",
+    "Expensive Valuation vs Growth (PEG: 7.54x)",
     "Stock is trading at 7.43 times its book value",
     "The company has delivered a poor sales growth of 4.55% over past five years."
   ]

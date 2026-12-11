@@ -6,23 +6,23 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "28010",
-    "current_price": "183",
-    "stock_pe": "41.1",
+    "market_cap_cr": "27581",
+    "current_price": "180",
+    "stock_pe": "40.5",
     "book_value": "34.9",
     "dividend_yield_pct": "0.11",
     "roce_pct": "9.18",
     "roe_pct": "5.86",
     "debt_to_equity": "0.32",
     "face_value": "1",
-    "pb_ratio": "5.24",
-    "market_cap_num": 28010.0,
-    "current_price_num": 183.0,
-    "pe_num": 41.1,
+    "pb_ratio": "5.16",
+    "market_cap_num": 27581.0,
+    "current_price_num": 180.0,
+    "pe_num": 40.5,
     "book_value_num": 34.9,
     "roce_num": 9.18,
     "roe_num": 5.86,
-    "pb_num": 5.24,
+    "pb_num": 5.16,
     "peg_ratio": "0.02",
     "peg_num": 0.02
   },
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 2625.0,
     "roe_3y": 7.0,
     "roe_5y": 8.0,
-    "price_cagr_3y": 38.0,
+    "price_cagr_3y": 40.0,
     "price_cagr_5y": 16.0
   },
   "inflection": {
@@ -82,7 +82,7 @@
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -0.21x)",
-    "Stock is trading at 5.19 times its book value",
+    "Stock is trading at 5.32 times its book value",
     "The company has delivered a poor sales growth of 1.97% over past five years.",
     "Company has a low return on equity of 6.52% over last 3 years."
   ]

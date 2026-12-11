@@ -6,8 +6,8 @@
   "inflection_score": 9.9,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "49952",
-    "current_price": "182",
+    "market_cap_cr": "53660",
+    "current_price": "194",
     "stock_pe": "",
     "book_value": "61.5",
     "dividend_yield_pct": "0",
@@ -15,14 +15,14 @@
     "roe_pct": "-29.1",
     "debt_to_equity": "0.15",
     "face_value": "1",
-    "pb_ratio": "2.96",
-    "market_cap_num": 49952.0,
-    "current_price_num": 182.0,
+    "pb_ratio": "3.15",
+    "market_cap_num": 53660.0,
+    "current_price_num": 194.0,
     "pe_num": null,
     "book_value_num": 61.5,
     "roce_num": -24.1,
     "roe_num": -29.1,
-    "pb_num": 2.96,
+    "pb_num": 3.15,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -81,7 +81,7 @@
   ],
   "red_flags": [
     "Sub-par ROCE (-24.1%)",
-    "Stock is trading at 2.97 times its book value",
+    "Stock is trading at 3.14 times its book value",
     "Company has low interest coverage ratio.",
     "Debtor days have increased from 51.5 to 64.1 days."
   ]

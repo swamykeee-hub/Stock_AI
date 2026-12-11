@@ -6,25 +6,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "21190",
-    "current_price": "300",
-    "stock_pe": "30.7",
+    "market_cap_cr": "20783",
+    "current_price": "294",
+    "stock_pe": "30.1",
     "book_value": "39",
-    "dividend_yield_pct": "1.84",
+    "dividend_yield_pct": "1.87",
     "roce_pct": "21.1",
     "roe_pct": "20.8",
     "debt_to_equity": "0.36",
     "face_value": "10",
-    "pb_ratio": "7.69",
-    "market_cap_num": 21190.0,
-    "current_price_num": 300.0,
-    "pe_num": 30.7,
+    "pb_ratio": "7.54",
+    "market_cap_num": 20783.0,
+    "current_price_num": 294.0,
+    "pe_num": 30.1,
     "book_value_num": 39.0,
     "roce_num": 21.1,
     "roe_num": 20.8,
-    "pb_num": 7.69,
-    "peg_ratio": "0.30",
-    "peg_num": 0.3
+    "pb_num": 7.54,
+    "peg_ratio": "0.29",
+    "peg_num": 0.29
   },
   "ranges": {
     "sales_cagr_3y": 28.0,
@@ -81,7 +81,7 @@
     "Explosive Quarterly PAT Surge (+103.1% YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 7.65 times its book value",
+    "Stock is trading at 7.56 times its book value",
     "Contingent liabilities of Rs.6,405 Cr.",
     "Company has high debtors of 152 days."
   ]
