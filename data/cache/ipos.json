@@ -115,7 +115,7 @@
     "issue_size_cr": "55.08",
     "gmp_inr": "\u20b92.00",
     "gmp_pct": 1.9,
-    "subscription_total": "0.73x",
+    "subscription_total": "0.75x",
     "verdict": "\u2139\ufe0f CAUTIOUS / LONG TERM ONLY",
     "analysis": "Dates: 9 Dec 2026 \u2013 11 Dec 2026 \u2022 Est. Listing: \u20b9108 (+1.9%)"
   },
@@ -130,7 +130,7 @@
     "issue_size_cr": "27.80",
     "gmp_inr": "\u20b911.00",
     "gmp_pct": 13.6,
-    "subscription_total": "0.71x",
+    "subscription_total": "0.80x",
     "verdict": "\u2139\ufe0f CAUTIOUS / LONG TERM ONLY",
     "analysis": "Dates: 9 Dec 2026 \u2013 11 Dec 2026 \u2022 Est. Listing: \u20b992 (+13.6%)"
   },
@@ -205,7 +205,7 @@
     "issue_size_cr": "72.08",
     "gmp_inr": "\u20b910.00",
     "gmp_pct": 5.6,
-    "subscription_total": "0.00x",
+    "subscription_total": "0.01x",
     "verdict": "\u2139\ufe0f CAUTIOUS / LONG TERM ONLY",
     "analysis": "Dates: 11 Dec 2026 \u2013 15 Dec 2026 \u2022 Est. Listing: \u20b9188 (+5.6%)"
   },
@@ -450,21 +450,6 @@
     "analysis": "Issued at \u20b9473.0, debuted at \u20b9480.0 (+1.5% listing return)."
   },
   {
-    "name": "Vishwas Refoils & Consumer",
-    "category": "BSE SME",
-    "sector": "Recently Listed",
-    "status": "Recently Listed",
-    "issue_period": "Recently Listed",
-    "price_band": "\u20b990.00",
-    "lot_size": "Standard",
-    "issue_size_cr": "Completed",
-    "gmp_inr": "\u20b92",
-    "gmp_pct": 6.7,
-    "subscription_total": "Listed @ \u20b996.00 (+6.7%)",
-    "verdict": "\u2705 POSITIVE LISTING",
-    "analysis": "Issued at \u20b990.0, debuted at \u20b996.0 (+6.7% listing return)."
-  },
-  {
     "name": "Encube Ethicals",
     "category": "Mainboard",
     "sector": "Recently Listed",
@@ -478,6 +463,21 @@
     "subscription_total": "Listed @ \u20b9945.00 (+43.8%)",
     "verdict": "\u2705 POSITIVE LISTING",
     "analysis": "Issued at \u20b9657.0, debuted at \u20b9945.0 (+43.8% listing return)."
+  },
+  {
+    "name": "Vishwas Refoils & Consumer",
+    "category": "BSE SME",
+    "sector": "Recently Listed",
+    "status": "Recently Listed",
+    "issue_period": "Recently Listed",
+    "price_band": "\u20b990.00",
+    "lot_size": "Standard",
+    "issue_size_cr": "Completed",
+    "gmp_inr": "\u20b92",
+    "gmp_pct": 6.7,
+    "subscription_total": "Listed @ \u20b996.00 (+6.7%)",
+    "verdict": "\u2705 POSITIVE LISTING",
+    "analysis": "Issued at \u20b990.0, debuted at \u20b996.0 (+6.7% listing return)."
   },
   {
     "name": "Monomark Engineering",
