@@ -1,5 +1,24 @@
 [
   {
+    "symbol": "PERSISTENT",
+    "setup_name": "VCP Breakout",
+    "source": "BullishScanner",
+    "entry_date": "2026-12-17",
+    "entry_price": 6202.0,
+    "target_1": 6946.24,
+    "stop_loss": 5891.3,
+    "peak_price": 6280.0,
+    "trough_price": 6165.5,
+    "cmp": 6195.0,
+    "conviction_score": 9.0,
+    "gain_pct": "-0.1%",
+    "status": "ACTIVE",
+    "sector": "Information Technology",
+    "benchmark_entry": 25660.25,
+    "benchmark_cmp": 25660.25,
+    "alpha_vs_nifty_pct": -0.11
+  },
+  {
     "symbol": "FSL",
     "setup_name": "Laurus-Type Inflection",
     "source": "BullishScanner",
@@ -28,14 +47,14 @@
     "stop_loss": 3189.34,
     "peak_price": 3394.4,
     "trough_price": 3214.4,
-    "cmp": 3306.1,
+    "cmp": 3329.7,
     "conviction_score": 9.3,
-    "gain_pct": "-0.7%",
+    "gain_pct": "+0.0%",
     "status": "ACTIVE",
     "sector": "Healthcare",
     "benchmark_entry": 25670.0,
-    "benchmark_cmp": 25921.8,
-    "alpha_vs_nifty_pct": -1.69
+    "benchmark_cmp": 25660.25,
+    "alpha_vs_nifty_pct": 0.04
   },
   {
     "symbol": "SAILIFE",
@@ -514,14 +533,14 @@
     "stop_loss": 1363.09,
     "peak_price": 1543.4,
     "trough_price": 1408.0,
-    "cmp": 1481.6,
+    "cmp": 1533.5,
     "conviction_score": 9.1,
-    "gain_pct": "-2.6%",
+    "gain_pct": "+0.8%",
     "status": "ACTIVE",
     "sector": "Healthcare",
     "benchmark_entry": 25922.45,
-    "benchmark_cmp": 25921.8,
-    "alpha_vs_nifty_pct": -2.58
+    "benchmark_cmp": 25660.25,
+    "alpha_vs_nifty_pct": 1.84
   },
   {
     "symbol": "SOLARINDS",
