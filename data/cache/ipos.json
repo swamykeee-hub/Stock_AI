@@ -85,7 +85,7 @@
     "issue_size_cr": "16.18",
     "gmp_inr": "\u20b98.00",
     "gmp_pct": 10.4,
-    "subscription_total": "3.13x",
+    "subscription_total": "14.17x",
     "verdict": "\u2139\ufe0f CAUTIOUS / LONG TERM ONLY",
     "analysis": "Dates: 15 Dec 2026 \u2013 17 Dec 2026 \u2022 Est. Listing: \u20b985 (+10.4%)"
   },
@@ -160,7 +160,7 @@
     "issue_size_cr": "293.02",
     "gmp_inr": "\u20b95.00",
     "gmp_pct": 3.3,
-    "subscription_total": "Active",
+    "subscription_total": "0.12x",
     "verdict": "\u2139\ufe0f CAUTIOUS / LONG TERM ONLY",
     "analysis": "Dates: 17 Dec 2026 \u2013 21 Dec 2026 \u2022 Est. Listing: \u20b9158 (+3.3%)"
   },
@@ -175,7 +175,7 @@
     "issue_size_cr": "3672.80",
     "gmp_inr": "\u20b990.00",
     "gmp_pct": 21.2,
-    "subscription_total": "Active",
+    "subscription_total": "0.27x",
     "verdict": "\u2705 APPLY (Moderate Listing Gain)",
     "analysis": "Dates: 17 Dec 2026 \u2013 21 Dec 2026 \u2022 Est. Listing: \u20b9515 (+21.2%)"
   },
@@ -190,7 +190,7 @@
     "issue_size_cr": "418.00",
     "gmp_inr": "\u20b90.00",
     "gmp_pct": 0.0,
-    "subscription_total": "Active",
+    "subscription_total": "0.04x",
     "verdict": "\u23f8\ufe0f AVOID / WATCH SUBSCRIPTION",
     "analysis": "Dates: 17 Dec 2026 \u2013 21 Dec 2026 \u2022 Est. Listing: \u20b9268 (+0.0%)"
   },
@@ -384,10 +384,10 @@
     "lot_size": "Standard",
     "issue_size_cr": "Completed",
     "gmp_inr": "\u20b9102",
-    "gmp_pct": 25.6,
-    "subscription_total": "Listed @ \u20b9530.00 (+25.6%)",
-    "verdict": "\u2705 POSITIVE LISTING",
-    "analysis": "Issued at \u20b9422.0, debuted at \u20b9530.0 (+25.6% listing return)."
+    "gmp_pct": -100.0,
+    "subscription_total": "Listed",
+    "verdict": "\ud83d\udd34 DISCOUNT LISTING",
+    "analysis": "Issued at \u20b9422.0, debuted at \u20b90.0 (-100.0% listing return)."
   },
   {
     "name": "Social Worth Technologies",
@@ -399,10 +399,10 @@
     "lot_size": "Standard",
     "issue_size_cr": "Completed",
     "gmp_inr": "\u20b91",
-    "gmp_pct": -1.1,
-    "subscription_total": "Listed @ \u20b9177.00 (-1.1%)",
+    "gmp_pct": -100.0,
+    "subscription_total": "Listed",
     "verdict": "\ud83d\udd34 DISCOUNT LISTING",
-    "analysis": "Issued at \u20b9179.0, debuted at \u20b9177.0 (-1.1% listing return)."
+    "analysis": "Issued at \u20b9179.0, debuted at \u20b90.0 (-100.0% listing return)."
   },
   {
     "name": "Veritas Finance",
