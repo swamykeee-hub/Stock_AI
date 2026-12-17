@@ -6,24 +6,24 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "72632",
-    "current_price": "966",
-    "stock_pe": "213",
+    "market_cap_cr": "77488",
+    "current_price": "951",
+    "stock_pe": "228",
     "book_value": "\u20b9",
-    "dividend_yield_pct": "0.11",
+    "dividend_yield_pct": "0.1",
     "roce_pct": "12.4",
     "roe_pct": "22.3",
     "debt_to_equity": "N/A",
     "face_value": "10",
     "pb_ratio": "N/A",
-    "market_cap_num": 72632.0,
-    "current_price_num": 966.0,
-    "pe_num": 213.0,
+    "market_cap_num": 77488.0,
+    "current_price_num": 951.0,
+    "pe_num": 228.0,
     "book_value_num": null,
     "roce_num": 12.4,
     "roe_num": 22.3,
-    "peg_ratio": "4.03",
-    "peg_num": 4.03
+    "peg_ratio": "4.31",
+    "peg_num": 4.31
   },
   "ranges": {
     "sales_cagr_3y": 29.0,
@@ -35,7 +35,7 @@
     "roe_3y": 23.0,
     "roe_5y": null,
     "price_cagr_3y": 9.0,
-    "price_cagr_5y": 10.0
+    "price_cagr_5y": 12.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 24.4,
@@ -62,26 +62,27 @@
     "fcf_latest_cr": 713.0,
     "cfo_ebitda_pct": null,
     "cfo_to_pat_3y": -1.67,
-    "promoter_pct": 22.66,
-    "promoter_qoq_delta_pct": -0.08,
-    "promoter_4q_delta_pct": -0.16,
+    "promoter_pct": 20.91,
+    "promoter_qoq_delta_pct": -1.75,
+    "promoter_4q_delta_pct": -1.88,
     "promoter_pledge_pct": 0.0,
-    "fii_pct": 36.06,
-    "dii_pct": 32.84,
-    "inst_total_pct": 68.9,
-    "inst_4q_delta_pct": 2.49,
-    "public_4q_delta_pct": -2.33
+    "fii_pct": 35.55,
+    "dii_pct": 35.7,
+    "inst_total_pct": 71.25,
+    "inst_4q_delta_pct": 3.53,
+    "public_4q_delta_pct": -1.67
   },
   "strengths": [
     "Superior ROE: 22.3%",
     "Sharp Margin Inflection (OPM +700 bps YoY)",
     "Explosive Quarterly PAT Surge (+52.9% YoY)",
     "Multi-Year Profit Compounding (3Y CAGR: +49%)",
-    "Smart Money Accumulation (FII+DII +2.5% over 4Q)"
+    "Smart Money Accumulation (FII+DII +3.5% over 4Q)"
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -1.67x)",
     "Company has low interest coverage ratio.",
+    "Promoter holding has decreased over last quarter: -1.83%",
     "Earnings include an other income of Rs.612 Cr."
   ]
 }

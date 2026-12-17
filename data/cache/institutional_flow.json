@@ -1,17 +1,61 @@
 {
-  "timestamp": "2026-12-11 18:04:29",
+  "timestamp": "2026-12-17 09:25:06",
   "fii_dii_latest": {
-    "date": "2026-12-10",
-    "formatted_date": "Thu 10 Dec, 2026",
-    "fii_cash_net": "4,985.56",
-    "dii_cash_net": "3,944.39",
-    "fii_index_futures": "529.32",
-    "fii_index_options": "-12,111.93",
-    "fii_stock_futures": "-4,253.73",
-    "nifty_close": "25,719.45",
-    "nifty_change_pct": "-0.94"
+    "date": "2026-12-16",
+    "formatted_date": "Wed 16 Dec, 2026",
+    "fii_cash_net": "1,984.41",
+    "dii_cash_net": "-426.36",
+    "fii_index_futures": "-1,587.84",
+    "fii_index_options": "-11,333.41",
+    "fii_stock_futures": "-2,173.50",
+    "nifty_close": "25,666.70",
+    "nifty_change_pct": "-0.90"
   },
   "fii_dii_history": [
+    {
+      "date": "2026-12-16",
+      "formatted_date": "Wed 16 Dec, 2026",
+      "fii_cash_net": "1,984.41",
+      "dii_cash_net": "-426.36",
+      "fii_index_futures": "-1,587.84",
+      "fii_index_options": "-11,333.41",
+      "fii_stock_futures": "-2,173.50",
+      "nifty_close": "25,666.70",
+      "nifty_change_pct": "-0.90"
+    },
+    {
+      "date": "2026-12-15",
+      "formatted_date": "Tue 15 Dec, 2026",
+      "fii_cash_net": "1,068.20",
+      "dii_cash_net": "-2,475.95",
+      "fii_index_futures": "-143.46",
+      "fii_index_options": "-3,809.62",
+      "fii_stock_futures": "-815.86",
+      "nifty_close": "25,900.60",
+      "nifty_change_pct": "-0.12"
+    },
+    {
+      "date": "2026-12-14",
+      "formatted_date": "Mon 14 Dec, 2026",
+      "fii_cash_net": "1,741.99",
+      "dii_cash_net": "812.33",
+      "fii_index_futures": "-643.16",
+      "fii_index_options": "-17,127.19",
+      "fii_stock_futures": "-2,423.94",
+      "nifty_close": "25,931.50",
+      "nifty_change_pct": "0.04"
+    },
+    {
+      "date": "2026-12-11",
+      "formatted_date": "Fri 11 Dec, 2026",
+      "fii_cash_net": "-444.45",
+      "dii_cash_net": "1,272.32",
+      "fii_index_futures": "360.54",
+      "fii_index_options": "18,379.51",
+      "fii_stock_futures": "-2,234.23",
+      "nifty_close": "25,921.80",
+      "nifty_change_pct": "0.79"
+    },
     {
       "date": "2026-12-10",
       "formatted_date": "Thu 10 Dec, 2026",
@@ -132,60 +176,16 @@
       "fii_stock_futures": "1,901.65",
       "nifty_close": "25,884.50",
       "nifty_change_pct": "0.25"
-    },
-    {
-      "date": "2026-11-25",
-      "formatted_date": "Wed 25 Nov, 2026",
-      "fii_cash_net": "4,479.08",
-      "dii_cash_net": "4,018.72",
-      "fii_index_futures": "1,034.95",
-      "fii_index_options": "-11,939.94",
-      "fii_stock_futures": "3,706.76",
-      "nifty_close": "25,819.25",
-      "nifty_change_pct": "1.85"
-    },
-    {
-      "date": "2026-11-23",
-      "formatted_date": "Mon 23 Nov, 2026",
-      "fii_cash_net": "5,672.99",
-      "dii_cash_net": "-2,760.12",
-      "fii_index_futures": "-3,629.83",
-      "fii_index_options": "40,855.08",
-      "fii_stock_futures": "-5,444.91",
-      "nifty_close": "25,349.65",
-      "nifty_change_pct": "-1.75"
-    },
-    {
-      "date": "2026-11-20",
-      "formatted_date": "Fri 20 Nov, 2026",
-      "fii_cash_net": "10,308.42",
-      "dii_cash_net": "-4,859.80",
-      "fii_index_futures": "-369.75",
-      "fii_index_options": "6,765.91",
-      "fii_stock_futures": "770.37",
-      "nifty_close": "25,800.60",
-      "nifty_change_pct": "1.12"
-    },
-    {
-      "date": "2026-11-19",
-      "formatted_date": "Thu 19 Nov, 2026",
-      "fii_cash_net": "7,411.41",
-      "dii_cash_net": "-1,356.57",
-      "fii_index_futures": "507.20",
-      "fii_index_options": "7,983.14",
-      "fii_stock_futures": "2,346.80",
-      "nifty_close": "25,514.30",
-      "nifty_change_pct": "1.14"
     }
   ],
   "derivatives": {
-    "pcr": 1.23,
-    "total_call_oi": 2764443,
-    "total_put_oi": 3389830,
-    "max_pain_strike": 25900.0,
+    "pcr": 0.58,
+    "total_call_oi": 2987474,
+    "total_put_oi": 1746816,
+    "max_pain_strike": 25700.0,
     "status": "LIVE"
   },
-  "smart_money_sentiment": "BALANCED",
-  "sentiment_badge": "\ud83d\udd35 BALANCED / RANGE-BOUND",
-  "sentiment_rationale": "Nifty PCR is balanced at 1.23 around Max Pain strike (25900.0). Institutions active with FII 4,985.56 Cr and DII 3,944.39 Cr."
+  "smart_money_sentiment": "OVERSOLD_BOUNCE",
+  "sentiment_badge": "\ud83d\udfe1 OVERSOLD / REVERSAL WATCH",
+  "sentiment_rationale": "Nifty PCR is deeply oversold at 0.58. Call heavy positioning historically leads to sharp short-covering rallies once support holds."
 }

@@ -6,23 +6,23 @@
   "inflection_score": 3.2,
   "valuation_score": 3.8,
   "metrics": {
-    "market_cap_cr": "21863",
-    "current_price": "1148",
-    "stock_pe": "98",
+    "market_cap_cr": "20827",
+    "current_price": "1093",
+    "stock_pe": "93.4",
     "book_value": "207",
-    "dividend_yield_pct": "0.35",
+    "dividend_yield_pct": "0.37",
     "roce_pct": "10.5",
     "roe_pct": "6.92",
     "debt_to_equity": "0.12",
     "face_value": "1",
-    "pb_ratio": "5.55",
-    "market_cap_num": 21863.0,
-    "current_price_num": 1148.0,
-    "pe_num": 98.0,
+    "pb_ratio": "5.28",
+    "market_cap_num": 20827.0,
+    "current_price_num": 1093.0,
+    "pe_num": 93.4,
     "book_value_num": 207.0,
     "roce_num": 10.5,
     "roe_num": 6.92,
-    "pb_num": 5.55,
+    "pb_num": 5.28,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -34,8 +34,8 @@
     "profit_growth_ttm": -11.0,
     "roe_3y": 11.0,
     "roe_5y": 12.0,
-    "price_cagr_3y": -5.0,
-    "price_cagr_5y": 3.0
+    "price_cagr_3y": -3.0,
+    "price_cagr_5y": 4.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 13.0,
@@ -80,7 +80,7 @@
   ],
   "red_flags": [
     "Quarterly Earnings Contraction (-83.8% YoY)",
-    "High Multiple Without Acceleration (P/E: 98.0x)",
+    "High Multiple Without Acceleration (P/E: 93.4x)",
     "Company has a low return on equity of 10.8% over last 3 years."
   ]
 }

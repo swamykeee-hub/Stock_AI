@@ -6,25 +6,25 @@
   "inflection_score": 8.9,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "136391",
-    "current_price": "30600",
-    "stock_pe": "110",
+    "market_cap_cr": "141785",
+    "current_price": "31810",
+    "stock_pe": "114",
     "book_value": "1291",
     "dividend_yield_pct": "0.03",
     "roce_pct": "29.4",
     "roe_pct": "21.9",
     "debt_to_equity": "0.01",
     "face_value": "2",
-    "pb_ratio": "23.70",
-    "market_cap_num": 136391.0,
-    "current_price_num": 30600.0,
-    "pe_num": 110.0,
+    "pb_ratio": "24.64",
+    "market_cap_num": 141785.0,
+    "current_price_num": 31810.0,
+    "pe_num": 114.0,
     "book_value_num": 1291.0,
     "roce_num": 29.4,
     "roe_num": 21.9,
-    "pb_num": 23.7,
-    "peg_ratio": "0.90",
-    "peg_num": 0.9
+    "pb_num": 24.64,
+    "peg_ratio": "0.93",
+    "peg_num": 0.93
   },
   "ranges": {
     "sales_cagr_3y": 22.0,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 74.0,
     "roe_3y": 18.0,
     "roe_5y": 17.0,
-    "price_cagr_3y": 87.0,
+    "price_cagr_3y": 81.0,
     "price_cagr_5y": 65.0
   },
   "inflection": {
@@ -81,7 +81,7 @@
     "Multi-Year Profit Compounding (3Y CAGR: +122%)"
   ],
   "red_flags": [
-    "Stock is trading at 24.4 times its book value",
+    "Stock is trading at 24.1 times its book value",
     "Promoter holding has decreased over last 3 years: -3.69%"
   ]
 }
