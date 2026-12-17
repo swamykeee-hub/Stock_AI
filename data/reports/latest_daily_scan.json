@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17 15:34:27",
+  "timestamp": "2026-12-17 15:38:14",
   "indices": {
     "NIFTY 50": {
       "value": 25662.55,
@@ -7,9 +7,9 @@
       "percent": -0.02
     },
     "SENSEX": {
-      "value": 83529.64,
-      "change": -7.68,
-      "percent": -0.01
+      "value": 83537.32,
+      "change": 0.0,
+      "percent": 0.0
     },
     "BANK NIFTY": {
       "value": 63610.0,
@@ -17,9 +17,9 @@
       "percent": 0.57
     },
     "INDIA VIX": {
-      "value": 14.14,
-      "change": -0.43,
-      "percent": -2.97
+      "value": 14.11,
+      "change": -0.47,
+      "percent": -3.19
     },
     "NIFTY 100": {
       "value": 26520.75,
@@ -67,8 +67,8 @@
       "percent": -0.0
     },
     "NIFTY AI CATALYSTS": {
-      "value": 1008.77,
-      "change": 2.69,
+      "value": 1008.78,
+      "change": 2.7,
       "percent": 0.27
     }
   },
@@ -95,13 +95,13 @@
         "change_pct": 2.99
       },
       "FTSE 100": {
-        "price": 10536.98,
-        "change": 40.37,
-        "change_pct": 0.39
+        "price": 10539.63,
+        "change": 43.02,
+        "change_pct": 0.41
       },
       "DAX": {
-        "price": 25137.97,
-        "change": 314.6,
+        "price": 25137.78,
+        "change": 314.41,
         "change_pct": 1.27
       },
       "Hang Seng": {
@@ -112,9 +112,9 @@
     },
     "macro": {
       "Brent Crude ($/bbl)": {
-        "price": 85.87,
-        "change": 1.27,
-        "change_pct": 1.5
+        "price": 85.82,
+        "change": 1.22,
+        "change_pct": 1.44
       },
       "US 10-Yr Yield (%)": {
         "price": 4.89,
@@ -122,9 +122,9 @@
         "change_pct": 1.16
       },
       "US Dollar Index (DXY)": {
-        "price": 106.28,
-        "change": -0.34,
-        "change_pct": -0.32
+        "price": 106.3,
+        "change": -0.32,
+        "change_pct": -0.3
       },
       "Gold 24K (\u20b9/10g)": {
         "price": 127640.0,
@@ -145,14 +145,14 @@
         "source": "GoodReturns"
       },
       "Gold ($/oz)": {
-        "price": 3699.7,
-        "change": 60.9,
-        "change_pct": 1.67
+        "price": 3697.0,
+        "change": 58.2,
+        "change_pct": 1.6
       },
       "Silver ($/oz)": {
-        "price": 43.52,
-        "change": 1.75,
-        "change_pct": 4.18
+        "price": 43.48,
+        "change": 1.72,
+        "change_pct": 4.11
       },
       "USD / INR": {
         "price": 92.29,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 4.89%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-17 15:34:46"
+    "timestamp": "2026-12-17 15:38:44"
   },
   "market_regime": {
     "nifty_cmp": 25921.8,
@@ -624,7 +624,7 @@
       "trend_status": "\ud83c\udfdb\ufe0f Multi-Year Structural Bull",
       "conviction": "Core Portfolio Compounder",
       "day_change": -85.0,
-      "day_change_pct": -0.43
+      "day_change_pct": -0.42
     },
     {
       "symbol": "BHEL",
@@ -660,7 +660,7 @@
       "trend_status": "\ud83d\udd25 52W High Super-Breakout",
       "conviction": "High (Stage-2 Mark-up)",
       "day_change": 8.3,
-      "day_change_pct": 1.85
+      "day_change_pct": 1.86
     },
     {
       "symbol": "BSE",
@@ -2856,7 +2856,7 @@
       "trend_status": "\u23f8\ufe0f Base Building",
       "conviction": "Moderate",
       "day_change": -47.5,
-      "day_change_pct": -1.92
+      "day_change_pct": -1.93
     },
     {
       "symbol": "VOLTAS",
@@ -4237,7 +4237,7 @@
       "l52": 6451.5,
       "dist_52w": 1.28,
       "day_change": 249.0,
-      "day_change_pct": 1.88,
+      "day_change_pct": 1.87,
       "rsi": 84.32,
       "ema20": 12112.2,
       "ema50": 11468.61,
@@ -4666,7 +4666,7 @@
       "l52": 1353.85,
       "dist_52w": -1.23,
       "day_change": 101.0,
-      "day_change_pct": 4.2,
+      "day_change_pct": 4.19,
       "rsi": 68.55,
       "ema20": 2404.7,
       "ema50": 2324.05,
@@ -5212,7 +5212,7 @@
       "l52": 775.1,
       "dist_52w": 6.22,
       "day_change": -43.1,
-      "day_change_pct": -3.52,
+      "day_change_pct": -3.55,
       "rsi": 61.62,
       "ema20": 1165.37,
       "ema50": 1084.05,
@@ -5368,7 +5368,7 @@
       "l52": 1068.2,
       "dist_52w": -10.35,
       "day_change": 260.7,
-      "day_change_pct": 10.95,
+      "day_change_pct": 10.93,
       "rsi": 68.44,
       "ema20": 2207.79,
       "ema50": 2107.31,
@@ -5407,7 +5407,7 @@
       "l52": 1770.9,
       "dist_52w": 1.55,
       "day_change": 103.1,
-      "day_change_pct": 2.99,
+      "day_change_pct": 2.98,
       "rsi": 66.14,
       "ema20": 3338.05,
       "ema50": 3221.92,
@@ -19885,7 +19885,7 @@
       "base_peg": 1.26,
       "cmp": 3559.0,
       "day_change": 103.1,
-      "day_change_pct": 2.99,
+      "day_change_pct": 2.98,
       "h52": 3635.7,
       "l52": 1770.9,
       "dist_52w": 2.11,
@@ -21433,7 +21433,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-17 15:35:14",
+    "timestamp": "2026-12-17 15:39:17",
     "fii_dii_latest": {
       "date": "2026-12-16",
       "formatted_date": "Wed 16 Dec, 2026",
@@ -21613,15 +21613,15 @@
       }
     ],
     "derivatives": {
-      "pcr": 0.68,
-      "total_call_oi": 3153789,
-      "total_put_oi": 2132907,
+      "pcr": 0.67,
+      "total_call_oi": 3169984,
+      "total_put_oi": 2138474,
       "max_pain_strike": 25700.0,
       "status": "LIVE"
     },
     "smart_money_sentiment": "OVERSOLD_BOUNCE",
     "sentiment_badge": "\ud83d\udfe1 OVERSOLD / REVERSAL WATCH",
-    "sentiment_rationale": "Nifty PCR is deeply oversold at 0.68. Call heavy positioning historically leads to sharp short-covering rallies once support holds."
+    "sentiment_rationale": "Nifty PCR is deeply oversold at 0.67. Call heavy positioning historically leads to sharp short-covering rallies once support holds."
   },
   "corporate_actions": {
     "timestamp": "2026-12-11 18:04:32",
@@ -21704,7 +21704,7 @@
     "total_events": 8
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-17 15:35:14",
+    "timestamp": "2026-12-17 15:39:18",
     "total_picks_tracked": 53,
     "win_rate_pct": 68.8,
     "resolved_trades_count": 32,
@@ -22112,7 +22112,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-17 15:35:13",
+    "timestamp": "2026-12-17 15:39:18",
     "top_gainers": [
       {
         "symbol": "BLS",
@@ -22145,7 +22145,7 @@
         "change_val": "80.20",
         "high": "1,357.10",
         "low": "1,238.10",
-        "volume": "4,314"
+        "volume": "4,421"
       },
       {
         "symbol": "VMM",
@@ -22156,7 +22156,7 @@
         "change_val": "4.77",
         "high": "84.94",
         "low": "76.10",
-        "volume": "125,713"
+        "volume": "135,004"
       },
       {
         "symbol": "APARINDS",
@@ -22167,7 +22167,7 @@
         "change_val": "871.00",
         "high": "15,684.00",
         "low": "14,733.00",
-        "volume": "5,219"
+        "volume": "5,266"
       },
       {
         "symbol": "HONASA",
@@ -22189,7 +22189,7 @@
         "change_val": "174.80",
         "high": "3,309.00",
         "low": "3,105.10",
-        "volume": "11,159"
+        "volume": "11,988"
       },
       {
         "symbol": "SUMICHEM",
@@ -22211,7 +22211,7 @@
         "change_val": "87.10",
         "high": "1,685.00",
         "low": "1,587.00",
-        "volume": "2,982"
+        "volume": "3,015"
       },
       {
         "symbol": "IPCALAB",
@@ -22233,7 +22233,7 @@
         "change_val": "82.30",
         "high": "1,674.90",
         "low": "1,584.60",
-        "volume": "50,789"
+        "volume": "54,531"
       },
       {
         "symbol": "ATHERENERG",
@@ -22244,7 +22244,7 @@
         "change_val": "105.00",
         "high": "2,175.00",
         "low": "2,032.00",
-        "volume": "50,596"
+        "volume": "50,607"
       },
       {
         "symbol": "SYNGENE",
@@ -22290,7 +22290,7 @@
         "change_val": "-17.00",
         "high": "339.90",
         "low": "299.20",
-        "volume": "48,177"
+        "volume": "75,381"
       },
       {
         "symbol": "SWANCORP",
@@ -22323,7 +22323,7 @@
         "change_val": "-9.28",
         "high": "220.18",
         "low": "204.62",
-        "volume": "29,235"
+        "volume": "57,578"
       },
       {
         "symbol": "JPPOWER",
@@ -22422,7 +22422,7 @@
         "change_val": "-60.10",
         "high": "1,916.90",
         "low": "1,851.00",
-        "volume": "8,282"
+        "volume": "44,920"
       },
       {
         "symbol": "GODREJIND",
@@ -22451,7 +22451,7 @@
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-17 15:35:14 IST",
+    "checked_at": "2026-12-17 15:39:18 IST",
     "healthy_count": 4,
     "total_feeds": 5,
     "feeds": [
@@ -22460,7 +22460,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "3s ago",
-        "updated_at": "17-Dec 15:35 IST",
+        "updated_at": "17-Dec 15:39 IST",
         "detail": "14 indices, 125 picks"
       },
       {
@@ -22476,15 +22476,15 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "17-Dec 15:35 IST",
-        "detail": "PCR 0.68 (LIVE)"
+        "updated_at": "17-Dec 15:39 IST",
+        "detail": "PCR 0.67 (LIVE)"
       },
       {
         "feed": "NSE Movers Feed",
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "17-Dec 15:35 IST",
+        "updated_at": "17-Dec 15:39 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
