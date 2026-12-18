@@ -71,15 +71,29 @@ class HTMLReportGenerator:
 
         # Load universal 503-stock CMP cache for instant portfolio valuation
         all_stock_cmps = {}
+        synced_portfolio = scan_data.get("portfolio_holdings", None)
+        synced_portfolio_ts = str(scan_data.get("portfolio_synced_at") or "")
         try:
-            from config import CACHE_DIR
+            from config import CACHE_DIR, DATA_DIR
             cmps_file = CACHE_DIR / "all_stock_cmps.json"
             if cmps_file.exists():
                 with open(cmps_file, "r", encoding="utf-8") as f:
                     all_stock_cmps = json.load(f)
+            if synced_portfolio is None:
+                pf_file = DATA_DIR / "portfolio_holdings.json"
+                if pf_file.exists():
+                    with open(pf_file, "r", encoding="utf-8") as f:
+                        loaded_pf = json.load(f)
+                        if isinstance(loaded_pf, list):
+                            synced_portfolio = loaded_pf
+                            synced_portfolio_ts = datetime.fromtimestamp(pf_file.stat().st_mtime).strftime("%Y-%m-%d %H:%M:%S")
         except Exception:
             pass
+        if synced_portfolio is not None and not synced_portfolio_ts:
+            synced_portfolio_ts = timestamp
         all_stock_cmps_json = json.dumps(all_stock_cmps)
+        synced_portfolio_json = json.dumps(synced_portfolio)
+        synced_portfolio_ts_json = json.dumps(synced_portfolio_ts)
 
         # Generate Indices HTML with Animated Sector Backdrops
         from core.index_visuals import get_index_visual_backdrop
@@ -1699,11 +1713,13 @@ class HTMLReportGenerator:
                 <input type="file" id="brokerCsvFileInput" accept=".csv" style="display: none;" onchange="handleBrokerCsvUpload(this)">
             </label>
             <button class="action-btn" onclick="syncAllPortfolioQuotes()" style="padding: 8px 14px; font-size: 12px; border-radius: 6px; background: #0284c7; color: #fff; border-color: #38bdf8;" title="Fetch latest live market CMP for all portfolio holdings">🔄 Sync Live CMP</button>
+            <button class="action-btn" id="pushGitPortBtn" onclick="pushPortfolioToGit()" style="padding: 8px 14px; font-size: 12px; border-radius: 6px; background: #059669; color: #fff; border-color: #10b981;" title="Save portfolio holdings into Git and publish to GitHub Pages for phone/other PCs">☁️ Sync to Git</button>
             <select id="portStrategyMode" class="portfolio-input" onchange="onPortfolioStrategyChange()" style="padding: 8px 10px; font-size: 12px; font-weight: 700; color: #38bdf8;" title="Switch between Long-Term Multibagger Compounder protection (200-EMA) and Tactical Swing (20/50-EMA)">
                 <option value="long_term" selected>🏛️ Strategy: Long-Term Compounder (200-EMA)</option>
                 <option value="swing">⚡ Strategy: Tactical Swing (20/50-EMA)</option>
             </select>
             <button class="action-btn" onclick="resetPortfolioToDemo()" style="padding: 8px 14px; font-size: 12px; border-radius: 6px;" title="Reset to high-conviction benchmark demo portfolio">↺ Reset Demo</button>
+            <span id="portGitSyncBadge" class="sub-text" style="font-weight: 700; color: #10b981;"></span>
             <span id="portSelectedChip" class="selected-stock-chip" style="display: none;"></span>
         </div>
 
@@ -2043,6 +2059,8 @@ STOCK_AI_TELEGRAM_CHAT_ID=your_chat_id_here</pre>
             f"const NSE_DATABASE = {nse_catalog_json};\n"
             f"const ENRICHED_PROFILES = {enriched_profiles_json};\n"
             f"const ALL_STOCK_CMPS = {all_stock_cmps_json};\n"
+            f"const SYNCED_PORTFOLIO = {synced_portfolio_json};\n"
+            f"const SYNCED_PORTFOLIO_UPDATED = {synced_portfolio_ts_json};\n"
         )
         try:
             stock_data_file.write_text(stock_data_js, encoding="utf-8")

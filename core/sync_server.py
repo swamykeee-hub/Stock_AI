@@ -76,6 +76,56 @@ def _save_portfolio_file(holdings: list) -> list:
         json.dump(cleaned, f, indent=2)
     return cleaned
 
+
+def _html_destinations() -> list:
+    return [
+        config.BASE_DIR / "dashboard.html",
+        config.BASE_DIR / "index.html",
+        config.DESKTOP_REPORT_PATH,
+    ]
+
+
+def publish_portfolio_snapshot(push_now: bool = True, wait: bool = False) -> bool:
+    """Embeds latest saved portfolio into web/stock_data.js & HTML dashboards and optionally pushes to GitHub."""
+    now_str = get_ist_now().strftime("%Y-%m-%d %H:%M:%S")
+    holdings = _load_portfolio_file()
+    scan_file = Path(config.SCHEDULE_CONFIG.get("DAILY_SCAN_FILE", config.REPORTS_DIR / "latest_daily_scan.json"))
+    ipo_file = config.CACHE_DIR / "ipos.json"
+
+    with _refresh_lock:
+        scan_payload = {}
+        if scan_file.exists():
+            try:
+                with open(scan_file, "r", encoding="utf-8") as f:
+                    loaded = json.load(f)
+                    if isinstance(loaded, dict):
+                        scan_payload = loaded
+            except Exception:
+                scan_payload = {}
+        ipo_data = []
+        if ipo_file.exists():
+            try:
+                with open(ipo_file, "r", encoding="utf-8") as f:
+                    loaded_ipos = json.load(f)
+                    if isinstance(loaded_ipos, list):
+                        ipo_data = loaded_ipos
+            except Exception:
+                ipo_data = []
+
+        scan_payload["timestamp"] = now_str
+        scan_payload["portfolio_holdings"] = holdings
+        scan_payload["portfolio_synced_at"] = now_str
+        HTMLReportGenerator.generate(scan_payload, ipo_data, _html_destinations())
+
+    if not push_now:
+        return True
+
+    commit_msg = f"chore(portfolio): sync portfolio holdings ({len(holdings)} stocks) {now_str}"
+    if wait:
+        return push_to_github_pages(commit_msg=commit_msg, force=True)
+    threading.Thread(target=push_to_github_pages, args=(commit_msg,), kwargs={"force": True}, daemon=True).start()
+    return True
+
 def is_market_hours() -> bool:
     """Checks if current time is within Indian market trading hours (Mon-Fri 09:00 - 15:45 IST)."""
     now = get_ist_now()
@@ -401,12 +451,7 @@ def _refresh_all_live_data_locked(mode: str = "quick", auto_push: bool = False) 
         json.dump(scan_payload, f, indent=2)
 
     # Regenerate dashboard.html, index.html, and Desktop report
-    html_destinations = [
-        config.BASE_DIR / "dashboard.html",
-        config.BASE_DIR / "index.html",
-        config.DESKTOP_REPORT_PATH
-    ]
-    HTMLReportGenerator.generate(scan_payload, ipo_data, html_destinations)
+    HTMLReportGenerator.generate(scan_payload, ipo_data, _html_destinations())
     print(f"[{now_str}] SyncServer: Refreshed {len(indices)} indices & {len(symbols_to_update)} stock CMPs. HTML reports regenerated.")
 
     if auto_push:
@@ -522,8 +567,17 @@ class SyncRequestHandler(BaseHTTPRequestHandler):
                     raw = self.rfile.read(content_length).decode("utf-8") if content_length > 0 else "{}"
                     payload = json.loads(raw)
                     saved = _save_portfolio_file(payload.get("holdings", []))
+                    pushed = None
+                    if not payload.get("skip_git_sync", False):
+                        pushed = publish_portfolio_snapshot(
+                            push_now=bool(payload.get("push_to_git", True)),
+                            wait=bool(payload.get("sync_wait", False)),
+                        )
                     self._set_cors_headers(200)
-                    self.wfile.write(json.dumps({"status": "saved", "holdings": saved, "count": len(saved)}).encode("utf-8"))
+                    resp_obj = {"status": "saved", "holdings": saved, "count": len(saved)}
+                    if pushed is not None:
+                        resp_obj["git_pushed"] = bool(pushed)
+                    self.wfile.write(json.dumps(resp_obj).encode("utf-8"))
                 else:
                     holdings = _load_portfolio_file()
                     self._set_cors_headers(200)

@@ -673,5 +673,71 @@ class TestIPOMarketIntegration(unittest.TestCase):
             self.assertIn("QIB: 2.50x", ipo_html_txt)
 
 
+class TestGitSyncedPortfolio(unittest.TestCase):
+    def test_portfolio_embeds_in_stock_data_and_publishes_to_git(self):
+        from core.html_generator import HTMLReportGenerator
+        import core.sync_server as ss
+        from bs4 import BeautifulSoup
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            pf_file = tmp_path / "portfolio_holdings.json"
+            pf_holdings = [{"symbol": "CUPID", "qty": 25, "buyPrice": 410.0, "buyDate": "2026-11-10"}]
+            pf_file.write_text(json.dumps(pf_holdings), encoding="utf-8")
+
+            scan_file = tmp_path / "scan.json"
+            scan_file.write_text(json.dumps({
+                "timestamp": "2026-12-18 10:15:00",
+                "indices": {"NIFTY 50": {"value": 25884.50, "change": 65.25, "percent": 0.25}},
+                "macro_snapshot": {"macro": {}},
+                "market_regime": {},
+                "institutional_flow": {},
+                "top_momentum_stocks": [],
+                "fifty_two_week_high_stocks": [],
+                "factor_screener_stocks": [],
+                "hidden_gems": [],
+                "monitored_radar": [],
+                "mutual_funds": [],
+                "top_bullish_stocks": [],
+            }), encoding="utf-8")
+            ipo_file = tmp_path / "ipos.json"
+            ipo_file.write_text("[]", encoding="utf-8")
+
+            out_standalone = tmp_path / "standalone_port.html"
+            orig_pf = ss.PORTFOLIO_FILE
+            orig_sched = dict(config.SCHEDULE_CONFIG)
+            try:
+                ss.PORTFOLIO_FILE = pf_file
+                config.SCHEDULE_CONFIG["DAILY_SCAN_FILE"] = str(scan_file)
+                with patch.object(ss, "_html_destinations", return_value=[out_standalone]), \
+                     patch.object(ss, "push_to_github_pages", return_value=True) as mock_push, \
+                     patch("core.fifty_two_week_high_tracker.FiftyTwoWeekHighTracker.scan_52_week_highs", return_value=[]), \
+                     patch("core.factor_screener.SmartFactorScreener.scan_factors", return_value=[]), \
+                     patch("core.hidden_gems_screener.HiddenGemsScreener.scan_hidden_gems", return_value=[]):
+                    ok = ss.publish_portfolio_snapshot(push_now=True, wait=True)
+
+                self.assertTrue(ok)
+                mock_push.assert_called_once()
+                self.assertTrue(mock_push.call_args.kwargs.get("force"))
+
+                html_txt = out_standalone.read_text(encoding="utf-8")
+                self.assertIn("const SYNCED_PORTFOLIO =", html_txt)
+                self.assertIn('"symbol": "CUPID"', html_txt)
+                self.assertIn("const SYNCED_PORTFOLIO_UPDATED =", html_txt)
+
+                soup = BeautifulSoup(html_txt, "html.parser")
+                self.assertIsNotNone(soup.select_one("#pushGitPortBtn"))
+                self.assertIsNotNone(soup.select_one("#portGitSyncBadge"))
+            finally:
+                ss.PORTFOLIO_FILE = orig_pf
+                config.SCHEDULE_CONFIG.clear()
+                config.SCHEDULE_CONFIG.update(orig_sched)
+
+        js_txt = (config.BASE_DIR / "web" / "dashboard.js").read_text(encoding="utf-8")
+        self.assertIn("SYNCED_PORTFOLIO", js_txt)
+        self.assertIn("stock_ai_synced_portfolio_ver", js_txt)
+        self.assertIn("pushPortfolioToGit", js_txt)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

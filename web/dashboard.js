@@ -1045,28 +1045,103 @@
             { symbol: 'DIXON', qty: 5, buyPrice: 11450.00 }
         ];
 
+        function _hasGitSyncedPortfolio() {
+            return (typeof SYNCED_PORTFOLIO !== 'undefined' && Array.isArray(SYNCED_PORTFOLIO));
+        }
+
+        function _updateGitSyncBadge(customMsg) {
+            const el = document.getElementById('portGitSyncBadge');
+            if (!el) return;
+            if (customMsg) {
+                el.innerText = customMsg;
+                return;
+            }
+            const ts = (typeof SYNCED_PORTFOLIO_UPDATED === 'string') ? SYNCED_PORTFOLIO_UPDATED : '';
+            if (_hasGitSyncedPortfolio() && ts) {
+                el.innerText = `☁️ Git-Synced (${SYNCED_PORTFOLIO.length}): ${ts}`;
+                el.style.color = '#10b981';
+            } else {
+                el.innerText = '💻 Local Browser Only (Click "Sync to Git" on main PC)';
+                el.style.color = '#f59e0b';
+            }
+        }
+
         function getPortfolio() {
+            const hasGit = _hasGitSyncedPortfolio();
+            const gitVer = (typeof SYNCED_PORTFOLIO_UPDATED === 'string') ? SYNCED_PORTFOLIO_UPDATED : '';
             try {
                 const raw = localStorage.getItem('stock_ai_user_portfolio');
-                if (raw) return JSON.parse(raw);
+                const localVer = localStorage.getItem('stock_ai_synced_portfolio_ver') || '';
+                if (hasGit && gitVer && gitVer > localVer) {
+                    localStorage.setItem('stock_ai_user_portfolio', JSON.stringify(SYNCED_PORTFOLIO));
+                    localStorage.setItem('stock_ai_synced_portfolio_ver', gitVer);
+                    return SYNCED_PORTFOLIO;
+                }
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (Array.isArray(parsed)) {
+                        if (parsed.length === 0 && hasGit && SYNCED_PORTFOLIO.length > 0 && !localVer) {
+                            return SYNCED_PORTFOLIO;
+                        }
+                        return parsed;
+                    }
+                }
             } catch (e) {}
+            if (hasGit) return SYNCED_PORTFOLIO;
             return DEFAULT_PORTFOLIO;
         }
 
         function savePortfolio(list, syncRemote = true) {
+            const localEditVer = new Date().toISOString().replace('T', ' ').slice(0, 19);
             try {
                 localStorage.setItem('stock_ai_user_portfolio', JSON.stringify(list));
+                localStorage.setItem('stock_ai_synced_portfolio_ver', localEditVer);
             } catch (e) {}
             if (syncRemote && isDaemonOnline) {
                 fetch('http://127.0.0.1:5005/api/portfolio', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ holdings: list })
+                    body: JSON.stringify({ holdings: list, push_to_git: true })
+                }).then(r => r.json()).then(res => {
+                    if (res && res.status === 'saved') {
+                        _updateGitSyncBadge(`☁️ Queued Git Sync (${res.count} holdings)`);
+                    }
                 }).catch(() => {});
             }
             renderPortfolio();
             if (syncRemote && isDaemonOnline) {
                 syncPortfolioAuditFromServer().then(() => renderPortfolio());
+            }
+        }
+
+        async function pushPortfolioToGit() {
+            const port = getPortfolio();
+            const btn = document.getElementById('pushGitPortBtn');
+            const orig = btn ? btn.innerHTML : '☁️ Sync to Git';
+            if (!isDaemonOnline) {
+                showSyncToast('⚠️ <b>Sync Daemon Offline:</b> Run this on your main PC (Port 5005) to publish holdings to GitHub.');
+                return;
+            }
+            if (btn) btn.innerHTML = '⏳ Pushing to Git...';
+            try {
+                const res = await fetch('http://127.0.0.1:5005/api/portfolio', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ holdings: port, push_to_git: true, sync_wait: true })
+                });
+                const payload = await res.json();
+                if (res.ok && payload.git_pushed) {
+                    _updateGitSyncBadge(`☁️ Git-Synced (${payload.count}) • Just Now`);
+                    showSyncToast(`✅ <b>Synced ${payload.count} holdings to GitHub!</b> Refresh on your phone/other PC in ~30s.`);
+                } else if (res.ok) {
+                    showSyncToast(`💾 Saved locally (${payload.count} holdings); check Git credentials/remote.`);
+                } else {
+                    showSyncToast(`⚠️ Sync error: ${payload.error || 'Unknown error'}`);
+                }
+            } catch (e) {
+                showSyncToast('⚠️ Could not reach localhost:5005 Sync Daemon.');
+            } finally {
+                if (btn) btn.innerHTML = orig;
             }
         }
 
@@ -1077,18 +1152,17 @@
                 const payload = await res.json();
                 const srvList = Array.isArray(payload.holdings) ? payload.holdings : [];
                 const localRaw = localStorage.getItem('stock_ai_user_portfolio');
-                if (srvList.length > 0) {
+                const localList = localRaw ? JSON.parse(localRaw) : [];
+                if (srvList.length > 0 && (!Array.isArray(localList) || localList.length === 0)) {
                     localStorage.setItem('stock_ai_user_portfolio', JSON.stringify(srvList));
                     renderPortfolio();
-                } else if (localRaw) {
-                    const localList = JSON.parse(localRaw);
-                    if (Array.isArray(localList) && localList.length > 0) {
-                        await fetch('http://127.0.0.1:5005/api/portfolio', {
-                            method: 'POST',
-                            headers: { 'Content-Type': 'application/json' },
-                            body: JSON.stringify({ holdings: localList })
-                        });
-                    }
+                } else if (Array.isArray(localList) && localList.length > 0 && JSON.stringify(localList) !== JSON.stringify(srvList)) {
+                    // Sync this PC's latest browser holdings up to Git-backed file automatically
+                    await fetch('http://127.0.0.1:5005/api/portfolio', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ holdings: localList, push_to_git: true })
+                    });
                 }
             } catch (e) {}
         }
@@ -1460,6 +1534,7 @@
         }
 
         function renderPortfolio() {
+            _updateGitSyncBadge();
             const tbody = document.getElementById('portfolioTbody');
             if (!tbody) return;
 
