@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18 08:45:02",
+  "timestamp": "2026-12-18 09:01:28",
   "indices": {
     "NIFTY 50": {
       "value": 25660.25,
@@ -105,16 +105,16 @@
         "change_pct": 1.42
       },
       "Hang Seng": {
-        "price": 22102.19,
-        "change": 229.52,
-        "change_pct": 1.05
+        "price": 22088.32,
+        "change": 215.65,
+        "change_pct": 0.99
       }
     },
     "macro": {
       "Brent Crude ($/bbl)": {
-        "price": 87.59,
-        "change": -0.12,
-        "change_pct": -0.14
+        "price": 87.6,
+        "change": -0.11,
+        "change_pct": -0.12
       },
       "US 10-Yr Yield (%)": {
         "price": 4.97,
@@ -122,9 +122,9 @@
         "change_pct": 1.55
       },
       "US Dollar Index (DXY)": {
-        "price": 105.96,
-        "change": -0.08,
-        "change_pct": -0.08
+        "price": 105.97,
+        "change": -0.07,
+        "change_pct": -0.07
       },
       "Gold 24K (\u20b9/10g)": {
         "price": 127630.0,
@@ -145,26 +145,26 @@
         "source": "GoodReturns"
       },
       "Gold ($/oz)": {
-        "price": 3698.3,
-        "change": -36.3,
-        "change_pct": -0.97
+        "price": 3696.8,
+        "change": -37.8,
+        "change_pct": -1.01
       },
       "Silver ($/oz)": {
-        "price": 43.02,
-        "change": -0.71,
-        "change_pct": -1.62
+        "price": 43.01,
+        "change": -0.72,
+        "change_pct": -1.64
       },
       "USD / INR": {
-        "price": 92.19,
-        "change": -0.1,
-        "change_pct": -0.1
+        "price": 92.21,
+        "change": -0.08,
+        "change_pct": -0.08
       }
     },
     "fund_manager_takeaways": [
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 4.97%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-18 08:45:13"
+    "timestamp": "2026-12-18 09:01:42"
   },
   "market_regime": {
     "nifty_cmp": 25660.25,
@@ -262,7 +262,9 @@
       "rs_vs_nifty_1y": 150.6,
       "rs_vs_nifty_3y": 524.2,
       "trend_status": "\ud83d\udd25 52W High Super-Breakout",
-      "conviction": "High (Stage-2 Mark-up)"
+      "conviction": "High (Stage-2 Mark-up)",
+      "day_change": 83.0,
+      "day_change_pct": 3.12
     },
     {
       "symbol": "SYRMA",
@@ -296,7 +298,9 @@
       "rs_vs_nifty_1y": 128.9,
       "rs_vs_nifty_3y": 148.0,
       "trend_status": "\ud83d\ude80 Multibagger Compounder",
-      "conviction": "Very High (Institutional Momentum)"
+      "conviction": "Very High (Institutional Momentum)",
+      "day_change": 85.0,
+      "day_change_pct": 5.33
     },
     {
       "symbol": "PARAS",
@@ -330,7 +334,9 @@
       "rs_vs_nifty_1y": 123.5,
       "rs_vs_nifty_3y": 76.1,
       "trend_status": "\ud83d\ude80 Multibagger Compounder",
-      "conviction": "Very High (Institutional Momentum)"
+      "conviction": "Very High (Institutional Momentum)",
+      "day_change": -4.9,
+      "day_change_pct": -0.32
     },
     {
       "symbol": "SONACOMS",
@@ -364,7 +370,9 @@
       "rs_vs_nifty_1y": 109.1,
       "rs_vs_nifty_3y": 37.1,
       "trend_status": "\ud83d\udd25 52W High Super-Breakout",
-      "conviction": "High (Stage-2 Mark-up)"
+      "conviction": "High (Stage-2 Mark-up)",
+      "day_change": 24.0,
+      "day_change_pct": 2.45
     },
     {
       "symbol": "CYIENTDLM",
@@ -398,7 +406,9 @@
       "rs_vs_nifty_1y": 103.8,
       "rs_vs_nifty_3y": 7.5,
       "trend_status": "\ud83d\ude80 Multibagger Compounder",
-      "conviction": "Very High (Institutional Momentum)"
+      "conviction": "Very High (Institutional Momentum)",
+      "day_change": -1.95,
+      "day_change_pct": -0.23
     },
     {
       "symbol": "DIVISLAB",
@@ -432,7 +442,9 @@
       "rs_vs_nifty_1y": 101.7,
       "rs_vs_nifty_3y": 199.0,
       "trend_status": "\ud83d\udd25 52W High Super-Breakout",
-      "conviction": "High (Stage-2 Mark-up)"
+      "conviction": "High (Stage-2 Mark-up)",
+      "day_change": 132.0,
+      "day_change_pct": 1.05
     },
     {
       "symbol": "DATAPATTNS",
@@ -466,7 +478,9 @@
       "rs_vs_nifty_1y": 95.8,
       "rs_vs_nifty_3y": 148.1,
       "trend_status": "\ud83d\udd25 52W High Super-Breakout",
-      "conviction": "High (Stage-2 Mark-up)"
+      "conviction": "High (Stage-2 Mark-up)",
+      "day_change": 19.0,
+      "day_change_pct": 0.38
     },
     {
       "symbol": "APARINDS",
@@ -500,7 +514,9 @@
       "rs_vs_nifty_1y": 90.0,
       "rs_vs_nifty_3y": 148.0,
       "trend_status": "\ud83c\udfdb\ufe0f Multi-Year Structural Bull",
-      "conviction": "Core Portfolio Compounder"
+      "conviction": "Core Portfolio Compounder",
+      "day_change": 823.0,
+      "day_change_pct": 5.61
     },
     {
       "symbol": "MCX",
@@ -534,7 +550,9 @@
       "rs_vs_nifty_1y": 85.4,
       "rs_vs_nifty_3y": 526.3,
       "trend_status": "\ud83d\udd25 52W High Super-Breakout",
-      "conviction": "High (Stage-2 Mark-up)"
+      "conviction": "High (Stage-2 Mark-up)",
+      "day_change": 98.0,
+      "day_change_pct": 2.48
     },
     {
       "symbol": "ANGELONE",
@@ -568,7 +586,9 @@
       "rs_vs_nifty_1y": 69.4,
       "rs_vs_nifty_3y": -11.7,
       "trend_status": "\ud83d\udd25 52W High Super-Breakout",
-      "conviction": "High (Stage-2 Mark-up)"
+      "conviction": "High (Stage-2 Mark-up)",
+      "day_change": 5.1,
+      "day_change_pct": 1.3
     },
     {
       "symbol": "SOLARINDS",
@@ -602,7 +622,9 @@
       "rs_vs_nifty_1y": 63.8,
       "rs_vs_nifty_3y": 178.7,
       "trend_status": "\ud83c\udfdb\ufe0f Multi-Year Structural Bull",
-      "conviction": "Core Portfolio Compounder"
+      "conviction": "Core Portfolio Compounder",
+      "day_change": -85.0,
+      "day_change_pct": -0.42
     },
     {
       "symbol": "BHEL",
@@ -636,7 +658,9 @@
       "rs_vs_nifty_1y": 54.7,
       "rs_vs_nifty_3y": 114.5,
       "trend_status": "\ud83d\udd25 52W High Super-Breakout",
-      "conviction": "High (Stage-2 Mark-up)"
+      "conviction": "High (Stage-2 Mark-up)",
+      "day_change": 8.65,
+      "day_change_pct": 1.94
     },
     {
       "symbol": "BSE",
@@ -670,7 +694,9 @@
       "rs_vs_nifty_1y": 50.7,
       "rs_vs_nifty_3y": 396.6,
       "trend_status": "\ud83c\udfdb\ufe0f Multi-Year Structural Bull",
-      "conviction": "Core Portfolio Compounder"
+      "conviction": "Core Portfolio Compounder",
+      "day_change": -85.0,
+      "day_change_pct": -2.1
     },
     {
       "symbol": "NETWEB",
@@ -704,7 +730,9 @@
       "rs_vs_nifty_1y": 47.8,
       "rs_vs_nifty_3y": 250.9,
       "trend_status": "\ud83c\udfdb\ufe0f Multi-Year Structural Bull",
-      "conviction": "Core Portfolio Compounder"
+      "conviction": "Core Portfolio Compounder",
+      "day_change": 24.5,
+      "day_change_pct": 0.56
     },
     {
       "symbol": "ABB",
@@ -738,7 +766,9 @@
       "rs_vs_nifty_1y": 47.3,
       "rs_vs_nifty_3y": 37.8,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": 92.0,
+      "day_change_pct": 1.24
     },
     {
       "symbol": "MOTHERSON",
@@ -772,7 +802,9 @@
       "rs_vs_nifty_1y": 41.0,
       "rs_vs_nifty_3y": 125.4,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": 0.63,
+      "day_change_pct": 0.37
     },
     {
       "symbol": "COFORGE",
@@ -806,7 +838,9 @@
       "rs_vs_nifty_1y": 39.3,
       "rs_vs_nifty_3y": 67.6,
       "trend_status": "\u26a1 Accelerating Momentum",
-      "conviction": "High (Medium/Long Term)"
+      "conviction": "High (Medium/Long Term)",
+      "day_change": 0.0,
+      "day_change_pct": 0.0
     },
     {
       "symbol": "APOLLOHOSP",
@@ -840,7 +874,9 @@
       "rs_vs_nifty_1y": 36.8,
       "rs_vs_nifty_3y": 48.2,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": 9.5,
+      "day_change_pct": 0.1
     },
     {
       "symbol": "TORNTPHARM",
@@ -874,7 +910,9 @@
       "rs_vs_nifty_1y": 35.7,
       "rs_vs_nifty_3y": 102.1,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": -8.0,
+      "day_change_pct": -0.15
     },
     {
       "symbol": "CYIENT",
@@ -908,7 +946,9 @@
       "rs_vs_nifty_1y": 33.2,
       "rs_vs_nifty_3y": -53.5,
       "trend_status": "\u26a1 Accelerating Momentum",
-      "conviction": "High (Medium/Long Term)"
+      "conviction": "High (Medium/Long Term)",
+      "day_change": -8.2,
+      "day_change_pct": -0.56
     },
     {
       "symbol": "MANKIND",
@@ -942,7 +982,9 @@
       "rs_vs_nifty_1y": 30.1,
       "rs_vs_nifty_3y": 18.4,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": 4.7,
+      "day_change_pct": 0.17
     },
     {
       "symbol": "SIEMENS",
@@ -976,7 +1018,9 @@
       "rs_vs_nifty_1y": 25.4,
       "rs_vs_nifty_3y": 40.9,
       "trend_status": "\ud83d\udcc8 Positive Trend",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 42.0,
+      "day_change_pct": 1.12
     },
     {
       "symbol": "HAL",
@@ -1010,7 +1054,9 @@
       "rs_vs_nifty_1y": 25.3,
       "rs_vs_nifty_3y": 62.7,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": -59.0,
+      "day_change_pct": -1.08
     },
     {
       "symbol": "ICICIBANK",
@@ -1044,7 +1090,9 @@
       "rs_vs_nifty_1y": 24.9,
       "rs_vs_nifty_3y": 48.8,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": 26.2,
+      "day_change_pct": 1.6
     },
     {
       "symbol": "SUNPHARMA",
@@ -1078,7 +1126,9 @@
       "rs_vs_nifty_1y": 22.6,
       "rs_vs_nifty_3y": 41.4,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": -9.3,
+      "day_change_pct": -0.45
     },
     {
       "symbol": "KOTAKBANK",
@@ -1112,7 +1162,9 @@
       "rs_vs_nifty_1y": 20.7,
       "rs_vs_nifty_3y": 22.2,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": 1.9,
+      "day_change_pct": 0.37
     },
     {
       "symbol": "TITAN",
@@ -1146,7 +1198,9 @@
       "rs_vs_nifty_1y": 18.4,
       "rs_vs_nifty_3y": 8.3,
       "trend_status": "\ud83d\udcc8 Positive Trend",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -39.4,
+      "day_change_pct": -0.83
     },
     {
       "symbol": "DLF",
@@ -1180,7 +1234,9 @@
       "rs_vs_nifty_1y": 18.1,
       "rs_vs_nifty_3y": -11.0,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": 10.05,
+      "day_change_pct": 1.26
     },
     {
       "symbol": "EICHERMOT",
@@ -1214,7 +1270,9 @@
       "rs_vs_nifty_1y": 16.4,
       "rs_vs_nifty_3y": 97.3,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": -74.0,
+      "day_change_pct": -0.88
     },
     {
       "symbol": "TVSMOTOR",
@@ -1248,7 +1306,9 @@
       "rs_vs_nifty_1y": 15.4,
       "rs_vs_nifty_3y": 101.3,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": 5.0,
+      "day_change_pct": 0.12
     },
     {
       "symbol": "DRREDDY",
@@ -1282,7 +1342,9 @@
       "rs_vs_nifty_1y": 13.6,
       "rs_vs_nifty_3y": 1.3,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": 24.1,
+      "day_change_pct": 1.76
     },
     {
       "symbol": "TRENT",
@@ -1316,7 +1378,9 @@
       "rs_vs_nifty_1y": 12.1,
       "rs_vs_nifty_3y": -13.1,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": 65.7,
+      "day_change_pct": 2.08
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -1350,7 +1414,9 @@
       "rs_vs_nifty_1y": 11.0,
       "rs_vs_nifty_3y": 29.6,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -169.0,
+      "day_change_pct": -1.61
     },
     {
       "symbol": "SBIN",
@@ -1384,7 +1450,9 @@
       "rs_vs_nifty_1y": 10.9,
       "rs_vs_nifty_3y": 50.5,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": 8.8,
+      "day_change_pct": 0.82
     },
     {
       "symbol": "BAJFINANCE",
@@ -1418,7 +1486,9 @@
       "rs_vs_nifty_1y": 10.8,
       "rs_vs_nifty_3y": 20.9,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": -6.6,
+      "day_change_pct": -0.61
     },
     {
       "symbol": "UNOMINDA",
@@ -1452,7 +1522,9 @@
       "rs_vs_nifty_1y": 9.6,
       "rs_vs_nifty_3y": 83.5,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": -26.6,
+      "day_change_pct": -1.85
     },
     {
       "symbol": "MAXHEALTH",
@@ -1486,7 +1558,9 @@
       "rs_vs_nifty_1y": 8.6,
       "rs_vs_nifty_3y": 39.5,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": 20.5,
+      "day_change_pct": 1.85
     },
     {
       "symbol": "360ONE",
@@ -1520,7 +1594,9 @@
       "rs_vs_nifty_1y": 7.7,
       "rs_vs_nifty_3y": 72.5,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": 19.6,
+      "day_change_pct": 1.58
     },
     {
       "symbol": "BEL",
@@ -1554,7 +1630,9 @@
       "rs_vs_nifty_1y": 7.4,
       "rs_vs_nifty_3y": 109.3,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": -0.2,
+      "day_change_pct": -0.05
     },
     {
       "symbol": "PRESTIGE",
@@ -1588,7 +1666,9 @@
       "rs_vs_nifty_1y": 7.4,
       "rs_vs_nifty_3y": 9.6,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": -37.8,
+      "day_change_pct": -2.18
     },
     {
       "symbol": "LUPIN",
@@ -1622,7 +1702,9 @@
       "rs_vs_nifty_1y": 7.1,
       "rs_vs_nifty_3y": 40.3,
       "trend_status": "\ud83d\udcc8 Positive Trend",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 51.1,
+      "day_change_pct": 2.38
     },
     {
       "symbol": "TATATECH",
@@ -1656,7 +1738,9 @@
       "rs_vs_nifty_1y": 7.0,
       "rs_vs_nifty_3y": -59.7,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -9.9,
+      "day_change_pct": -1.42
     },
     {
       "symbol": "DIXON",
@@ -1690,7 +1774,9 @@
       "rs_vs_nifty_1y": 6.7,
       "rs_vs_nifty_3y": 80.6,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 173.0,
+      "day_change_pct": 1.38
     },
     {
       "symbol": "LT",
@@ -1724,7 +1810,9 @@
       "rs_vs_nifty_1y": 5.5,
       "rs_vs_nifty_3y": 3.6,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": 0.0,
+      "day_change_pct": 0.0
     },
     {
       "symbol": "NESTLEIND",
@@ -1758,7 +1846,9 @@
       "rs_vs_nifty_1y": 4.2,
       "rs_vs_nifty_3y": -20.5,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -13.0,
+      "day_change_pct": -0.99
     },
     {
       "symbol": "LTTS",
@@ -1792,7 +1882,9 @@
       "rs_vs_nifty_1y": 3.8,
       "rs_vs_nifty_3y": -32.7,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": -35.7,
+      "day_change_pct": -0.79
     },
     {
       "symbol": "ULTRACEMCO",
@@ -1826,7 +1918,9 @@
       "rs_vs_nifty_1y": 3.8,
       "rs_vs_nifty_3y": 2.1,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": 60.0,
+      "day_change_pct": 0.5
     },
     {
       "symbol": "TATACOMM",
@@ -1860,7 +1954,9 @@
       "rs_vs_nifty_1y": 3.3,
       "rs_vs_nifty_3y": -15.5,
       "trend_status": "\ud83d\udcc8 Positive Trend",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -34.2,
+      "day_change_pct": -1.86
     },
     {
       "symbol": "AMBER",
@@ -1894,7 +1990,9 @@
       "rs_vs_nifty_1y": 3.2,
       "rs_vs_nifty_3y": 82.1,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -174.0,
+      "day_change_pct": -2.6
     },
     {
       "symbol": "CIPLA",
@@ -1928,7 +2026,9 @@
       "rs_vs_nifty_1y": 3.1,
       "rs_vs_nifty_3y": 0.0,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": 12.1,
+      "day_change_pct": 0.8
     },
     {
       "symbol": "CAMS",
@@ -1962,7 +2062,9 @@
       "rs_vs_nifty_1y": 1.2,
       "rs_vs_nifty_3y": 17.6,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": 6.1,
+      "day_change_pct": 0.82
     },
     {
       "symbol": "POWERGRID",
@@ -1996,7 +2098,9 @@
       "rs_vs_nifty_1y": 1.1,
       "rs_vs_nifty_3y": -7.5,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 2.9,
+      "day_change_pct": 1.1
     },
     {
       "symbol": "PERSISTENT",
@@ -2030,7 +2134,9 @@
       "rs_vs_nifty_1y": 1.0,
       "rs_vs_nifty_3y": 50.4,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": -97.5,
+      "day_change_pct": -1.55
     },
     {
       "symbol": "TATACONSUM",
@@ -2064,7 +2170,9 @@
       "rs_vs_nifty_1y": 0.6,
       "rs_vs_nifty_3y": -15.9,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": -3.9,
+      "day_change_pct": -0.34
     },
     {
       "symbol": "JSWENERGY",
@@ -2098,7 +2206,9 @@
       "rs_vs_nifty_1y": -0.6,
       "rs_vs_nifty_3y": -0.3,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 1.95,
+      "day_change_pct": 0.4
     },
     {
       "symbol": "BHARTIARTL",
@@ -2132,7 +2242,9 @@
       "rs_vs_nifty_1y": -0.7,
       "rs_vs_nifty_3y": 76.5,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": 17.2,
+      "day_change_pct": 0.85
     },
     {
       "symbol": "CDSL",
@@ -2166,7 +2278,9 @@
       "rs_vs_nifty_1y": -1.0,
       "rs_vs_nifty_3y": 31.7,
       "trend_status": "\ud83c\udfaf Near Breakout Zone",
-      "conviction": "Watchlist / Accumulate"
+      "conviction": "Watchlist / Accumulate",
+      "day_change": 14.8,
+      "day_change_pct": 1.06
     },
     {
       "symbol": "CUMMINSIND",
@@ -2200,7 +2314,9 @@
       "rs_vs_nifty_1y": -2.1,
       "rs_vs_nifty_3y": 95.7,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -25.0,
+      "day_change_pct": -0.58
     },
     {
       "symbol": "POLYCAB",
@@ -2234,7 +2350,9 @@
       "rs_vs_nifty_1y": -2.2,
       "rs_vs_nifty_3y": 19.4,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 23.5,
+      "day_change_pct": 0.32
     },
     {
       "symbol": "DEEPAKNTR",
@@ -2268,7 +2386,9 @@
       "rs_vs_nifty_1y": -2.8,
       "rs_vs_nifty_3y": -52.0,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -13.0,
+      "day_change_pct": -0.8
     },
     {
       "symbol": "DMART",
@@ -2302,7 +2422,9 @@
       "rs_vs_nifty_1y": -2.9,
       "rs_vs_nifty_3y": -27.1,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -18.1,
+      "day_change_pct": -0.51
     },
     {
       "symbol": "PGEL",
@@ -2336,7 +2458,9 @@
       "rs_vs_nifty_1y": -4.3,
       "rs_vs_nifty_3y": 133.8,
       "trend_status": "\ud83c\udfdb\ufe0f Multi-Year Structural Bull",
-      "conviction": "Core Portfolio Compounder"
+      "conviction": "Core Portfolio Compounder",
+      "day_change": 0.85,
+      "day_change_pct": 0.15
     },
     {
       "symbol": "KFINTECH",
@@ -2370,7 +2494,9 @@
       "rs_vs_nifty_1y": -5.5,
       "rs_vs_nifty_3y": 78.2,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": 6.55,
+      "day_change_pct": 0.66
     },
     {
       "symbol": "NHPC",
@@ -2404,7 +2530,9 @@
       "rs_vs_nifty_1y": -6.2,
       "rs_vs_nifty_3y": -12.1,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 0.08,
+      "day_change_pct": 0.1
     },
     {
       "symbol": "NTPC",
@@ -2438,7 +2566,9 @@
       "rs_vs_nifty_1y": -7.2,
       "rs_vs_nifty_3y": -17.2,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -0.6,
+      "day_change_pct": -0.19
     },
     {
       "symbol": "THERMAX",
@@ -2472,7 +2602,9 @@
       "rs_vs_nifty_1y": -7.6,
       "rs_vs_nifty_3y": -33.4,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 33.4,
+      "day_change_pct": 1.24
     },
     {
       "symbol": "VBL",
@@ -2506,7 +2638,9 @@
       "rs_vs_nifty_1y": -9.8,
       "rs_vs_nifty_3y": -33.6,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 16.2,
+      "day_change_pct": 3.89
     },
     {
       "symbol": "HDFCBANK",
@@ -2540,7 +2674,9 @@
       "rs_vs_nifty_1y": -9.9,
       "rs_vs_nifty_3y": -13.9,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": -1.5,
+      "day_change_pct": -0.17
     },
     {
       "symbol": "HCLTECH",
@@ -2574,7 +2710,9 @@
       "rs_vs_nifty_1y": -10.1,
       "rs_vs_nifty_3y": -18.2,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": -28.5,
+      "day_change_pct": -1.95
     },
     {
       "symbol": "SRF",
@@ -2608,7 +2746,9 @@
       "rs_vs_nifty_1y": -10.3,
       "rs_vs_nifty_3y": -10.6,
       "trend_status": "\ud83d\udcc8 Positive Trend",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 39.0,
+      "day_change_pct": 1.48
     },
     {
       "symbol": "ITC",
@@ -2642,7 +2782,9 @@
       "rs_vs_nifty_1y": -10.5,
       "rs_vs_nifty_3y": -51.5,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": 5.7,
+      "day_change_pct": 1.91
     },
     {
       "symbol": "FSL",
@@ -2676,7 +2818,9 @@
       "rs_vs_nifty_1y": -11.2,
       "rs_vs_nifty_3y": 33.9,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": -5.7,
+      "day_change_pct": -1.9
     },
     {
       "symbol": "MPHASIS",
@@ -2710,7 +2854,9 @@
       "rs_vs_nifty_1y": -11.5,
       "rs_vs_nifty_3y": -26.6,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -47.0,
+      "day_change_pct": -1.91
     },
     {
       "symbol": "ASTRAL",
@@ -2744,7 +2890,9 @@
       "rs_vs_nifty_1y": -12.7,
       "rs_vs_nifty_3y": -51.2,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 10.4,
+      "day_change_pct": 0.85
     },
     {
       "symbol": "VOLTAS",
@@ -2778,7 +2926,9 @@
       "rs_vs_nifty_1y": -12.8,
       "rs_vs_nifty_3y": 1.8,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": -20.1,
+      "day_change_pct": -1.63
     },
     {
       "symbol": "SUPREMEIND",
@@ -2812,7 +2962,9 @@
       "rs_vs_nifty_1y": -14.3,
       "rs_vs_nifty_3y": -51.1,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -38.1,
+      "day_change_pct": -1.28
     },
     {
       "symbol": "TATAPOWER",
@@ -2846,7 +2998,9 @@
       "rs_vs_nifty_1y": -14.3,
       "rs_vs_nifty_3y": -22.2,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 1.95,
+      "day_change_pct": 0.6
     },
     {
       "symbol": "KEI",
@@ -2880,7 +3034,9 @@
       "rs_vs_nifty_1y": -15.7,
       "rs_vs_nifty_3y": -8.7,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -17.0,
+      "day_change_pct": -0.46
     },
     {
       "symbol": "BRITANNIA",
@@ -2914,7 +3070,9 @@
       "rs_vs_nifty_1y": -16.0,
       "rs_vs_nifty_3y": -25.6,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -55.0,
+      "day_change_pct": -1.11
     },
     {
       "symbol": "IREDA",
@@ -2948,7 +3106,9 @@
       "rs_vs_nifty_1y": -18.5,
       "rs_vs_nifty_3y": -8.0,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -1.02,
+      "day_change_pct": -0.87
     },
     {
       "symbol": "RELIANCE",
@@ -2982,7 +3142,9 @@
       "rs_vs_nifty_1y": -19.4,
       "rs_vs_nifty_3y": -22.8,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 4.0,
+      "day_change_pct": 0.32
     },
     {
       "symbol": "TCS",
@@ -3016,7 +3178,9 @@
       "rs_vs_nifty_1y": -20.7,
       "rs_vs_nifty_3y": -51.5,
       "trend_status": "\u26a1 Weekly VCP Stage-2 Base",
-      "conviction": "High (Tight Volatility Contraction)"
+      "conviction": "High (Tight Volatility Contraction)",
+      "day_change": -67.1,
+      "day_change_pct": -2.62
     },
     {
       "symbol": "BDL",
@@ -3050,7 +3214,9 @@
       "rs_vs_nifty_1y": -21.4,
       "rs_vs_nifty_3y": 12.7,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 1.8,
+      "day_change_pct": 0.16
     },
     {
       "symbol": "HAVELLS",
@@ -3084,7 +3250,9 @@
       "rs_vs_nifty_1y": -22.5,
       "rs_vs_nifty_3y": -41.4,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -4.4,
+      "day_change_pct": -0.41
     },
     {
       "symbol": "MAZDOCK",
@@ -3118,7 +3286,9 @@
       "rs_vs_nifty_1y": -22.7,
       "rs_vs_nifty_3y": 46.7,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -8.8,
+      "day_change_pct": -0.47
     },
     {
       "symbol": "TATAELXSI",
@@ -3152,7 +3322,9 @@
       "rs_vs_nifty_1y": -26.3,
       "rs_vs_nifty_3y": -74.3,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 139.7,
+      "day_change_pct": 3.82
     },
     {
       "symbol": "WIPRO",
@@ -3186,7 +3358,9 @@
       "rs_vs_nifty_1y": -27.7,
       "rs_vs_nifty_3y": -36.0,
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
-      "conviction": "Turnaround Breakout Watch"
+      "conviction": "Turnaround Breakout Watch",
+      "day_change": -0.97,
+      "day_change_pct": -0.51
     },
     {
       "symbol": "METROBRAND",
@@ -3220,7 +3394,9 @@
       "rs_vs_nifty_1y": -28.4,
       "rs_vs_nifty_3y": -53.5,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 3.75,
+      "day_change_pct": 0.46
     },
     {
       "symbol": "COCHINSHIP",
@@ -3254,7 +3430,9 @@
       "rs_vs_nifty_1y": -30.3,
       "rs_vs_nifty_3y": 42.5,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 1.0,
+      "day_change_pct": 0.09
     },
     {
       "symbol": "INFY",
@@ -3288,7 +3466,9 @@
       "rs_vs_nifty_1y": -30.7,
       "rs_vs_nifty_3y": -46.7,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -32.6,
+      "day_change_pct": -2.89
     },
     {
       "symbol": "KAYNES",
@@ -3322,7 +3502,9 @@
       "rs_vs_nifty_1y": -32.2,
       "rs_vs_nifty_3y": -16.6,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -9.1,
+      "day_change_pct": -0.35
     },
     {
       "symbol": "HUDCO",
@@ -3356,7 +3538,9 @@
       "rs_vs_nifty_1y": -32.9,
       "rs_vs_nifty_3y": -1.1,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -1.33,
+      "day_change_pct": -0.88
     },
     {
       "symbol": "MUTHOOTFIN",
@@ -3390,7 +3574,9 @@
       "rs_vs_nifty_1y": -33.0,
       "rs_vs_nifty_3y": 46.1,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": -36.0,
+      "day_change_pct": -1.44
     },
     {
       "symbol": "SUZLON",
@@ -3424,7 +3610,9 @@
       "rs_vs_nifty_1y": -35.0,
       "rs_vs_nifty_3y": -34.7,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 0.17,
+      "day_change_pct": 0.5
     },
     {
       "symbol": "KPIGREEN",
@@ -3458,7 +3646,9 @@
       "rs_vs_nifty_1y": -36.2,
       "rs_vs_nifty_3y": -24.2,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 5.1,
+      "day_change_pct": 1.75
     },
     {
       "symbol": "IRFC",
@@ -3492,7 +3682,9 @@
       "rs_vs_nifty_1y": -37.3,
       "rs_vs_nifty_3y": -41.4,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 0.45,
+      "day_change_pct": 0.58
     },
     {
       "symbol": "KPITTECH",
@@ -3526,7 +3718,9 @@
       "rs_vs_nifty_1y": -50.1,
       "rs_vs_nifty_3y": -81.4,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 17.85,
+      "day_change_pct": 3.33
     },
     {
       "symbol": "PIIND",
@@ -3560,7 +3754,9 @@
       "rs_vs_nifty_1y": -56.5,
       "rs_vs_nifty_3y": -79.6,
       "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate"
+      "conviction": "Moderate",
+      "day_change": 23.0,
+      "day_change_pct": 1.75
     }
   ],
   "fifty_two_week_high_stocks": [
@@ -19890,57 +20086,6 @@
       "is_seed": true
     },
     {
-      "symbol": "FSL",
-      "name": "Firstsource Solutions Ltd.",
-      "sector": "Services",
-      "cap_tier": "Mid Cap",
-      "mcap_cr": 20776.0,
-      "base_screener_cmp": 298.0,
-      "base_mcap_cr": 21069.0,
-      "base_pe": 30.5,
-      "base_peg": 0.3,
-      "cmp": 293.85,
-      "day_change": -5.7,
-      "day_change_pct": -1.9,
-      "h52": 358.0,
-      "l52": 202.0,
-      "dist_52w": 17.92,
-      "pe": 30.1,
-      "peg": 0.3,
-      "roce": 21.1,
-      "roe": 20.8,
-      "debt_to_equity": 0.36,
-      "cfo_to_pat_3y": 1.26,
-      "qtr_sales_yoy_pct": 36.0,
-      "qtr_pat_yoy_pct": 103.1,
-      "opm_latest_pct": 36.0,
-      "opm_expansion_bps": 1000.0,
-      "promoter_pct": 53.66,
-      "inst_4q_delta_pct": 0.4,
-      "fund_score": 9.2,
-      "tech_score": 8.1,
-      "gem_score": 8.8,
-      "rsi": 53.5,
-      "ema_20": 290.8,
-      "ema_50": 285.72,
-      "ema_200": 278.27,
-      "atr": 8.75,
-      "volume_ratio": 0.38,
-      "ret_1m": 2.7,
-      "ret_3m": 3.7,
-      "ret_1y": -13.2,
-      "setup_status": "\ud83c\udfaf Pullback Buy (EMA Support)",
-      "status_key": "pullback",
-      "status_color": "#38bdf8",
-      "suggested_entry": "\u20b9289.44 \u2014 \u20b9295.32",
-      "target_1": 329.11,
-      "target_2": 376.13,
-      "stop_loss": 277.15,
-      "risk_reward": "1:2.11",
-      "thesis": "Strong Capital Return (ROCE: 21.1%); Superior ROE: 20.8%; Cash Generative Profits (CFO/EBITDA: 84%)",
-      "is_seed": false
-    },
-    {
       "symbol": "MARKSANS",
       "name": "Marksans Pharma Ltd.",
       "sector": "Healthcare",
@@ -19990,6 +20135,57 @@
       "risk_reward": "1:1.33",
       "thesis": "Strong Capital Return (ROCE: 18.8%); Fortress Balance Sheet (D/E: 0.14x); Cash Generative Profits (CFO/EBITDA: 99%)",
       "is_seed": true
+    },
+    {
+      "symbol": "FSL",
+      "name": "Firstsource Solutions Ltd.",
+      "sector": "Services",
+      "cap_tier": "Mid Cap",
+      "mcap_cr": 20776.0,
+      "base_screener_cmp": 298.0,
+      "base_mcap_cr": 21069.0,
+      "base_pe": 30.5,
+      "base_peg": 0.3,
+      "cmp": 293.85,
+      "day_change": -5.7,
+      "day_change_pct": -1.9,
+      "h52": 358.0,
+      "l52": 202.0,
+      "dist_52w": 17.92,
+      "pe": 30.1,
+      "peg": 0.3,
+      "roce": 21.1,
+      "roe": 20.8,
+      "debt_to_equity": 0.36,
+      "cfo_to_pat_3y": 1.26,
+      "qtr_sales_yoy_pct": 36.0,
+      "qtr_pat_yoy_pct": 103.1,
+      "opm_latest_pct": 36.0,
+      "opm_expansion_bps": 1000.0,
+      "promoter_pct": 53.66,
+      "inst_4q_delta_pct": 0.4,
+      "fund_score": 9.2,
+      "tech_score": 8.1,
+      "gem_score": 8.8,
+      "rsi": 53.5,
+      "ema_20": 290.8,
+      "ema_50": 285.72,
+      "ema_200": 278.27,
+      "atr": 8.75,
+      "volume_ratio": 0.38,
+      "ret_1m": 2.7,
+      "ret_3m": 3.7,
+      "ret_1y": -13.2,
+      "setup_status": "\ud83c\udfaf Pullback Buy (EMA Support)",
+      "status_key": "pullback",
+      "status_color": "#38bdf8",
+      "suggested_entry": "\u20b9289.44 \u2014 \u20b9295.32",
+      "target_1": 329.11,
+      "target_2": 376.13,
+      "stop_loss": 277.15,
+      "risk_reward": "1:2.11",
+      "thesis": "Strong Capital Return (ROCE: 21.1%); Superior ROE: 20.8%; Cash Generative Profits (CFO/EBITDA: 84%)",
+      "is_seed": false
     },
     {
       "symbol": "CHENNPETRO",
@@ -20094,57 +20290,6 @@
       "is_seed": true
     },
     {
-      "symbol": "FIEMIND",
-      "name": "Fiem Industries Ltd.",
-      "sector": "Automobile and Auto Components",
-      "cap_tier": "Small Cap",
-      "mcap_cr": 5274.0,
-      "base_screener_cmp": 2038.0,
-      "base_mcap_cr": 5364.0,
-      "base_pe": 18.9,
-      "base_peg": 0.61,
-      "cmp": 2003.9,
-      "day_change": -34.1,
-      "day_change_pct": -1.67,
-      "h52": 2674.8,
-      "l52": 1642.0,
-      "dist_52w": 25.08,
-      "pe": 18.6,
-      "peg": 0.6,
-      "roce": 29.3,
-      "roe": 22.6,
-      "debt_to_equity": 0.05,
-      "cfo_to_pat_3y": 0.84,
-      "qtr_sales_yoy_pct": 31.0,
-      "qtr_pat_yoy_pct": 31.2,
-      "opm_latest_pct": 14.0,
-      "opm_expansion_bps": 0.0,
-      "promoter_pct": 54.51,
-      "inst_4q_delta_pct": 0.46,
-      "fund_score": 9.6,
-      "tech_score": 5.4,
-      "gem_score": 8.6,
-      "rsi": 46.6,
-      "ema_20": 2049.04,
-      "ema_50": 2011.66,
-      "ema_200": 2101.44,
-      "atr": 58.24,
-      "volume_ratio": 1.07,
-      "ret_1m": -7.5,
-      "ret_3m": 3.4,
-      "ret_1y": -12.5,
-      "setup_status": "\ud83c\udf31 Base Reclaim / Turnaround Watch",
-      "status_key": "turnaround",
-      "status_color": "#a78bfa",
-      "suggested_entry": "\u20b91,963.82 \u2014 \u20b92,049.04",
-      "target_1": 2244.37,
-      "target_2": 2564.99,
-      "stop_loss": 1823.55,
-      "risk_reward": "1:1.33",
-      "thesis": "Elite Capital Efficiency (ROCE: 29.3%); Superior ROE: 22.6%; Fortress Balance Sheet (D/E: 0.05x)",
-      "is_seed": true
-    },
-    {
       "symbol": "RRKABEL",
       "name": "R R Kabel Ltd.",
       "sector": "Capital Goods",
@@ -20193,6 +20338,57 @@
       "stop_loss": 1465.56,
       "risk_reward": "1:1.33",
       "thesis": "Elite Capital Efficiency (ROCE: 28.1%); Superior ROE: 21.3%; Fortress Balance Sheet (D/E: 0.19x)",
+      "is_seed": true
+    },
+    {
+      "symbol": "FIEMIND",
+      "name": "Fiem Industries Ltd.",
+      "sector": "Automobile and Auto Components",
+      "cap_tier": "Small Cap",
+      "mcap_cr": 5274.0,
+      "base_screener_cmp": 2038.0,
+      "base_mcap_cr": 5364.0,
+      "base_pe": 18.9,
+      "base_peg": 0.61,
+      "cmp": 2003.9,
+      "day_change": -34.1,
+      "day_change_pct": -1.67,
+      "h52": 2674.8,
+      "l52": 1642.0,
+      "dist_52w": 25.08,
+      "pe": 18.6,
+      "peg": 0.6,
+      "roce": 29.3,
+      "roe": 22.6,
+      "debt_to_equity": 0.05,
+      "cfo_to_pat_3y": 0.84,
+      "qtr_sales_yoy_pct": 31.0,
+      "qtr_pat_yoy_pct": 31.2,
+      "opm_latest_pct": 14.0,
+      "opm_expansion_bps": 0.0,
+      "promoter_pct": 54.51,
+      "inst_4q_delta_pct": 0.46,
+      "fund_score": 9.6,
+      "tech_score": 5.4,
+      "gem_score": 8.6,
+      "rsi": 46.6,
+      "ema_20": 2049.04,
+      "ema_50": 2011.66,
+      "ema_200": 2101.44,
+      "atr": 58.24,
+      "volume_ratio": 1.07,
+      "ret_1m": -7.5,
+      "ret_3m": 3.4,
+      "ret_1y": -12.5,
+      "setup_status": "\ud83c\udf31 Base Reclaim / Turnaround Watch",
+      "status_key": "turnaround",
+      "status_color": "#a78bfa",
+      "suggested_entry": "\u20b91,963.82 \u2014 \u20b92,049.04",
+      "target_1": 2244.37,
+      "target_2": 2564.99,
+      "stop_loss": 1823.55,
+      "risk_reward": "1:1.33",
+      "thesis": "Elite Capital Efficiency (ROCE: 29.3%); Superior ROE: 22.6%; Fortress Balance Sheet (D/E: 0.05x)",
       "is_seed": true
     },
     {
@@ -20626,10 +20822,7 @@
         "Cash Generative Profits (CFO/EBITDA: 78%)"
       ],
       "cmp": 2158.0,
-      "day_change_pct": 1.28,
-      "fifty_two_week_high": 2169.8,
-      "fifty_two_week_low": 625.0,
-      "dist_from_52w_high": 0.5
+      "day_change_pct": 1.28
     },
     {
       "symbol": "ACUTAAS",
@@ -20652,10 +20845,7 @@
         "Fortress Balance Sheet (D/E: 0.01x)"
       ],
       "cmp": 4208.0,
-      "day_change_pct": 0.07,
-      "fifty_two_week_high": 4382.3,
-      "fifty_two_week_low": 1570.0,
-      "dist_from_52w_high": 4.0
+      "day_change_pct": 0.37
     },
     {
       "symbol": "ENGINERSIN",
@@ -20678,10 +20868,7 @@
         "Fortress Balance Sheet (D/E: 0.00x)"
       ],
       "cmp": 298.85,
-      "day_change_pct": -0.88,
-      "fifty_two_week_high": 323.65,
-      "fifty_two_week_low": 163.55,
-      "dist_from_52w_high": 7.7
+      "day_change_pct": -0.88
     },
     {
       "symbol": "HONASA",
@@ -20704,10 +20891,7 @@
         "Cash Generative Profits (CFO/EBITDA: 85%)"
       ],
       "cmp": 558.85,
-      "day_change_pct": 5.87,
-      "fifty_two_week_high": 572.0,
-      "fifty_two_week_low": 250.5,
-      "dist_from_52w_high": 2.3
+      "day_change_pct": 0.53
     },
     {
       "symbol": "BSE",
@@ -20728,10 +20912,10 @@
         "New commodity and interest rate derivative product rollouts"
       ],
       "cmp": 3953.0,
-      "day_change_pct": -2.1,
+      "day_change_pct": -2.11,
       "fifty_two_week_high": 4446.8,
       "fifty_two_week_low": 2377.4,
-      "dist_from_52w_high": 11.1,
+      "dist_from_52w_high": 13.1,
       "baseline_conviction": 8.9,
       "conviction_source": "Live Auto-Synced"
     },
@@ -20755,10 +20939,10 @@
         "Non-ARV API diversification"
       ],
       "cmp": 2745.0,
-      "day_change_pct": 3.12,
-      "fifty_two_week_high": 2846.0,
+      "day_change_pct": -0.58,
+      "fifty_two_week_high": 2488.0,
       "fifty_two_week_low": 917.95,
-      "dist_from_52w_high": 3.5,
+      "dist_from_52w_high": 6.0,
       "baseline_conviction": 9.4,
       "conviction_source": "Core Curated"
     },
@@ -20782,9 +20966,9 @@
       ],
       "cmp": 3221.0,
       "day_change_pct": 2.08,
-      "fifty_two_week_high": 4338.4,
+      "fifty_two_week_high": 4417.8,
       "fifty_two_week_low": 2183.667,
-      "dist_from_52w_high": 25.8,
+      "dist_from_52w_high": 28.1,
       "baseline_conviction": 9.3,
       "conviction_source": "Live Auto-Synced"
     },
@@ -20807,10 +20991,10 @@
         "Global aerospace export certifications"
       ],
       "cmp": 2595.9,
-      "day_change_pct": -0.35,
-      "fifty_two_week_high": 4538.6,
-      "fifty_two_week_low": 2565.0,
-      "dist_from_52w_high": 42.8,
+      "day_change_pct": -3.47,
+      "fifty_two_week_high": 6202.0,
+      "fifty_two_week_low": 2744.0,
+      "dist_from_52w_high": 53.9,
       "baseline_conviction": 9.0,
       "conviction_source": "Core Curated"
     },
@@ -20835,10 +21019,7 @@
       "cmp": 4053.0,
       "day_change_pct": 2.48,
       "baseline_conviction": 8.4,
-      "conviction_source": "Live Auto-Synced",
-      "fifty_two_week_high": 4178.9,
-      "fifty_two_week_low": 1990.0,
-      "dist_from_52w_high": 3.0
+      "conviction_source": "Live Auto-Synced"
     },
     {
       "symbol": "DIVISLAB",
@@ -20859,10 +21040,10 @@
         "EBITDA margins reverting to historical 38-40% band"
       ],
       "cmp": 12734.0,
-      "day_change_pct": 1.05,
-      "fifty_two_week_high": 13039.0,
+      "day_change_pct": -0.09,
+      "fifty_two_week_high": 11824.0,
       "fifty_two_week_low": 5647.5,
-      "dist_from_52w_high": 2.3,
+      "dist_from_52w_high": 5.7,
       "baseline_conviction": 9.0,
       "conviction_source": "Core Curated"
     },
@@ -20885,10 +21066,10 @@
         "Clean balance sheet driving institutional re-rating"
       ],
       "cmp": 33.92,
-      "day_change_pct": 0.5,
+      "day_change_pct": -2.98,
       "fifty_two_week_high": 60.45,
       "fifty_two_week_low": 33.15,
-      "dist_from_52w_high": 43.9,
+      "dist_from_52w_high": 38.5,
       "baseline_conviction": 8.8,
       "conviction_source": "Core Curated"
     },
@@ -20911,12 +21092,9 @@
         "International Tanishq store additions in North America"
       ],
       "cmp": 4694.6,
-      "day_change_pct": -0.83,
+      "day_change_pct": 1.3,
       "baseline_conviction": 8.8,
-      "conviction_source": "Core Curated",
-      "fifty_two_week_high": 5186.7,
-      "fifty_two_week_low": 3825.0,
-      "dist_from_52w_high": 9.5
+      "conviction_source": "Core Curated"
     },
     {
       "symbol": "PERSISTENT",
@@ -20939,10 +21117,7 @@
       "cmp": 6195.0,
       "day_change_pct": -1.55,
       "baseline_conviction": 8.0,
-      "conviction_source": "Live Auto-Synced",
-      "fifty_two_week_high": 6599.0,
-      "fifty_two_week_low": 4244.5,
-      "dist_from_52w_high": 6.1
+      "conviction_source": "Live Auto-Synced"
     },
     {
       "symbol": "BEL",
@@ -20965,10 +21140,7 @@
       "cmp": 423.0,
       "day_change_pct": -0.05,
       "baseline_conviction": 9.0,
-      "conviction_source": "Live Auto-Synced",
-      "fifty_two_week_high": 473.45,
-      "fifty_two_week_low": 354.55,
-      "dist_from_52w_high": 10.7
+      "conviction_source": "Live Auto-Synced"
     },
     {
       "symbol": "HAL",
@@ -20990,9 +21162,9 @@
       ],
       "cmp": 5426.0,
       "day_change_pct": -1.08,
-      "fifty_two_week_high": 5696.0,
+      "fifty_two_week_high": 5149.9,
       "fifty_two_week_low": 3479.1,
-      "dist_from_52w_high": 4.7,
+      "dist_from_52w_high": 8.2,
       "baseline_conviction": 9.2,
       "conviction_source": "Live Auto-Synced"
     },
@@ -21015,10 +21187,10 @@
         "Operating leverage in high-volume smartphone segment"
       ],
       "cmp": 12680.0,
-      "day_change_pct": 1.38,
-      "fifty_two_week_high": 15000.0,
+      "day_change_pct": -0.78,
+      "fifty_two_week_high": 15775.0,
       "fifty_two_week_low": 9600.0,
-      "dist_from_52w_high": 15.5,
+      "dist_from_52w_high": 17.1,
       "baseline_conviction": 9.1,
       "conviction_source": "Live Auto-Synced"
     },
@@ -21043,10 +21215,7 @@
       "cmp": 2258.0,
       "day_change_pct": 0.0,
       "baseline_conviction": 7.4,
-      "conviction_source": "Live Auto-Synced",
-      "fifty_two_week_high": 2302.6,
-      "fifty_two_week_low": 1008.1,
-      "dist_from_52w_high": 1.9
+      "conviction_source": "Live Auto-Synced"
     },
     {
       "symbol": "CDSL",
@@ -21069,10 +21238,7 @@
       "cmp": 1416.0,
       "day_change_pct": 1.06,
       "baseline_conviction": 6.6,
-      "conviction_source": "Live Auto-Synced",
-      "fifty_two_week_high": 1524.0,
-      "fifty_two_week_low": 1116.3,
-      "dist_from_52w_high": 7.1
+      "conviction_source": "Live Auto-Synced"
     },
     {
       "symbol": "KFINTECH",
@@ -21095,10 +21261,7 @@
       "cmp": 995.45,
       "day_change_pct": 0.66,
       "baseline_conviction": 7.2,
-      "conviction_source": "Live Auto-Synced",
-      "fifty_two_week_high": 1115.8,
-      "fifty_two_week_low": 784.0,
-      "dist_from_52w_high": 10.8
+      "conviction_source": "Live Auto-Synced"
     },
     {
       "symbol": "SONACOMS",
@@ -21121,10 +21284,7 @@
       "cmp": 1005.0,
       "day_change_pct": 2.45,
       "baseline_conviction": 6.8,
-      "conviction_source": "Live Auto-Synced",
-      "fifty_two_week_high": 1013.4,
-      "fifty_two_week_low": 437.7,
-      "dist_from_52w_high": 0.8
+      "conviction_source": "Live Auto-Synced"
     }
   ],
   "mutual_funds": [
@@ -21383,7 +21543,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-18 08:47:49",
+    "timestamp": "2026-12-18 09:02:10",
     "fii_dii_latest": {
       "date": "2026-12-17",
       "formatted_date": "Thu 17 Dec, 2026",
@@ -21636,7 +21796,7 @@
     "total_events": 6
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-18 08:47:54",
+    "timestamp": "2026-12-18 09:02:11",
     "total_picks_tracked": 54,
     "win_rate_pct": 68.8,
     "resolved_trades_count": 32,
@@ -22044,7 +22204,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-18 08:47:55",
+    "timestamp": "2026-12-18 09:02:11",
     "top_gainers": [
       {
         "symbol": "FIRSTCRY",
@@ -22123,23 +22283,23 @@
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-18 08:47:55 IST",
-    "healthy_count": 4,
+    "checked_at": "2026-12-18 09:02:11 IST",
+    "healthy_count": 5,
     "total_feeds": 5,
     "feeds": [
       {
         "feed": "Yahoo NSE Quotes",
-        "status": "STALE",
-        "color": "#f59e0b",
-        "age": "14.7h ago",
-        "updated_at": "17-Dec 18:04 IST",
-        "detail": "14 indices, 127 picks"
+        "status": "FRESH",
+        "color": "#10b981",
+        "age": "3s ago",
+        "updated_at": "18-Dec 09:02 IST",
+        "detail": "14 indices, 125 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "57s ago",
+        "age": "15m ago",
         "updated_at": "18-Dec 08:46 IST",
         "detail": "8/8 Live NAVs"
       },
@@ -22147,8 +22307,8 @@
         "feed": "FII/DII & Nifty PCR",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "5s ago",
-        "updated_at": "18-Dec 08:47 IST",
+        "age": "0s ago",
+        "updated_at": "18-Dec 09:02 IST",
         "detail": "PCR 0.68 (LIVE)"
       },
       {
@@ -22156,14 +22316,14 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "18-Dec 08:47 IST",
+        "updated_at": "18-Dec 09:02 IST",
         "detail": "5 gainers / 5 losers"
       },
       {
         "feed": "Corporate Actions",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "2s ago",
+        "age": "14m ago",
         "updated_at": "18-Dec 08:47 IST",
         "detail": "6 events tracked"
       }
