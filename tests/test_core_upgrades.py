@@ -737,6 +737,8 @@ class TestGitSyncedPortfolio(unittest.TestCase):
         self.assertIn("SYNCED_PORTFOLIO", js_txt)
         self.assertIn("stock_ai_synced_portfolio_ver", js_txt)
         self.assertIn("pushPortfolioToGit", js_txt)
+        self.assertIn("syncAllPortfolioQuotes(silent = false)", js_txt)
+        self.assertIn("_autoPortfolioQuoteSyncedOnce", js_txt)
 
 
 if __name__ == "__main__":
