@@ -93,6 +93,7 @@ from core.ipo_analyst import IPOAnalyst
 from core.fifty_two_week_high_tracker import FiftyTwoWeekHighTracker
 from core.factor_screener import SmartFactorScreener
 from core.hidden_gems_screener import HiddenGemsScreener
+from core.advanced_growth_screener import AdvancedGrowthScreener
 from scheduler import DailyAutomator
 
 # Initialize core agents
@@ -110,9 +111,38 @@ def get_agents():
     tracker_52w = FiftyTwoWeekHighTracker()
     factor_screener = SmartFactorScreener()
     hidden_gems_screener = HiddenGemsScreener()
-    return market_data, synthesizer, scanner, momentum_screener, fund_radar, macro_news, mf_analyst, ipo_analyst, automator, tracker_52w, factor_screener, hidden_gems_screener
+    advanced_growth_screener = AdvancedGrowthScreener()
+    return (
+        market_data,
+        synthesizer,
+        scanner,
+        momentum_screener,
+        fund_radar,
+        macro_news,
+        mf_analyst,
+        ipo_analyst,
+        automator,
+        tracker_52w,
+        factor_screener,
+        hidden_gems_screener,
+        advanced_growth_screener,
+    )
 
-market_data, synthesizer, scanner, momentum_screener, fund_radar, macro_news, mf_analyst, ipo_analyst, automator, tracker_52w, factor_screener, hidden_gems_screener = get_agents()
+(
+    market_data,
+    synthesizer,
+    scanner,
+    momentum_screener,
+    fund_radar,
+    macro_news,
+    mf_analyst,
+    ipo_analyst,
+    automator,
+    tracker_52w,
+    factor_screener,
+    hidden_gems_screener,
+    advanced_growth_screener,
+) = get_agents()
 
 # Load 501+ NSE Universe from Backend Server Data for Autocomplete & Tracking
 @st.cache_data
@@ -202,9 +232,10 @@ except Exception as e:
 st.markdown("---")
 
 # Navigation Tabs
-tab_momentum, tab_hidden_gems, tab_factors, tab_52w, tab_radar, tab_deep_dive, tab_macro_news, tab_mutual_funds, tab_scanner, tab_ipo, tab_automation = st.tabs([
+tab_momentum, tab_hidden_gems, tab_advanced_growth, tab_factors, tab_52w, tab_radar, tab_deep_dive, tab_macro_news, tab_mutual_funds, tab_scanner, tab_ipo, tab_automation = st.tabs([
     "🏆 Super-Trend & Momentum Scanner (3M/6M/1Y/2Y/3Y)",
     "💎 Hidden Gems (Small & Mid Cap)",
+    "🚀 Advanced Growth Picks",
     "💎 Factor & Value Finder (Vol/Promoter/PAT/ROCE/Val)",
     "🚀 52-Week High Leaders (Dynamic Live Radar)",
     "🎯 AI Fund Manager Radar (Monitored Stocks)",
@@ -445,6 +476,92 @@ with tab_hidden_gems:
                     st.caption(f"**Key Strengths:** {g.get('thesis', '')}")
     else:
         st.info("Click 'Rescan Hidden Gems (Live)' to scan Small & Mid-Cap opportunities.")
+
+# ==============================================================================
+# TAB 1B-GROWTH: ADVANCED GROWING STOCKS & EARNINGS ACCELERATORS
+# ==============================================================================
+with tab_advanced_growth:
+    st.subheader(":material/trending_up: Advanced growing stocks and earnings accelerators")
+    st.caption(
+        "Screens scalable NSE equities delivering 3-quarter PAT/Sales acceleration, "
+        "OPM and capex (CWIP) inflection, institutional accumulation, and RS rank >= 55. "
+        "Prices, multiples, setups, targets, and rankings update dynamically on market moves."
+    )
+
+    ag_c1, ag_c2 = st.columns([3, 1.2], vertical_alignment="bottom")
+    with ag_c2:
+        refresh_growth = st.button(
+            "Rescan advanced growth picks",
+            key="btn_rescan_advanced_growth",
+            type="primary",
+            width="stretch",
+        )
+
+    with st.spinner("Syncing live quotes & screening earnings accelerators..."):
+        growth_data = advanced_growth_screener.scan_advanced_growth(
+            force_refresh=refresh_growth,
+            sync_live_prices=True,
+        )
+
+    if growth_data:
+        accel_cnt = sum(1 for a in growth_data if a.get("archetype_key") == "accelerator")
+        inflect_cnt = sum(1 for a in growth_data if a.get("archetype_key") == "inflection")
+        ready_cnt = sum(1 for a in growth_data if a.get("status_key") in ("breakout", "pullback"))
+        avg_pat = round(sum(float(a.get("qtr_pat_yoy_pct") or 0.0) for a in growth_data) / len(growth_data), 1)
+
+        ak1, ak2, ak3, ak4 = st.columns(4)
+        ak1.metric("Growth picks tracked", len(growth_data))
+        ak2.metric("3Q accelerators", accel_cnt)
+        ak3.metric("Breakout / pullback ready", ready_cnt)
+        ak4.metric("Avg quarterly PAT YoY", f"{avg_pat:+.1f}%")
+
+        st.markdown("---")
+        ag_f1, ag_f2 = st.columns([1.8, 1.2], vertical_alignment="bottom")
+        with ag_f1:
+            arch_sel = st.segmented_control(
+                "Growth archetype filter",
+                ["All", "accelerator", "inflection", "institutional", "compounder"],
+                default="All",
+                key="ag_arch_seg",
+            )
+        with ag_f2:
+            sec_list = ["All sectors"] + sorted({a.get("sector", "") for a in growth_data if a.get("sector")})
+            ag_sec_sel = st.selectbox("Sector filter", sec_list, key="ag_sec_sel")
+
+        filtered_growth = [
+            a for a in growth_data
+            if (arch_sel in (None, "All") or a.get("archetype_key") == arch_sel)
+            and (ag_sec_sel == "All sectors" or a.get("sector") == ag_sec_sel)
+        ]
+
+        st.success(f"Showing {len(filtered_growth)} live-ranked advanced growth stocks ({inflect_cnt} OPM/capex inflections).")
+        if filtered_growth:
+            ag_rows = []
+            for a in filtered_growth:
+                ag_rows.append({
+                    "Symbol": a["symbol"],
+                    "Company": a["name"],
+                    "Tier": a.get("cap_tier", ""),
+                    "Score": f"{a.get('growth_score', 0)}/10",
+                    "Archetype": a.get("growth_archetype", ""),
+                    "Live CMP (INR)": float(a.get("cmp") or 0.0),
+                    "Today %": f"{float(a.get('day_change_pct') or 0):+.2f}%",
+                    "PAT YoY %": f"{float(a.get('qtr_pat_yoy_pct') or 0):+.1f}%",
+                    "Sales YoY %": f"{float(a.get('qtr_sales_yoy_pct') or 0):+.1f}%",
+                    "OPM Delta (bps)": int(a.get("opm_expansion_bps") or 0),
+                    "ROCE %": float(a.get("roce") or 0.0),
+                    "RS Rank": f"P{float(a.get('rs_rank_pct') or 50):.0f}",
+                    "Setup": a.get("setup_status", ""),
+                    "Target 1 (INR)": float(a.get("target_1") or 0.0),
+                    "Stop Loss (INR)": float(a.get("stop_loss") or 0.0),
+                })
+            st.dataframe(
+                pd.DataFrame(ag_rows),
+                hide_index=True,
+                alt="Advanced growth accelerating NSE stocks ranked by conviction and live setups",
+            )
+    else:
+        st.info("Run daily scan or click Rescan advanced growth picks to populate accelerating compounders.")
 
 # ==============================================================================
 # TAB 1B: DEDICATED 5-FACTOR VALUE & PROMOTER INFLECTION FINDER

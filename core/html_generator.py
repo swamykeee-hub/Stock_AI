@@ -1,3 +1,4 @@
+import html
 import json
 from pathlib import Path
 from datetime import datetime
@@ -46,6 +47,15 @@ class HTMLReportGenerator:
                 hidden_gems = HiddenGemsScreener().scan_hidden_gems(force_refresh=False, sync_live_prices=False)
             except Exception:
                 hidden_gems = []
+
+        # Advanced Growing Stocks & 3Q Earnings Accelerators (Auto-updated on market movements)
+        advanced_growth_stocks = scan_data.get("advanced_growth_stocks", [])
+        if not advanced_growth_stocks:
+            try:
+                from core.advanced_growth_screener import AdvancedGrowthScreener
+                advanced_growth_stocks = AdvancedGrowthScreener().scan_advanced_growth(force_refresh=False, sync_live_prices=False)
+            except Exception:
+                advanced_growth_stocks = []
 
         # Load backend NSE 500 catalog for universal lookup fallback
         nse_catalog = []
@@ -423,14 +433,22 @@ class HTMLReportGenerator:
             if fii_dii:
                 inf_parts.append(f"Inst: <b>{fii_dii:+.1f}%</b>")
             inf_html = " &bull; ".join(inf_parts) if inf_parts else f"1Y: {p.get('ret_1y', 0):+.1f}%"
+            cat_badge = ""
+            if p.get("latest_catalyst"):
+                cat_txt = html.escape(str(p.get("latest_catalyst"))[:72])
+                cat_badge = f"<div class='sub-text' style='color:#fbbf24;'>📰 {cat_txt}</div>"
 
+            psym = p.get("symbol", "")
+            pname = p.get("name", psym)
+            psec = p.get("sector", "Equities")
             picks_rows += f"""
-            <tr class="stock-row" data-symbol="{p['symbol']}" data-name="{p['name']}" data-sector="{p['sector']}">
+            <tr class="stock-row" data-symbol="{psym}" data-name="{pname}" data-sector="{psec}">
                 <td>
-                    <div class="sym-name">{p['symbol']}</div>
-                    <div class="sub-text">{p['name']} &bull; <span style="color:#38bdf8;">{mcap_tier}</span></div>
+                    <div class="sym-name">{psym}</div>
+                    <div class="sub-text">{pname} &bull; <span style="color:#38bdf8;">{mcap_tier}</span></div>
+                    {cat_badge}
                 </td>
-                <td><span class="sector-pill">{p['sector']}</span></td>
+                <td><span class="sector-pill">{psec}</span></td>
                 <td><span class="badge" style="background: {arch_bg}; font-size: 11px;">{arch_short}</span></td>
                 <td><b>₹{p['cmp']:,.2f}</b></td>
                 <td><span style="display:inline-flex; align-items:center; gap:4px; background: {badge_color}22; color: #34d399; border: 1px solid {badge_color}; padding: 3px 8px; border-radius: 6px; font-weight: 800; font-size: 13px;">⭐ {score:.1f} / 10</span></td>
@@ -459,18 +477,26 @@ class HTMLReportGenerator:
             pat_yoy = p.get("qtr_pat_yoy_pct")
             pat_str = f"{pat_yoy:+.1f}%" if pat_yoy is not None else "—"
 
+            card_cat = ""
+            if p.get("latest_catalyst"):
+                card_cat = f"<div style='margin-top:8px; font-size:12px; color:#fbbf24; font-weight:600;'>📰 Live Filing/News: {html.escape(str(p.get('latest_catalyst'))[:110])}</div>"
+
+            csym = p.get("symbol", "")
+            cname = p.get("name", csym)
+            csec = p.get("sector", "Equities")
             cards_html += f"""
-            <div class="stock-card" data-symbol="{p['symbol']}" data-name="{p['name']}" data-sector="{p['sector']}">
+            <div class="stock-card" data-symbol="{csym}" data-name="{cname}" data-sector="{csec}">
                 <div class="card-header">
                     <div>
-                        <span class="card-symbol">{p['symbol']}</span>
-                        <span class="card-company">{p['name']} &bull; {p.get('mcap_tier', 'NSE')}</span>
+                        <span class="card-symbol">{csym}</span>
+                        <span class="card-company">{cname} &bull; {p.get('mcap_tier', 'NSE')}</span>
+                        {card_cat}
                     </div>
                     <span class="badge" style="background: {badge_color};">{arch_label} &bull; ⭐ {score:.1f}/10</span>
                 </div>
                 <div class="card-meta">
                     <span><b>CMP:</b> ₹{p['cmp']:,.2f}</span>
-                    <span><b>Sector:</b> {p['sector']}</span>
+                    <span><b>Sector:</b> {csec}</span>
                     <span><b>ROCE:</b> {roce_val}%</span>
                     <span><b>D/E:</b> {de_str}</span>
                     <span><b>Qtr PAT YoY:</b> {pat_str}</span>
@@ -653,6 +679,9 @@ class HTMLReportGenerator:
             opm_str = f" • OPM {int(opm_bps):+d} bps" if isinstance(opm_bps, (int, float)) and opm_bps != 0 else ""
             ret1y = float(g.get("ret_1y") or 0.0)
             ret1y_col = "#34d399" if ret1y >= 0 else "#f87171"
+            hg_cat_html = ""
+            if g.get("latest_catalyst"):
+                hg_cat_html = f"<div class='sub-text' style='color:#fbbf24;'>📰 {html.escape(str(g.get('latest_catalyst'))[:70])}</div>"
 
             hidden_gems_rows += f"""
             <tr class="stock-row gem-row"
@@ -662,6 +691,7 @@ class HTMLReportGenerator:
                     <div class="sym-name">{sym} <span style="font-size:10px; padding:1px 6px; border-radius:10px; background:{cap_col}22; color:{cap_col}; border:1px solid {cap_col}66; font-weight:700;">{cap_tier}</span></div>
                     <div class="sub-text">{g.get('name', sym)}</div>
                     <div class="sub-text" style="color:#94a3b8;">MCap: ₹{mcap_cr:,.0f} Cr • D/E: {de_str}</div>
+                    {hg_cat_html}
                 </td>
                 <td><span class="sector-pill">{g.get('sector', 'Equities')}</span></td>
                 <td>
@@ -694,6 +724,84 @@ class HTMLReportGenerator:
                 <td style="font-size:12px;">
                     <div style="color:#38bdf8; font-weight:700;">Entry: {g.get('suggested_entry', '')}</div>
                     <div class="sub-text"><span style="color:#10b981;">T1: ₹{g.get('target_1', 0):,.1f}</span> • <span style="color:#ef4444;">SL: ₹{g.get('stop_loss', 0):,.1f}</span></div>
+                </td>
+                <td><button class="chart-btn" onclick="toggleCandleChart('{sym}', this)">📈 Chart</button></td>
+            </tr>
+            """
+
+        # Generate Advanced Growing Stocks & 3Q Earnings Accelerators Rows
+        ag_total = len(advanced_growth_stocks)
+        ag_accel = sum(1 for a in advanced_growth_stocks if a.get("archetype_key") == "accelerator")
+        ag_inflect = sum(1 for a in advanced_growth_stocks if a.get("archetype_key") == "inflection")
+        ag_ready = sum(1 for a in advanced_growth_stocks if a.get("status_key") in ("breakout", "pullback"))
+        ag_avg_pat = round(
+            sum(float(a.get("qtr_pat_yoy_pct") or 0.0) for a in advanced_growth_stocks) / ag_total, 1
+        ) if ag_total else 0.0
+
+        advanced_growth_rows = ""
+        for a in advanced_growth_stocks:
+            sym = a.get("symbol", "")
+            cap_tier = a.get("cap_tier", "Mid Cap")
+            cap_key = "small_mid" if cap_tier in ("Small Cap", "Mid Cap") else "large"
+            mcap_cr = float(a.get("mcap_cr") or 0.0)
+            ag_score = float(a.get("growth_score") or 7.5)
+            ag_col = "#10b981" if ag_score >= 8.5 else ("#38bdf8" if ag_score >= 7.5 else "#a78bfa")
+            arch_label = html.escape(str(a.get("growth_archetype") or "📈 Compounder"))
+            arch_key = a.get("archetype_key", "compounder")
+            s_key = a.get("status_key", "pullback")
+            s_col = a.get("status_color", "#38bdf8")
+            day_pct = float(a.get("day_change_pct") or 0.0)
+            day_col = "#10b981" if day_pct >= 0 else "#ef4444"
+            day_sign = "+" if day_pct >= 0 else ""
+            sales_yoy = float(a.get("qtr_sales_yoy_pct") or 0.0)
+            pat_yoy = float(a.get("qtr_pat_yoy_pct") or 0.0)
+            opm_bps = int(a.get("opm_expansion_bps") or 0)
+            seq_tag = " <span style='color:#fbbf24;font-weight:700;'>• 3Q Accel</span>" if a.get("is_sequential_pat_accel") else ""
+            pe_v = float(a.get("pe") or 0.0)
+            peg_v = a.get("peg")
+            peg_lbl = f"PEG {peg_v:.2f}" if isinstance(peg_v, (int, float)) else "Growth"
+            inst_d = float(a.get("inst_4q_delta_pct") or 0.0)
+            ud_vol = float(a.get("up_down_vol_ratio") or 1.0)
+            rs_rank = float(a.get("rs_rank_pct") or 50.0)
+            cat_str = html.escape(str(a.get("latest_catalyst") or ""))
+            cat_html = f"<div class='sub-text' style='color:#fbbf24;'>📰 {cat_str[:72]}</div>" if cat_str else ""
+
+            advanced_growth_rows += f"""
+            <tr class="stock-row growth-row"
+                data-symbol="{sym}" data-name="{html.escape(str(a.get('name', sym)))}" data-sector="{html.escape(str(a.get('sector', 'Equities')))}"
+                data-archetype="{arch_key}" data-status="{s_key}" data-cap="{cap_key}">
+                <td>
+                    <div class="sym-name">{sym} <span style="font-size:10px; padding:1px 6px; border-radius:10px; background:#0ea5e922; color:#38bdf8; border:1px solid #0ea5e966; font-weight:700;">{cap_tier}</span></div>
+                    <div class="sub-text">{html.escape(str(a.get('name', sym)))}</div>
+                    <div class="sub-text" style="color:#94a3b8;">MCap: ₹{mcap_cr:,.0f} Cr • {pe_v:.1f}x ({peg_lbl})</div>
+                    {cat_html}
+                </td>
+                <td><span class="sector-pill">{html.escape(str(a.get('sector', 'Equities')))}</span></td>
+                <td>
+                    <span style="display:inline-flex; align-items:center; gap:4px; background:{ag_col}22; color:{ag_col}; border:1px solid {ag_col}; padding:3px 8px; border-radius:6px; font-weight:800; font-size:12px;">
+                        🚀 {ag_score:.1f}/10
+                    </span>
+                    <div class="sub-text" style="color:#38bdf8; font-weight:700; margin-top:3px;">{arch_label}</div>
+                    <div class="sub-text" style="color:{s_col}; font-weight:700;">{a.get('setup_status', '')}</div>
+                </td>
+                <td>
+                    <b>₹{float(a.get('cmp') or 0):,.2f}</b>
+                    <div class="sub-text" style="color:{day_col}; font-weight:700;">{day_sign}{day_pct:.2f}% Today</div>
+                    <div class="sub-text" style="color:#94a3b8;">-{a.get('dist_52w', 0)}% off 52W • RS P{rs_rank:.0f}</div>
+                </td>
+                <td style="font-size:12px;">
+                    <div>PAT YoY: <b style="color:#10b981;">{pat_yoy:+.1f}%</b>{seq_tag}</div>
+                    <div>Sales YoY: <b style="color:#38bdf8;">{sales_yoy:+.1f}%</b></div>
+                    <div class="sub-text">OPM Delta: <b style="color:{'#34d399' if opm_bps >= 0 else '#f87171'};">{opm_bps:+d} bps</b></div>
+                </td>
+                <td style="font-size:12px;">
+                    <div>ROCE: <b style="color:#34d399;">{a.get('roce', 0)}%</b> • ROE: <b>{a.get('roe', 0)}%</b></div>
+                    <div class="sub-text">Inst 4Q: <b style="color:{'#34d399' if inst_d >= 0 else '#f87171'};">{inst_d:+.2f}%</b> • U/D Vol: <b>{ud_vol:.2f}x</b></div>
+                    <div class="sub-text">1Y Ret: <b>{float(a.get('ret_1y') or 0):+.1f}%</b> • RSI: <b>{a.get('rsi', 50)}</b></div>
+                </td>
+                <td style="font-size:12px;">
+                    <div style="color:#38bdf8; font-weight:700;">Entry: {a.get('suggested_entry', '')}</div>
+                    <div class="sub-text"><span style="color:#10b981;">T1: ₹{a.get('target_1', 0):,.1f}</span> • <span style="color:#ef4444;">SL: ₹{a.get('stop_loss', 0):,.1f}</span></div>
                 </td>
                 <td><button class="chart-btn" onclick="toggleCandleChart('{sym}', this)">📈 Chart</button></td>
             </tr>
@@ -917,6 +1025,7 @@ class HTMLReportGenerator:
                 scorecard_data = {}
 
         arch_stats = scorecard_data.get("archetype_breakdown", {}) or {}
+        strat_stats = scorecard_data.get("strategy_breakdown", {}) or {}
         arch_pills = []
         for arch_name, st_info in list(arch_stats.items())[:6]:
             wr = st_info.get("win_rate")
@@ -924,9 +1033,16 @@ class HTMLReportGenerator:
             arch_pills.append(
                 f"<span class='feed-pill'><b>{arch_name}</b>: {st_info.get('count', 0)} setups ({wr_lbl})</span>"
             )
+        strat_pills = []
+        for src_name, st_info in strat_stats.items():
+            wr = st_info.get("win_rate")
+            wr_lbl = f"{wr:.1f}% Win" if wr is not None else "Live"
+            strat_pills.append(
+                f"<span class='feed-pill' style='border-color:#0ea5e955;'><b>{src_name}</b>: {st_info.get('count', 0)} ({wr_lbl})</span>"
+            )
         archetype_strip_html = (
-            f"<div class='feed-health-ribbon' style='margin-bottom:14px;'><span class='feed-health-title'>📊 Strategy Breakdown:</span>{''.join(arch_pills)}</div>"
-            if arch_pills
+            f"<div class='feed-health-ribbon' style='margin-bottom:14px;'><span class='feed-health-title'>📊 Strategy Breakdown:</span>{''.join(arch_pills)}{''.join(strat_pills)}</div>"
+            if (arch_pills or strat_pills)
             else ""
         )
 
@@ -1107,6 +1223,7 @@ class HTMLReportGenerator:
         <div class="tabs">
             <button class="tab-btn active" onclick="switchView('momentum', this)">🏆 Super-Trend Leaders (3M/1Y/3Y)</button>
             <button id="tabBtnHiddenGems" class="tab-btn" onclick="switchView('hidden_gems', this)" style="border-color: #a855f7; color: #c084fc; font-weight: 700;">💎 Hidden Gems (Small &amp; Mid Cap)</button>
+            <button id="tabBtnAdvancedGrowth" class="tab-btn" onclick="switchView('advanced_growth', this)" style="border-color: #0ea5e9; color: #38bdf8; font-weight: 700;">🚀 Advanced Growth Picks</button>
             <button class="tab-btn" onclick="switchView('factor_screener', this)" style="border-color: #10b981; color: #34d399; font-weight: 700;">💎 Factor &amp; Value Finder</button>
             <button id="tabBtnMovers" class="tab-btn" onclick="switchView('movers', this)" style="border-color: #f59e0b; color: #f59e0b; font-weight: 700;">⚡ Top Movers (Gainers &amp; Losers)</button>
             <button class="tab-btn" onclick="switchView('fifty_two_week', this)">🚀 52-Week High Leaders</button>
@@ -1321,6 +1438,74 @@ class HTMLReportGenerator:
                 </thead>
                 <tbody id="hiddenGemsTbody">
                     {hidden_gems_rows}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Tab 1D: Advanced Growing Stocks & 3Q Earnings Accelerators (Auto-Updated) -->
+    <div id="view-advanced_growth" class="view-panel" style="display: none;">
+        <div style="background: linear-gradient(135deg, #0c4a6e, #0f172a); border: 1px solid #0ea5e9; border-radius: 12px; padding: 18px 22px; margin-bottom: 18px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+                <div>
+                    <h3 style="color: #fff; font-size: 18px; margin: 0 0 6px 0; display: flex; align-items: center; gap: 8px;">
+                        <span>🚀 Advanced Growing Stocks &amp; Earnings Accelerators</span>
+                        <span style="background: #0369a1; color: #e0f2fe; font-size: 11px; padding: 2px 8px; border-radius: 12px;">Dynamic RS + 3Q Inflection</span>
+                    </h3>
+                    <p style="color: #cbd5e1; font-size: 13px; margin: 0;">
+                        Scalable NSE compounders showing YoY/Sequential PAT acceleration, OPM &amp; Capex (CWIP) inflection, institutional buying &amp; RS strength. Prices, multiples, setups &amp; targets update dynamically on market moves.
+                    </p>
+                </div>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <div style="background: #111827; border: 1px solid #0ea5e955; padding: 8px 12px; border-radius: 8px; text-align: center;">
+                        <span style="font-size: 10px; color: #94a3b8; display: block;">3Q Accelerators</span>
+                        <b style="font-size: 15px; color: #38bdf8;">{ag_accel} Stocks</b>
+                    </div>
+                    <div style="background: #111827; border: 1px solid #10b98155; padding: 8px 12px; border-radius: 8px; text-align: center;">
+                        <span style="font-size: 10px; color: #94a3b8; display: block;">OPM / Capex Inflection</span>
+                        <b style="font-size: 15px; color: #34d399;">{ag_inflect} Stocks</b>
+                    </div>
+                    <div style="background: #111827; border: 1px solid #10b98155; padding: 8px 12px; border-radius: 8px; text-align: center;">
+                        <span style="font-size: 10px; color: #94a3b8; display: block;">Breakout / Buy Ready</span>
+                        <b style="font-size: 15px; color: #10b981;">{ag_ready}</b>
+                    </div>
+                    <div style="background: #111827; border: 1px solid #374151; padding: 8px 12px; border-radius: 8px; text-align: center;">
+                        <span style="font-size: 10px; color: #94a3b8; display: block;">Avg PAT YoY Growth</span>
+                        <b style="font-size: 15px; color: #fbbf24;">+{ag_avg_pat}%</b>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 18px; margin-bottom: 18px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+            <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+                <span style="font-size: 12px; font-weight: 800; color: var(--text-heading);">🎯 Quick Filters:</span>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('all')" style="font-weight:700; color:#38bdf8;">All Growth Picks ({ag_total})</button>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('accelerator')" style="font-weight:700; color:#34d399;">🚀 3Q Accelerators</button>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('inflection')" style="font-weight:700; color:#fbbf24;">⚡ OPM + Capex Inflection</button>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('institutional')" style="font-weight:700; color:#c084fc;">🏛️ Institutional Growth</button>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('breakout')" style="font-weight:700; color:#10b981;">🔥 Stage-2 Breakouts</button>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('small_mid')" style="font-weight:700; color:#38bdf8;">🌱 Small &amp; Mid Cap</button>
+            </div>
+            <span id="advancedGrowthCountBadge" class="badge" style="background: #0284c7;">Showing {ag_total} Growth Picks</span>
+        </div>
+
+        <div class="table-container">
+            <table id="advancedGrowthTable">
+                <thead>
+                    <tr>
+                        <th class="sortable" onclick="sortTable(this, 0)">Stock / Valuation</th>
+                        <th class="sortable" onclick="sortTable(this, 1)">Sector</th>
+                        <th class="sortable" onclick="sortTable(this, 2)">Growth Score &amp; Setup</th>
+                        <th class="sortable" onclick="sortTable(this, 3)">Live CMP &amp; RS</th>
+                        <th>Sales / PAT &amp; OPM</th>
+                        <th>ROCE / Inst &amp; Flow</th>
+                        <th>Buy Zone / Target / SL</th>
+                        <th>Chart</th>
+                    </tr>
+                </thead>
+                <tbody id="advancedGrowthTbody">
+                    {advanced_growth_rows}
                 </tbody>
             </table>
         </div>

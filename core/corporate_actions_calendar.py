@@ -1,9 +1,11 @@
 import requests
 import json
+import re
 from bs4 import BeautifulSoup
 from typing import Dict, Any, List
 from datetime import datetime
 from pathlib import Path
+import config
 
 class CorporateActionsCalendar:
     """
@@ -56,6 +58,36 @@ class CorporateActionsCalendar:
 
         return payload
 
+    _SYMBOL_LOOKUP: Dict[str, str] = {}
+
+    @classmethod
+    def _resolve_nse_symbol(cls, stock_name: str, fallback_scid: str) -> str:
+        """Maps Moneycontrol company names onto official NSE symbols cleanly instead of keeping MC scId codes."""
+        if not cls._SYMBOL_LOOKUP:
+            try:
+                cat = config.DATA_DIR / "nse_stocks.json"
+                if cat.exists():
+                    with open(cat, "r", encoding="utf-8") as f:
+                        for row in json.load(f):
+                            sym = str(row.get("symbol") or "").upper().strip()
+                            nm = str(row.get("name") or "").lower().strip()
+                            if sym and nm:
+                                norm_nm = re.sub(r"(?i)\b(ltd\.?|limited|of india)\b", "", nm)
+                                norm_nm = re.sub(r"[^a-z0-9]", "", norm_nm)
+                                cls._SYMBOL_LOOKUP[norm_nm] = sym
+                                cls._SYMBOL_LOOKUP[sym.lower()] = sym
+            except Exception:
+                pass
+        cleaned = re.sub(r"(?i)\b(ltd\.?|limited|of india)\b", "", str(stock_name or "").lower())
+        key = re.sub(r"[^a-z0-9]", "", cleaned)
+        if key in cls._SYMBOL_LOOKUP:
+            return cls._SYMBOL_LOOKUP[key]
+        # Prefix match when company name ends slightly differently
+        for k, v in cls._SYMBOL_LOOKUP.items():
+            if len(k) >= 5 and len(key) >= 5 and (k.startswith(key) or key.startswith(k)):
+                return v
+        return str(fallback_scid or stock_name[:10]).upper().strip()
+
     def _fetch_upcoming_dividends(self) -> List[Dict[str, Any]]:
         """Scrapes declared upcoming dividends."""
         url = "https://www.moneycontrol.com/stocks/marketinfo/dividends_declared/index.php"
@@ -84,7 +116,7 @@ class CorporateActionsCalendar:
 
                         dividends.append({
                             "stock_name": stock_name,
-                            "symbol": it.get("scId", stock_name[:8].upper()),
+                            "symbol": self._resolve_nse_symbol(stock_name, it.get("scId")),
                             "event_type": it.get("eventType", "Dividend"),
                             "ex_date": it.get("exDate", "Upcoming"),
                             "dividend_amount": f"₹{div_val}",
@@ -123,7 +155,7 @@ class CorporateActionsCalendar:
                         earnings.append({
                             "date": it.get("date", "This Week"),
                             "stock_name": name,
-                            "symbol": it.get("scId", name[:8].upper()),
+                            "symbol": self._resolve_nse_symbol(name, it.get("scId")),
                             "result_type": it.get("resultType", "Quarterly Results"),
                             "ltp": f"₹{it.get('ltp', '0.0')}",
                             "market_cap": f"₹{it.get('marketCap', '0')} Cr" if it.get("marketCap") else "—"
@@ -161,7 +193,7 @@ class CorporateActionsCalendar:
                                 continue
                             actions.append({
                                 "stock_name": name,
-                                "symbol": it.get("scId", name[:8].upper()),
+                                "symbol": self._resolve_nse_symbol(name, it.get("scId")),
                                 "action_type": action_name,
                                 "ex_date": it.get("exDate", "Upcoming"),
                                 "ratio": it.get("ratio", "—"),

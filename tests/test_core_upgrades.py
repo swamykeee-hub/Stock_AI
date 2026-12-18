@@ -696,6 +696,7 @@ class TestGitSyncedPortfolio(unittest.TestCase):
                 "fifty_two_week_high_stocks": [],
                 "factor_screener_stocks": [],
                 "hidden_gems": [],
+                "advanced_growth_stocks": [],
                 "monitored_radar": [],
                 "mutual_funds": [],
                 "top_bullish_stocks": [],
@@ -713,7 +714,8 @@ class TestGitSyncedPortfolio(unittest.TestCase):
                      patch.object(ss, "push_to_github_pages", return_value=True) as mock_push, \
                      patch("core.fifty_two_week_high_tracker.FiftyTwoWeekHighTracker.scan_52_week_highs", return_value=[]), \
                      patch("core.factor_screener.SmartFactorScreener.scan_factors", return_value=[]), \
-                     patch("core.hidden_gems_screener.HiddenGemsScreener.scan_hidden_gems", return_value=[]):
+                     patch("core.hidden_gems_screener.HiddenGemsScreener.scan_hidden_gems", return_value=[]), \
+                     patch("core.advanced_growth_screener.AdvancedGrowthScreener.scan_advanced_growth", return_value=[]):
                     ok = ss.publish_portfolio_snapshot(push_now=True, wait=True)
 
                 self.assertTrue(ok)
@@ -739,6 +741,247 @@ class TestGitSyncedPortfolio(unittest.TestCase):
         self.assertIn("pushPortfolioToGit", js_txt)
         self.assertIn("syncAllPortfolioQuotes(silent = false)", js_txt)
         self.assertIn("_autoPortfolioQuoteSyncedOnce", js_txt)
+
+
+class TestUniverseManager(unittest.TestCase):
+    def test_valid_symbol_filtering_and_catalog_merge(self):
+        from core.universe_manager import UniverseManager
+
+        self.assertFalse(UniverseManager.is_valid_nse_symbol("DUMMYHEG"))
+        self.assertFalse(UniverseManager.is_valid_nse_symbol(""))
+        self.assertTrue(UniverseManager.is_valid_nse_symbol("ARE&M"))
+        self.assertTrue(UniverseManager.is_valid_nse_symbol("LAURUSLABS"))
+
+        csv_1 = "Company Name,Industry,Symbol,Series,ISIN Code\nFiem Industries Ltd.,Auto Components,FIEMIND,EQ,INE001\nDummy Corp,Test,DUMMYHEG,EQ,INE002\n"
+        csv_2 = "Company Name,Industry,Symbol,Series,ISIN Code\nAmara Raja Energy & Mobility,Auto Components,ARE&M,EQ,INE003\n"
+        r1 = MagicMock(status_code=200, text=csv_1)
+        r2 = MagicMock(status_code=200, text=csv_2)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            cat_file = Path(tmp) / "nse_stocks.json"
+            mgr = UniverseManager(catalog_path=cat_file)
+            with patch("core.universe_manager.requests.get", side_effect=[r1, r2]):
+                merged = mgr.refresh_universe(force=True)
+            syms = {r["symbol"] for r in merged}
+            self.assertIn("FIEMIND", syms)
+            self.assertIn("ARE&M", syms)
+            self.assertNotIn("DUMMYHEG", syms)
+
+
+class TestFundamentalAnalystV4(unittest.TestCase):
+    def test_non_poisoning_aligned_yoy_forensics_and_yfinance_fallback(self):
+        from core.fundamental_analyst import FundamentalAnalyst
+
+        fa = FundamentalAnalyst()
+        # 1. Aligned YoY helper handles sparse/offset quarterly headers accurately
+        headers = ["Dec 2024", "Mar 2025", "Jun 2025", "Sep 2025", "Dec 2025"]
+        series = [100.0, 110.0, 120.0, 130.0, 150.0]
+        self.assertEqual(fa._compute_aligned_yoy_pct(series, headers=headers, lag=4, offset_from_end=0), 50.0)
+
+        # 2. Failed network fetch must NOT poison disk cache with empty N/A schema
+        with tempfile.TemporaryDirectory() as tmp:
+            fa.CACHE_DIR = Path(tmp)
+            with patch.object(fa, "_fetch_screener_soup", return_value=(None, False)), \
+                 patch.object(fa, "_fetch_yfinance_fallback", return_value=None):
+                res = fa.analyze("FAKESYM", force_refresh=True)
+            self.assertEqual(res["data_source"], "none")
+            self.assertFalse((Path(tmp) / "FAKESYM.json").exists())
+
+            # 3. yfinance structured fallback saves clean v4 payload
+            yf_stub = {
+                "metrics": {"market_cap_cr": "8500", "market_cap_num": 8500.0, "stock_pe": "24", "pe_num": 24.0, "roce_pct": "21", "roce_num": 21.0, "roe_pct": "21", "roe_num": 21.0, "pb_ratio": "3.20", "pb_num": 3.2},
+                "inflection": {"qtr_sales_yoy_pct": 22.0, "qtr_pat_yoy_pct": 30.0, "opm_latest_pct": 18.0, "is_financial_sector": False},
+                "balance_inst": {"is_financial_sector": False, "debt_to_equity": 0.15, "promoter_pct": 58.0, "inst_total_pct": 18.0, "inst_4q_delta_pct": 0.0, "promoter_pledge_pct": 0.0},
+            }
+            with patch.object(fa, "_fetch_screener_soup", return_value=(None, False)), \
+                 patch.object(fa, "_fetch_yfinance_fallback", return_value=yf_stub):
+                res_yf = fa.analyze("FALLBACKCO", force_refresh=True)
+            self.assertEqual(res_yf["data_source"], "yfinance")
+            self.assertEqual(res_yf["schema_version"], FundamentalAnalyst.SCHEMA_VERSION)
+            self.assertTrue((Path(tmp) / "FALLBACKCO.json").exists())
+
+
+class TestNewsAndCalendarUpgrades(unittest.TestCase):
+    def test_attribution_recency_decay_exchange_filings_and_symbol_resolution(self):
+        from core.news_sentiment_analyst import NewsSentimentAnalyst
+        from core.corporate_actions_calendar import CorporateActionsCalendar
+
+        na = NewsSentimentAnalyst()
+        # Unrelated headline without company attribution must remain Neutral (0.0)
+        sent_unrel, wt_unrel, _, _ = na._evaluate_headline_event(
+            "Markets fall sharply on US inflation fears; Nifty drops 200 points", "CUPID", "Cupid Ltd."
+        )
+        self.assertEqual(sent_unrel, "Neutral")
+        self.assertEqual(wt_unrel, 0.0)
+
+        # Company-attributed governance red flag triggers Critical Bearish
+        sent_gov, _, is_gov, _ = na._evaluate_headline_event(
+            "Cupid auditor resigns citing forensic probe", "CUPID", "Cupid Ltd."
+        )
+        self.assertEqual(sent_gov, "Critical Bearish")
+        self.assertTrue(is_gov)
+
+        # Recency decay weakens stale >90d news vs recent <=7d news
+        recent_str = datetime.now().strftime("%a, %d %b %Y 10:00:00 GMT")
+        mult_rec, _ = na._recency_multiplier(recent_str)
+        mult_old, _ = na._recency_multiplier("Mon, 01 Jan 2024 10:00:00 GMT")
+        self.assertEqual(mult_rec, 1.0)
+        self.assertEqual(mult_old, 0.1)
+
+        # NSE exchange filing catalyst summary flags governance risk cleanly
+        with tempfile.TemporaryDirectory() as tmp:
+            na2 = NewsSentimentAnalyst(cache_dir=Path(tmp))
+            na2._NSE_ANN_CACHE_MEM = (
+                time.time(),
+                {"BADCO": [{"title": "[NSE Filing] Resignation of Auditor", "sentiment": "Critical Bearish", "is_strict_governance": True, "recency_mult": 1.0}]},
+            )
+            cat = na2.get_fast_catalyst_summary("BADCO")
+            self.assertTrue(cat["has_governance_risk"])
+
+        # CorporateActionsCalendar resolves company name to real NSE ticker
+        CorporateActionsCalendar._SYMBOL_LOOKUP = {"lauruslabs": "LAURUSLABS"}
+        self.assertEqual(CorporateActionsCalendar._resolve_nse_symbol("Laurus Labs Limited", "LL01"), "LAURUSLABS")
+
+
+class TestTechnicalAndMomentumUpgrades(unittest.TestCase):
+    def test_wilder_rsi_up_down_volume_and_dynamic_momentum_refresh(self):
+        from core.technical_analyst import TechnicalAnalyst
+        from core.momentum_screener import MomentumScreener
+
+        closes = pd.Series([100.0 + (i * 0.8) + (0.2 if i % 2 == 0 else -0.1) for i in range(45)])
+        rsi = TechnicalAnalyst.latest_wilder_rsi(closes, 14)
+        self.assertGreater(rsi, 55.0)
+        self.assertLessEqual(rsi, 100.0)
+
+        df_acc = pd.DataFrame({
+            "Close": [100, 102, 101, 104, 106, 105, 109],
+            "Volume": [1000, 5000, 800, 6000, 7000, 900, 8000],
+        })
+        ud = TechnicalAnalyst.compute_up_down_volume_ratio(df_acc)
+        self.assertGreater(ud, 2.0)
+
+        mom = [
+            {"symbol": "AAA", "name": "AAA", "sector": "IT", "cmp": 100.0, "ret_3m": 5.0, "ret_6m": 10.0, "ret_1y": 12.0, "ret_2y": 20.0, "ret_3y": 30.0, "base_3m_ref": 95.24, "base_6m_ref": 90.91, "base_1y_ref": 89.29, "base_2y_ref": 83.33, "base_3y_ref": 76.92, "momentum_score": 8.0, "trend_status": "Base"},
+            {"symbol": "BBB", "name": "BBB", "sector": "IT", "cmp": 100.0, "ret_3m": 4.0, "ret_6m": 8.0, "ret_1y": 10.0, "ret_2y": 15.0, "ret_3y": 25.0, "base_3m_ref": 96.15, "base_6m_ref": 92.59, "base_1y_ref": 90.91, "base_2y_ref": 86.96, "base_3y_ref": 80.0, "momentum_score": 7.5, "trend_status": "Base"},
+        ]
+        qmap = {
+            "AAA": {"currentPrice": 96.0, "change": -4.0, "changePercent": -4.0, "fiftyTwoWeekHigh": 120.0},
+            "BBB": {"currentPrice": 140.0, "change": 40.0, "changePercent": 40.0, "fiftyTwoWeekHigh": 142.0},
+        }
+        reordered = MomentumScreener().refresh_live_market_movements(mom, quotes_map=qmap)
+        self.assertEqual(reordered[0]["symbol"], "BBB")
+        self.assertGreater(reordered[0]["ret_1y"], 40.0)
+
+
+class TestAdvancedGrowthAndDynamicRefresh(unittest.TestCase):
+    def test_growth_gate_dynamic_screeners_scorecard_and_html_ui(self):
+        from core.advanced_growth_screener import AdvancedGrowthScreener
+        from core.factor_screener import SmartFactorScreener
+        from core.bullish_scanner import BullishScanner
+        from core.fifty_two_week_high_tracker import FiftyTwoWeekHighTracker
+
+        # Non-operating profit spike rejected by growth gate
+        inflated = {
+            "metrics": {"market_cap_cr": "5000", "stock_pe": "25", "roce_pct": "22", "roe_pct": "18"},
+            "inflection": {"qtr_pat_yoy_pct": 45.0, "qtr_sales_yoy_pct": 25.0, "opm_expansion_bps": 120},
+            "balance_inst": {"other_income_pct_pat": 42.0, "debt_to_equity": 0.2, "cfo_to_pat_3y": 0.9, "promoter_pledge_pct": 0.0},
+        }
+        self.assertFalse(AdvancedGrowthScreener.passes_growth_gate(inflated))
+
+        valid_growth = {
+            "metrics": {"market_cap_cr": "8500", "stock_pe": "32", "peg_ratio": "0.9", "roce_pct": "26", "roe_pct": "21"},
+            "inflection": {"qtr_pat_yoy_pct": 38.0, "qtr_sales_yoy_pct": 24.0, "opm_expansion_bps": 160, "is_sequential_pat_accel": True},
+            "balance_inst": {"other_income_pct_pat": 4.0, "debt_to_equity": 0.1, "interest_coverage": 15.0, "cfo_to_pat_3y": 0.95, "promoter_pledge_pct": 0.0},
+        }
+        self.assertTrue(AdvancedGrowthScreener.passes_growth_gate(valid_growth))
+
+        with tempfile.TemporaryDirectory() as tmp:
+            ag = AdvancedGrowthScreener()
+            ag.CACHE_FILE = Path(tmp) / "adv_growth.json"
+            ag.news_analyst = MagicMock()
+            ag.news_analyst.get_fast_catalyst_summary.return_value = {"has_governance_risk": False, "latest_catalyst": "[NSE Filing] Record Q3 Profit", "filings_count": 1}
+
+            rows = [
+                {"symbol": "FAST1", "name": "Fast One", "sector": "Capital Goods", "cmp": 500.0, "h52": 520.0, "base_screener_cmp": 500.0, "base_mcap_cr": 8000.0, "base_pe": 30.0, "base_peg": 0.8, "ema_20": 495.0, "ema_50": 470.0, "ema_200": 420.0, "atr": 12.0, "rsi": 59.0, "qtr_sales_yoy_pct": 25.0, "qtr_pat_yoy_pct": 40.0, "opm_expansion_bps": 180, "is_sequential_pat_accel": True, "roce": 26.0, "roe": 21.0, "rs_rank_pct": 88.0, "growth_score": 8.0, "volume_ratio": 1.6},
+                {"symbol": "SLOW2", "name": "Slow Two", "sector": "IT", "cmp": 400.0, "h52": 480.0, "base_screener_cmp": 400.0, "base_mcap_cr": 9000.0, "base_pe": 40.0, "base_peg": 1.5, "ema_20": 410.0, "ema_50": 420.0, "ema_200": 430.0, "atr": 10.0, "rsi": 42.0, "qtr_sales_yoy_pct": 12.0, "qtr_pat_yoy_pct": 18.0, "opm_expansion_bps": 20, "roce": 17.0, "roe": 14.0, "rs_rank_pct": 55.0, "growth_score": 6.5, "volume_ratio": 0.9},
+            ]
+            qmap = {
+                "FAST1": {"currentPrice": 518.0, "change": 18.0, "changePercent": 3.6, "fiftyTwoWeekHigh": 520.0, "fiftyTwoWeekLow": 310.0},
+                "SLOW2": {"currentPrice": 395.0, "change": -5.0, "changePercent": -1.25, "fiftyTwoWeekHigh": 480.0, "fiftyTwoWeekLow": 350.0},
+            }
+            refreshed = ag.refresh_live_market_movements(rows, quotes_map=qmap)
+            self.assertEqual(refreshed[0]["symbol"], "FAST1")
+            self.assertEqual(refreshed[0]["status_key"], "breakout")
+            self.assertIn("Record Q3 Profit", refreshed[0]["latest_catalyst"])
+
+            # SmartFactorScreener dynamic refresh updates valuation & re-sorts
+            fac_scr = SmartFactorScreener()
+            fac_scr.CACHE_FILE = Path(tmp) / "fac.json"
+            fac_scr.news_analyst = ag.news_analyst
+            fac_rows = [
+                {"symbol": "VALA", "name": "Val A", "sector": "Auto", "cmp": 200.0, "h52": 220.0, "base_screener_cmp": 200.0, "base_mcap_cr": 4000.0, "base_pe": 32.0, "base_peg": 1.6, "pb": 3.0, "roe_latest": 18.0, "flag_vol": True, "flag_promoter": True, "flag_profit_high": True, "flag_eff_up": True, "flag_pat_qoq": True, "flag_pat_yoy": True, "flag_roce_up": True, "flag_roe_up": True, "flag_smart_money": True, "inst_4q_delta": 1.2, "vol_trend_4w": 1.4},
+            ]
+            fac_upd = fac_scr.refresh_live_market_movements(fac_rows, quotes_map={"VALA": {"currentPrice": 170.0, "changePercent": -15.0, "fiftyTwoWeekHigh": 220.0}})
+            self.assertEqual(fac_upd[0]["cmp"], 170.0)
+            self.assertLess(fac_upd[0]["pe"], 28.0)
+            self.assertTrue(fac_upd[0]["flag_low_value"])
+
+            # BullishScanner & 52W High Tracker dynamic refresh
+            bs = BullishScanner()
+            bs.news_analyst = ag.news_analyst
+            bs_upd = bs.refresh_live_market_movements(
+                [{"symbol": "FAST1", "name": "Fast One", "sector": "Capital Goods", "cmp": 500.0, "h52": 520.0, "ema_20": 495.0, "ema_50": 470.0, "ema_200": 420.0, "atr": 12.0, "quality_score": 8.0, "inflection_score": 8.5, "valuation_score": 7.5, "smart_money_score": 8.0}],
+                quotes_map=qmap,
+            )
+            self.assertEqual(bs_upd[0]["cmp"], 518.0)
+
+            w52 = FiftyTwoWeekHighTracker()
+            w52.CACHE_FILE = Path(tmp) / "w52.json"
+            w52.news_analyst = ag.news_analyst
+            w52_upd = w52.refresh_live_market_movements(
+                [{"symbol": "FAST1", "name": "Fast One", "sector": "Capital Goods", "cmp": 500.0, "h52": 520.0, "ema20": 495.0, "ema50": 470.0, "rsi": 60.0, "vol_surge": 1.4, "ret_1y": 65.0}],
+                quotes_map=qmap,
+            )
+            self.assertAlmostEqual(w52_upd[0]["dist_52w"], 0.38, places=1)
+
+            # Multi-strategy scorecard & split guard
+            sc_path = Path(tmp) / "sc.json"
+            sc_path.write_text("[]", encoding="utf-8")
+            sc = AIPerformanceScorecard(history_file=sc_path)
+            cnt = sc.record_new_signals([], hidden_gems=[{"symbol": "HG1", "gem_score": 9.0, "status_key": "breakout", "cmp": 100.0, "target_1": 120.0, "stop_loss": 90.0}], advanced_growth=[{"symbol": "AG1", "growth_score": 9.2, "status_key": "breakout", "cmp": 200.0, "target_1": 240.0, "stop_loss": 180.0}])
+            self.assertEqual(cnt, 2)
+            # Split anomaly (>65% sudden collapse) should NOT mark fake stop loss
+            split_res = sc.refresh_outcomes(quotes_map={"AG1": {"currentPrice": 20.0, "dayHigh": 21.0, "dayLow": 19.5}})
+            self.assertEqual(split_res["resolved_trades_count"], 0)
+            self.assertIn("AdvancedGrowth", split_res["strategy_breakdown"])
+
+            # HTML UI contains #view-advanced_growth & #advancedGrowthTable
+            html_out = Path(tmp) / "dash.html"
+            HTMLReportGenerator.generate(
+                {
+                    "timestamp": "2026-12-18 11:00:00",
+                    "indices": {},
+                    "macro_snapshot": {"macro": {}},
+                    "market_regime": {},
+                    "institutional_flow": {},
+                    "top_momentum_stocks": [],
+                    "fifty_two_week_high_stocks": w52_upd,
+                    "factor_screener_stocks": fac_upd,
+                    "hidden_gems": [],
+                    "advanced_growth_stocks": refreshed,
+                    "monitored_radar": [],
+                    "mutual_funds": [],
+                    "top_bullish_stocks": bs_upd,
+                    "performance_scorecard": split_res,
+                },
+                [],
+                [html_out],
+            )
+            soup = BeautifulSoup(html_out.read_text(encoding="utf-8"), "html.parser")
+            self.assertIsNotNone(soup.select_one("#tabBtnAdvancedGrowth"))
+            self.assertIsNotNone(soup.select_one("#view-advanced_growth"))
+            self.assertIsNotNone(soup.select_one("#advancedGrowthTable"))
+            self.assertIn("Record Q3 Profit", html_out.read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

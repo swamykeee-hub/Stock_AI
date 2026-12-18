@@ -7,13 +7,39 @@ class TechnicalAnalyst:
 
     @staticmethod
     def calculate_rsi(series: pd.Series, period: int = 14) -> pd.Series:
-        """Calculates Relative Strength Index."""
+        """Calculates Relative Strength Index using Wilder's EMA smoothing."""
         delta = series.diff()
-        gain = (delta.where(delta > 0, 0)).rolling(window=period).mean()
-        loss = (-delta.where(delta < 0, 0)).rolling(window=period).mean()
-        rs = gain / (loss + 1e-9)
-        rsi = 100 - (100 / (1 + rs))
+        gain = delta.clip(lower=0.0)
+        loss = (-delta).clip(lower=0.0)
+        avg_gain = gain.ewm(alpha=1.0 / period, adjust=False, min_periods=period).mean()
+        avg_loss = loss.ewm(alpha=1.0 / period, adjust=False, min_periods=period).mean()
+        rs = avg_gain / (avg_loss + 1e-9)
+        rsi = 100.0 - (100.0 / (1.0 + rs))
         return rsi
+
+    @staticmethod
+    def latest_wilder_rsi(series: pd.Series, period: int = 14) -> float:
+        """Returns the latest Wilder RSI(period) value rounded to 1 decimal place."""
+        if series is None or len(series) < period + 2:
+            return 50.0
+        rsi_series = TechnicalAnalyst.calculate_rsi(series, period=period)
+        val = rsi_series.iloc[-1]
+        if pd.isna(val):
+            return 50.0
+        return round(float(val), 1)
+
+    @staticmethod
+    def compute_up_down_volume_ratio(df: pd.DataFrame, window: int = 20) -> float:
+        """Computes Up-Day Volume / Down-Day Volume ratio (Accumulation >= 1.25x)."""
+        if df is None or len(df) < 5 or 'Close' not in df.columns or 'Volume' not in df.columns:
+            return 1.0
+        tail = df.tail(window + 1).copy()
+        diff = tail['Close'].diff()
+        up_vol = float(tail.loc[diff > 0, 'Volume'].sum())
+        down_vol = float(tail.loc[diff < 0, 'Volume'].sum())
+        if down_vol <= 0:
+            return 2.5 if up_vol > 0 else 1.0
+        return round(min(up_vol / down_vol, 5.0), 2)
 
     @staticmethod
     def calculate_atr(df: pd.DataFrame, period: int = 14) -> pd.Series:
@@ -135,13 +161,19 @@ class TechnicalAnalyst:
         elif macd < macd_signal:
             bearish_signals.append("MACD Bearish Crossover below signal line")
 
-        # 4. Volume Confirmation
+        # 4. Volume Confirmation + Institutional Up/Down Volume Accumulation
         vol_ratio = vol_curr / (vol_avg20 + 1e-6)
+        up_down_vol_ratio = self.compute_up_down_volume_ratio(df, window=20)
         if vol_ratio >= 1.5 and cmp > df['Close'].iloc[-2]:
             tech_points += 1.5
             bullish_signals.append(f"Volume Surge: {vol_ratio:.2f}x of 20-day average volume on green candle")
         elif vol_ratio >= 1.0:
             tech_points += 0.5
+        if up_down_vol_ratio >= 1.35:
+            tech_points += 0.5
+            bullish_signals.append(f"Institutional Accumulation: Up/Down Vol Ratio {up_down_vol_ratio:.2f}x")
+        elif up_down_vol_ratio <= 0.70:
+            bearish_signals.append(f"Distribution Pressure: Up/Down Vol Ratio {up_down_vol_ratio:.2f}x")
 
         final_tech_score = min(round(tech_points, 1), 10.0)
 
@@ -162,6 +194,7 @@ class TechnicalAnalyst:
             "macd": round(macd, 2),
             "macd_signal": round(macd_signal, 2),
             "volume_ratio": round(vol_ratio, 2),
+            "up_down_vol_ratio": up_down_vol_ratio,
             "atr": round(atr, 2),
             "pivot_points": {
                 "Pivot": round(pivot, 2),

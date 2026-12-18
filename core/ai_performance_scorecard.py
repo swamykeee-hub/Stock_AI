@@ -34,10 +34,13 @@ class AIPerformanceScorecard:
         radar_stocks: Optional[List[Dict[str, Any]]] = None,
         nifty_close: Optional[float] = None,
         min_score: float = 8.8,
-        max_new_per_run: int = 5,
+        max_new_per_run: int = 8,
+        hidden_gems: Optional[List[Dict[str, Any]]] = None,
+        factor_stocks: Optional[List[Dict[str, Any]]] = None,
+        advanced_growth: Optional[List[Dict[str, Any]]] = None,
     ) -> int:
         """
-        Records newly discovered high-conviction scanner & radar picks for live forward auditing.
+        Records newly discovered high-conviction picks across all screeners for live forward auditing.
         Deduplicates symbols already ACTIVE or logged within the last 30 days.
         """
         history = self._load_or_initialize_history()
@@ -61,55 +64,114 @@ class AIPerformanceScorecard:
                 pass
 
         candidates: List[Dict[str, Any]] = []
+
+        def _append_candidate(
+            sym_raw: Any,
+            setup_name: str,
+            source: str,
+            score: float,
+            cmp_val: float,
+            t1: float,
+            sl: float,
+            sector: str,
+        ) -> None:
+            sym = str(sym_raw or "").upper().strip()
+            if not sym or sym in recently_tracked or cmp_val <= 0:
+                return
+            candidates.append({
+                "symbol": sym,
+                "setup_name": setup_name,
+                "source": source,
+                "entry_date": today_str,
+                "entry_price": round(cmp_val, 2),
+                "target_1": round(t1 if t1 > cmp_val else cmp_val * 1.14, 2),
+                "stop_loss": round(sl if 0 < sl < cmp_val else cmp_val * 0.91, 2),
+                "peak_price": round(cmp_val, 2),
+                "trough_price": round(cmp_val, 2),
+                "cmp": round(cmp_val, 2),
+                "conviction_score": round(score, 1),
+                "gain_pct": "+0.0%",
+                "status": "ACTIVE",
+                "sector": sector or "Equities",
+                "benchmark_entry": round(float(nifty_close), 2) if nifty_close else None,
+                "benchmark_cmp": round(float(nifty_close), 2) if nifty_close else None,
+            })
+            recently_tracked.add(sym)
+
         for p in bullish_picks or []:
-            sym = str(p.get("symbol", "")).upper().strip()
             score = float(p.get("conviction_score", 0.0))
             cmp_val = float(p.get("cmp", 0.0))
-            if sym and sym not in recently_tracked and score >= min_score and cmp_val > 0:
-                candidates.append({
-                    "symbol": sym,
-                    "setup_name": p.get("archetype_short", "360° Bullish Breakout"),
-                    "source": "BullishScanner",
-                    "entry_date": today_str,
-                    "entry_price": round(cmp_val, 2),
-                    "target_1": round(float(p.get("target_1", cmp_val * 1.14)), 2),
-                    "stop_loss": round(float(p.get("stop_loss", cmp_val * 0.91)), 2),
-                    "peak_price": round(cmp_val, 2),
-                    "trough_price": round(cmp_val, 2),
-                    "cmp": round(cmp_val, 2),
-                    "conviction_score": round(score, 1),
-                    "gain_pct": "+0.0%",
-                    "status": "ACTIVE",
-                    "sector": p.get("sector", "Equities"),
-                    "benchmark_entry": round(float(nifty_close), 2) if nifty_close else None,
-                    "benchmark_cmp": round(float(nifty_close), 2) if nifty_close else None,
-                })
-                recently_tracked.add(sym)
+            if score >= min_score:
+                _append_candidate(
+                    p.get("symbol"),
+                    str(p.get("archetype_short", "360° Bullish Breakout")),
+                    "BullishScanner",
+                    score,
+                    cmp_val,
+                    float(p.get("target_1", cmp_val * 1.14)),
+                    float(p.get("stop_loss", cmp_val * 0.91)),
+                    str(p.get("sector", "Equities")),
+                )
 
         for r in radar_stocks or []:
-            sym = str(r.get("symbol", "")).upper().strip()
             score = float(r.get("cio_conviction", 0.0))
             cmp_val = float(r.get("cmp", r.get("entry_trigger", 0.0)))
-            if sym and sym not in recently_tracked and (r.get("auto_promoted") or score >= 9.0) and cmp_val > 0:
-                candidates.append({
-                    "symbol": sym,
-                    "setup_name": r.get("setup_type", "CIO Radar Setup"),
-                    "source": "FundManagerRadar",
-                    "entry_date": today_str,
-                    "entry_price": round(cmp_val, 2),
-                    "target_1": round(float(r.get("target_3m", cmp_val * 1.15)), 2),
-                    "stop_loss": round(float(r.get("stop_loss", cmp_val * 0.91)), 2),
-                    "peak_price": round(cmp_val, 2),
-                    "trough_price": round(cmp_val, 2),
-                    "cmp": round(cmp_val, 2),
-                    "conviction_score": round(score, 1),
-                    "gain_pct": "+0.0%",
-                    "status": "ACTIVE",
-                    "sector": r.get("sector", "Equities"),
-                    "benchmark_entry": round(float(nifty_close), 2) if nifty_close else None,
-                    "benchmark_cmp": round(float(nifty_close), 2) if nifty_close else None,
-                })
-                recently_tracked.add(sym)
+            if r.get("auto_promoted") or score >= 9.0:
+                _append_candidate(
+                    r.get("symbol"),
+                    str(r.get("setup_type", "CIO Radar Setup")),
+                    "FundManagerRadar",
+                    score,
+                    cmp_val,
+                    float(r.get("target_3m", cmp_val * 1.15)),
+                    float(r.get("stop_loss", cmp_val * 0.91)),
+                    str(r.get("sector", "Equities")),
+                )
+
+        for g in hidden_gems or []:
+            score = float(g.get("gem_score", 0.0))
+            cmp_val = float(g.get("cmp", 0.0))
+            if score >= max(8.4, min_score - 0.3) and g.get("status_key") in ("breakout", "pullback"):
+                _append_candidate(
+                    g.get("symbol"),
+                    str(g.get("gem_archetype", "Hidden Gem Setup")),
+                    "HiddenGems",
+                    score,
+                    cmp_val,
+                    float(g.get("target_1", cmp_val * 1.14)),
+                    float(g.get("stop_loss", cmp_val * 0.91)),
+                    str(g.get("sector", "Equities")),
+                )
+
+        for ag in advanced_growth or []:
+            score = float(ag.get("growth_score", 0.0))
+            cmp_val = float(ag.get("cmp", 0.0))
+            if score >= max(8.3, min_score - 0.4) and ag.get("status_key") in ("breakout", "pullback"):
+                _append_candidate(
+                    ag.get("symbol"),
+                    str(ag.get("growth_archetype", "Advanced Growth Setup")),
+                    "AdvancedGrowth",
+                    score,
+                    cmp_val,
+                    float(ag.get("target_1", cmp_val * 1.14)),
+                    float(ag.get("stop_loss", cmp_val * 0.91)),
+                    str(ag.get("sector", "Equities")),
+                )
+
+        for fac in factor_stocks or []:
+            score = float(fac.get("factor_score", 0.0))
+            cmp_val = float(fac.get("cmp", 0.0))
+            if fac.get("matches_count", 0) >= 4 and score >= 8.2:
+                _append_candidate(
+                    fac.get("symbol"),
+                    str(fac.get("valuation_tag", "5-Factor Value+Growth")),
+                    "SmartFactor",
+                    score,
+                    cmp_val,
+                    cmp_val * 1.15,
+                    cmp_val * 0.91,
+                    str(fac.get("sector", "Equities")),
+                )
 
         candidates.sort(key=lambda x: x["conviction_score"], reverse=True)
         added = candidates[:max_new_per_run]
@@ -139,13 +201,19 @@ class AIPerformanceScorecard:
         missing_syms = [s for s in set(active_syms) if s not in quotes_map or quotes_map[s].get("currentPrice", 0) <= 0]
 
         if missing_syms and market_data is not None:
-            def _fetch(sym: str):
-                return sym, market_data.get_quote_and_overview(sym)
-
-            with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
-                for sym, q in ex.map(_fetch, missing_syms):
-                    if isinstance(q, dict) and q.get("currentPrice", 0) > 0:
+            if hasattr(market_data, "batch_fetch_quotes"):
+                fetched = market_data.batch_fetch_quotes(missing_syms, max_workers=10)
+                for sym, q in fetched.items():
+                    if isinstance(q, dict) and float(q.get("currentPrice", 0) or 0) > 0:
                         quotes_map[sym] = q
+            else:
+                def _fetch(sym: str):
+                    return sym, market_data.get_quote_and_overview(sym)
+
+                with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+                    for sym, q in ex.map(_fetch, missing_syms):
+                        if isinstance(q, dict) and q.get("currentPrice", 0) > 0:
+                            quotes_map[sym] = q
 
         today_str = datetime.now(IST).strftime("%Y-%m-%d")
         changed = False
@@ -158,7 +226,15 @@ class AIPerformanceScorecard:
 
             q = quotes_map.get(sym)
             if q and float(q.get("currentPrice", 0.0)) > 0:
+                prev_cmp = float(pick.get("cmp") or entry)
                 cmp_val = round(float(q["currentPrice"]), 2)
+
+                # Guard against unadjusted corporate stock-split/bonus discontinuities (>65% sudden gap)
+                if prev_cmp > 0 and (cmp_val <= prev_cmp * 0.35 or cmp_val >= prev_cmp * 3.0):
+                    pick["split_adjusted_warning"] = True
+                    changed = True
+                    continue
+
                 high_val = round(float(q.get("dayHigh") or cmp_val), 2)
                 low_val = round(float(q.get("dayLow") or cmp_val), 2)
 
@@ -205,6 +281,7 @@ class AIPerformanceScorecard:
         max_gain_symbol = ""
         alpha_vals = []
         archetype_stats: Dict[str, Dict[str, Any]] = {}
+        strategy_stats: Dict[str, Dict[str, Any]] = {}
 
         for pick in history:
             entry = float(pick.get("entry_price", 1.0)) or 1.0
@@ -219,6 +296,10 @@ class AIPerformanceScorecard:
             stat = archetype_stats.setdefault(arch, {"count": 0, "resolved": 0, "wins": 0})
             stat["count"] += 1
 
+            src = str(pick.get("source") or "BullishScanner")
+            sstat = strategy_stats.setdefault(src, {"count": 0, "resolved": 0, "wins": 0})
+            sstat["count"] += 1
+
             if pick.get("alpha_vs_nifty_pct") is not None:
                 alpha_vals.append(float(pick["alpha_vs_nifty_pct"]))
 
@@ -232,12 +313,15 @@ class AIPerformanceScorecard:
                 resolved_trades.append(pick)
                 stat["resolved"] += 1
                 stat["wins"] += 1
+                sstat["resolved"] += 1
+                sstat["wins"] += 1
                 total_gain_winners += max(peak_gain_pct, round(((t1 - entry) / entry) * 100, 2))
             elif pick.get("status") == "STOP_LOSS_HIT" or cmp <= sl:
                 pick["outcome"] = "🛑 STOP LOSS"
                 pick["outcome_class"] = "outcome-loss"
                 resolved_trades.append(pick)
                 stat["resolved"] += 1
+                sstat["resolved"] += 1
                 loss_pct = abs(round(((entry - min(cmp, sl)) / entry) * 100, 2))
                 total_loss_losers += max(loss_pct, 1.0)
             else:
@@ -265,6 +349,8 @@ class AIPerformanceScorecard:
 
         for stat in archetype_stats.values():
             stat["win_rate"] = round((stat["wins"] / stat["resolved"]) * 100, 1) if stat["resolved"] > 0 else None
+        for sstat in strategy_stats.values():
+            sstat["win_rate"] = round((sstat["wins"] / sstat["resolved"]) * 100, 1) if sstat["resolved"] > 0 else None
 
         avg_alpha = f"{(sum(alpha_vals) / len(alpha_vals)):+.1f}%" if alpha_vals else "Tracking Live"
 
@@ -280,6 +366,7 @@ class AIPerformanceScorecard:
             "max_single_gain": f"+{max_gain_pct}% ({max_gain_symbol})" if max_gain_symbol else "0.0%",
             "avg_alpha_vs_nifty": avg_alpha,
             "archetype_breakdown": archetype_stats,
+            "strategy_breakdown": strategy_stats,
             "top_historical_setups": history[:15],
         }
 

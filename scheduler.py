@@ -25,6 +25,8 @@ from core.corporate_actions_calendar import CorporateActionsCalendar
 from core.ai_performance_scorecard import AIPerformanceScorecard
 from core.telegram_alert_bot import TelegramAlertBot
 from core.market_movers_analyst import MarketMoversAnalyst
+from core.news_sentiment_analyst import NewsSentimentAnalyst
+from core.universe_manager import UniverseManager
 
 class DailyAutomator:
     """Manages autonomous daily scans, IPO updates, momentum rankings, and market intelligence generation."""
@@ -50,6 +52,14 @@ class DailyAutomator:
         date_stamp = get_ist_now().strftime("%Y-%m-%d")
         print(f"\n[{now_str}] Starting Autonomous Daily Stock AI Cycle...")
 
+        # 0. Refresh clean NSE stock universe & official NSE Corporate Announcements
+        try:
+            u_count = len(UniverseManager().refresh_universe(force=False))
+            ann_count = len(NewsSentimentAnalyst().fetch_exchange_announcements(force_refresh=True))
+            print(f"  -> Universe & Filings synced: {u_count} NSE equities, {ann_count} exchange announcements.")
+        except Exception as e:
+            print(f"  -> Universe/Announcements notice: {e}")
+
         # 1. Benchmark Indices Update
         print("  -> Fetching Indian Benchmark Indices...")
         indices = self.market_data.get_benchmark_indices()
@@ -66,9 +76,9 @@ class DailyAutomator:
         print("  -> Screened Multi-Timeframe Super-Trend Stocks (3M, 6M, 1Y, 3Y)...")
         momentum_stocks = self.momentum_screener.scan_universe(force_refresh=True)
 
-        # 4. Bullish & Multibagger Inflection Scanning (Two-Pass across Full 509-Stock NSE Universe)
-        print("  -> Scanning all 509+ NSE stocks for Laurus-Type Inflections & Stage-2 Compounders...")
-        bullish_picks = self.scanner.scan_market(max_stocks=509, max_workers=6)
+        # 4. Bullish & Multibagger Inflection Scanning (Two-Pass across Full 755+ NSE Universe)
+        print("  -> Scanning NSE stocks for Laurus-Type Inflections & Stage-2 Compounders...")
+        bullish_picks = self.scanner.scan_market(max_stocks=800, max_workers=6, pass2_limit=220)
         print(f"  -> Discovered {len(bullish_picks)} high-conviction multibagger / inflection candidates.")
 
         # 4b. Dedicated 5-Factor Value & Promoter Inflection Screener (Vol, Promoter, QoQ/YoY PAT, ROCE/ROE, Value)
@@ -76,7 +86,7 @@ class DailyAutomator:
         factor_stocks = []
         try:
             from core.factor_screener import SmartFactorScreener
-            factor_stocks = SmartFactorScreener().scan_factors(max_candidates=240, force_refresh=True)
+            factor_stocks = SmartFactorScreener().scan_factors(max_candidates=280, force_refresh=True)
             print(f"  -> 5-Factor Screener surfaced {len(factor_stocks)} high-conviction candidates.")
         except Exception as e:
             print(f"  -> Factor Screener notice: {e}")
@@ -90,6 +100,16 @@ class DailyAutomator:
             print(f"  -> Hidden Gems Screener identified {len(hidden_gems)} small/mid-cap gems.")
         except Exception as e:
             print(f"  -> Hidden Gems notice: {e}")
+
+        # 4d. Advanced Growing Stocks & 3Q Earnings Accelerators Screener (Auto-updated on market movements)
+        print("  -> Screening Advanced Growing Stocks & Earnings Accelerators...")
+        advanced_growth_stocks = []
+        try:
+            from core.advanced_growth_screener import AdvancedGrowthScreener
+            advanced_growth_stocks = AdvancedGrowthScreener().scan_advanced_growth(force_refresh=True)
+            print(f"  -> Advanced Growth Screener identified {len(advanced_growth_stocks)} high-acceleration growth picks.")
+        except Exception as e:
+            print(f"  -> Advanced Growth notice: {e}")
 
         # 5. AI Fund Manager Radar (Recalibrate CIO Conviction & Auto-Promote Top Discoveries)
         print("  -> Auto-Syncing AI Fund Manager Monitored Radar with Live Scanner Results...")
@@ -150,7 +170,14 @@ class DailyAutomator:
         print("  -> Updating AI Win-Rate & Forward-Tested Scorecard...")
         try:
             nifty_val = indices.get("NIFTY 50", {}).get("value")
-            added_cnt = self.scorecard.record_new_signals(bullish_picks, radar_stocks=monitored_radar, nifty_close=nifty_val)
+            added_cnt = self.scorecard.record_new_signals(
+                bullish_picks,
+                radar_stocks=monitored_radar,
+                nifty_close=nifty_val,
+                hidden_gems=hidden_gems,
+                factor_stocks=factor_stocks,
+                advanced_growth=advanced_growth_stocks,
+            )
             scorecard_data = self.scorecard.refresh_outcomes(market_data=self.market_data, nifty_close=nifty_val)
             print(f"  -> AI Scorecard: +{added_cnt} new signals | Win-Rate: {scorecard_data.get('win_rate_pct')}% (Profit Factor: {scorecard_data.get('profit_factor')})")
         except Exception as e:
@@ -177,6 +204,7 @@ class DailyAutomator:
             "top_bullish_stocks": bullish_picks,
             "factor_screener_stocks": factor_stocks,
             "hidden_gems": hidden_gems,
+            "advanced_growth_stocks": advanced_growth_stocks,
             "monitored_radar": monitored_radar,
             "mutual_funds": mutual_funds,
             "institutional_flow": inst_flow,

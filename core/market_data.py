@@ -1,8 +1,14 @@
+import threading
+import time
 import requests
 import pandas as pd
-from typing import Dict, Any, Optional
+from typing import Dict, Any, List, Optional
 from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor
+
+_CANDLE_CACHE_LOCK = threading.Lock()
+_CANDLE_CACHE: Dict[tuple, tuple] = {}
+_CANDLE_CACHE_TTL_SEC = 900
 
 class MarketDataManager:
     """Manages price, historical candles, and live quotes for Indian stocks (NSE/BSE)."""
@@ -81,11 +87,26 @@ class MarketDataManager:
             "currency": "INR"
         }
 
-    def get_historical_candles(self, symbol: str, period: str = "1y", interval: str = "1d") -> pd.DataFrame:
-        """Fetches historical OHLCV data using direct v8 API."""
+    def batch_fetch_quotes(self, symbols: List[str], max_workers: int = 12) -> Dict[str, Dict[str, Any]]:
+        """Concurrently fetches live quote snapshots for unique symbols."""
+        clean_syms = list({str(s).strip().upper().replace(".NS", "").replace(".BO", "") for s in symbols if s})
+        if not clean_syms:
+            return {}
+        with ThreadPoolExecutor(max_workers=max_workers) as ex:
+            return dict(ex.map(lambda s: (s, self.get_quote_and_overview(s)), clean_syms))
+
+    def get_historical_candles(self, symbol: str, period: str = "1y", interval: str = "1d", use_cache: bool = True) -> pd.DataFrame:
+        """Fetches historical OHLCV data using direct v8 API with shared short-TTL memory cache."""
         formatted_sym = self.format_symbol(symbol)
         period_map = {"1m": "1mo", "3m": "3mo", "6m": "6mo", "1w": "5d"}
         yf_period = period_map.get(str(period).strip().lower(), period)
+        cache_key = (formatted_sym, yf_period, interval)
+        if use_cache:
+            with _CANDLE_CACHE_LOCK:
+                hit = _CANDLE_CACHE.get(cache_key)
+                if hit and (time.time() - hit[0]) < _CANDLE_CACHE_TTL_SEC:
+                    return hit[1].copy()
+
         url = f"https://query1.finance.yahoo.com/v8/finance/chart/{formatted_sym}?range={yf_period}&interval={interval}"
 
         try:
@@ -106,6 +127,9 @@ class MarketDataManager:
                     })
                     df.dropna(subset=["Close"], inplace=True)
                     df.reset_index(drop=True, inplace=True)
+                    if use_cache and not df.empty:
+                        with _CANDLE_CACHE_LOCK:
+                            _CANDLE_CACHE[cache_key] = (time.time(), df.copy())
                     return df
         except Exception:
             pass

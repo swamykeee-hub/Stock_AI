@@ -7,6 +7,14 @@ from core.market_data import MarketDataManager
 from core.technical_analyst import TechnicalAnalyst
 from core.fundamental_analyst import FundamentalAnalyst, parse_float_safe
 from core.momentum_screener import MomentumScreener
+from core.news_sentiment_analyst import NewsSentimentAnalyst
+from core.screener_utils import (
+    attach_catalyst_metadata,
+    evaluate_dynamic_trade_setup,
+    extract_live_baseline_multiples,
+    scale_live_valuation_fields,
+)
+from core.universe_manager import UniverseManager
 
 
 class BullishScanner:
@@ -41,25 +49,25 @@ class BullishScanner:
         self.tech_analyst = TechnicalAnalyst()
         self.fund_analyst = FundamentalAnalyst()
         self.momentum_screener = MomentumScreener()
+        self.news_analyst = NewsSentimentAnalyst()
+        self.universe_mgr = UniverseManager()
         self.data_path = Path(data_path) if data_path else (config.DATA_DIR / "nse_stocks.json")
 
     def load_stock_universe(self) -> List[Dict[str, str]]:
-        """Loads complete NSE stock universe with priority leaders deduplicated at the top."""
+        """Loads complete clean NSE stock universe merged with curated benchmarks."""
         full_universe = []
-        if self.data_path.exists():
-            try:
-                with open(self.data_path, "r", encoding="utf-8") as f:
-                    full_universe = json.load(f)
-            except Exception:
-                pass
+        try:
+            full_universe = self.universe_mgr.refresh_universe(force=False)
+        except Exception:
+            if self.data_path.exists():
+                try:
+                    with open(self.data_path, "r", encoding="utf-8") as f:
+                        full_universe = json.load(f)
+                except Exception:
+                    pass
 
         seen = set()
         combined = []
-        for p in self.PRIORITY_MOMENTUM_STOCKS:
-            sym = p["symbol"].strip().upper()
-            seen.add(sym)
-            combined.append({"symbol": sym, "name": p["name"], "sector": p["sector"]})
-
         for item in full_universe:
             sym = item.get("symbol", "").strip().upper()
             if sym and sym not in seen:
@@ -69,6 +77,12 @@ class BullishScanner:
                     "name": item.get("name", sym),
                     "sector": item.get("sector", "Equities"),
                 })
+
+        for p in self.PRIORITY_MOMENTUM_STOCKS:
+            sym = p["symbol"].strip().upper()
+            if sym not in seen:
+                seen.add(sym)
+                combined.append({"symbol": sym, "name": p["name"], "sector": p["sector"]})
 
         return combined
 
@@ -101,7 +115,11 @@ class BullishScanner:
             if cmp <= 0:
                 return None
 
-            # 1. Consolidated Fundamental & Inflection Audit
+            # 1. Exchange Filing / Governance Hygiene Check & Consolidated Fundamental Audit
+            catalyst = attach_catalyst_metadata(symbol, weekly_data.get("name", symbol), self.news_analyst)
+            if catalyst.get("has_governance_risk"):
+                return None
+
             fund_res = self.fund_analyst.analyze(symbol)
             metrics = fund_res.get("metrics", {})
             ranges = fund_res.get("ranges", {})
@@ -257,30 +275,42 @@ class BullishScanner:
             rew_v = target_1 - cmp
             rr = f"1:{round(rew_v / (risk_v + 1e-6), 2)}" if risk_v > 0 else "1:2.0"
 
+            multiples = extract_live_baseline_multiples(fund_res, cmp)
+            h52_val = round(float(candles["High"].max()), 2) if not candles.empty else cmp
+
             return {
                 "symbol": symbol,
                 "name": weekly_data.get("name", symbol),
                 "sector": weekly_data.get("sector", "Equities"),
                 "mcap_tier": mcap_tier,
-                "mcap_cr": round(mcap_cr, 0),
+                "mcap_cr": round(multiples["mcap_cr"] or mcap_cr, 0),
+                "base_screener_cmp": multiples["base_screener_cmp"],
+                "base_mcap_cr": multiples["base_mcap_cr"],
+                "base_pe": multiples["base_pe"],
+                "base_peg": multiples["base_peg"],
                 "archetype": archetype,
                 "archetype_short": archetype_short,
                 "cmp": cmp,
+                "h52": h52_val,
                 "change_pct": round(float(candles["Close"].pct_change().iloc[-1] * 100), 2) if len(candles) >= 2 else 0.0,
                 "ret_3m": weekly_data.get("ret_3m", 0.0),
                 "ret_6m": weekly_data.get("ret_6m", 0.0),
                 "ret_1y": weekly_data.get("ret_1y", 0.0),
                 "ret_3y": weekly_data.get("ret_3y", 0.0),
                 "rs_vs_nifty_6m": weekly_data.get("rs_vs_nifty_6m", 0.0),
+                "rs_rank_pct": weekly_data.get("rs_rank_pct", 50.0),
                 "tech_score": tech_score,
                 "fund_score": fund_score,
                 "quality_score": quality_score,
                 "inflection_score": inflection_score,
+                "valuation_score": valuation_score,
+                "weekly_score": w_score,
+                "smart_money_score": sm_score,
                 "conviction_score": multibagger_score,
                 "roce_pct": roce_num,
                 "roe_pct": roe_num,
-                "pe": pe_num,
-                "peg_ratio": peg_num,
+                "pe": multiples["pe"] or pe_num,
+                "peg_ratio": multiples["peg"] if multiples["peg"] is not None else peg_num,
                 "debt_to_equity": de_ratio,
                 "opm_latest_pct": opm_latest,
                 "opm_expansion_bps": opm_exp_bps,
@@ -296,7 +326,9 @@ class BullishScanner:
                 "ema_50": round(ema_50, 2),
                 "ema_200": round(ema_200, 2),
                 "ema_40w": weekly_data.get("ema_40w", round(ema_200, 2)),
+                "atr": round(atr, 2),
                 "volume_surge": tech_res.get("volume_ratio", 1.0),
+                "up_down_vol_ratio": tech_res.get("up_down_vol_ratio", 1.0),
                 "weekly_vol_surge": weekly_data.get("volume_surge", 1.0),
                 "is_vcp_tight": weekly_data.get("is_vcp_tight", False),
                 "distance_from_52w_high_pct": weekly_data.get("distance_from_52w_high", 0.0),
@@ -305,21 +337,102 @@ class BullishScanner:
                 "target_1": target_1,
                 "target_2": target_2,
                 "risk_reward": rr,
+                "latest_catalyst": catalyst.get("latest_catalyst", ""),
+                "filings_count": catalyst.get("filings_count", 0),
                 "bullish_signals": (tech_res.get("bullish_signals", []) + [weekly_data.get("trend_status", "")])[:4],
                 "fundamental_strengths": fund_res.get("strengths", [])[:4],
             }
         except Exception:
             return None
 
+    def refresh_live_market_movements(
+        self,
+        picks: List[Dict[str, Any]],
+        quotes_map: Optional[Dict[str, Dict[str, Any]]] = None,
+    ) -> List[Dict[str, Any]]:
+        """
+        Updates Bullish Picks live prices, day change %, PE/PEG/MCap scaling,
+        distance off 52W High, dynamic setup/targets/stop-loss, catalyst badges,
+        and re-ranks conviction objectively as market prices move.
+        """
+        if not picks:
+            return []
+
+        if quotes_map is None:
+            syms = [str(p["symbol"]).upper() for p in picks if p.get("symbol")]
+            quotes_map = self.market_data.batch_fetch_quotes(syms, max_workers=10) if syms else {}
+
+        updated: List[Dict[str, Any]] = []
+        for p in picks:
+            row = dict(p)
+            sym = str(row.get("symbol", "")).upper()
+            q = quotes_map.get(sym, {})
+            active_cmp = scale_live_valuation_fields(row, q)
+            if "day_change_pct" in row and q:
+                row["change_pct"] = row["day_change_pct"]
+            if row.get("peg") is not None:
+                row["peg_ratio"] = row["peg"]
+            row["distance_from_52w_high_pct"] = row.get("dist_52w", row.get("distance_from_52w_high_pct", 0.0))
+
+            cat = attach_catalyst_metadata(sym, row.get("name", sym), self.news_analyst)
+            if cat.get("has_governance_risk"):
+                continue
+            if cat.get("latest_catalyst"):
+                row["latest_catalyst"] = cat["latest_catalyst"]
+                row["filings_count"] = cat.get("filings_count", row.get("filings_count", 0))
+
+            dyn = evaluate_dynamic_trade_setup(
+                cmp=active_cmp,
+                ema20=float(row.get("ema_20") or active_cmp),
+                ema50=float(row.get("ema_50") or active_cmp),
+                ema200=float(row.get("ema_200") or active_cmp),
+                h52=float(row.get("h52") or active_cmp),
+                rsi=float(row.get("rsi") or 55.0),
+                atr=float(row.get("atr") or (active_cmp * 0.02 if active_cmp > 0 else 10.0)),
+                day_change_pct=float(row.get("change_pct") or 0.0),
+                vol_ratio=float(row.get("volume_surge") or 1.0),
+                up_down_vol=float(row.get("up_down_vol_ratio") or 1.0),
+            )
+            row["tech_score"] = dyn["tech_score"]
+            row["suggested_entry"] = dyn["suggested_entry"]
+            row["target_1"] = dyn["target_1"]
+            row["target_2"] = dyn["target_2"]
+            row["stop_loss"] = dyn["stop_loss"]
+            row["risk_reward"] = dyn["risk_reward"]
+
+            # Adjust live conviction score dynamically with intraday technical structure
+            q_score = float(row.get("quality_score") or row.get("fund_score") or 6.5)
+            inf_score = float(row.get("inflection_score") or 6.5)
+            val_score = float(row.get("valuation_score") or 6.0)
+            sm_score = float(row.get("smart_money_score") or 6.5)
+            w_score = float(row.get("weekly_score") or dyn["tech_score"])
+            blended_w = (w_score * 0.6) + (dyn["tech_score"] * 0.4)
+            garp_smart = (val_score * 0.55) + (sm_score * 0.45)
+            row["conviction_score"] = round(
+                min(10.0, max(1.0, (q_score * 0.30) + (inf_score * 0.30) + (garp_smart * 0.20) + (blended_w * 0.20))),
+                1,
+            )
+            updated.append(row)
+
+        updated.sort(
+            key=lambda x: (
+                x.get("conviction_score", 0.0),
+                x.get("inflection_score", 5.0),
+                x.get("change_pct", 0.0),
+            ),
+            reverse=True,
+        )
+        return updated
+
     def scan_market(
         self,
-        max_stocks: int = 509,
+        max_stocks: int = 800,
         max_workers: int = 6,
-        pass2_limit: int = 160,
+        pass2_limit: int = 220,
         force_refresh: bool = False,
     ) -> List[Dict[str, Any]]:
         """
-        Executes Two-Pass Whole-Market Scan across up to 509+ NSE stocks:
+        Executes Two-Pass Whole-Market Scan across the NSE 755+ universe:
         1. Pass 1: Weekly Stage-2, RS vs Nifty 50 & VCP base pre-filter across full universe.
         2. Pass 2: Deep Screener consolidated fundamental + inflection scoring on top survivors.
         """
@@ -329,11 +442,13 @@ class BullishScanner:
         weekly_universe = self.momentum_screener.scan_full_nse_weekly(universe, force_refresh=force_refresh)
         survivors = [w for w in weekly_universe if self._qualifies_pass1_candidate(w, w["symbol"] in priority_syms)]
 
-        # Prioritize Turnaround/RS leaders + priority stocks up to pass2_limit
+        # Objective whole-market merit ranking (no hardcoded priority jump above higher-RS mid/small-caps)
         survivors.sort(
             key=lambda w: (
-                1 if w["symbol"] in priority_syms else 0,
-                w.get("rs_vs_nifty_6m", 0.0) + (8.0 if w.get("is_vcp_tight") else 0.0) + (w.get("ret_3m", 0.0) * 0.4),
+                (w.get("rs_rank_pct", 50.0) * 0.45)
+                + w.get("rs_vs_nifty_6m", 0.0)
+                + (8.0 if w.get("is_vcp_tight") else 0.0)
+                + (w.get("ret_3m", 0.0) * 0.4)
             ),
             reverse=True,
         )

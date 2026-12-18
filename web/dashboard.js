@@ -178,6 +178,50 @@
             return shown;
         }
 
+        let activeAdvancedGrowthFilter = 'all';
+
+        function applyAdvancedGrowthFilter(preset) {
+            activeAdvancedGrowthFilter = preset || 'all';
+            filterAdvancedGrowth();
+        }
+
+        function filterAdvancedGrowth() {
+            const query = (document.getElementById('searchInput')?.value || '').toLowerCase().trim();
+            const sectorVal = (document.getElementById('sectorFilter')?.value || '').toLowerCase().trim();
+
+            let shown = 0;
+            document.querySelectorAll('.growth-row').forEach(row => {
+                const sym = (row.getAttribute('data-symbol') || '').toLowerCase();
+                const name = (row.getAttribute('data-name') || '').toLowerCase();
+                const sector = (row.getAttribute('data-sector') || '').toLowerCase();
+                const arch = (row.getAttribute('data-archetype') || '').toLowerCase();
+                const status = (row.getAttribute('data-status') || '').toLowerCase();
+                const cap = (row.getAttribute('data-cap') || '').toLowerCase();
+
+                const matchQuery = !query || sym.includes(query) || name.includes(query) || sector.includes(query);
+                const matchSector = !sectorVal || sector === sectorVal || sector.includes(sectorVal);
+
+                let matchPreset = true;
+                if (activeAdvancedGrowthFilter === 'breakout' || activeAdvancedGrowthFilter === 'pullback') {
+                    matchPreset = status === activeAdvancedGrowthFilter;
+                } else if (activeAdvancedGrowthFilter === 'small_mid') {
+                    matchPreset = cap === 'small_mid';
+                } else if (activeAdvancedGrowthFilter !== 'all') {
+                    matchPreset = arch === activeAdvancedGrowthFilter;
+                }
+
+                if (matchQuery && matchSector && matchPreset) {
+                    row.style.display = '';
+                    shown++;
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+            const badge = document.getElementById('advancedGrowthCountBadge');
+            if (badge) badge.innerText = 'Showing ' + shown + ' Growth Picks';
+            return shown;
+        }
+
         let activeIpoFilter = 'all';
 
         function applyIpoFilter(preset, btn) {
@@ -223,8 +267,8 @@
             
             let matchedRowCount = 0;
 
-            // Filter table rows (skip factor-row, gem-row, and ipo-row here and handle via dedicated filters)
-            document.querySelectorAll('.stock-row:not(.factor-row):not(.gem-row):not(.ipo-row)').forEach(row => {
+            // Filter table rows (skip factor-row, gem-row, growth-row, and ipo-row here and handle via dedicated filters)
+            document.querySelectorAll('.stock-row:not(.factor-row):not(.gem-row):not(.growth-row):not(.ipo-row)').forEach(row => {
                 const sym = (row.getAttribute('data-symbol') || '').toLowerCase();
                 const name = (row.getAttribute('data-name') || '').toLowerCase();
                 const sector = (row.getAttribute('data-sector') || '').toLowerCase();
@@ -241,6 +285,7 @@
             });
             filterFactorScreener();
             matchedRowCount += filterHiddenGems();
+            matchedRowCount += filterAdvancedGrowth();
             filterIpos();
 
             // Filter cards
@@ -1529,6 +1574,7 @@
             const tableColLookups = [
                 ['#view-momentum tr[data-symbol="' + sym + '"]', 3],
                 ['#view-hidden_gems tr[data-symbol="' + sym + '"]', 3],
+                ['#view-advanced_growth tr[data-symbol="' + sym + '"]', 3],
                 ['#view-radar tr[data-symbol="' + sym + '"]', 3],
                 ['#view-leaderboard tr[data-symbol="' + sym + '"]', 3],
                 ['#view-fifty_two_week tr[data-symbol="' + sym + '"]', 2],

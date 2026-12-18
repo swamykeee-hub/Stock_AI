@@ -5,6 +5,7 @@ from typing import List, Dict, Any, Optional
 import requests
 import pandas as pd
 import concurrent.futures
+from core.technical_analyst import TechnicalAnalyst
 
 
 class MomentumScreener:
@@ -79,15 +80,7 @@ class MomentumScreener:
 
     @staticmethod
     def _calc_weekly_rsi(closes: pd.Series, period: int = 14) -> float:
-        if len(closes) < period + 2:
-            return 50.0
-        delta = closes.diff()
-        gain = delta.where(delta > 0, 0.0).rolling(window=period).mean()
-        loss = (-delta.where(delta < 0, 0.0)).rolling(window=period).mean()
-        rs = gain / (loss + 1e-9)
-        rsi = 100.0 - (100.0 / (1.0 + rs))
-        val = rsi.iloc[-1]
-        return round(float(val), 1) if pd.notna(val) else 50.0
+        return TechnicalAnalyst.latest_wilder_rsi(closes, period=period)
 
     def fetch_stock_multi_timeframe(
         self,
@@ -279,6 +272,8 @@ class MomentumScreener:
                 if res is not None:
                     results.append(res)
 
+        # Assign cross-sectional RS Percentile Rank (0-99) and Sort
+        self._assign_rs_percentiles(results)
         results.sort(key=lambda x: x["ret_1y"], reverse=True)
         try:
             with open(self.cache_file, "w", encoding="utf-8") as f:
@@ -287,11 +282,66 @@ class MomentumScreener:
             pass
         return results
 
-    def scan_full_nse_weekly(self, universe: List[Dict[str, str]], force_refresh: bool = False) -> List[Dict[str, Any]]:
+    @staticmethod
+    def _assign_rs_percentiles(rows: List[Dict[str, Any]]) -> None:
+        """Computes William O'Neil style 0-99 RS Rating across the screened NSE universe."""
+        if not rows:
+            return
+        blended = sorted(
+            range(len(rows)),
+            key=lambda i: (
+                (rows[i].get("rs_vs_nifty_3m", 0.0) * 0.40)
+                + (rows[i].get("rs_vs_nifty_6m", 0.0) * 0.35)
+                + (rows[i].get("rs_vs_nifty_1y", 0.0) * 0.25)
+            ),
+        )
+        n = max(1, len(blended) - 1)
+        for rank_idx, row_i in enumerate(blended):
+            rows[row_i]["rs_rank_pct"] = int(round((rank_idx / n) * 98)) + 1
+
+    def refresh_live_market_movements(
+        self,
+        stocks: List[Dict[str, Any]],
+        quotes_map: Optional[Dict[str, Dict[str, Any]]] = None,
+    ) -> List[Dict[str, Any]]:
+        """Updates CMP, 52W High/Distance, Day Change %, and re-sorts Momentum Leaders on market moves."""
+        if not stocks:
+            return []
+        from core.market_data import MarketDataManager
+        quotes_map = quotes_map or MarketDataManager().batch_fetch_quotes([s.get("symbol", "") for s in stocks])
+        updated = []
+        for row in stocks:
+            item = dict(row)
+            q = quotes_map.get(item.get("symbol", ""), {})
+            new_cmp = float(q.get("currentPrice") or 0.0)
+            if new_cmp > 0:
+                old_cmp = float(item.get("cmp") or new_cmp)
+                item["cmp"] = round(new_cmp, 2)
+                item["day_change"] = round(float(q.get("change") or 0.0), 2)
+                item["day_change_pct"] = round(float(q.get("changePercent") or 0.0), 2)
+                h52 = float(q.get("fiftyTwoWeekHigh") or item.get("fifty_two_week_high") or new_cmp)
+                item["fifty_two_week_high"] = round(max(h52, new_cmp), 2)
+                item["distance_from_52w_high"] = round(((item["fifty_two_week_high"] - new_cmp) / (item["fifty_two_week_high"] + 1e-6)) * 100, 1)
+                if old_cmp > 0:
+                    ratio = new_cmp / old_cmp
+                    for k in ("ret_1m", "ret_3m", "ret_6m", "ret_1y", "ret_2y", "ret_3y"):
+                        if k in item and item[k] is not None:
+                            item[k] = round(((1.0 + float(item[k]) / 100.0) * ratio - 1.0) * 100.0, 1)
+            updated.append(item)
+        updated.sort(key=lambda x: x.get("ret_1y", 0.0), reverse=True)
+        return updated
+
+    def scan_full_nse_weekly(self, universe: Optional[List[Dict[str, str]]] = None, force_refresh: bool = False) -> List[Dict[str, Any]]:
         """
-        Pass-1 Discovery Engine: Scans the entire 509+ NSE universe on 5Y weekly candles
+        Pass-1 Discovery Engine: Scans the full NSE universe on 5Y weekly candles
         (cached for 4 hours) to surface Stage-2 leaders and early turnaround inflections.
         """
+        if universe is None:
+            try:
+                from core.universe_manager import UniverseManager
+                universe = UniverseManager().refresh_universe(force=False)
+            except Exception:
+                universe = []
         if not force_refresh and self.full_universe_cache_file.exists():
             try:
                 if (time.time() - self.full_universe_cache_file.stat().st_mtime) < 14400:
@@ -311,7 +361,8 @@ class MomentumScreener:
                 if res is not None:
                     results.append(res)
 
-        results.sort(key=lambda x: (x.get("rs_vs_nifty_6m", 0) + (x.get("ret_1y", 0) * 0.5)), reverse=True)
+        self._assign_rs_percentiles(results)
+        results.sort(key=lambda x: (x.get("rs_rank_pct", 50), x.get("rs_vs_nifty_6m", 0) + (x.get("ret_1y", 0) * 0.5)), reverse=True)
         try:
             with open(self.full_universe_cache_file, "w", encoding="utf-8") as f:
                 json.dump(results, f, indent=2)

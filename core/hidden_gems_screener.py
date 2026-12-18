@@ -8,21 +8,19 @@ from typing import Any, Dict, List, Optional
 import config
 from core.fundamental_analyst import FundamentalAnalyst, parse_float_safe
 from core.market_data import MarketDataManager
+from core.momentum_screener import MomentumScreener
+from core.news_sentiment_analyst import NewsSentimentAnalyst
+from core.screener_utils import (
+    attach_catalyst_metadata,
+    classify_cap_tier,
+    evaluate_dynamic_trade_setup,
+    extract_live_baseline_multiples,
+    scale_live_valuation_fields,
+)
 from core.technical_analyst import TechnicalAnalyst
+from core.universe_manager import UniverseManager
 
 IST = timezone(timedelta(hours=5, minutes=30))
-
-
-def _wilder_rsi(closes, period: int = 14) -> float:
-    """Computes Wilder's RSI(14) safely from a pandas Series of close prices."""
-    if len(closes) < period + 2:
-        return 50.0
-    delta = closes.diff()
-    gain = delta.clip(lower=0.0).ewm(alpha=1.0 / period, min_periods=period, adjust=False).mean()
-    loss = (-delta.clip(upper=0.0)).ewm(alpha=1.0 / period, min_periods=period, adjust=False).mean()
-    rs = gain / (loss + 1e-9)
-    val = (100.0 - (100.0 / (1.0 + rs))).iloc[-1]
-    return round(float(val), 1) if val == val else 50.0
 
 
 class HiddenGemsScreener:
@@ -66,24 +64,26 @@ class HiddenGemsScreener:
         self.market_data = MarketDataManager()
         self.tech_analyst = TechnicalAnalyst()
         self.fund_analyst = FundamentalAnalyst()
+        self.news_analyst = NewsSentimentAnalyst()
+        self.universe_mgr = UniverseManager()
+        self.momentum_screener = MomentumScreener()
         self.CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
 
     def _load_catalog_map(self) -> Dict[str, Dict[str, str]]:
-        """Loads NSE catalog merged with curated small/mid-cap seed stocks."""
+        """Loads clean NSE catalog (Nifty Total Market 750 + Microcap 250) merged with seed gems."""
         catalog: Dict[str, Dict[str, str]] = {}
-        if self.NSE_CATALOG.exists():
-            try:
-                with open(self.NSE_CATALOG, "r", encoding="utf-8") as f:
-                    for item in json.load(f):
-                        sym = str(item.get("symbol", "")).strip().upper()
-                        if sym:
-                            catalog[sym] = {
-                                "symbol": sym,
-                                "name": item.get("name", sym),
-                                "sector": item.get("sector", "Equities"),
-                            }
-            except Exception:
-                pass
+        try:
+            for item in self.universe_mgr.refresh_universe(force=False):
+                sym = str(item.get("symbol", "")).strip().upper()
+                if sym:
+                    catalog[sym] = {
+                        "symbol": sym,
+                        "name": item.get("name", sym),
+                        "sector": item.get("sector", "Equities"),
+                        "index_tier": item.get("index_tier", ""),
+                    }
+        except Exception:
+            pass
         for item in self.HIDDEN_GEMS_SEED_STOCKS:
             sym = item["symbol"].strip().upper()
             if sym not in catalog:
@@ -93,17 +93,11 @@ class HiddenGemsScreener:
     @classmethod
     def classify_cap_tier(cls, mcap_cr: float) -> str:
         """Categorizes market capitalization into Small Cap vs Mid Cap."""
-        if mcap_cr <= 0:
-            return "Small / Mid Cap"
-        if mcap_cr < cls.SMALL_CAP_MAX_CR:
-            return "Small Cap"
-        if mcap_cr <= cls.MID_CAP_MAX_CR:
-            return "Mid Cap"
-        return "Large Cap"
+        return classify_cap_tier(mcap_cr)
 
     @classmethod
     def passes_fundamental_gate(cls, fund: Dict[str, Any], is_seed: bool = False) -> bool:
-        """Applies Small/Mid-Cap quality, cash-conversion, growth, and anti-bubble valuation gates."""
+        """Applies Small/Mid-Cap sector-aware quality, cash-conversion, forensic, and anti-bubble gates."""
         if not isinstance(fund, dict) or not fund.get("metrics"):
             return False
 
@@ -117,9 +111,11 @@ class HiddenGemsScreener:
         roce = parse_float_safe(m.get("roce_pct")) or 0.0
         roe = parse_float_safe(m.get("roe_pct")) or 0.0
         de = bi.get("debt_to_equity")
+        ic = bi.get("interest_coverage")
+        other_inc_pct = bi.get("other_income_pct_pat")
         pledge = float(bi.get("promoter_pledge_pct") or 0.0)
         cfo_pat = bi.get("cfo_to_pat_3y")
-        is_fin = bool(bi.get("is_financial_sector"))
+        is_fin = bool(bi.get("is_financial_sector") or inf.get("is_financial_sector"))
 
         pat_yoy = inf.get("qtr_pat_yoy_pct")
         sales_yoy = inf.get("qtr_sales_yoy_pct")
@@ -127,14 +123,24 @@ class HiddenGemsScreener:
         max_mcap = cls.MID_CAP_MAX_CR if not is_seed else 38000.0
         if not (cls.MIN_MCAP_CR <= mcap_cr <= max_mcap):
             return False
-        if roce < 16.0 or roe < 14.0:
-            return False
-        if not is_fin and de is not None and de > 0.60:
-            return False
         if pledge > 5.0:
             return False
-        if not is_fin and cfo_pat is not None and cfo_pat < 0.65:
+        if other_inc_pct is not None and float(other_inc_pct) > 30.0:
             return False
+
+        if is_fin:
+            if roe < 15.0:
+                return False
+        else:
+            if roce < 16.0 or roe < 14.0:
+                return False
+            if de is not None and float(de) > 0.60:
+                return False
+            if ic is not None and float(ic) < 2.5:
+                return False
+            if cfo_pat is not None and float(cfo_pat) < 0.65:
+                return False
+
         if pe <= 0 or pe > 88.0:
             return False
         if peg is not None and peg > 1.65:
@@ -161,77 +167,35 @@ class HiddenGemsScreener:
         peg: Optional[float],
         day_change_pct: float = 0.0,
         vol_ratio: float = 1.0,
+        up_down_vol: float = 1.0,
     ) -> Dict[str, Any]:
         """Recomputes live setup status, entry pocket, targets, stop loss, and gem score from current price."""
-        dist_52w = round(((h52 - cmp) / (h52 + 1e-6)) * 100.0, 2) if h52 > 0 else 0.0
-        safe_atr = atr if atr > 0 else round(cmp * 0.025, 2)
-
-        # Dynamic setup classification driven by live price vs EMAs & 52W High
-        if rsi > 72.0 or (ema20 > 0 and cmp > ema20 * 1.12):
-            setup_status = "⚠️ Extended — Wait for Dip"
-            status_key = "extended"
-            status_color = "#f59e0b"
-            tech_pts = 6.2
-            entry_low = round(max(ema20 * 0.99, cmp * 0.94), 2)
-            entry_high = round(max(ema20 * 1.015, cmp * 0.97), 2)
-        elif cmp >= ema20 and ema20 >= ema50 * 0.995 and cmp >= ema200 and dist_52w <= 10.0:
-            setup_status = "🔥 Stage-2 Breakout"
-            status_key = "breakout"
-            status_color = "#10b981"
-            tech_pts = 8.6 + (0.6 if vol_ratio >= 1.25 else 0.0) + (0.4 if day_change_pct > 1.0 else 0.0)
-            entry_low = round(max(ema20 * 0.99, cmp * 0.97), 2)
-            entry_high = round(cmp * 1.005, 2)
-        elif cmp >= ema200 * 0.98 and (cmp >= ema50 * 0.97 or (ema20 > 0 and abs(cmp - ema20) / ema20 <= 0.045)):
-            setup_status = "🎯 Pullback Buy (EMA Support)"
-            status_key = "pullback"
-            status_color = "#38bdf8"
-            tech_pts = 7.6 + (0.5 if 45.0 <= rsi <= 62.0 else 0.0)
-            entry_low = round(min(cmp * 0.985, ema20 if ema20 > 0 else cmp * 0.97), 2)
-            entry_high = round(cmp * 1.005, 2)
-        else:
-            setup_status = "🌱 Base Reclaim / Turnaround Watch"
-            status_key = "turnaround"
-            status_color = "#a78bfa"
-            tech_pts = 5.4 + (0.8 if day_change_pct >= 1.5 and vol_ratio >= 1.2 else 0.0)
-            reclaim_lvl = round(max(ema20, cmp * 1.01), 2)
-            entry_low = round(cmp * 0.98, 2)
-            entry_high = reclaim_lvl
-
-        target_1 = round(max(cmp + (2.4 * safe_atr), cmp * 1.12), 2)
-        target_2 = round(max(cmp + (4.5 * safe_atr), cmp * 1.28), 2)
-        stop_loss = round(min(cmp - (1.8 * safe_atr), (ema50 * 0.97 if cmp >= ema50 else cmp * 0.91)), 2)
-        if stop_loss >= cmp:
-            stop_loss = round(cmp * 0.92, 2)
-
-        risk = max(0.01, cmp - stop_loss)
-        reward = max(0.01, target_1 - cmp)
-        rr_ratio = f"1:{round(reward / risk, 2)}"
-
-        # Live Gem Score (blends Fundamental Quality 55%, Live Technical Structure 30%, GARP Value 15%)
-        val_pts = 8.5 if (pe <= 26.0 or (peg is not None and peg <= 0.6)) else (7.0 if pe <= 40.0 else 5.2)
+        dyn = evaluate_dynamic_trade_setup(
+            cmp=cmp,
+            ema20=ema20,
+            ema50=ema50,
+            ema200=ema200,
+            h52=h52,
+            rsi=rsi,
+            atr=atr,
+            day_change_pct=day_change_pct,
+            vol_ratio=vol_ratio,
+            up_down_vol=up_down_vol,
+        )
+        val_pts = 8.5 if ((pe > 0 and pe <= 26.0) or (peg is not None and peg <= 0.6)) else (7.0 if pe <= 40.0 else 5.2)
         roce_bonus = 0.4 if roce >= 28.0 else 0.0
-        tech_clamped = max(1.0, min(round(tech_pts, 1), 10.0))
         gem_score = max(
             1.0,
-            min(round((fund_score * 0.55) + (tech_clamped * 0.30) + (val_pts * 0.15) + roce_bonus, 1), 10.0),
+            min(round((fund_score * 0.55) + (dyn["tech_score"] * 0.30) + (val_pts * 0.15) + roce_bonus, 1), 10.0),
         )
+        dyn["gem_score"] = gem_score
+        return dyn
 
-        return {
-            "dist_52w": dist_52w,
-            "setup_status": setup_status,
-            "status_key": status_key,
-            "status_color": status_color,
-            "tech_score": tech_clamped,
-            "gem_score": gem_score,
-            "suggested_entry": f"₹{entry_low:,.2f} — ₹{entry_high:,.2f}",
-            "target_1": target_1,
-            "target_2": target_2,
-            "stop_loss": stop_loss,
-            "risk_reward": rr_ratio,
-        }
-
-    def _collect_candidate_pool(self) -> List[Dict[str, Any]]:
-        """Collects seed gems plus any qualifying small/mid-caps from fundamentals cache."""
+    def _collect_candidate_pool(self, max_new_audits: int = 24) -> List[Dict[str, Any]]:
+        """
+        Collects seed gems, clean v4 cached small/mid-caps, and incrementally audits
+        uncached Smallcap / Microcap / Midcap RS leaders from the 755-stock universe.
+        """
         catalog = self._load_catalog_map()
         seed_syms = {s["symbol"].upper() for s in self.HIDDEN_GEMS_SEED_STOCKS}
         pool: Dict[str, Dict[str, Any]] = {}
@@ -243,7 +207,7 @@ class HiddenGemsScreener:
             if self.passes_fundamental_gate(fund, is_seed=True):
                 pool[sym] = {"meta": meta, "fund": fund, "is_seed": True}
 
-        # 2. Scan cached Screener fundamental audits across the 509+ NSE universe for rotating discoveries
+        # 2. Scan clean v4 cached fundamental audits across the full NSE universe
         fund_dir = self.fund_analyst.CACHE_DIR
         if fund_dir.exists():
             for fp in fund_dir.glob("*.json"):
@@ -253,11 +217,57 @@ class HiddenGemsScreener:
                 try:
                     with open(fp, "r", encoding="utf-8") as f:
                         fund = json.load(f)
+                    if int(fund.get("schema_version") or 0) < FundamentalAnalyst.SCHEMA_VERSION:
+                        continue
                     if self.passes_fundamental_gate(fund, is_seed=False):
                         meta = catalog.get(sym, {"symbol": sym, "name": sym, "sector": "Equities"})
                         pool[sym] = {"meta": meta, "fund": fund, "is_seed": False}
                 except Exception:
                     continue
+
+        # 3. Expand discovery into uncached Small/Mid/Microcap NSE leaders with positive RS
+        try:
+            weekly = self.momentum_screener.scan_full_nse_weekly(force_refresh=False)
+        except Exception:
+            weekly = []
+        weekly_map = {str(w.get("symbol", "")).upper(): w for w in weekly if w.get("symbol")}
+
+        prioritized_uncached = [
+            meta for sym, meta in catalog.items()
+            if sym not in pool
+            and (
+                "Small" in str(meta.get("index_tier", ""))
+                or "Micro" in str(meta.get("index_tier", ""))
+                or float((weekly_map.get(sym) or {}).get("rs_rank_pct") or 0.0) >= 60.0
+            )
+        ]
+        prioritized_uncached.sort(
+            key=lambda m: float((weekly_map.get(m["symbol"]) or {}).get("rs_rank_pct") or 40.0),
+            reverse=True,
+        )
+
+        audits = 0
+        for meta in prioritized_uncached:
+            if audits >= max_new_audits:
+                break
+            sym = meta["symbol"]
+            cfp = fund_dir / f"{sym}.json"
+            if cfp.exists():
+                try:
+                    with open(cfp, "r", encoding="utf-8") as f:
+                        cd = json.load(f)
+                    if int(cd.get("schema_version") or 0) >= FundamentalAnalyst.SCHEMA_VERSION:
+                        continue
+                except Exception:
+                    pass
+            audits += 1
+            fund = self.fund_analyst.analyze(sym, force_refresh=False)
+            if self.passes_fundamental_gate(fund, is_seed=False):
+                pool[sym] = {"meta": meta, "fund": fund, "is_seed": False, "weekly": weekly_map.get(sym, {})}
+
+        for sym, item in pool.items():
+            if "weekly" not in item:
+                item["weekly"] = weekly_map.get(sym, {})
 
         return list(pool.values())
 
@@ -265,9 +275,14 @@ class HiddenGemsScreener:
         """Combines verified fundamental audit with live market price & technical structure."""
         meta = item["meta"]
         fund = item["fund"]
+        weekly = item.get("weekly") or {}
         sym = meta["symbol"]
 
         try:
+            catalyst = attach_catalyst_metadata(sym, meta.get("name", sym), self.news_analyst)
+            if catalyst.get("has_governance_risk"):
+                return None
+
             q = self.market_data.get_quote_and_overview(sym)
             df = self.market_data.get_historical_candles(sym, period="1y", interval="1d")
             cmp = float(q.get("currentPrice") or 0.0)
@@ -287,31 +302,27 @@ class HiddenGemsScreener:
             ema200 = float(tech.get("ema_200") or round(cmp * 0.90, 2))
             atr = float(tech.get("atr") or round(cmp * 0.025, 2))
             vol_ratio = float(tech.get("volume_ratio") or 1.0)
-            rsi = _wilder_rsi(df["Close"], 14) if not df.empty else 50.0
+            up_down_vol = float(tech.get("up_down_vol_ratio") or TechnicalAnalyst.compute_up_down_volume_ratio(df))
+            rsi = TechnicalAnalyst.latest_wilder_rsi(df["Close"], 14) if not df.empty else 50.0
 
-            ret_1m = 0.0
-            ret_3m = 0.0
-            ret_1y = 0.0
-            if not df.empty and len(df) >= 2:
+            ret_1m = float(weekly.get("ret_1m") or 0.0)
+            ret_3m = float(weekly.get("ret_3m") or 0.0)
+            ret_1y = float(weekly.get("ret_1y") or 0.0)
+            if not df.empty and len(df) >= 2 and not weekly:
                 closes = df["Close"]
                 ret_1m = round(((cmp / float(closes.iloc[-min(22, len(closes))])) - 1.0) * 100.0, 1)
                 ret_3m = round(((cmp / float(closes.iloc[-min(64, len(closes))])) - 1.0) * 100.0, 1)
                 ret_1y = round(((cmp / float(closes.iloc[0])) - 1.0) * 100.0, 1)
 
+            rs_rank_pct = float(weekly.get("rs_rank_pct") or max(40.0, min(95.0, 50.0 + (ret_1y * 0.5))))
+            multiples = extract_live_baseline_multiples(fund, cmp)
+            live_mcap = multiples["mcap_cr"] or 0.0
+            live_pe = multiples["pe"] or 0.0
+            peg = multiples["peg"]
+
             m = fund.get("metrics", {})
             inf = fund.get("inflection", {})
             bi = fund.get("balance_inst", {})
-
-            # Recompute dynamic MCap & P/E scaling if CMP drifted materially from Screener baseline
-            base_cmp = parse_float_safe(m.get("current_price")) or cmp
-            base_mcap = parse_float_safe(m.get("market_cap_cr")) or 0.0
-            base_pe = parse_float_safe(m.get("stock_pe")) or 0.0
-            price_ratio = (cmp / base_cmp) if base_cmp > 0 else 1.0
-            live_mcap = round(base_mcap * price_ratio, 0) if base_mcap > 0 else 0.0
-            live_pe = round(base_pe * price_ratio, 1) if base_pe > 0 else 0.0
-            peg = parse_float_safe(m.get("peg_ratio"))
-            if peg is not None and base_pe > 0 and live_pe > 0:
-                peg = round(peg * (live_pe / base_pe), 2)
 
             roce = parse_float_safe(m.get("roce_pct")) or 0.0
             roe = parse_float_safe(m.get("roe_pct")) or 0.0
@@ -332,7 +343,20 @@ class HiddenGemsScreener:
                 peg=peg,
                 day_change_pct=day_chg_pct,
                 vol_ratio=vol_ratio,
+                up_down_vol=up_down_vol,
             )
+
+            pat_yoy = float(inf.get("qtr_pat_yoy_pct") or 0.0)
+            opm_bps = float(inf.get("opm_expansion_bps") or 0.0)
+            inst_delta = float(bi.get("inst_4q_delta_pct") or 0.0)
+            if peg is not None and peg <= 0.85 and opm_bps >= 50:
+                gem_archetype = "💎 Value + Margin Inflection"
+            elif pat_yoy >= 25.0 and opm_bps >= 100:
+                gem_archetype = "🌱 Operating Leverage Turnaround"
+            elif inst_delta >= 0.75:
+                gem_archetype = "🏛️ Small-Cap Institutional Favorite"
+            else:
+                gem_archetype = "🚀 Under-Radar Compounder"
 
             strengths = fund.get("strengths", [])[:3]
             thesis_summary = "; ".join(strengths) if strengths else f"ROCE {roce:.1f}%, Low Debt & Earnings Inflection"
@@ -343,10 +367,10 @@ class HiddenGemsScreener:
                 "sector": meta.get("sector", "Equities"),
                 "cap_tier": cap_tier,
                 "mcap_cr": live_mcap,
-                "base_screener_cmp": base_cmp,
-                "base_mcap_cr": base_mcap,
-                "base_pe": base_pe,
-                "base_peg": parse_float_safe(m.get("peg_ratio")),
+                "base_screener_cmp": multiples["base_screener_cmp"],
+                "base_mcap_cr": multiples["base_mcap_cr"],
+                "base_pe": multiples["base_pe"],
+                "base_peg": multiples["base_peg"],
                 "cmp": round(cmp, 2),
                 "day_change": round(day_chg, 2),
                 "day_change_pct": round(day_chg_pct, 2),
@@ -364,7 +388,12 @@ class HiddenGemsScreener:
                 "opm_latest_pct": inf.get("opm_latest_pct"),
                 "opm_expansion_bps": inf.get("opm_expansion_bps"),
                 "promoter_pct": bi.get("promoter_pct"),
-                "inst_4q_delta_pct": bi.get("inst_4q_delta_pct", 0.0),
+                "inst_4q_delta_pct": inst_delta,
+                "rs_rank_pct": round(rs_rank_pct, 1),
+                "up_down_vol_ratio": round(up_down_vol, 2),
+                "gem_archetype": gem_archetype,
+                "latest_catalyst": catalyst.get("latest_catalyst", ""),
+                "filings_count": catalyst.get("filings_count", 0),
                 "fund_score": fund_score,
                 "tech_score": dyn["tech_score"],
                 "gem_score": dyn["gem_score"],
@@ -418,37 +447,21 @@ class HiddenGemsScreener:
             return []
 
         if quotes_map is None:
-            quotes_map = {}
             syms = [g["symbol"] for g in gems if g.get("symbol")]
-            if syms:
-                with ThreadPoolExecutor(max_workers=10) as ex:
-                    for sym, q in ex.map(lambda s: (s, self.market_data.get_quote_and_overview(s)), syms):
-                        quotes_map[sym] = q
+            quotes_map = self.market_data.batch_fetch_quotes(syms, max_workers=10) if syms else {}
 
         updated: List[Dict[str, Any]] = []
         for g in gems:
             row = dict(g)
-            sym = row.get("symbol", "")
-            q = quotes_map.get(sym, {})
-            new_cmp = float(q.get("currentPrice") or 0.0)
-            if new_cmp > 0:
-                row["cmp"] = round(new_cmp, 2)
-                row["day_change"] = round(float(q.get("change") or row.get("day_change") or 0.0), 2)
-                row["day_change_pct"] = round(float(q.get("changePercent") or row.get("day_change_pct") or 0.0), 2)
-                if q.get("fiftyTwoWeekHigh", 0) > 0:
-                    row["h52"] = round(float(q["fiftyTwoWeekHigh"]), 2)
-                if q.get("fiftyTwoWeekLow", 0) > 0:
-                    row["l52"] = round(float(q["fiftyTwoWeekLow"]), 2)
+            sym = str(row.get("symbol", "")).upper()
+            scale_live_valuation_fields(row, quotes_map.get(sym, {}))
 
-                base_cmp = float(row.get("base_screener_cmp") or row["cmp"] or 1.0)
-                ratio = (row["cmp"] / base_cmp) if base_cmp > 0 else 1.0
-                if row.get("base_mcap_cr"):
-                    row["mcap_cr"] = round(float(row["base_mcap_cr"]) * ratio, 0)
-                    row["cap_tier"] = self.classify_cap_tier(row["mcap_cr"])
-                if row.get("base_pe"):
-                    row["pe"] = round(float(row["base_pe"]) * ratio, 1)
-                    if row.get("base_peg") is not None and float(row["base_pe"]) > 0:
-                        row["peg"] = round(float(row["base_peg"]) * (row["pe"] / float(row["base_pe"])), 2)
+            cat = attach_catalyst_metadata(sym, row.get("name", sym), self.news_analyst)
+            if cat.get("has_governance_risk"):
+                continue
+            if cat.get("latest_catalyst"):
+                row["latest_catalyst"] = cat["latest_catalyst"]
+                row["filings_count"] = cat.get("filings_count", row.get("filings_count", 0))
 
             dyn = self._evaluate_dynamic_setup(
                 cmp=float(row.get("cmp") or 0.0),
@@ -464,6 +477,7 @@ class HiddenGemsScreener:
                 peg=row.get("peg"),
                 day_change_pct=float(row.get("day_change_pct") or 0.0),
                 vol_ratio=float(row.get("volume_ratio") or 1.0),
+                up_down_vol=float(row.get("up_down_vol_ratio") or 1.0),
             )
             row.update(dyn)
             updated.append(row)

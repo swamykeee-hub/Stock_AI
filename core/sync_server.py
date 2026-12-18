@@ -36,6 +36,8 @@ from core.telegram_alert_bot import TelegramAlertBot
 from core.market_movers_analyst import MarketMoversAnalyst
 from core.mutual_fund_analyst import MutualFundAnalyst
 from core.feed_health import collect_feed_health
+from core.news_sentiment_analyst import NewsSentimentAnalyst
+from core.universe_manager import UniverseManager
 
 PORTFOLIO_FILE = config.DATA_DIR / "portfolio_holdings.json"
 
@@ -205,6 +207,13 @@ def _refresh_all_live_data_locked(mode: str = "quick", auto_push: bool = False) 
     now_str = get_ist_now().strftime("%Y-%m-%d %H:%M:%S")
     print(f"[{now_str}] SyncServer: Executing live refresh (mode={mode})...")
 
+    # Refresh clean NSE catalog & live NSE corporate announcements (rate-limited cache)
+    try:
+        UniverseManager().refresh_universe(force=False)
+        NewsSentimentAnalyst().fetch_exchange_announcements(force_refresh=(mode == "full"))
+    except Exception:
+        pass
+
     m = MarketDataManager()
     indices = m.get_benchmark_indices()
 
@@ -247,19 +256,22 @@ def _refresh_all_live_data_locked(mode: str = "quick", auto_push: bool = False) 
         pass
 
     # Ensure top_momentum_stocks contains curated momentum universe
+    mom_screener = None
     try:
         from core.momentum_screener import MomentumScreener
         mom_screener = MomentumScreener()
-        cached_mom = mom_screener.scan_universe(max_stocks=100, force_refresh=False)
+        cached_mom = mom_screener.scan_universe(max_stocks=100, force_refresh=(mode == "full"))
         if cached_mom:
             scan_payload["top_momentum_stocks"] = cached_mom
     except Exception:
         pass
 
     # Ensure factor_screener_stocks is loaded cleanly from cache
+    factor_mgr = None
     try:
         from core.factor_screener import SmartFactorScreener
-        cached_factors = SmartFactorScreener().scan_factors(force_refresh=False)
+        factor_mgr = SmartFactorScreener()
+        cached_factors = factor_mgr.scan_factors(force_refresh=(mode == "full"), sync_live_prices=False)
         if cached_factors:
             scan_payload["factor_screener_stocks"] = cached_factors
     except Exception:
@@ -276,44 +288,58 @@ def _refresh_all_live_data_locked(mode: str = "quick", auto_push: bool = False) 
     except Exception:
         pass
 
-    # Collect all unique stock symbols across tables to refresh their live quotes
+    # Ensure advanced_growth_stocks is loaded (full rescan on mode=='full', else cached list for dynamic refresh)
+    adv_growth_mgr = None
+    try:
+        from core.advanced_growth_screener import AdvancedGrowthScreener
+        adv_growth_mgr = AdvancedGrowthScreener()
+        adv_list = adv_growth_mgr.scan_advanced_growth(force_refresh=(mode == "full"), sync_live_prices=False)
+        if adv_list:
+            scan_payload["advanced_growth_stocks"] = adv_list
+    except Exception:
+        pass
+
+    # Collect all unique stock symbols across all dynamic tables to refresh their live quotes
     symbols_to_update = set()
-    for cat in ["top_momentum_stocks", "fifty_two_week_high_stocks", "monitored_radar", "top_bullish_stocks", "factor_screener_stocks", "hidden_gems"]:
+    for cat in [
+        "top_momentum_stocks",
+        "fifty_two_week_high_stocks",
+        "monitored_radar",
+        "top_bullish_stocks",
+        "factor_screener_stocks",
+        "hidden_gems",
+        "advanced_growth_stocks",
+    ]:
         for item in scan_payload.get(cat, []):
             if isinstance(item, dict) and "symbol" in item:
-                symbols_to_update.add(item["symbol"])
+                symbols_to_update.add(str(item["symbol"]).upper())
 
-    # Concurrently fetch live quotes for all symbols
-    fresh_quotes = {}
-    if symbols_to_update:
-        def _fetch_quote(sym):
-            return sym, m.get_quote_and_overview(sym)
+    # Concurrently fetch live quotes for all symbols cleanly via shared batch fetcher
+    fresh_quotes = m.batch_fetch_quotes(list(symbols_to_update), max_workers=14) if symbols_to_update else {}
+    if fresh_quotes:
+        # 1. Dynamically update Momentum Super-Trend Leaders (recalculates returns & re-sorts rankings)
+        if scan_payload.get("top_momentum_stocks"):
+            try:
+                from core.momentum_screener import MomentumScreener
+                scan_payload["top_momentum_stocks"] = (mom_screener or MomentumScreener()).refresh_live_market_movements(
+                    scan_payload["top_momentum_stocks"], quotes_map=fresh_quotes
+                )
+            except Exception:
+                pass
 
-        with ThreadPoolExecutor(max_workers=14) as executor:
-            fresh_quotes = dict(executor.map(_fetch_quote, list(symbols_to_update)))
+        # 2. Dynamically update 52-Week High Leaders (proximity, targets, setups, catalyst & sort)
+        if scan_payload.get("fifty_two_week_high_stocks") and mode != "full":
+            try:
+                from core.fifty_two_week_high_tracker import FiftyTwoWeekHighTracker
+                scan_payload["fifty_two_week_high_stocks"] = FiftyTwoWeekHighTracker().refresh_live_market_movements(
+                    scan_payload["fifty_two_week_high_stocks"], quotes_map=fresh_quotes
+                )
+            except Exception:
+                pass
 
-        # 1. Update top_momentum_stocks CMP
-        for s in scan_payload.get("top_momentum_stocks", []):
-            sym = s.get("symbol")
-            if sym in fresh_quotes and fresh_quotes[sym].get("currentPrice", 0) > 0:
-                s["cmp"] = fresh_quotes[sym]["currentPrice"]
-                s["day_change"] = fresh_quotes[sym].get("change", 0.0)
-                s["day_change_pct"] = fresh_quotes[sym].get("changePercent", 0.0)
-
-        # 2. Update fifty_two_week_high_stocks CMP, day change & distance
-        for s in scan_payload.get("fifty_two_week_high_stocks", []):
-            sym = s.get("symbol")
-            if sym in fresh_quotes and fresh_quotes[sym].get("currentPrice", 0) > 0:
-                q = fresh_quotes[sym]
-                s["cmp"] = q["currentPrice"]
-                s["day_change"] = q.get("change", 0.0)
-                s["day_change_pct"] = q.get("changePercent", 0.0)
-                if s.get("h52", 0) > 0:
-                    s["dist_52w"] = round(((s["h52"] - s["cmp"]) / s["h52"]) * 100, 2)
-
-        # 3. Update monitored_radar CMP
+        # 3. Update monitored_radar CMP & dynamic risk zones
         for r in scan_payload.get("monitored_radar", []):
-            sym = r.get("symbol")
+            sym = str(r.get("symbol", "")).upper()
             if sym in fresh_quotes and fresh_quotes[sym].get("currentPrice", 0) > 0:
                 cmp = fresh_quotes[sym]["currentPrice"]
                 r["cmp"] = cmp
@@ -329,18 +355,40 @@ def _refresh_all_live_data_locked(mode: str = "quick", auto_push: bool = False) 
                     r["stop_loss"] = round(cmp * 0.91, 1)
                     r["risk_reward"] = "1:2.8"
 
-        # 4. Update top_bullish_stocks & factor_screener_stocks CMP
-        for cat in ["top_bullish_stocks", "factor_screener_stocks"]:
-            for p in scan_payload.get(cat, []):
-                sym = p.get("symbol")
-                if sym in fresh_quotes and fresh_quotes[sym].get("currentPrice", 0) > 0:
-                    p["cmp"] = fresh_quotes[sym]["currentPrice"]
+        # 4. Dynamically update 360 Bullish Picks (live PE/PEG/MCap scaling, setups, conviction & re-ranking)
+        if scan_payload.get("top_bullish_stocks"):
+            try:
+                from core.bullish_scanner import BullishScanner
+                scan_payload["top_bullish_stocks"] = BullishScanner().refresh_live_market_movements(
+                    scan_payload["top_bullish_stocks"], quotes_map=fresh_quotes
+                )
+            except Exception:
+                pass
 
-        # 5. Auto-update Small & Mid-Cap Hidden Gems dynamically according to live market movements
+        # 5. Dynamically update 5-Factor Value Finder (live Factor #5 valuation tags, match count, score & sort)
+        if scan_payload.get("factor_screener_stocks"):
+            try:
+                from core.factor_screener import SmartFactorScreener
+                scan_payload["factor_screener_stocks"] = (factor_mgr or SmartFactorScreener()).refresh_live_market_movements(
+                    scan_payload["factor_screener_stocks"], quotes_map=fresh_quotes
+                )
+            except Exception:
+                pass
+
+        # 6. Auto-update Small & Mid-Cap Hidden Gems dynamically according to live market movements
         if hidden_gems_mgr is not None and scan_payload.get("hidden_gems"):
             try:
                 scan_payload["hidden_gems"] = hidden_gems_mgr.refresh_live_market_movements(
                     scan_payload["hidden_gems"], quotes_map=fresh_quotes
+                )
+            except Exception:
+                pass
+
+        # 7. Auto-update Advanced Growing Stocks & Earnings Accelerators dynamically with market movements
+        if adv_growth_mgr is not None and scan_payload.get("advanced_growth_stocks"):
+            try:
+                scan_payload["advanced_growth_stocks"] = adv_growth_mgr.refresh_live_market_movements(
+                    scan_payload["advanced_growth_stocks"], quotes_map=fresh_quotes
                 )
             except Exception:
                 pass
@@ -355,8 +403,11 @@ def _refresh_all_live_data_locked(mode: str = "quick", auto_push: bool = False) 
         except Exception as e:
             print(f"52W sync note: {e}")
 
-    if "total_screened" not in scan_payload or scan_payload["total_screened"] < 100:
-        scan_payload["total_screened"] = 509
+    try:
+        cat_len = len(UniverseManager().load_catalog())
+    except Exception:
+        cat_len = 0
+    scan_payload["total_screened"] = max(int(scan_payload.get("total_screened") or 0), cat_len, 509)
     if "disclaimer" not in scan_payload:
         scan_payload["disclaimer"] = config.DISCLAIMER
 
@@ -433,6 +484,9 @@ def _refresh_all_live_data_locked(mode: str = "quick", auto_push: bool = False) 
             scan_payload.get("top_bullish_stocks", []),
             radar_stocks=scan_payload.get("monitored_radar", []),
             nifty_close=nifty_val,
+            hidden_gems=scan_payload.get("hidden_gems", []),
+            factor_stocks=scan_payload.get("factor_screener_stocks", []),
+            advanced_growth=scan_payload.get("advanced_growth_stocks", []),
         )
         scan_payload["performance_scorecard"] = scorecard.refresh_outcomes(
             quotes_map=fresh_quotes, nifty_close=nifty_val
