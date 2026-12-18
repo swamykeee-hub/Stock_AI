@@ -6,7 +6,9 @@
             if (btn) btn.classList.add('active');
             if (viewName === 'portfolio') {
                 renderPortfolio();
-                syncAllPortfolioQuotes();
+                if (isDaemonOnline) {
+                    syncAllPortfolioQuotes(true);
+                }
             }
         }
 
@@ -1429,16 +1431,26 @@
         }
 
         let isSyncingPortfolio = false;
+        let _autoPortfolioQuoteSyncedOnce = false;
         window.PORTFOLIO_AUDIT_DATA = {};
         window.PORTFOLIO_AUDIT_META = null;
 
-        async function syncAllPortfolioQuotes() {
+        async function syncAllPortfolioQuotes(silent = false) {
             if (isSyncingPortfolio) return;
             const port = getPortfolio();
             if (!port || port.length === 0) return;
 
+            if (!isDaemonOnline) {
+                if (!silent) {
+                    showSyncToast('ℹ️ <b>Offline Mode:</b> Showing embedded market CMPs (start Sync Daemon on PC for live Yahoo quotes).');
+                }
+                return;
+            }
+
             isSyncingPortfolio = true;
-            showSyncToast('⏳ <b>Syncing Real-Time CMP &amp; CIO Audits:</b> Fetching live quotes &amp; senior advisory...');
+            if (!silent) {
+                showSyncToast('⏳ <b>Syncing Real-Time CMP &amp; CIO Audits:</b> Fetching live quotes &amp; senior advisory...');
+            }
 
             const promises = port.map(h => fetchLiveQuote(h.symbol));
             await Promise.all(promises);
@@ -1447,8 +1459,11 @@
             await syncPortfolioAuditFromServer();
 
             isSyncingPortfolio = false;
+            _autoPortfolioQuoteSyncedOnce = true;
             renderPortfolio();
-            showSyncToast('✅ <b>Live CMP &amp; Sell Advisory Synced:</b> Accurate market quotes &amp; exit recommendations updated!');
+            if (!silent) {
+                showSyncToast('✅ <b>Live CMP &amp; Sell Advisory Synced:</b> Accurate market quotes &amp; exit recommendations updated!');
+            }
         }
 
         function getPortfolioStrategyMode() {
@@ -1753,9 +1768,10 @@
                 }
             }
 
-            // If any holdings are missing verified live quotes, fetch them in background!
-            if (missingQuotes.length > 0 && !isSyncingPortfolio) {
-                syncAllPortfolioQuotes();
+            // Fetch missing quotes silently once in background only when local Sync Daemon is online
+            if (isDaemonOnline && missingQuotes.length > 0 && !isSyncingPortfolio && !_autoPortfolioQuoteSyncedOnce) {
+                _autoPortfolioQuoteSyncedOnce = true;
+                syncAllPortfolioQuotes(true);
             }
 
             const totalPnL = totalCurrentValue - totalInvested;
