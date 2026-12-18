@@ -685,31 +685,73 @@ class HTMLReportGenerator:
             </tr>
             """
 
-        # Generate IPO Table
+        # Generate Enriched IPO Table & Accuracy Panels (ipomarket.in + Fallbacks)
+        try:
+            from core.ipo_analyst import IPOAnalyst
+            ipo_accuracy_meta = IPOAnalyst().get_gmp_accuracy_summary()
+        except Exception:
+            ipo_accuracy_meta = {}
+
+        ipo_total_cnt = len(ipo_list)
+        ipo_open_cnt = sum(1 for x in ipo_list if "open" in str(x.get("status", "")).lower())
+        ipo_upcoming_cnt = sum(1 for x in ipo_list if "upcoming" in str(x.get("status", "")).lower())
+        ipo_listed_cnt = sum(1 for x in ipo_list if "listed" in str(x.get("status", "")).lower())
+        ipo_high_gmp_cnt = sum(1 for x in ipo_list if float(x.get("gmp_pct") or 0) >= 20.0)
+
         ipo_rows = ""
         for ipo in ipo_list:
-            gmp_pct = ipo.get("gmp_pct", 0)
+            gmp_pct = float(ipo.get("gmp_pct") or 0.0)
             gmp_inr = str(ipo.get("gmp_inr", "—"))
             gmp_sign = "+" if gmp_pct > 0 else ("-" if gmp_pct < 0 else "")
-            gmp_color = "#10b981" if gmp_pct >= 20.0 else ("#eab308" if gmp_pct > 0 else "#ef4444")
-            gmp_text = f"{gmp_sign}{abs(gmp_pct)}% ({gmp_inr})" if gmp_pct != 0 else (f"{gmp_inr} (0.0%)" if gmp_inr != "—" else "—")
+            gmp_color = "#10b981" if gmp_pct >= 20.0 else ("#eab308" if gmp_pct > 0 else ("#ef4444" if gmp_pct < 0 else "var(--text-muted)"))
+            gmp_text = f"{gmp_sign}{abs(gmp_pct):.2f}% ({gmp_inr})" if gmp_pct != 0 else (f"{gmp_inr} (0.0%)" if gmp_inr != "—" else "—")
 
-            # Clean Lot Size display
+            st_text = str(ipo.get("status", "Upcoming"))
+            st_lower = st_text.lower()
+            if "listed" in st_lower:
+                actual_g = ipo.get("actual_gain_pct")
+                final_g = ipo.get("final_gmp_pct")
+                gmp_sub = f"Final GMP: {final_g:+.2f}%" if final_g is not None else "Actual Debut Gain"
+                if actual_g is not None:
+                    gmp_text = f"Actual: {actual_g:+.2f}%"
+            else:
+                lot_profit = str(ipo.get("est_profit_lot") or "").strip()
+                gmp_upd = str(ipo.get("gmp_updated") or "").strip()
+                sub_parts = [f"Lot Gain: {lot_profit}" if lot_profit else "", f"Upd: {gmp_upd}" if gmp_upd else ""]
+                gmp_sub = " &bull; ".join(p for p in sub_parts if p)
+
+            # Clean Lot Size & Min Investment display
             raw_lot = str(ipo.get("lot_size", "TBA")).replace("shares", "").strip()
             lot_str = f"{raw_lot} shares" if raw_lot.isdigit() else raw_lot
+            min_inv = str(ipo.get("min_investment") or "").strip()
+            lot_sub = f"Min: {min_inv}" if min_inv and min_inv != "—" else "Min Inv: TBA"
 
-            # Clean Issue Size display
+            # Clean Issue Size & Fresh Issue display
             raw_sz = str(ipo.get("issue_size_cr", "TBA")).replace("Cr", "").replace("₹", "").strip()
             size_str = f"₹{raw_sz} Cr" if raw_sz.replace(".", "").isdigit() else raw_sz
+            fresh_sz = str(ipo.get("fresh_issue_cr") or "").strip()
+            size_sub = f"Fresh: {fresh_sz}" if fresh_sz and fresh_sz != "—" else str(ipo.get("exchange") or "NSE/BSE")
+
+            # Est. Listing Price sub-line
+            est_list = str(ipo.get("est_listing") or "").strip()
+            price_sub = f"Est. Listing: <b>{est_list}</b>" if est_list and est_list != "—" else str(ipo.get("issue_period") or "Dates TBA")
+
+            # Subscription Category Breakdown
+            qib_s = str(ipo.get("sub_qib") or "—")
+            nii_s = str(ipo.get("sub_nii") or "—")
+            ret_s = str(ipo.get("sub_retail") or "—")
+            has_sub_split = any(v != "—" for v in (qib_s, nii_s, ret_s))
+            sub_breakdown = f"QIB: {qib_s} &bull; NII: {nii_s} &bull; R: {ret_s}" if has_sub_split else str(ipo.get("issue_period") or "—")
 
             # Status pill styling
-            st_lower = str(ipo.get("status", "")).lower()
-            if "upcoming" in st_lower or "open" in st_lower:
-                st_color = "#f59e0b"
+            if "open" in st_lower:
+                st_color, st_key = "#10b981", "open"
+            elif "upcoming" in st_lower:
+                st_color, st_key = "#f59e0b", "upcoming"
             elif "listed" in st_lower:
-                st_color = "#38bdf8"
+                st_color, st_key = "#38bdf8", "listed"
             else:
-                st_color = "#10b981"
+                st_color, st_key = "#94a3b8", "closed"
 
             # Verdict badge color
             v_text = str(ipo.get("verdict", "APPLY"))
@@ -722,21 +764,65 @@ class HTMLReportGenerator:
             else:
                 v_bg = "#d97706"
 
+            cat_text = str(ipo.get("category") or "Mainboard")
+            cat_key = "sme" if "sme" in cat_text.lower() else "mainboard"
+            src_url = str(ipo.get("source_url") or "")
+            name_html = (
+                f'<a class="ipo-link" href="{src_url}" target="_blank" rel="noopener noreferrer">{ipo["name"]} ↗</a>'
+                if src_url.startswith("http")
+                else f"<b>{ipo['name']}</b>"
+            )
+            fin_line = str(ipo.get("financials_summary") or "")
+            extra_sub = f'<div class="sub-text">{fin_line}</div>' if fin_line else ""
+            analysis_title = str(ipo.get("analysis") or "").replace('"', "&quot;")
+
             ipo_rows += f"""
-            <tr>
+            <tr class="ipo-row" data-name="{ipo['name']}" data-category="{cat_key}" data-status="{st_key}" data-info="{ipo.get('sector', '')} {ipo.get('issue_period', '')} {ipo.get('exchange', '')} {cat_text}" title="{analysis_title}">
                 <td>
-                    <b>{ipo['name']}</b>
-                    <div class="sub-text">{ipo['sector']} &bull; {ipo['category']}</div>
+                    {name_html}
+                    <div class="sub-text">{ipo.get('sector', '')} &bull; {ipo.get('exchange', '')} &bull; {ipo.get('issue_period', 'TBA')}</div>
+                    {extra_sub}
                 </td>
-                <td><span class="status-pill" style="border-color: {st_color}; color: {st_color};">{ipo['status']}</span></td>
-                <td><b>{ipo['price_band']}</b></td>
-                <td>{lot_str}</td>
-                <td>{size_str}</td>
-                <td><b>{ipo['subscription_total']}</b></td>
-                <td style="color: {gmp_color}; font-weight: 700;">{gmp_text}</td>
+                <td>
+                    <span class="status-pill" style="border-color: {st_color}; color: {st_color};">{st_text}</span>
+                    <div class="sub-text">{cat_text}</div>
+                </td>
+                <td>
+                    <b>{ipo['price_band']}</b>
+                    <div class="sub-text">{price_sub}</div>
+                </td>
+                <td>
+                    <b>{lot_str}</b>
+                    <div class="sub-text">{lot_sub}</div>
+                </td>
+                <td>
+                    <b>{size_str}</b>
+                    <div class="sub-text">{size_sub}</div>
+                </td>
+                <td>
+                    <b>{ipo['subscription_total']}</b>
+                    <div class="sub-text">{sub_breakdown}</div>
+                </td>
+                <td style="color: {gmp_color}; font-weight: 700;">
+                    {gmp_text}
+                    <div class="sub-text">{gmp_sub}</div>
+                </td>
                 <td><span class="badge" style="background: {v_bg};">{ipo['verdict']}</span></td>
             </tr>
             """
+
+        year_sum = ipo_accuracy_meta.get("year_summary", {})
+        year_hit = year_sum.get("directional_accuracy", "Tracking Live")
+        year_px_acc = year_sum.get("avg_price_accuracy", "—")
+        acc_buckets_rows = "".join(
+            f"<tr><td><b>{b.get('range')}</b></td><td>{b.get('ipos')}</td><td>{b.get('directional')}</td><td style='color:#10b981;font-weight:700;'>{b.get('price_accuracy')}</td></tr>"
+            for b in ipo_accuracy_meta.get("buckets", [])
+        ) or "<tr><td colspan='4' class='sub-text'>Historical accuracy buckets sync dynamically on live refresh.</td></tr>"
+        ipo_terms_rows = "".join(
+            f"<tr><td><b>{t.get('term')}</b></td><td>{t.get('meaning')}</td><td class='sub-text'>{t.get('note')}</td></tr>"
+            for t in ipo_accuracy_meta.get("terms", [])
+        )
+        ipo_disclaimer = str(ipo_accuracy_meta.get("disclaimer") or "GMP is unofficial & unregulated.")
 
         # Generate Institutional & FII/DII Table Rows
         fii_dii_rows = ""
@@ -1481,26 +1567,79 @@ class HTMLReportGenerator:
         </div>
     </div>
 
-    <!-- Tab 6: IPO Intelligence Table -->
+    <!-- Tab 6: Enriched IPO Intelligence & Live GMP Tracker -->
     <div id="view-ipos" class="view-panel" style="display: none;">
+        <div class="ipo-hero-banner">
+            <div>
+                <h2 style="font-size: 17px; font-weight: 800; color: var(--text-heading); margin-bottom: 4px;">📋 Live Indian IPOs, GMP &amp; Subscription Intelligence</h2>
+                <div class="sub-text">Real-time Mainboard &amp; SME tracker powered by <b>ipomarket.in</b> + fallback feeds &bull; Est. Listing, Lot Investment, QIB/NII/Retail Demand &amp; Listing Accuracy</div>
+            </div>
+            <div class="ipo-kpi-strip">
+                <div class="ipo-kpi-pill"><span>Open Now</span><b style="color:#10b981;">{ipo_open_cnt}</b></div>
+                <div class="ipo-kpi-pill"><span>Upcoming</span><b style="color:#f59e0b;">{ipo_upcoming_cnt}</b></div>
+                <div class="ipo-kpi-pill"><span>High GMP (&ge;20%)</span><b style="color:#38bdf8;">{ipo_high_gmp_cnt}</b></div>
+                <div class="ipo-kpi-pill"><span>Recently Listed</span><b style="color:#a78bfa;">{ipo_listed_cnt}</b></div>
+                <div class="ipo-kpi-pill"><span>{year_sum.get('year', '2026')} GMP Accuracy</span><b style="color:#10b981;">{year_px_acc}</b></div>
+            </div>
+        </div>
+
+        <div class="ipo-filter-bar">
+            <div style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center;">
+                <span style="font-size: 12px; font-weight: 800; color: var(--text-heading);">🎯 IPO Filters:</span>
+                <button class="sip-preset-btn ipo-filter-btn active" onclick="applyIpoFilter('all', this)">All ({ipo_total_cnt})</button>
+                <button class="sip-preset-btn ipo-filter-btn" onclick="applyIpoFilter('open', this)" style="color:#10b981;">🟢 Open ({ipo_open_cnt})</button>
+                <button class="sip-preset-btn ipo-filter-btn" onclick="applyIpoFilter('upcoming', this)" style="color:#f59e0b;">🟡 Upcoming ({ipo_upcoming_cnt})</button>
+                <button class="sip-preset-btn ipo-filter-btn" onclick="applyIpoFilter('listed', this)" style="color:#38bdf8;">🏁 Recently Listed ({ipo_listed_cnt})</button>
+                <button class="sip-preset-btn ipo-filter-btn" onclick="applyIpoFilter('mainboard', this)">🏢 Mainboard</button>
+                <button class="sip-preset-btn ipo-filter-btn" onclick="applyIpoFilter('sme', this)">🚀 SME</button>
+            </div>
+            <span id="iposCountBadge" class="badge" style="background: #0284c7;">Showing {ipo_total_cnt} IPOs</span>
+        </div>
+
         <div class="table-container">
-            <table>
+            <table id="iposTable">
                 <thead>
                     <tr>
-                        <th class="sortable" onclick="sortTable(this, 0)">IPO Name &amp; Sector</th>
+                        <th class="sortable" onclick="sortTable(this, 0)">IPO Name &amp; Sector / Dates</th>
                         <th class="sortable" onclick="sortTable(this, 1)">Status</th>
-                        <th class="sortable" onclick="sortTable(this, 2)">Price Band</th>
-                        <th class="sortable" onclick="sortTable(this, 3)">Lot Size</th>
+                        <th class="sortable" onclick="sortTable(this, 2)">Price Band &amp; Est. Listing</th>
+                        <th class="sortable" onclick="sortTable(this, 3)">Lot Size &amp; Min. Inv.</th>
                         <th class="sortable" onclick="sortTable(this, 4)">Issue Size</th>
                         <th class="sortable" onclick="sortTable(this, 5)">Subscription</th>
                         <th class="sortable" onclick="sortTable(this, 6)">GMP (%)</th>
                         <th class="sortable" onclick="sortTable(this, 7)">AI Verdict</th>
                     </tr>
                 </thead>
-                <tbody>
+                <tbody id="iposTbody">
                     {ipo_rows}
                 </tbody>
             </table>
+        </div>
+
+        <div class="ipo-intel-grid">
+            <div class="ipo-intel-card" id="ipoAccuracyCard">
+                <h3>📊 Historical GMP Reliability ({year_sum.get('year', '2026')}: {year_hit})</h3>
+                <table class="ipo-mini-table">
+                    <thead>
+                        <tr><th>GMP Range</th><th>IPOs</th><th>Direction Hit Rate</th><th>Avg Price Accuracy</th></tr>
+                    </thead>
+                    <tbody>
+                        {acc_buckets_rows}
+                    </tbody>
+                </table>
+            </div>
+            <div class="ipo-intel-card" id="ipoTermsCard">
+                <h3>📘 GMP vs Kostak vs Subject to Sauda</h3>
+                <table class="ipo-mini-table">
+                    <thead>
+                        <tr><th>Term</th><th>What It Means</th><th>Key Risk Note</th></tr>
+                    </thead>
+                    <tbody>
+                        {ipo_terms_rows}
+                    </tbody>
+                </table>
+                <div class="ipo-disclaimer">⚠️ {ipo_disclaimer}</div>
+            </div>
         </div>
     </div>
 

@@ -82,6 +82,7 @@ def collect_feed_health(scan_payload: Optional[Dict[str, Any]] = None) -> Dict[s
     inst_file = config.CACHE_DIR / "institutional_flow.json"
     movers_file = config.CACHE_DIR / "market_movers.json"
     corp_file = config.CACHE_DIR / "corporate_actions.json"
+    ipo_file = config.CACHE_DIR / "ipos.json"
 
     feeds: List[Dict[str, Any]] = []
 
@@ -158,6 +159,21 @@ def collect_feed_health(scan_payload: Optional[Dict[str, Any]] = None) -> Dict[s
             stale_threshold_sec=172800,
             detail_builder=lambda d: (
                 f"{d.get('total_events', 0)} events tracked" if isinstance(d, dict) else "Cached"
+            ),
+        )
+    )
+
+    # 6. Live IPOs & Grey Market Premium (ipomarket.in)
+    feeds.append(
+        _inspect_cache_file(
+            "IPO & GMP Feed",
+            ipo_file,
+            fresh_threshold_sec=1800,
+            stale_threshold_sec=43200,
+            detail_builder=lambda d: (
+                f"{len(d)} IPOs ({sum(1 for x in d if 'open' in str(x.get('status', '')).lower())} Open)"
+                if isinstance(d, list)
+                else "Cached"
             ),
         )
     )

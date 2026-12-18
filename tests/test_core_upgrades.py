@@ -216,7 +216,8 @@ class TestFeedHealthSyncAndAlerts(unittest.TestCase):
 
         fh = collect_feed_health()
         self.assertIn("feeds", fh)
-        self.assertEqual(fh["total_feeds"], 5)
+        self.assertEqual(fh["total_feeds"], 6)
+        self.assertTrue(any(f["feed"] == "IPO & GMP Feed" for f in fh["feeds"]))
 
         # Cooldown skips redundant push
         import core.sync_server as ss
@@ -489,7 +490,10 @@ class TestBullionRatesAndMetals(unittest.TestCase):
                 "win_rate_scorecard": {},
                 "feed_health": {},
             }
-            HTMLReportGenerator.generate(scan_data, [], [out_file])
+            with patch("core.fifty_two_week_high_tracker.FiftyTwoWeekHighTracker.scan_52_week_highs", return_value=[]), \
+                 patch("core.factor_screener.SmartFactorScreener.scan_factors", return_value=[]), \
+                 patch("core.hidden_gems_screener.HiddenGemsScreener.scan_hidden_gems", return_value=[]):
+                HTMLReportGenerator.generate(scan_data, [], [out_file])
             soup = BeautifulSoup(out_file.read_text(encoding="utf-8"), "html.parser")
             names = [el.get_text(strip=True) for el in soup.select(".indices-grid .index-name")]
             dxy_idx = names.index("US Dollar Index (DXY)")
@@ -505,6 +509,168 @@ class TestBullionRatesAndMetals(unittest.TestCase):
             self.assertEqual(vals["Gold 24K (₹/10g)"], "₹1,24,800")
             self.assertEqual(vals["Gold 22K (₹/10g)"], "₹1,14,400")
             self.assertEqual(vals["Silver (₹/kg)"], "₹1,65,000")
+
+
+class TestIPOMarketIntegration(unittest.TestCase):
+    def test_ipomarket_parsing_enrichment_fallback_and_html(self):
+        from core.ipo_analyst import IPOAnalyst
+        from core.html_generator import HTMLReportGenerator
+        from bs4 import BeautifulSoup
+
+        sample_gmp_html = """
+        <script>self.__next_f.push([1,"[{\\"id\\":\\"1\\",\\"slug\\":\\"anjali-labtech-ipo\\",\\"companyName\\":\\"Anjali Labtech\\",\\"ipoType\\":\\"MAINBOARD\\",\\"status\\":\\"OPEN\\",\\"priceLow\\":512,\\"priceHigh\\":539,\\"openDate\\":\\"2026-12-18T00:00:00.000Z\\",\\"closeDate\\":\\"2026-12-22T00:00:00.000Z\\",\\"gmpPrice\\":303,\\"gmpPercentage\\":56.22,\\"subjectToSauda\\":null,\\"estimatedListingPrice\\":842,\\"recordedAt\\":\\"2026-12-18T03:45:00.834Z\\",\\"gmpSource\\":\\"ipoguru\\"}]"])</script>
+        <table>
+            <tr><th>Company</th><th>Open Date</th><th>Price Band</th><th>GMP (₹)</th><th>GMP %</th><th>Est. Listing</th><th>Trend</th><th>Status</th><th>Close Date</th><th>Updated</th></tr>
+            <tr><td><a href="/ipo/anjali-labtech-ipo">Anjali Labtech</a></td><td>18 Dec</td><td>₹512 – ₹539</td><td>₹303</td><td>+56.22%</td><td>₹842</td><td></td><td>OPEN</td><td>22 Dec 2026</td><td>18 Dec, 09:15</td></tr>
+        </table>
+        <table>
+            <tr><th>Company</th><th>Listed</th><th>Issue Price</th><th>Final GMP %</th><th>Listing Price</th><th>Actual Gain</th></tr>
+            <tr><td><a href="/ipo/lalbaba-engineering-ipo">Lalbaba Engineering</a></td><td>17 Dec 2026</td><td>₹422</td><td>+27.01%</td><td>₹530</td><td>+25.60%</td></tr>
+        </table>
+        <table>
+            <tr><th>Term</th><th>What it means</th><th>What to know</th></tr>
+            <tr><td>Kostak</td><td>Fixed price for entire IPO application</td><td>Informal side deal</td></tr>
+        </table>
+        """
+        sample_ipo_html = """
+        <h2>Mainboard IPOs</h2>
+        <table>
+            <tr><th>Company</th><th>Status</th><th>Open</th><th>Close</th><th>Price Band</th><th>Lot Size</th><th>Min. Investment</th><th>GMP</th><th>Action</th></tr>
+            <tr><td><a href="/ipo/anjali-labtech-ipo"><span>AL</span> Anjali Labtech</a></td><td>OPEN</td><td>18 Dec 2026</td><td>22 Dec 2026</td><td>₹512 – ₹539</td><td>27</td><td>₹14,553</td><td>₹303 (+56.22%)</td><td>Apply</td></tr>
+        </table>
+        """
+        sample_sub_html = """
+        <div>
+            <span>MAINBOARD</span>
+            <a href="/ipo/anjali-labtech-ipo">Anjali Labtech</a>
+            <span>OPEN</span>
+            <span>₹512–₹539</span>
+            <span>Lot</span><span>27</span>
+            <span>QIB</span><span>2.50x</span>
+            <span>bNII</span><span>4.10x</span>
+            <span>sNII</span><span>1.80x</span>
+            <span>Retail</span><span>3.20x</span>
+            <span>Total</span><span>2.95x</span>
+            <span>Last updated:</span><span>18 Dec 2026 09:45</span>
+        </div>
+        """
+        sample_acc_html = """
+        <table>
+            <tr><th>GMP size</th><th>IPOs</th><th>Right on gain or loss</th><th>Avg price accuracy</th></tr>
+            <tr><td>20-30%</td><td>22</td><td>22 of 22 (100%)</td><td>85%</td></tr>
+        </table>
+        <table>
+            <tr><th>Listing year</th><th>IPOs</th><th>Right on gain or loss</th><th>Avg price accuracy</th></tr>
+            <tr><td>2026</td><td>224</td><td>176 of 224 (79%)</td><td>89%</td></tr>
+        </table>
+        """
+        sample_detail_html = """
+        <h2>About Anjali Labtech</h2>
+        <p>India's largest MPCVD diamond machine manufacturer.</p>
+        <table>
+            <tr><td>Exchange</td><td>BSE</td></tr>
+            <tr><td>Issue Size</td><td>₹1100.00 Cr</td></tr>
+            <tr><td>Fresh Issue</td><td>₹925.00 Cr</td></tr>
+        </table>
+        <table>
+            <tr><th>Fiscal Year</th><th>Revenue (₹Cr)</th><th>PAT (₹Cr)</th><th>EPS</th><th>P/E</th></tr>
+            <tr><td>FY26</td><td>615.51</td><td>200.92</td><td>13.39</td><td>40.24</td></tr>
+        </table>
+        """
+
+        with tempfile.TemporaryDirectory() as tmp:
+            analyst = IPOAnalyst(cache_file=Path(tmp) / "ipos.json")
+
+            def _mock_fetch(path: str, timeout: int = 12) -> str:
+                if path == "/gmp":
+                    return sample_gmp_html
+                if path == "/ipo":
+                    return sample_ipo_html
+                if path == "/subscription":
+                    return sample_sub_html
+                if path == "/gmp-accuracy":
+                    return sample_acc_html
+                if path.startswith("/ipo/anjali-labtech-ipo"):
+                    return sample_detail_html
+                return ""
+
+            with patch.object(analyst, "_fetch_html", side_effect=_mock_fetch), \
+                 patch.object(analyst, "_scrape_ipowatch_live", return_value=[]), \
+                 patch.object(analyst, "_scrape_investorgain_fallback", return_value=[]):
+                ipos = analyst.fetch_live_ipos()
+
+            self.assertEqual(len(ipos), 2)
+            open_ipo = next(x for x in ipos if x["name"] == "Anjali Labtech")
+            listed_ipo = next(x for x in ipos if x["name"] == "Lalbaba Engineering")
+
+            self.assertEqual(open_ipo["status"], "Open")
+            self.assertEqual(open_ipo["lot_size"], "27")
+            self.assertEqual(open_ipo["min_investment"], "₹14,553")
+            self.assertEqual(open_ipo["est_listing"], "₹842")
+            self.assertEqual(open_ipo["est_profit_lot"], "+₹8,181")
+            self.assertEqual(open_ipo["issue_size_cr"], "1100.00")
+            self.assertEqual(open_ipo["subscription_total"], "2.95x")
+            self.assertEqual(open_ipo["sub_qib"], "2.50x")
+            self.assertEqual(open_ipo["sub_retail"], "3.20x")
+            self.assertIn("FY26", open_ipo["financials_summary"])
+
+            self.assertEqual(listed_ipo["status"], "Recently Listed")
+            self.assertEqual(listed_ipo["actual_gain_pct"], 25.6)
+            self.assertEqual(listed_ipo["final_gmp_pct"], 27.01)
+
+            acc = analyst.get_gmp_accuracy_summary()
+            self.assertEqual(acc["year_summary"]["avg_price_accuracy"], "89%")
+            self.assertEqual(len(acc["buckets"]), 1)
+
+            # Fallback works cleanly if ipomarket.in returns empty
+            fallback_item = [{
+                "name": "Fallback IPO", "category": "Mainboard", "sector": "IT",
+                "status": "Upcoming", "issue_period": "TBA", "price_band": "₹100",
+                "lot_size": "10", "issue_size_cr": "500", "gmp_inr": "₹20",
+                "gmp_pct": 20.0, "subscription_total": "Yet to Open",
+                "verdict": "✅ APPLY", "analysis": "Fallback ok",
+            }]
+            with patch.object(analyst, "_scrape_ipomarket_live", return_value=[]), \
+                 patch.object(analyst, "_scrape_ipowatch_live", return_value=fallback_item):
+                fb_res = analyst.fetch_live_ipos()
+            self.assertEqual(fb_res[0]["name"], "Fallback IPO")
+
+            # HTML Generator renders enriched #view-ipos table & accuracy cards
+            out_file = Path(tmp) / "ipo_view_test.html"
+            scan_data = {
+                "timestamp": "2026-12-18 09:55:00",
+                "indices": {"NIFTY 50": {"value": 25884.50, "change": 65.25, "percent": 0.25}},
+                "macro_snapshot": {"macro": {}},
+                "market_regime": {},
+                "institutional_flow": {},
+                "momentum_leaders": [],
+                "hidden_gems": [],
+                "factor_stocks": [],
+                "fifty_two_week_stocks": [],
+                "bullish_picks": [],
+                "monitored_radar": [],
+                "mutual_funds": [],
+                "earnings_dividends": {},
+                "win_rate_scorecard": {},
+                "feed_health": {},
+            }
+            with patch("core.fifty_two_week_high_tracker.FiftyTwoWeekHighTracker.scan_52_week_highs", return_value=[]), \
+                 patch("core.factor_screener.SmartFactorScreener.scan_factors", return_value=[]), \
+                 patch("core.hidden_gems_screener.HiddenGemsScreener.scan_hidden_gems", return_value=[]):
+                HTMLReportGenerator.generate(scan_data, ipos, [out_file])
+            soup = BeautifulSoup(out_file.read_text(encoding="utf-8"), "html.parser")
+            self.assertIsNotNone(soup.select_one("#iposTable"))
+            self.assertIsNotNone(soup.select_one("#ipoAccuracyCard"))
+            self.assertIsNotNone(soup.select_one("#ipoTermsCard"))
+            hdr_texts = [th.get_text(" ", strip=True) for th in soup.select("#iposTable thead th")]
+            self.assertEqual(len(hdr_texts), 8)
+            for req in ["IPO Name & Sector", "Status", "Price Band", "Lot Size", "Issue Size", "Subscription", "GMP (%)", "AI Verdict"]:
+                self.assertTrue(any(req in h for h in hdr_texts), f"Missing column {req} in {hdr_texts}")
+            ipo_html_txt = soup.select_one("#view-ipos").get_text(" ", strip=True)
+            self.assertIn("Anjali Labtech", ipo_html_txt)
+            self.assertIn("₹14,553", ipo_html_txt)
+            self.assertIn("+₹8,181", ipo_html_txt)
+            self.assertIn("QIB: 2.50x", ipo_html_txt)
 
 
 if __name__ == "__main__":

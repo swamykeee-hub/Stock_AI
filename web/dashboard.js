@@ -176,6 +176,44 @@
             return shown;
         }
 
+        let activeIpoFilter = 'all';
+
+        function applyIpoFilter(preset, btn) {
+            activeIpoFilter = preset || 'all';
+            document.querySelectorAll('.ipo-filter-btn').forEach(b => b.classList.remove('active'));
+            if (btn) btn.classList.add('active');
+            filterIpos();
+        }
+
+        function filterIpos() {
+            const query = (document.getElementById('searchInput')?.value || '').toLowerCase().trim();
+            let shown = 0;
+            document.querySelectorAll('.ipo-row').forEach(row => {
+                const name = (row.getAttribute('data-name') || '').toLowerCase();
+                const cat = (row.getAttribute('data-category') || '').toLowerCase();
+                const st = (row.getAttribute('data-status') || '').toLowerCase();
+                const info = (row.getAttribute('data-info') || '').toLowerCase();
+
+                const matchQuery = !query || name.includes(query) || info.includes(query);
+                let matchPreset = true;
+                if (activeIpoFilter === 'mainboard' || activeIpoFilter === 'sme') {
+                    matchPreset = cat === activeIpoFilter;
+                } else if (activeIpoFilter !== 'all') {
+                    matchPreset = st.includes(activeIpoFilter);
+                }
+
+                if (matchQuery && matchPreset) {
+                    row.style.display = '';
+                    shown++;
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+            const badge = document.getElementById('iposCountBadge');
+            if (badge) badge.innerText = 'Showing ' + shown + ' IPOs';
+            return shown;
+        }
+
         function filterStocks() {
             const query = (document.getElementById('searchInput')?.value || '').toLowerCase().trim();
             const sectorVal = (document.getElementById('sectorFilter')?.value || '').toLowerCase().trim();
@@ -183,8 +221,8 @@
             
             let matchedRowCount = 0;
 
-            // Filter table rows (skip factor-row and gem-row here and handle via dedicated filters)
-            document.querySelectorAll('.stock-row:not(.factor-row):not(.gem-row)').forEach(row => {
+            // Filter table rows (skip factor-row, gem-row, and ipo-row here and handle via dedicated filters)
+            document.querySelectorAll('.stock-row:not(.factor-row):not(.gem-row):not(.ipo-row)').forEach(row => {
                 const sym = (row.getAttribute('data-symbol') || '').toLowerCase();
                 const name = (row.getAttribute('data-name') || '').toLowerCase();
                 const sector = (row.getAttribute('data-sector') || '').toLowerCase();
@@ -201,6 +239,7 @@
             });
             filterFactorScreener();
             matchedRowCount += filterHiddenGems();
+            filterIpos();
 
             // Filter cards
             document.querySelectorAll('.stock-card').forEach(card => {
