@@ -1,0 +1,65 @@
+{
+  "year_summary": {
+    "year": "2026",
+    "ipos": "224",
+    "directional_accuracy": "176 of 224 ( 79 %)",
+    "avg_price_accuracy": "89 %"
+  },
+  "buckets": [
+    {
+      "range": "<5%",
+      "ipos": "109",
+      "directional": "69 of 109 ( 63 %)",
+      "price_accuracy": "93 %"
+    },
+    {
+      "range": "5-10%",
+      "ipos": "21",
+      "directional": "18 of 21 ( 86 %)",
+      "price_accuracy": "90 %"
+    },
+    {
+      "range": "10-20%",
+      "ipos": "24",
+      "directional": "21 of 24 ( 88 %)",
+      "price_accuracy": "85 %"
+    },
+    {
+      "range": "20-30%",
+      "ipos": "22",
+      "directional": "22 of 22 ( 100 %)",
+      "price_accuracy": "85 %"
+    },
+    {
+      "range": "30-50%",
+      "ipos": "31",
+      "directional": "29 of 31 ( 94 %)",
+      "price_accuracy": "81 %"
+    },
+    {
+      "range": ">50%",
+      "ipos": "17",
+      "directional": "17 of 17 ( 100 %)",
+      "price_accuracy": "80 %"
+    }
+  ],
+  "terms": [
+    {
+      "term": "GMP",
+      "meaning": "Price per share above issue price in grey market",
+      "note": "IPO applicants tracking demand"
+    },
+    {
+      "term": "Kostak",
+      "meaning": "Fixed price for an entire IPO application — regardless of allotment",
+      "note": "Informal side deal with no legal recourse if the buyer does not pay"
+    },
+    {
+      "term": "Subject to Sauda",
+      "meaning": "Like Kostak but only paid if the application gets allotment",
+      "note": "Informal side deal, paid only if shares are allotted; no legal recourse"
+    }
+  ],
+  "disclaimer": "GMP is unofficial, unverified & unregulated. SEBI advises investors not to treat GMP as an assured listing forecast.",
+  "updated_at": "2026-12-18 10:02"
+}
