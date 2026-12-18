@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-17 18:04:08",
+  "timestamp": "2026-12-18 08:47:52",
   "dividends": [
     {
       "stock_name": "GAIL",
       "symbol": "GAI",
       "event_type": "Dividend - Interim",
       "ex_date": "22/12/2026",
-      "dividend_amount": "\u20b9-",
+      "dividend_amount": "\u20b95.00",
       "cmp": "\u20b9187.01",
-      "estimated_yield": "\u2014",
+      "estimated_yield": "2.67%",
       "announcement_date": "11/12/2026"
     },
     {
@@ -17,27 +17,19 @@
       "event_type": "Dividend - Final",
       "ex_date": "23/12/2026",
       "dividend_amount": "\u20b91.60",
-      "cmp": "\u20b9227.30",
+      "cmp": "\u20b9229.35",
       "estimated_yield": "0.7%",
       "announcement_date": "12/08/2026"
     }
   ],
   "earnings": [
     {
-      "date": "17 Dec",
-      "stock_name": "Dipna Pharmachem",
-      "symbol": "DP14",
+      "date": "18 Dec",
+      "stock_name": "Ansal Properties & Infrastructure",
+      "symbol": "API02",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b94.36",
-      "market_cap": "\u20b911.46 Cr"
-    },
-    {
-      "date": "17 Dec",
-      "stock_name": "Gconnect Logitech and Supply Chain",
-      "symbol": "GLSCL",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b911.80",
-      "market_cap": "\u20b94.39 Cr"
+      "ltp": "\u20b93.73",
+      "market_cap": "\u20b958.71 Cr"
     }
   ],
   "splits_and_actions": [
@@ -48,7 +40,23 @@
       "ex_date": "23/12/2026",
       "ratio": "10:2",
       "announcement_date": "06/11/2026"
+    },
+    {
+      "stock_name": "SC Agrotech",
+      "symbol": "SI17",
+      "action_type": "Stock Split",
+      "ex_date": "29/12/2026",
+      "ratio": "10:1",
+      "announcement_date": "13/11/2026"
+    },
+    {
+      "stock_name": "Camlin Fine",
+      "symbol": "CFC03",
+      "action_type": "Rights Issue",
+      "ex_date": "18/12/2026",
+      "ratio": "51:290",
+      "announcement_date": "03/11/2026"
     }
   ],
-  "total_events": 5
+  "total_events": 6
 }

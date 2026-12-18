@@ -1,17 +1,28 @@
 {
-  "timestamp": "2026-12-17 18:04:03",
+  "timestamp": "2026-12-18 08:47:49",
   "fii_dii_latest": {
-    "date": "2026-12-16",
-    "formatted_date": "Wed 16 Dec, 2026",
-    "fii_cash_net": "1,984.41",
-    "dii_cash_net": "-426.36",
-    "fii_index_futures": "-1,587.84",
-    "fii_index_options": "-11,333.41",
-    "fii_stock_futures": "-2,173.50",
-    "nifty_close": "25,666.70",
-    "nifty_change_pct": "-0.90"
+    "date": "2026-12-17",
+    "formatted_date": "Thu 17 Dec, 2026",
+    "fii_cash_net": "1,472.66",
+    "dii_cash_net": "1,350.49",
+    "fii_index_futures": "-415.85",
+    "fii_index_options": "2,593.07",
+    "fii_stock_futures": "-98.38",
+    "nifty_close": "25,660.25",
+    "nifty_change_pct": "-0.03"
   },
   "fii_dii_history": [
+    {
+      "date": "2026-12-17",
+      "formatted_date": "Thu 17 Dec, 2026",
+      "fii_cash_net": "1,472.66",
+      "dii_cash_net": "1,350.49",
+      "fii_index_futures": "-415.85",
+      "fii_index_options": "2,593.07",
+      "fii_stock_futures": "-98.38",
+      "nifty_close": "25,660.25",
+      "nifty_change_pct": "-0.03"
+    },
     {
       "date": "2026-12-16",
       "formatted_date": "Wed 16 Dec, 2026",
@@ -165,23 +176,12 @@
       "fii_stock_futures": "-2,159.20",
       "nifty_close": "25,607.20",
       "nifty_change_pct": "-1.07"
-    },
-    {
-      "date": "2026-11-26",
-      "formatted_date": "Thu 26 Nov, 2026",
-      "fii_cash_net": "5,843.33",
-      "dii_cash_net": "5,630.72",
-      "fii_index_futures": "-599.72",
-      "fii_index_options": "-7,001.60",
-      "fii_stock_futures": "1,901.65",
-      "nifty_close": "25,884.50",
-      "nifty_change_pct": "0.25"
     }
   ],
   "derivatives": {
     "pcr": 0.68,
-    "total_call_oi": 3156962,
-    "total_put_oi": 2151822,
+    "total_call_oi": 3130424,
+    "total_put_oi": 2142853,
     "max_pain_strike": 25700.0,
     "status": "LIVE"
   },
