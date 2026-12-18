@@ -1,28 +1,29 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 5.3,
-  "quality_score": 8.3,
+  "score": 5.1,
+  "quality_score": 7.7,
   "inflection_score": 1.7,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "20026",
-    "current_price": "1320",
-    "stock_pe": "25.2",
+    "market_cap_cr": "20165",
+    "current_price": "1329",
+    "stock_pe": "25.5",
     "book_value": "755",
     "dividend_yield_pct": "1.13",
     "roce_pct": "15",
     "roe_pct": "11.2",
     "debt_to_equity": "0.03",
     "face_value": "1",
-    "pb_ratio": "1.75",
-    "market_cap_num": 20026.0,
-    "current_price_num": 1320.0,
-    "pe_num": 25.2,
+    "pb_ratio": "1.76",
+    "market_cap_num": 20165.0,
+    "current_price_num": 1329.0,
+    "pe_num": 25.5,
     "book_value_num": 755.0,
     "roce_num": 15.0,
     "roe_num": 11.2,
-    "pb_num": 1.75,
+    "pb_num": 1.76,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -39,19 +40,27 @@
   },
   "inflection": {
     "qtr_sales_yoy_pct": -9.0,
+    "qtr_sales_prev_yoy_pct": -10.4,
     "qtr_pat_qoq_pct": -50.0,
     "qtr_pat_yoy_pct": -70.2,
     "qtr_pat_prev_yoy_pct": -39.0,
+    "qtr_pat_prev2_yoy_pct": -39.4,
     "qtr_eps_yoy_pct": -70.2,
+    "qtr_eps_prev_yoy_pct": -38.9,
     "opm_latest_pct": 14.0,
     "opm_year_ago_pct": 29.0,
     "opm_expansion_bps": -1500.0,
     "is_sequential_pat_accel": false,
+    "is_yoy_growth_accel": false,
     "is_financial_sector": false
   },
   "balance_inst": {
     "is_financial_sector": false,
     "debt_to_equity": 0.03,
+    "interest_coverage": 40.28,
+    "other_income_pct_pat": 31.3,
+    "debtor_days_latest": 88.0,
+    "debtor_days_delta": 24.0,
     "roce_latest_tbl_pct": 15.0,
     "roce_prev_pct": 23.0,
     "roce_delta_pct": -8.0,
@@ -59,6 +68,7 @@
     "cwip_growth_pct": -3.0,
     "cwip_to_fixed_assets_pct": 19.9,
     "cfo_latest_cr": 474.0,
+    "cfo_positive_3y_cnt": 3,
     "fcf_latest_cr": -632.0,
     "cfo_ebitda_pct": 48.0,
     "cfo_to_pat_3y": 0.84,
@@ -80,9 +90,9 @@
     "Company is almost debt free."
   ],
   "red_flags": [
+    "High Non-Core Other Income (31% of PAT)",
     "Operating Margin Compression (-1500 bps YoY)",
     "Quarterly Earnings Contraction (-70.2% YoY)",
-    "The company has delivered a poor sales growth of 7.96% over past five years.",
-    "Debtor days have increased from 65.4 to 87.6 days."
+    "The company has delivered a poor sales growth of 7.96% over past five years."
   ]
 }

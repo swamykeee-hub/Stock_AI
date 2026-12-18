@@ -1,29 +1,52 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "yfinance",
   "is_consolidated": false,
-  "score": 4.6,
-  "quality_score": 4.5,
-  "inflection_score": 4.5,
+  "score": 2.9,
+  "quality_score": 1.0,
+  "inflection_score": 4.1,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "N/A",
-    "current_price": "N/A",
-    "stock_pe": "N/A",
+    "market_cap_cr": "325124",
+    "market_cap_num": 325124.0,
+    "current_price": "2401.7",
+    "current_price_num": 2401.7,
+    "stock_pe": "51.2",
+    "pe_num": 51.2,
     "book_value": "N/A",
-    "dividend_yield_pct": "N/A",
-    "roce_pct": "N/A",
-    "roe_pct": "N/A",
-    "debt_to_equity": "N/A",
+    "dividend_yield_pct": "5.0",
+    "roce_pct": "6.4",
+    "roce_num": 6.4,
+    "roe_pct": "6.4",
+    "roe_num": 6.4,
+    "debt_to_equity": "1.14",
+    "debt_to_equity_num": 1.14,
     "face_value": "N/A",
-    "pb_ratio": "N/A"
+    "pb_ratio": "3.31",
+    "pb_num": 3.31,
+    "peg_ratio": "N/A"
   },
   "ranges": {},
-  "inflection": {},
-  "balance_inst": {},
+  "inflection": {
+    "qtr_sales_yoy_pct": 75.1,
+    "qtr_pat_yoy_pct": -59.6,
+    "opm_latest_pct": 8.4,
+    "is_financial_sector": false
+  },
+  "balance_inst": {
+    "is_financial_sector": false,
+    "debt_to_equity": 1.14,
+    "promoter_pct": 74.97,
+    "inst_total_pct": 19.11,
+    "inst_4q_delta_pct": 0.0,
+    "promoter_pledge_pct": 0.0
+  },
   "strengths": [
-    "Standard market capitalization profile"
+    "Established market presence"
   ],
   "red_flags": [
-    "Standard market & execution risks apply"
+    "Sub-par ROCE (6.4%)",
+    "Elevated Leverage (D/E: 1.14x)",
+    "Quarterly Earnings Contraction (-59.6% YoY)"
   ]
 }

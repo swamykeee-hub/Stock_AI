@@ -1,30 +1,31 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 7.4,
-  "quality_score": 9.1,
-  "inflection_score": 7.6,
+  "score": 7.1,
+  "quality_score": 8.5,
+  "inflection_score": 7.5,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "171013",
-    "current_price": "57978",
-    "stock_pe": "64.2",
+    "market_cap_cr": "170311",
+    "current_price": "57740",
+    "stock_pe": "64",
     "book_value": "2599",
     "dividend_yield_pct": "0.12",
     "roce_pct": "21.5",
     "roe_pct": "16.4",
     "debt_to_equity": "0.03",
     "face_value": "10",
-    "pb_ratio": "22.31",
-    "market_cap_num": 171013.0,
-    "current_price_num": 57978.0,
-    "pe_num": 64.2,
+    "pb_ratio": "22.22",
+    "market_cap_num": 170311.0,
+    "current_price_num": 57740.0,
+    "pe_num": 64.0,
     "book_value_num": 2599.0,
     "roce_num": 21.5,
     "roe_num": 16.4,
-    "pb_num": 22.31,
-    "peg_ratio": "3.45",
-    "peg_num": 3.45
+    "pb_num": 22.22,
+    "peg_ratio": "3.56",
+    "peg_num": 3.56
   },
   "ranges": {
     "sales_cagr_3y": 10.0,
@@ -40,19 +41,27 @@
   },
   "inflection": {
     "qtr_sales_yoy_pct": 28.0,
+    "qtr_sales_prev_yoy_pct": 49.7,
     "qtr_pat_qoq_pct": 3.2,
     "qtr_pat_yoy_pct": 18.6,
     "qtr_pat_prev_yoy_pct": -27.1,
+    "qtr_pat_prev2_yoy_pct": 2.9,
     "qtr_eps_yoy_pct": 18.6,
+    "qtr_eps_prev_yoy_pct": -27.1,
     "opm_latest_pct": 14.0,
     "opm_year_ago_pct": 14.0,
     "opm_expansion_bps": 0.0,
     "is_sequential_pat_accel": true,
+    "is_yoy_growth_accel": false,
     "is_financial_sector": false
   },
   "balance_inst": {
     "is_financial_sector": false,
     "debt_to_equity": 0.03,
+    "interest_coverage": 98.15,
+    "other_income_pct_pat": 50.8,
+    "debtor_days_latest": 51.0,
+    "debtor_days_delta": 3.0,
     "roce_latest_tbl_pct": 22.0,
     "roce_prev_pct": 21.0,
     "roce_delta_pct": 1.0,
@@ -60,6 +69,7 @@
     "cwip_growth_pct": 72.1,
     "cwip_to_fixed_assets_pct": 31.4,
     "cfo_latest_cr": 2175.0,
+    "cfo_positive_3y_cnt": 3,
     "fcf_latest_cr": 1864.0,
     "cfo_ebitda_pct": 111.0,
     "cfo_to_pat_3y": 0.8,
@@ -81,7 +91,8 @@
     "Capex Capacity Runway Active (CWIP: \u20b9616 Cr)"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 3.45x)",
-    "Stock is trading at 22.4 times its book value"
+    "High Non-Core Other Income (51% of PAT)",
+    "Expensive Valuation vs Growth (PEG: 3.56x)",
+    "Stock is trading at 22.3 times its book value"
   ]
 }

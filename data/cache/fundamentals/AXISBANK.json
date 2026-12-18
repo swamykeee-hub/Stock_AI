@@ -1,13 +1,14 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 6.2,
-  "quality_score": 2.9,
-  "inflection_score": 9.5,
-  "valuation_score": 8.0,
+  "score": 6.9,
+  "quality_score": 5.4,
+  "inflection_score": 10.0,
+  "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "445521",
-    "current_price": "1430",
+    "market_cap_cr": "444602",
+    "current_price": "1427",
     "stock_pe": "14.9",
     "book_value": "738",
     "dividend_yield_pct": "0.07",
@@ -15,16 +16,15 @@
     "roe_pct": "13.1",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "1.94",
-    "market_cap_num": 445521.0,
-    "current_price_num": 1430.0,
+    "pb_ratio": "1.93",
+    "market_cap_num": 444602.0,
+    "current_price_num": 1427.0,
     "pe_num": 14.9,
     "book_value_num": 738.0,
     "roce_num": 6.24,
     "roe_num": 13.1,
-    "pb_num": 1.94,
-    "peg_ratio": "0.40",
-    "peg_num": 0.4
+    "pb_num": 1.93,
+    "peg_ratio": "N/A"
   },
   "ranges": {
     "sales_cagr_3y": 15.0,
@@ -35,24 +35,32 @@
     "profit_growth_ttm": 15.0,
     "roe_3y": 16.0,
     "roe_5y": 14.0,
-    "price_cagr_3y": 9.0,
+    "price_cagr_3y": 8.0,
     "price_cagr_5y": 16.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 17.9,
+    "qtr_sales_prev_yoy_pct": 9.9,
     "qtr_pat_qoq_pct": -0.1,
     "qtr_pat_yoy_pct": 37.7,
     "qtr_pat_prev_yoy_pct": 22.2,
+    "qtr_pat_prev2_yoy_pct": 1.8,
     "qtr_eps_yoy_pct": 38.8,
+    "qtr_eps_prev_yoy_pct": 21.9,
     "opm_latest_pct": 7.0,
     "opm_year_ago_pct": 0.0,
     "opm_expansion_bps": 700.0,
     "is_sequential_pat_accel": false,
+    "is_yoy_growth_accel": true,
     "is_financial_sector": true
   },
   "balance_inst": {
     "is_financial_sector": true,
     "debt_to_equity": null,
+    "interest_coverage": 0.06,
+    "other_income_pct_pat": 111.8,
+    "debtor_days_latest": null,
+    "debtor_days_delta": null,
     "roce_latest_tbl_pct": null,
     "roce_prev_pct": null,
     "roce_delta_pct": null,
@@ -60,6 +68,7 @@
     "cwip_growth_pct": -100.0,
     "cwip_to_fixed_assets_pct": 0.0,
     "cfo_latest_cr": -8637.0,
+    "cfo_positive_3y_cnt": 1,
     "fcf_latest_cr": -10797.0,
     "cfo_ebitda_pct": null,
     "cfo_to_pat_3y": 0.37,
@@ -75,15 +84,15 @@
   },
   "strengths": [
     "Sharp Margin Inflection (OPM +700 bps YoY)",
+    "Accelerating Multi-Quarter YoY Earnings Growth",
     "Multi-Year Profit Compounding (3Y CAGR: +35%)",
-    "Deep GARP Value (PEG: 0.40x)",
     "Company has delivered good profit growth of 29.6% CAGR over last 5 years",
     "Company's working capital requirements have reduced from 49.4 days to 24.6 days"
   ],
   "red_flags": [
-    "Sub-par ROCE (6.2%)",
-    "Weak Operating Cash Conversion (3Y CFO/PAT: 0.37x)",
+    "High Non-Core Other Income (112% of PAT)",
     "Company has low interest coverage ratio.",
-    "Promoter holding is low: 7.86%"
+    "Promoter holding is low: 7.86%",
+    "Contingent liabilities of Rs.31,22,124 Cr."
   ]
 }

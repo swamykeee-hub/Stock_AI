@@ -1,30 +1,31 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 7.7,
+  "score": 7.0,
   "quality_score": 10.0,
   "inflection_score": 5.3,
-  "valuation_score": 6.8,
+  "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "28959",
-    "current_price": "3960",
-    "stock_pe": "32.3",
+    "market_cap_cr": "29183",
+    "current_price": "3990",
+    "stock_pe": "32.6",
     "book_value": "447",
-    "dividend_yield_pct": "0.91",
+    "dividend_yield_pct": "0.89",
     "roce_pct": "32.6",
     "roe_pct": "25.8",
     "debt_to_equity": "0.10",
     "face_value": "1",
-    "pb_ratio": "8.86",
-    "market_cap_num": 28959.0,
-    "current_price_num": 3960.0,
-    "pe_num": 32.3,
+    "pb_ratio": "8.93",
+    "market_cap_num": 29183.0,
+    "current_price_num": 3990.0,
+    "pe_num": 32.6,
     "book_value_num": 447.0,
     "roce_num": 32.6,
     "roe_num": 25.8,
-    "pb_num": 8.86,
-    "peg_ratio": "1.61",
-    "peg_num": 1.61
+    "pb_num": 8.93,
+    "peg_ratio": "3.62",
+    "peg_num": 3.62
   },
   "ranges": {
     "sales_cagr_3y": 10.0,
@@ -35,24 +36,32 @@
     "profit_growth_ttm": 20.0,
     "roe_3y": 28.0,
     "roe_5y": 29.0,
-    "price_cagr_3y": -3.0,
-    "price_cagr_5y": 5.0
+    "price_cagr_3y": -2.0,
+    "price_cagr_5y": 6.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 20.0,
+    "qtr_sales_prev_yoy_pct": 27.5,
     "qtr_pat_qoq_pct": -5.1,
     "qtr_pat_yoy_pct": 6.2,
     "qtr_pat_prev_yoy_pct": 25.6,
+    "qtr_pat_prev2_yoy_pct": 45.6,
     "qtr_eps_yoy_pct": 5.9,
+    "qtr_eps_prev_yoy_pct": 26.2,
     "opm_latest_pct": 28.0,
     "opm_year_ago_pct": 29.0,
     "opm_expansion_bps": -100.0,
     "is_sequential_pat_accel": false,
+    "is_yoy_growth_accel": false,
     "is_financial_sector": false
   },
   "balance_inst": {
     "is_financial_sector": false,
     "debt_to_equity": 0.1,
+    "interest_coverage": 49.32,
+    "other_income_pct_pat": 14.0,
+    "debtor_days_latest": 69.0,
+    "debtor_days_delta": 7.0,
     "roce_latest_tbl_pct": 33.0,
     "roce_prev_pct": 34.0,
     "roce_delta_pct": -1.0,
@@ -60,6 +69,7 @@
     "cwip_growth_pct": -100.0,
     "cwip_to_fixed_assets_pct": 0.0,
     "cfo_latest_cr": 756.0,
+    "cfo_positive_3y_cnt": 3,
     "fcf_latest_cr": 688.0,
     "cfo_ebitda_pct": 96.0,
     "cfo_to_pat_3y": 1.09,
@@ -78,9 +88,10 @@
     "Superior ROE: 25.8%",
     "Fortress Balance Sheet (D/E: 0.10x)",
     "Cash Generative Profits (CFO/EBITDA: 96%)",
-    "Reasonable GARP Multiple (PEG: 1.61x)"
+    "Company has a good return on equity (ROE) track record: 3 Years ROE 27.9%"
   ],
   "red_flags": [
-    "Stock is trading at 8.69 times its book value"
+    "Expensive Valuation vs Growth (PEG: 3.62x)",
+    "Stock is trading at 9.00 times its book value"
   ]
 }

@@ -1,13 +1,14 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 6.5,
-  "quality_score": 3.8,
+  "score": 5.4,
+  "quality_score": 2.7,
   "inflection_score": 9.0,
-  "valuation_score": 8.0,
+  "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "17574",
-    "current_price": "2721",
+    "market_cap_cr": "17608",
+    "current_price": "2726",
     "stock_pe": "128",
     "book_value": "247",
     "dividend_yield_pct": "0",
@@ -15,16 +16,16 @@
     "roe_pct": "9.09",
     "debt_to_equity": "0.36",
     "face_value": "2",
-    "pb_ratio": "11.02",
-    "market_cap_num": 17574.0,
-    "current_price_num": 2721.0,
+    "pb_ratio": "11.04",
+    "market_cap_num": 17608.0,
+    "current_price_num": 2726.0,
     "pe_num": 128.0,
     "book_value_num": 247.0,
     "roce_num": 11.9,
     "roe_num": 9.09,
-    "pb_num": 11.02,
-    "peg_ratio": "0.85",
-    "peg_num": 0.85
+    "pb_num": 11.04,
+    "peg_ratio": "1.97",
+    "peg_num": 1.97
   },
   "ranges": {
     "sales_cagr_3y": 34.0,
@@ -40,19 +41,27 @@
   },
   "inflection": {
     "qtr_sales_yoy_pct": 31.0,
+    "qtr_sales_prev_yoy_pct": 26.3,
     "qtr_pat_qoq_pct": -11.4,
     "qtr_pat_yoy_pct": -6.1,
     "qtr_pat_prev_yoy_pct": 20.7,
+    "qtr_pat_prev2_yoy_pct": 48.0,
     "qtr_eps_yoy_pct": -5.7,
+    "qtr_eps_prev_yoy_pct": 20.4,
     "opm_latest_pct": 38.0,
     "opm_year_ago_pct": 36.0,
     "opm_expansion_bps": 200.0,
     "is_sequential_pat_accel": false,
+    "is_yoy_growth_accel": false,
     "is_financial_sector": false
   },
   "balance_inst": {
     "is_financial_sector": false,
     "debt_to_equity": 0.36,
+    "interest_coverage": 7.26,
+    "other_income_pct_pat": 34.3,
+    "debtor_days_latest": 189.0,
+    "debtor_days_delta": 11.0,
     "roce_latest_tbl_pct": 12.0,
     "roce_prev_pct": 12.0,
     "roce_delta_pct": 0.0,
@@ -60,6 +69,7 @@
     "cwip_growth_pct": -17.5,
     "cwip_to_fixed_assets_pct": 21.4,
     "cfo_latest_cr": -119.0,
+    "cfo_positive_3y_cnt": 1,
     "fcf_latest_cr": -691.0,
     "cfo_ebitda_pct": -31.0,
     "cfo_to_pat_3y": -0.26,
@@ -78,12 +88,12 @@
     "Multi-Year Profit Compounding (3Y CAGR: +150%)",
     "Promoter Stake Increased (+0.42%)",
     "Capex Capacity Runway Active (CWIP: \u20b9212 Cr)",
-    "Deep GARP Value (PEG: 0.85x)"
+    "Company has delivered good profit growth of 63.1% CAGR over last 5 years"
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -0.26x)",
+    "High Non-Core Other Income (34% of PAT)",
     "Institutional Distribution (FII+DII -2.5% over 4Q)",
-    "Stock is trading at 11.0 times its book value",
-    "Though the company is reporting repeated profits, it is not paying out dividend"
+    "Stock is trading at 11.0 times its book value"
   ]
 }

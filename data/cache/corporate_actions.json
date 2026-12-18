@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-18 09:18:25",
+  "timestamp": "2026-12-18 11:01:15",
   "dividends": [
     {
       "stock_name": "GAIL",
-      "symbol": "GAI",
+      "symbol": "GAIL",
       "event_type": "Dividend - Interim",
       "ex_date": "22/12/2026",
       "dividend_amount": "\u20b95.00",
-      "cmp": "\u20b9187.01",
-      "estimated_yield": "2.67%",
+      "cmp": "\u20b9186.34",
+      "estimated_yield": "2.68%",
       "announcement_date": "11/12/2026"
     },
     {
@@ -17,8 +17,8 @@
       "event_type": "Dividend - Final",
       "ex_date": "23/12/2026",
       "dividend_amount": "\u20b91.60",
-      "cmp": "\u20b9229.35",
-      "estimated_yield": "0.7%",
+      "cmp": "\u20b9234.35",
+      "estimated_yield": "0.68%",
       "announcement_date": "12/08/2026"
     }
   ],
@@ -28,14 +28,14 @@
       "stock_name": "Ansal Properties & Infrastructure",
       "symbol": "API02",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b93.73",
-      "market_cap": "\u20b958.71 Cr"
+      "ltp": "\u20b93.80",
+      "market_cap": "\u20b959.81 Cr"
     }
   ],
   "splits_and_actions": [
     {
       "stock_name": "Bosch",
-      "symbol": "MIC",
+      "symbol": "BOSCHLTD",
       "action_type": "Stock Split",
       "ex_date": "23/12/2026",
       "ratio": "10:2",

@@ -1,29 +1,50 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "yfinance",
   "is_consolidated": false,
-  "score": 4.6,
-  "quality_score": 4.5,
-  "inflection_score": 4.5,
+  "score": 5.4,
+  "quality_score": 6.5,
+  "inflection_score": 4.1,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "N/A",
-    "current_price": "N/A",
-    "stock_pe": "N/A",
+    "market_cap_cr": "425292",
+    "market_cap_num": 425292.0,
+    "current_price": "13527",
+    "current_price_num": 13527.0,
+    "stock_pe": "31.4",
+    "pe_num": 31.4,
     "book_value": "N/A",
-    "dividend_yield_pct": "N/A",
-    "roce_pct": "N/A",
-    "roe_pct": "N/A",
-    "debt_to_equity": "N/A",
+    "dividend_yield_pct": "104.0",
+    "roce_pct": "12.9",
+    "roce_num": 12.9,
+    "roe_pct": "12.9",
+    "roe_num": 12.9,
+    "debt_to_equity": "0.00",
+    "debt_to_equity_num": 0.0,
     "face_value": "N/A",
-    "pb_ratio": "N/A"
+    "pb_ratio": "3.90",
+    "pb_num": 3.9,
+    "peg_ratio": "N/A"
   },
   "ranges": {},
-  "inflection": {},
-  "balance_inst": {},
+  "inflection": {
+    "qtr_sales_yoy_pct": 26.0,
+    "qtr_pat_yoy_pct": -26.4,
+    "opm_latest_pct": 6.6,
+    "is_financial_sector": false
+  },
+  "balance_inst": {
+    "is_financial_sector": false,
+    "debt_to_equity": 0.0,
+    "promoter_pct": 61.75,
+    "inst_total_pct": 28.68,
+    "inst_4q_delta_pct": 0.0,
+    "promoter_pledge_pct": 0.0
+  },
   "strengths": [
-    "Standard market capitalization profile"
+    "Fortress Balance Sheet (D/E: 0.00x)"
   ],
   "red_flags": [
-    "Standard market & execution risks apply"
+    "Quarterly Earnings Contraction (-26.4% YoY)"
   ]
 }

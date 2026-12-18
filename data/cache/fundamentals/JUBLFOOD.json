@@ -1,30 +1,31 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
   "score": 5.4,
   "quality_score": 5.5,
-  "inflection_score": 5.5,
+  "inflection_score": 5.4,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "27644",
-    "current_price": "419",
-    "stock_pe": "71.6",
+    "market_cap_cr": "28004",
+    "current_price": "424",
+    "stock_pe": "72.5",
     "book_value": "37.7",
-    "dividend_yield_pct": "0.29",
+    "dividend_yield_pct": "0.28",
     "roce_pct": "14.8",
     "roe_pct": "21",
     "debt_to_equity": "1.95",
     "face_value": "2",
-    "pb_ratio": "11.11",
-    "market_cap_num": 27644.0,
-    "current_price_num": 419.0,
-    "pe_num": 71.6,
+    "pb_ratio": "11.25",
+    "market_cap_num": 28004.0,
+    "current_price_num": 424.0,
+    "pe_num": 72.5,
     "book_value_num": 37.7,
     "roce_num": 14.8,
     "roe_num": 21.0,
-    "pb_num": 11.11,
-    "peg_ratio": "2.75",
-    "peg_num": 2.75
+    "pb_num": 11.25,
+    "peg_ratio": "2.79",
+    "peg_num": 2.79
   },
   "ranges": {
     "sales_cagr_3y": 23.0,
@@ -40,19 +41,27 @@
   },
   "inflection": {
     "qtr_sales_yoy_pct": 11.0,
+    "qtr_sales_prev_yoy_pct": 13.7,
     "qtr_pat_qoq_pct": 12.0,
     "qtr_pat_yoy_pct": -42.6,
     "qtr_pat_prev_yoy_pct": 6.4,
+    "qtr_pat_prev2_yoy_pct": 67.3,
     "qtr_eps_yoy_pct": -41.8,
+    "qtr_eps_prev_yoy_pct": 5.8,
     "opm_latest_pct": 20.0,
     "opm_year_ago_pct": 20.0,
     "opm_expansion_bps": 0.0,
     "is_sequential_pat_accel": true,
+    "is_yoy_growth_accel": false,
     "is_financial_sector": false
   },
   "balance_inst": {
     "is_financial_sector": false,
     "debt_to_equity": 1.95,
+    "interest_coverage": 4.36,
+    "other_income_pct_pat": 20.5,
+    "debtor_days_latest": 14.0,
+    "debtor_days_delta": -1.0,
     "roce_latest_tbl_pct": 15.0,
     "roce_prev_pct": 13.0,
     "roce_delta_pct": 2.0,
@@ -60,6 +69,7 @@
     "cwip_growth_pct": -73.8,
     "cwip_to_fixed_assets_pct": 0.6,
     "cfo_latest_cr": 1894.0,
+    "cfo_positive_3y_cnt": 3,
     "fcf_latest_cr": 889.0,
     "cfo_ebitda_pct": 107.0,
     "cfo_to_pat_3y": 4.3,
@@ -82,6 +92,6 @@
   "red_flags": [
     "Elevated Leverage (D/E: 1.95x)",
     "Quarterly Earnings Contraction (-42.6% YoY)",
-    "Stock is trading at 11.2 times its book value"
+    "Stock is trading at 11.3 times its book value"
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "schema_version": 4,
+  "data_source": "yfinance",
+  "is_consolidated": false,
+  "score": 7.0,
+  "quality_score": 6.5,
+  "inflection_score": 7.3,
+  "valuation_score": 7.6,
+  "metrics": {
+    "market_cap_cr": "10848",
+    "market_cap_num": 10848.0,
+    "current_price": "685.05",
+    "current_price_num": 685.05,
+    "stock_pe": "6.8",
+    "pe_num": 6.8,
+    "book_value": "N/A",
+    "dividend_yield_pct": "182.0",
+    "roce_pct": "15.6",
+    "roce_num": 15.6,
+    "roe_pct": "15.6",
+    "roe_num": 15.6,
+    "debt_to_equity": "N/A",
+    "debt_to_equity_num": null,
+    "face_value": "N/A",
+    "pb_ratio": "1.01",
+    "pb_num": 1.01,
+    "peg_ratio": "N/A"
+  },
+  "ranges": {},
+  "inflection": {
+    "qtr_sales_yoy_pct": 28.1,
+    "qtr_pat_yoy_pct": 42.1,
+    "opm_latest_pct": 57.4,
+    "is_financial_sector": true
+  },
+  "balance_inst": {
+    "is_financial_sector": true,
+    "debt_to_equity": null,
+    "promoter_pct": 29.76,
+    "inst_total_pct": 3.68,
+    "inst_4q_delta_pct": 0.0,
+    "promoter_pledge_pct": 0.0
+  },
+  "strengths": [
+    "Explosive Quarterly PAT Surge (+42.1% YoY)",
+    "Attractive Financial P/B (1.01x on 15.6% ROE)"
+  ],
+  "red_flags": [
+    "Standard market & execution risks apply"
+  ]
+}

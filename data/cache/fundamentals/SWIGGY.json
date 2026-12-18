@@ -1,13 +1,14 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 6.6,
-  "quality_score": 4.7,
+  "score": 6.1,
+  "quality_score": 3.6,
   "inflection_score": 9.9,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "60561",
-    "current_price": "219",
+    "market_cap_cr": "58049",
+    "current_price": "210",
     "stock_pe": "",
     "book_value": "61.5",
     "dividend_yield_pct": "0",
@@ -15,14 +16,14 @@
     "roe_pct": "-29.1",
     "debt_to_equity": "0.15",
     "face_value": "1",
-    "pb_ratio": "3.56",
-    "market_cap_num": 60561.0,
-    "current_price_num": 219.0,
+    "pb_ratio": "3.41",
+    "market_cap_num": 58049.0,
+    "current_price_num": 210.0,
     "pe_num": null,
     "book_value_num": 61.5,
     "roce_num": -24.1,
     "roe_num": -29.1,
-    "pb_num": 3.56,
+    "pb_num": 3.41,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -39,19 +40,27 @@
   },
   "inflection": {
     "qtr_sales_yoy_pct": 36.0,
+    "qtr_sales_prev_yoy_pct": 37.3,
     "qtr_pat_qoq_pct": -16.6,
     "qtr_pat_yoy_pct": 15.6,
     "qtr_pat_prev_yoy_pct": 33.9,
+    "qtr_pat_prev2_yoy_pct": 26.0,
     "qtr_eps_yoy_pct": 23.7,
+    "qtr_eps_prev_yoy_pct": 40.2,
     "opm_latest_pct": -10.0,
     "opm_year_ago_pct": -14.0,
     "opm_expansion_bps": 400.0,
     "is_sequential_pat_accel": false,
+    "is_yoy_growth_accel": false,
     "is_financial_sector": false
   },
   "balance_inst": {
     "is_financial_sector": false,
     "debt_to_equity": 0.15,
+    "interest_coverage": -16.18,
+    "other_income_pct_pat": null,
+    "debtor_days_latest": 64.0,
+    "debtor_days_delta": 5.0,
     "roce_latest_tbl_pct": -24.0,
     "roce_prev_pct": -29.0,
     "roce_delta_pct": 5.0,
@@ -59,6 +68,7 @@
     "cwip_growth_pct": 0.0,
     "cwip_to_fixed_assets_pct": 0.0,
     "cfo_latest_cr": -2898.0,
+    "cfo_positive_3y_cnt": 0,
     "fcf_latest_cr": -3809.0,
     "cfo_ebitda_pct": 89.0,
     "cfo_to_pat_3y": null,
@@ -81,8 +91,8 @@
   ],
   "red_flags": [
     "Sub-par ROCE (-24.1%)",
-    "Stock is trading at 3.57 times its book value",
-    "Company has low interest coverage ratio.",
-    "Debtor days have increased from 51.5 to 64.1 days."
+    "Tight Interest Coverage (-16.2x)",
+    "Stock is trading at 3.40 times its book value",
+    "Company has low interest coverage ratio."
   ]
 }

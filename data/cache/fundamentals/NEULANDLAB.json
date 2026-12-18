@@ -1,13 +1,14 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
   "score": 8.2,
   "quality_score": 10.0,
   "inflection_score": 5.9,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "29445",
-    "current_price": "22950",
+    "market_cap_cr": "29440",
+    "current_price": "22947",
     "stock_pe": "65.1",
     "book_value": "1582",
     "dividend_yield_pct": "0.15",
@@ -16,15 +17,15 @@
     "debt_to_equity": "0.17",
     "face_value": "10",
     "pb_ratio": "14.51",
-    "market_cap_num": 29445.0,
-    "current_price_num": 22950.0,
+    "market_cap_num": 29440.0,
+    "current_price_num": 22947.0,
     "pe_num": 65.1,
     "book_value_num": 1582.0,
     "roce_num": 26.5,
     "roe_num": 21.3,
     "pb_num": 14.51,
-    "peg_ratio": "0.50",
-    "peg_num": 0.5
+    "peg_ratio": "1.00",
+    "peg_num": 1.0
   },
   "ranges": {
     "sales_cagr_3y": 19.0,
@@ -40,19 +41,27 @@
   },
   "inflection": {
     "qtr_sales_yoy_pct": -13.0,
+    "qtr_sales_prev_yoy_pct": 119.1,
     "qtr_pat_qoq_pct": -64.9,
     "qtr_pat_yoy_pct": -46.4,
     "qtr_pat_prev_yoy_pct": 957.1,
+    "qtr_pat_prev2_yoy_pct": 660.7,
     "qtr_eps_yoy_pct": -46.7,
+    "qtr_eps_prev_yoy_pct": 962.8,
     "opm_latest_pct": 22.0,
     "opm_year_ago_pct": 30.0,
     "opm_expansion_bps": -800.0,
     "is_sequential_pat_accel": false,
+    "is_yoy_growth_accel": false,
     "is_financial_sector": false
   },
   "balance_inst": {
     "is_financial_sector": false,
     "debt_to_equity": 0.17,
+    "interest_coverage": 24.17,
+    "other_income_pct_pat": 6.9,
+    "debtor_days_latest": 98.0,
+    "debtor_days_delta": 20.0,
     "roce_latest_tbl_pct": 26.0,
     "roce_prev_pct": 19.0,
     "roce_delta_pct": 7.0,
@@ -60,6 +69,7 @@
     "cwip_growth_pct": 34.6,
     "cwip_to_fixed_assets_pct": 22.2,
     "cfo_latest_cr": 347.0,
+    "cfo_positive_3y_cnt": 3,
     "fcf_latest_cr": -50.0,
     "cfo_ebitda_pct": 78.0,
     "cfo_to_pat_3y": 1.0,
@@ -83,7 +93,7 @@
   "red_flags": [
     "Operating Margin Compression (-800 bps YoY)",
     "Quarterly Earnings Contraction (-46.4% YoY)",
-    "Stock is trading at 14.6 times its book value",
+    "Stock is trading at 14.5 times its book value",
     "Promoter holding has decreased over last quarter: -0.36%"
   ]
 }

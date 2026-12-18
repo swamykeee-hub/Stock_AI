@@ -1,13 +1,14 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
   "score": 8.9,
-  "quality_score": 8.4,
+  "quality_score": 8.9,
   "inflection_score": 10.0,
-  "valuation_score": 8.0,
+  "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "61395",
-    "current_price": "11959",
+    "market_cap_cr": "61346",
+    "current_price": "11950",
     "stock_pe": "67",
     "book_value": "870",
     "dividend_yield_pct": "0.13",
@@ -15,16 +16,16 @@
     "roe_pct": "19.8",
     "debt_to_equity": "0.28",
     "face_value": "2",
-    "pb_ratio": "13.75",
-    "market_cap_num": 61395.0,
-    "current_price_num": 11959.0,
+    "pb_ratio": "13.74",
+    "market_cap_num": 61346.0,
+    "current_price_num": 11950.0,
     "pe_num": 67.0,
     "book_value_num": 870.0,
     "roce_num": 21.0,
     "roe_num": 19.8,
-    "pb_num": 13.75,
-    "peg_ratio": "0.63",
-    "peg_num": 0.63
+    "pb_num": 13.74,
+    "peg_ratio": "1.03",
+    "peg_num": 1.03
   },
   "ranges": {
     "sales_cagr_3y": 17.0,
@@ -40,19 +41,27 @@
   },
   "inflection": {
     "qtr_sales_yoy_pct": 57.0,
+    "qtr_sales_prev_yoy_pct": 44.1,
     "qtr_pat_qoq_pct": 10.7,
     "qtr_pat_yoy_pct": 81.8,
     "qtr_pat_prev_yoy_pct": 107.7,
+    "qtr_pat_prev2_yoy_pct": 124.2,
     "qtr_eps_yoy_pct": 81.2,
+    "qtr_eps_prev_yoy_pct": 100.8,
     "opm_latest_pct": 34.0,
     "opm_year_ago_pct": 32.0,
     "opm_expansion_bps": 200.0,
     "is_sequential_pat_accel": true,
+    "is_yoy_growth_accel": false,
     "is_financial_sector": false
   },
   "balance_inst": {
     "is_financial_sector": false,
     "debt_to_equity": 0.28,
+    "interest_coverage": 9.17,
+    "other_income_pct_pat": 8.7,
+    "debtor_days_latest": 83.0,
+    "debtor_days_delta": -7.0,
     "roce_latest_tbl_pct": 21.0,
     "roce_prev_pct": 11.0,
     "roce_delta_pct": 10.0,
@@ -60,6 +69,7 @@
     "cwip_growth_pct": 121.7,
     "cwip_to_fixed_assets_pct": 9.3,
     "cfo_latest_cr": 894.0,
+    "cfo_positive_3y_cnt": 3,
     "fcf_latest_cr": 404.0,
     "cfo_ebitda_pct": 97.0,
     "cfo_to_pat_3y": 1.81,
@@ -81,6 +91,6 @@
     "Multi-Year Profit Compounding (3Y CAGR: +21%)"
   ],
   "red_flags": [
-    "Stock is trading at 13.7 times its book value"
+    "Stock is trading at 13.8 times its book value"
   ]
 }

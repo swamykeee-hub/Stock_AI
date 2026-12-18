@@ -1,30 +1,31 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 6.0,
-  "quality_score": 2.0,
+  "score": 5.6,
+  "quality_score": 1.0,
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "16747",
-    "current_price": "1740",
-    "stock_pe": "35.3",
+    "market_cap_cr": "16458",
+    "current_price": "1710",
+    "stock_pe": "34.6",
     "book_value": "769",
     "dividend_yield_pct": "0",
     "roce_pct": "6.79",
     "roe_pct": "4.92",
     "debt_to_equity": "0.85",
     "face_value": "10",
-    "pb_ratio": "2.26",
-    "market_cap_num": 16747.0,
-    "current_price_num": 1740.0,
-    "pe_num": 35.3,
+    "pb_ratio": "2.22",
+    "market_cap_num": 16458.0,
+    "current_price_num": 1710.0,
+    "pe_num": 34.6,
     "book_value_num": 769.0,
     "roce_num": 6.79,
     "roe_num": 4.92,
-    "pb_num": 2.26,
-    "peg_ratio": "0.02",
-    "peg_num": 0.02
+    "pb_num": 2.22,
+    "peg_ratio": "0.53",
+    "peg_num": 0.53
   },
   "ranges": {
     "sales_cagr_3y": 21.0,
@@ -40,19 +41,27 @@
   },
   "inflection": {
     "qtr_sales_yoy_pct": 17.0,
+    "qtr_sales_prev_yoy_pct": 11.9,
     "qtr_pat_qoq_pct": 369.6,
     "qtr_pat_yoy_pct": 148.1,
     "qtr_pat_prev_yoy_pct": 100.0,
+    "qtr_pat_prev2_yoy_pct": 100.0,
     "qtr_eps_yoy_pct": 154.4,
+    "qtr_eps_prev_yoy_pct": 100.0,
     "opm_latest_pct": 37.0,
     "opm_year_ago_pct": 34.0,
     "opm_expansion_bps": 300.0,
     "is_sequential_pat_accel": false,
+    "is_yoy_growth_accel": true,
     "is_financial_sector": false
   },
   "balance_inst": {
     "is_financial_sector": false,
     "debt_to_equity": 0.85,
+    "interest_coverage": 2.86,
+    "other_income_pct_pat": 87.7,
+    "debtor_days_latest": 15.0,
+    "debtor_days_delta": -1.0,
     "roce_latest_tbl_pct": 7.0,
     "roce_prev_pct": 3.0,
     "roce_delta_pct": 4.0,
@@ -60,6 +69,7 @@
     "cwip_growth_pct": 68.8,
     "cwip_to_fixed_assets_pct": 0.4,
     "cfo_latest_cr": 2160.0,
+    "cfo_positive_3y_cnt": 3,
     "fcf_latest_cr": 1906.0,
     "cfo_ebitda_pct": 103.0,
     "cfo_to_pat_3y": 321.42,
@@ -77,13 +87,13 @@
     "Cash Generative Profits (CFO/EBITDA: 103%)",
     "Sharp Margin Inflection (OPM +300 bps YoY)",
     "Explosive Quarterly PAT Surge (+148.1% YoY)",
-    "Multi-Year Profit Compounding (3Y CAGR: +45%)",
-    "Promoter Stake Increased (+0.59%)"
+    "Accelerating Multi-Quarter YoY Earnings Growth",
+    "Multi-Year Profit Compounding (3Y CAGR: +45%)"
   ],
   "red_flags": [
     "Sub-par ROCE (6.8%)",
     "Elevated Leverage (D/E: 0.85x)",
-    "Company has low interest coverage ratio.",
-    "Company has a low return on equity of 0.01% over last 3 years."
+    "High Non-Core Other Income (88% of PAT)",
+    "Company has low interest coverage ratio."
   ]
 }

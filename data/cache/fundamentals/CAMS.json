@@ -1,30 +1,31 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
   "score": 8.0,
   "quality_score": 10.0,
-  "inflection_score": 7.2,
+  "inflection_score": 7.1,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "18438",
-    "current_price": "742",
-    "stock_pe": "36",
+    "market_cap_cr": "18354",
+    "current_price": "738",
+    "stock_pe": "35.9",
     "book_value": "58",
     "dividend_yield_pct": "1.69",
     "roce_pct": "47",
     "roe_pct": "37.4",
     "debt_to_equity": "0.04",
     "face_value": "2",
-    "pb_ratio": "12.79",
-    "market_cap_num": 18438.0,
-    "current_price_num": 742.0,
-    "pe_num": 36.0,
+    "pb_ratio": "12.72",
+    "market_cap_num": 18354.0,
+    "current_price_num": 738.0,
+    "pe_num": 35.9,
     "book_value_num": 58.0,
     "roce_num": 47.0,
     "roe_num": 37.4,
-    "pb_num": 12.79,
-    "peg_ratio": "1.89",
-    "peg_num": 1.89
+    "pb_num": 12.72,
+    "peg_ratio": "2.41",
+    "peg_num": 2.41
   },
   "ranges": {
     "sales_cagr_3y": 16.0,
@@ -35,24 +36,32 @@
     "profit_growth_ttm": 10.0,
     "roe_3y": 40.0,
     "roe_5y": 41.0,
-    "price_cagr_3y": 11.0,
+    "price_cagr_3y": 12.0,
     "price_cagr_5y": 7.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 10.0,
+    "qtr_sales_prev_yoy_pct": 11.6,
     "qtr_pat_qoq_pct": 3.1,
     "qtr_pat_yoy_pct": 14.9,
     "qtr_pat_prev_yoy_pct": 17.6,
+    "qtr_pat_prev2_yoy_pct": 10.6,
     "qtr_eps_yoy_pct": 14.0,
+    "qtr_eps_prev_yoy_pct": 17.0,
     "opm_latest_pct": 46.0,
     "opm_year_ago_pct": 44.0,
     "opm_expansion_bps": 200.0,
     "is_sequential_pat_accel": true,
+    "is_yoy_growth_accel": false,
     "is_financial_sector": false
   },
   "balance_inst": {
     "is_financial_sector": false,
     "debt_to_equity": 0.04,
+    "interest_coverage": 97.57,
+    "other_income_pct_pat": 10.8,
+    "debtor_days_latest": 14.0,
+    "debtor_days_delta": -14.0,
     "roce_latest_tbl_pct": 47.0,
     "roce_prev_pct": 54.0,
     "roce_delta_pct": -7.0,
@@ -60,6 +69,7 @@
     "cwip_growth_pct": -98.9,
     "cwip_to_fixed_assets_pct": 0.2,
     "cfo_latest_cr": 584.0,
+    "cfo_positive_3y_cnt": 3,
     "fcf_latest_cr": 444.0,
     "cfo_ebitda_pct": 110.0,
     "cfo_to_pat_3y": 1.14,
@@ -81,6 +91,6 @@
     "Expanding Operating Margins (+200 bps)"
   ],
   "red_flags": [
-    "Stock is trading at 12.8 times its book value"
+    "Stock is trading at 12.9 times its book value"
   ]
 }

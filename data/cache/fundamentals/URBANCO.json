@@ -1,13 +1,14 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
+  "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 3.8,
-  "quality_score": 3.7,
+  "score": 3.3,
+  "quality_score": 2.6,
   "inflection_score": 3.2,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "32576",
-    "current_price": "191",
+    "market_cap_cr": "34534",
+    "current_price": "203",
     "stock_pe": "",
     "book_value": "12.8",
     "dividend_yield_pct": "0",
@@ -15,14 +16,14 @@
     "roe_pct": "-12",
     "debt_to_equity": "0.07",
     "face_value": "1",
-    "pb_ratio": "14.92",
-    "market_cap_num": 32576.0,
-    "current_price_num": 191.0,
+    "pb_ratio": "15.86",
+    "market_cap_num": 34534.0,
+    "current_price_num": 203.0,
     "pe_num": null,
     "book_value_num": 12.8,
     "roce_num": -7.82,
     "roe_num": -12.0,
-    "pb_num": 14.92,
+    "pb_num": 15.86,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -39,19 +40,27 @@
   },
   "inflection": {
     "qtr_sales_yoy_pct": 41.0,
+    "qtr_sales_prev_yoy_pct": 43.9,
     "qtr_pat_qoq_pct": -97.8,
     "qtr_pat_yoy_pct": -208.5,
     "qtr_pat_prev_yoy_pct": -1414.3,
+    "qtr_pat_prev2_yoy_pct": -5266.7,
     "qtr_eps_yoy_pct": -187.8,
+    "qtr_eps_prev_yoy_pct": -1300.0,
     "opm_latest_pct": -36.0,
     "opm_year_ago_pct": -21.0,
     "opm_expansion_bps": -1500.0,
     "is_sequential_pat_accel": false,
+    "is_yoy_growth_accel": false,
     "is_financial_sector": false
   },
   "balance_inst": {
     "is_financial_sector": false,
     "debt_to_equity": 0.07,
+    "interest_coverage": -21.17,
+    "other_income_pct_pat": null,
+    "debtor_days_latest": 9.0,
+    "debtor_days_delta": 1.0,
     "roce_latest_tbl_pct": -8.0,
     "roce_prev_pct": 2.0,
     "roce_delta_pct": -10.0,
@@ -59,6 +68,7 @@
     "cwip_growth_pct": 0.0,
     "cwip_to_fixed_assets_pct": 0.0,
     "cfo_latest_cr": -99.0,
+    "cfo_positive_3y_cnt": 1,
     "fcf_latest_cr": -139.0,
     "cfo_ebitda_pct": 38.0,
     "cfo_to_pat_3y": null,
@@ -79,8 +89,8 @@
   ],
   "red_flags": [
     "Sub-par ROCE (-7.8%)",
+    "Tight Interest Coverage (-21.2x)",
     "Operating Margin Compression (-1500 bps YoY)",
-    "Quarterly Earnings Contraction (-208.5% YoY)",
-    "Stock is trading at 15.0 times its book value"
+    "Quarterly Earnings Contraction (-208.5% YoY)"
   ]
 }
