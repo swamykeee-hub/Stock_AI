@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-18 09:08:57",
+  "timestamp": "2026-12-18 09:12:41",
   "indices": {
     "NIFTY 50": {
-      "value": 25660.25,
-      "change": -6.45,
-      "percent": -0.03
+      "value": 25709.6,
+      "change": 42.9,
+      "percent": 0.17
     },
     "SENSEX": {
       "value": 83527.41,
@@ -12,9 +12,9 @@
       "percent": -0.01
     },
     "BANK NIFTY": {
-      "value": 63579.75,
-      "change": 328.8,
-      "percent": 0.52
+      "value": 63697.2,
+      "change": 446.25,
+      "percent": 0.71
     },
     "INDIA VIX": {
       "value": 14.16,
@@ -22,49 +22,49 @@
       "percent": -2.85
     },
     "NIFTY 100": {
-      "value": 26516.85,
-      "change": -1.95,
-      "percent": -0.01
+      "value": 26573.5,
+      "change": 54.7,
+      "percent": 0.21
     },
     "NIFTY 200": {
-      "value": 14526.5,
-      "change": 9.95,
-      "percent": 0.07
+      "value": 14559.35,
+      "change": 42.8,
+      "percent": 0.29
     },
     "NIFTY IT": {
-      "value": 32258.3,
-      "change": -691.5,
-      "percent": -2.1
+      "value": 32444.65,
+      "change": -505.15,
+      "percent": -1.53
     },
     "NIFTY PHARMA": {
-      "value": 31231.5,
-      "change": 423.45,
-      "percent": 1.37
+      "value": 31336.95,
+      "change": 528.9,
+      "percent": 1.72
     },
     "NIFTY FMCG": {
-      "value": 48883.05,
-      "change": 170.75,
-      "percent": 0.35
+      "value": 48878.05,
+      "change": 165.75,
+      "percent": 0.34
     },
     "NIFTY AUTO": {
-      "value": 28436.25,
-      "change": -103.55,
-      "percent": -0.36
+      "value": 28420.2,
+      "change": -119.6,
+      "percent": -0.42
     },
     "NIFTY METAL": {
-      "value": 11590.85,
-      "change": -56.15,
-      "percent": -0.48
+      "value": 11686.55,
+      "change": 39.55,
+      "percent": 0.34
     },
     "NIFTY PRIVATE BANK": {
-      "value": 31747.9,
-      "change": 136.85,
-      "percent": 0.43
+      "value": 31793.95,
+      "change": 182.9,
+      "percent": 0.58
     },
     "NIFTY FIN-SERVICES": {
-      "value": 30374.95,
-      "change": -3.35,
-      "percent": -0.01
+      "value": 30488.85,
+      "change": 110.55,
+      "percent": 0.36
     },
     "NIFTY AI CATALYSTS": {
       "value": 1007.69,
@@ -105,9 +105,9 @@
         "change_pct": 1.42
       },
       "Hang Seng": {
-        "price": 22086.67,
-        "change": 214.0,
-        "change_pct": 0.98
+        "price": 22076.27,
+        "change": 203.6,
+        "change_pct": 0.93
       }
     },
     "macro": {
@@ -123,7 +123,7 @@
       },
       "US Dollar Index (DXY)": {
         "price": 105.96,
-        "change": -0.08,
+        "change": -0.09,
         "change_pct": -0.08
       },
       "Gold 24K (\u20b9/10g)": {
@@ -145,9 +145,9 @@
         "source": "GoodReturns"
       },
       "Gold ($/oz)": {
-        "price": 3696.3,
-        "change": -38.3,
-        "change_pct": -1.03
+        "price": 3697.1,
+        "change": -37.5,
+        "change_pct": -1.0
       },
       "Silver ($/oz)": {
         "price": 42.99,
@@ -155,16 +155,16 @@
         "change_pct": -1.67
       },
       "USD / INR": {
-        "price": 92.23,
-        "change": -0.05,
-        "change_pct": -0.06
+        "price": 92.19,
+        "change": -0.1,
+        "change_pct": -0.11
       }
     },
     "fund_manager_takeaways": [
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 4.97%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-18 09:09:13"
+    "timestamp": "2026-12-18 09:12:57"
   },
   "market_regime": {
     "nifty_cmp": 25660.25,
@@ -21543,7 +21543,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-18 09:09:40",
+    "timestamp": "2026-12-18 09:13:25",
     "fii_dii_latest": {
       "date": "2026-12-17",
       "formatted_date": "Thu 17 Dec, 2026",
@@ -21796,7 +21796,7 @@
     "total_events": 6
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-18 09:09:41",
+    "timestamp": "2026-12-18 09:13:26",
     "total_picks_tracked": 54,
     "win_rate_pct": 68.8,
     "resolved_trades_count": 32,
@@ -21805,7 +21805,7 @@
     "avg_loss_on_stops": "-15.6%",
     "profit_factor": "6.31x",
     "max_single_gain": "+561.1% (LAURUSLABS)",
-    "avg_alpha_vs_nifty": "+3.8%",
+    "avg_alpha_vs_nifty": "+3.6%",
     "archetype_breakdown": {
       "VCP Breakout": {
         "count": 8,
@@ -21897,8 +21897,8 @@
         "status": "ACTIVE",
         "sector": "Information Technology",
         "benchmark_entry": 25660.25,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": -0.11,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": -0.31,
         "outcome": "\u23f3 CONSOLIDATING (-0.1%)",
         "outcome_class": "outcome-neutral"
       },
@@ -21918,8 +21918,8 @@
         "status": "ACTIVE",
         "sector": "Services",
         "benchmark_entry": 25719.45,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": -0.08,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": -0.27,
         "outcome": "\u23f3 CONSOLIDATING (-0.3%)",
         "outcome_class": "outcome-neutral"
       },
@@ -21960,8 +21960,8 @@
         "status": "TARGET_HIT",
         "sector": "Healthcare",
         "benchmark_entry": 25893.25,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": 17.42,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": 17.23,
         "resolved_date": "2026-12-17",
         "outcome": "\ud83c\udfaf TARGET HIT",
         "outcome_class": "outcome-win"
@@ -21982,8 +21982,8 @@
         "status": "ACTIVE",
         "sector": "Capital Goods",
         "benchmark_entry": 26150.55,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": 5.61,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": 5.42,
         "outcome": "\ud83d\udcc8 ACTIVE (+3.7%)",
         "outcome_class": "outcome-profit"
       },
@@ -22003,8 +22003,8 @@
         "status": "ACTIVE",
         "sector": "Chemicals",
         "benchmark_entry": 26150.55,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": 7.45,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": 7.26,
         "outcome": "\ud83d\udcc8 ACTIVE (+5.6%)",
         "outcome_class": "outcome-profit"
       },
@@ -22024,8 +22024,8 @@
         "status": "TARGET_HIT",
         "sector": "Chemicals",
         "benchmark_entry": 26150.55,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": 16.97,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": 16.78,
         "resolved_date": "2026-12-09",
         "outcome": "\ud83c\udfaf TARGET HIT",
         "outcome_class": "outcome-win"
@@ -22067,8 +22067,8 @@
         "status": "ACTIVE",
         "sector": "Financial Services",
         "benchmark_entry": 25607.2,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": 0.14,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": -0.05,
         "outcome": "\ud83d\udcc8 ACTIVE (+0.3%)",
         "outcome_class": "outcome-profit"
       },
@@ -22088,8 +22088,8 @@
         "status": "ACTIVE",
         "sector": "Automobile and Auto Components",
         "benchmark_entry": 25884.5,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": -4.41,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": -4.6,
         "outcome": "\u23f3 CONSOLIDATING (-5.3%)",
         "outcome_class": "outcome-neutral"
       },
@@ -22109,8 +22109,8 @@
         "status": "ACTIVE",
         "sector": "Financial Services",
         "benchmark_entry": 25884.5,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": 8.15,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": 7.96,
         "outcome": "\ud83d\udcc8 ACTIVE (+7.3%)",
         "outcome_class": "outcome-profit"
       },
@@ -22130,8 +22130,8 @@
         "status": "STOP_LOSS_HIT",
         "sector": "Consumer Durables",
         "benchmark_entry": 25819.25,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": -6.7,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": -6.89,
         "resolved_date": "2026-12-10",
         "outcome": "\ud83d\uded1 STOP LOSS",
         "outcome_class": "outcome-loss"
@@ -22174,8 +22174,8 @@
         "status": "ACTIVE",
         "sector": "Textiles",
         "benchmark_entry": 25915.75,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": 7.35,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": 7.16,
         "outcome": "\ud83d\udcc8 ACTIVE (+6.4%)",
         "outcome_class": "outcome-profit"
       },
@@ -22195,8 +22195,8 @@
         "status": "TARGET_HIT",
         "sector": "Capital Goods",
         "benchmark_entry": 25915.75,
-        "benchmark_cmp": 25660.25,
-        "alpha_vs_nifty_pct": 11.07,
+        "benchmark_cmp": 25709.6,
+        "alpha_vs_nifty_pct": 10.88,
         "resolved_date": "2026-12-08",
         "outcome": "\ud83c\udfaf TARGET HIT",
         "outcome_class": "outcome-win"
@@ -22204,7 +22204,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-18 09:09:41",
+    "timestamp": "2026-12-18 09:13:26",
     "top_gainers": [
       {
         "symbol": "FIRSTCRY",
@@ -22283,7 +22283,7 @@
   "total_screened": 515,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-18 09:09:41 IST",
+    "checked_at": "2026-12-18 09:13:26 IST",
     "healthy_count": 5,
     "total_feeds": 5,
     "feeds": [
@@ -22291,15 +22291,15 @@
         "feed": "Yahoo NSE Quotes",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "3s ago",
-        "updated_at": "18-Dec 09:09 IST",
+        "age": "4s ago",
+        "updated_at": "18-Dec 09:13 IST",
         "detail": "14 indices, 125 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "22m ago",
+        "age": "26m ago",
         "updated_at": "18-Dec 08:46 IST",
         "detail": "8/8 Live NAVs"
       },
@@ -22308,7 +22308,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "1s ago",
-        "updated_at": "18-Dec 09:09 IST",
+        "updated_at": "18-Dec 09:13 IST",
         "detail": "PCR 0.68 (LIVE)"
       },
       {
@@ -22316,14 +22316,14 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "18-Dec 09:09 IST",
+        "updated_at": "18-Dec 09:13 IST",
         "detail": "5 gainers / 5 losers"
       },
       {
         "feed": "Corporate Actions",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "21m ago",
+        "age": "25m ago",
         "updated_at": "18-Dec 08:47 IST",
         "detail": "6 events tracked"
       }
