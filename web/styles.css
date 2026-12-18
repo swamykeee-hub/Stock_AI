@@ -1957,3 +1957,126 @@
             border: 1px solid rgba(56, 189, 248, 0.3);
             margin-top: 3px;
         }
+
+        /* Enriched IPO Intelligence & GMP Tab */
+        .ipo-hero-banner {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .ipo-kpi-strip {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .ipo-kpi-pill {
+            background: var(--card-sub-bg);
+            border: 1px solid var(--border);
+            padding: 8px 13px;
+            border-radius: 8px;
+            text-align: center;
+            min-width: 96px;
+        }
+
+        .ipo-kpi-pill span {
+            font-size: 10.5px;
+            color: var(--text-muted);
+            display: block;
+            font-weight: 600;
+        }
+
+        .ipo-kpi-pill b {
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .ipo-filter-bar {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 11px 16px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .ipo-filter-btn {
+            font-weight: 700;
+            transition: all 0.18s ease;
+        }
+
+        .ipo-filter-btn.active {
+            background: rgba(56, 189, 248, 0.16);
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .ipo-link {
+            color: var(--text-heading);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .ipo-link:hover {
+            color: var(--primary);
+            text-decoration: underline;
+        }
+
+        .ipo-intel-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .ipo-intel-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px 18px;
+        }
+
+        .ipo-intel-card h3 {
+            font-size: 14.5px;
+            font-weight: 800;
+            color: var(--text-heading);
+            margin-bottom: 10px;
+        }
+
+        .ipo-mini-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+
+        .ipo-mini-table th,
+        .ipo-mini-table td {
+            padding: 7px 8px;
+            border-bottom: 1px solid var(--border);
+            text-align: left;
+        }
+
+        .ipo-mini-table th {
+            color: var(--text-muted);
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        .ipo-disclaimer {
+            margin-top: 10px;
+            font-size: 11px;
+            color: var(--text-muted);
+            line-height: 1.45;
+        }

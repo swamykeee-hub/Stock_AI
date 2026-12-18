@@ -1072,29 +1072,65 @@ with tab_scanner:
 # TAB 7: IPO INTELLIGENCE & GMP
 # ==============================================================================
 with tab_ipo:
-    st.subheader("Indian IPO Intelligence & GMP Tracker")
-    st.write("Real-time tracker of Mainboard & SME IPOs, price bands, Grey Market Premium (GMP), subscription demand, and AI verdicts.")
+    st.subheader("Indian IPO Intelligence & Live GMP Tracker (ipomarket.in)")
+    st.write("Real-time tracker of Mainboard & SME IPOs with live Grey Market Premium (GMP), Estimated Listing Price, Lot Min. Investment, QIB/NII/Retail Subscription, Financials, and GMP Accuracy Stats.")
 
     ipo_summary = ipo_analyst.get_summary()
-    i_col1, i_col2, i_col3, i_col4 = st.columns(4)
+    acc_meta = ipo_summary.get("accuracy", {})
+    year_sum = acc_meta.get("year_summary", {})
+
+    i_col1, i_col2, i_col3, i_col4, i_col5 = st.columns(5)
     i_col1.metric("Total Tracked", ipo_summary["total_tracked"])
-    i_col2.metric("Upcoming IPOs", ipo_summary["upcoming_count"])
-    i_col3.metric("Active / Open", ipo_summary["active_count"])
-    i_col4.metric("High GMP (>20%)", ipo_summary["high_conviction_count"])
+    i_col2.metric("Active / Open", ipo_summary["active_count"])
+    i_col3.metric("Upcoming IPOs", ipo_summary["upcoming_count"])
+    i_col4.metric("High GMP (>=20%)", ipo_summary["high_conviction_count"])
+    i_col5.metric(f"{year_sum.get('year', '2026')} GMP Accuracy", year_sum.get("avg_price_accuracy", "—"))
+
+    f_col1, f_col2 = st.columns(2)
+    with f_col1:
+        ipo_status_filter = st.selectbox("Filter by Status:", ["All", "Open", "Upcoming", "Recently Listed", "Closed"])
+    with f_col2:
+        ipo_cat_filter = st.selectbox("Filter by Segment:", ["All", "Mainboard", "SME"])
+
+    filtered_ipos = []
+    for item in ipo_summary["ipos"]:
+        if ipo_status_filter != "All" and ipo_status_filter.lower() not in str(item.get("status", "")).lower():
+            continue
+        if ipo_cat_filter != "All" and ipo_cat_filter.lower() not in str(item.get("category", "")).lower():
+            continue
+        filtered_ipos.append(item)
+
+    with st.expander("📊 2026 Historical GMP Accuracy & Kostak / Subject to Sauda Guide", expanded=False):
+        if year_sum.get("directional_accuracy", "—") != "—":
+            st.caption(f"**{year_sum.get('year', '2026')} Track Record:** {year_sum.get('directional_accuracy')} right on listing direction | Avg Price Accuracy: **{year_sum.get('avg_price_accuracy')}**")
+        buckets = acc_meta.get("buckets", [])
+        if buckets:
+            st.dataframe(pd.DataFrame(buckets), use_container_width=True, hide_index=True)
+        for t in acc_meta.get("terms", []):
+            st.write(f"- **{t['term']}**: {t['meaning']} *({t['note']})*")
+        if acc_meta.get("disclaimer"):
+            st.warning(acc_meta["disclaimer"])
 
     st.markdown("---")
-    for ipo in ipo_summary["ipos"]:
-        with st.expander(f"📦 {ipo['name']} — {ipo['status']} | GMP: +{ipo.get('gmp_pct', 0)}% ({ipo['gmp_inr']})", expanded=True):
+    for ipo in filtered_ipos:
+        gmp_val_pct = float(ipo.get("gmp_pct") or 0.0)
+        hdr_sign = "+" if gmp_val_pct > 0 else ""
+        with st.expander(
+            f"📦 {ipo['name']} ({ipo['category']}) — {ipo['status']} | GMP: {hdr_sign}{gmp_val_pct:.2f}% ({ipo['gmp_inr']})",
+            expanded=("open" in str(ipo.get("status", "")).lower()),
+        ):
             ic1, ic2, ic3, ic4 = st.columns(4)
-            ic1.write(f"**Sector:** {ipo['sector']}")
-            ic1.write(f"**Category:** {ipo['category']}")
+            ic1.write(f"**Exchange:** {ipo.get('exchange', ipo['sector'])}")
+            ic1.write(f"**Dates:** {ipo['issue_period']}")
             ic2.write(f"**Price Band:** {ipo['price_band']}")
-            ic2.write(f"**Lot Size:** {ipo['lot_size']} shares")
-            ic3.write(f"**Issue Size:** ₹{ipo['issue_size_cr']} Cr")
-            ic3.write(f"**Subscription:** {ipo['subscription_total']}")
-            ic4.write(f"**Grey Market Premium:** {ipo['gmp_inr']} (+{ipo.get('gmp_pct', 0)}%)")
+            ic2.write(f"**Est. Listing:** {ipo.get('est_listing', '—')}")
+            ic3.write(f"**Lot & Min Inv:** {ipo['lot_size']} ({ipo.get('min_investment', '—')})")
+            sz_raw = str(ipo.get("issue_size_cr", "TBA")).replace("Cr", "").replace("₹", "").strip()
+            sz_fmt = f"₹{sz_raw} Cr" if sz_raw.replace(".", "").isdigit() else sz_raw
+            ic3.write(f"**Issue Size:** {sz_fmt}" + (f" (Fresh: {ipo['fresh_issue_cr']})" if ipo.get("fresh_issue_cr") else ""))
+            ic4.write(f"**Subscription:** {ipo['subscription_total']} (QIB: {ipo.get('sub_qib', '—')} | R: {ipo.get('sub_retail', '—')})")
             ic4.write(f"**AI Verdict:** `{ipo['verdict']}`")
-            st.info(f"💡 **AI Analysis:** {ipo['analysis']}")
+            st.info(f"💡 **IPO Intelligence:** {ipo['analysis']}")
 
 # ==============================================================================
 # TAB 8: AUTOMATION & SETTINGS
