@@ -1,95 +1,95 @@
 [
   {
+    "symbol": "PETRONET",
+    "name": "Petronet LNG Ltd.",
+    "sector": "Oil Gas & Consumable Fuels",
+    "setup_type": "Auto-Promoted Laurus-Type Inflection",
+    "monitoring_status": "Auto-Discovered Entry (\u20b9332.23 \u2014 \u20b9341.75)",
+    "entry_trigger": 340.05,
+    "target_3m": 380.86,
+    "target_1y": 448.87,
+    "stop_loss": 315.93,
+    "risk_reward": "1:1.69",
+    "cio_conviction": 9.5,
+    "conviction_source": "Auto-Promoted Discovery",
+    "auto_promoted": true,
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +16.8%, ROCE 22.6%, OPM +1300 bps, Qtr PAT +51.3% YoY, and FII+DII 4Q accumulation +0.5%.",
+    "catalysts": [
+      "Strong Capital Return (ROCE: 22.6%)",
+      "Fortress Balance Sheet (D/E: 0.09x)",
+      "Cash Generative Profits (CFO/EBITDA: 112%)"
+    ],
+    "cmp": 340.05,
+    "day_change_pct": 1.36
+  },
+  {
     "symbol": "RUBICON",
     "name": "Rubicon Research Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b91955.22 \u2014 \u20b92186.58)",
-    "entry_trigger": 2175.7,
-    "target_3m": 2436.78,
-    "target_1y": 2871.92,
-    "stop_loss": 1792.34,
-    "risk_reward": "1:0.68",
+    "monitoring_status": "Auto-Discovered Entry (\u20b91955.35 \u2014 \u20b92201.95)",
+    "entry_trigger": 2191.0,
+    "target_3m": 2453.92,
+    "target_1y": 2892.12,
+    "stop_loss": 1792.38,
+    "risk_reward": "1:0.66",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +229.0%, ROCE 28.4%, OPM +200 bps, Qtr PAT +66.7% YoY, and FII+DII 4Q accumulation +7.3%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +231.3%, ROCE 28.4%, OPM +200 bps, Qtr PAT +66.7% YoY, and FII+DII 4Q accumulation +7.3%.",
     "catalysts": [
       "Elite Capital Efficiency (ROCE: 28.4%)",
       "Superior ROE: 27.0%",
       "Cash Generative Profits (CFO/EBITDA: 78%)"
     ],
-    "cmp": 2175.7,
-    "day_change_pct": 1.47
-  },
-  {
-    "symbol": "GLAND",
-    "name": "Gland Pharma Ltd.",
-    "sector": "Healthcare",
-    "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b93263.6 \u2014 \u20b93346.85)",
-    "entry_trigger": 3330.2,
-    "target_3m": 3729.82,
-    "target_1y": 4395.86,
-    "stop_loss": 3160.21,
-    "risk_reward": "1:2.35",
-    "cio_conviction": 9.3,
-    "conviction_source": "Auto-Promoted Discovery",
-    "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +94.1%, ROCE 15.1%, OPM +500 bps, Qtr PAT +58.2% YoY, and FII+DII 4Q accumulation +3.0%.",
-    "catalysts": [
-      "Strong Capital Return (ROCE: 15.1%)",
-      "Fortress Balance Sheet (D/E: 0.02x)",
-      "Cash Generative Profits (CFO/EBITDA: 91%)"
-    ],
-    "cmp": 3330.2,
-    "day_change_pct": 0.32
+    "cmp": 2191.0,
+    "day_change_pct": 1.53
   },
   {
     "symbol": "ANTHEM",
     "name": "Anthem Biosciences Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b91004.54 \u2014 \u20b91042.29)",
-    "entry_trigger": 1037.1,
-    "target_3m": 1161.55,
-    "target_1y": 1368.97,
-    "stop_loss": 943.96,
-    "risk_reward": "1:1.34",
+    "monitoring_status": "Auto-Discovered Entry (\u20b91006.35 \u2014 \u20b91059.17)",
+    "entry_trigger": 1053.9,
+    "target_3m": 1180.37,
+    "target_1y": 1391.15,
+    "stop_loss": 944.7,
+    "risk_reward": "1:1.16",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +58.5%, ROCE 30.4%, OPM +600 bps, Qtr PAT +22.0% YoY, and FII+DII 4Q accumulation +7.0%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +61.0%, ROCE 30.4%, OPM +600 bps, Qtr PAT +22.0% YoY, and FII+DII 4Q accumulation +7.0%.",
     "catalysts": [
       "Elite Capital Efficiency (ROCE: 30.4%)",
       "Superior ROE: 22.3%",
       "Fortress Balance Sheet (D/E: 0.01x)"
     ],
-    "cmp": 1037.1,
-    "day_change_pct": -0.27
+    "cmp": 1053.9,
+    "day_change_pct": 1.57
   },
   {
-    "symbol": "ACUTAAS",
-    "name": "Acutaas Chemicals Ltd.",
+    "symbol": "GLAND",
+    "name": "Gland Pharma Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b94126.49 \u2014 \u20b94231.75)",
-    "entry_trigger": 4210.7,
-    "target_3m": 4715.98,
-    "target_1y": 5558.12,
-    "stop_loss": 3835.81,
-    "risk_reward": "1:1.35",
+    "monitoring_status": "Auto-Discovered Entry (\u20b93282.51 \u2014 \u20b93366.25)",
+    "entry_trigger": 3349.5,
+    "target_3m": 3751.44,
+    "target_1y": 4421.34,
+    "stop_loss": 3184.68,
+    "risk_reward": "1:2.44",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +140.7%, ROCE 31.6%, OPM +900 bps, Qtr PAT +70.8% YoY, and FII+DII 4Q accumulation +2.6%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +95.2%, ROCE 15.1%, OPM +500 bps, Qtr PAT +58.2% YoY, and FII+DII 4Q accumulation +3.0%.",
     "catalysts": [
-      "Elite Capital Efficiency (ROCE: 31.6%)",
-      "Superior ROE: 24.0%",
-      "Fortress Balance Sheet (D/E: 0.01x)"
+      "Strong Capital Return (ROCE: 15.1%)",
+      "Fortress Balance Sheet (D/E: 0.02x)",
+      "Cash Generative Profits (CFO/EBITDA: 91%)"
     ],
-    "cmp": 4210.7,
-    "day_change_pct": 2.45
+    "cmp": 3349.5,
+    "day_change_pct": -0.11
   },
   {
     "symbol": "BSE",
@@ -102,15 +102,15 @@
     "target_1y": 5200.0,
     "stop_loss": 3520.0,
     "risk_reward": "1:2.9",
-    "cio_conviction": 9.1,
+    "cio_conviction": 9.2,
     "institutional_thesis": "Bankex and Sensex derivative contracts continuing to capture market share from NSE. StAR MF mutual fund platform processing over 45% of India's digital mutual fund transactions. High operating leverage ensures almost 80% of incremental revenue flows directly to operating profit.",
     "catalysts": [
       "Sustained derivative volume market share gains (>22%)",
       "Monetization of StAR MF platform transaction fees",
       "New commodity and interest rate derivative product rollouts"
     ],
-    "cmp": 4137.0,
-    "day_change_pct": 7.44,
+    "cmp": 4317.1,
+    "day_change_pct": 9.21,
     "fifty_two_week_high": 4446.8,
     "fifty_two_week_low": 2377.4,
     "dist_from_52w_high": 13.1,
@@ -136,8 +136,8 @@
       "US FDA non-critical inspection clearance",
       "Non-ARV API diversification"
     ],
-    "cmp": 2739.8,
-    "day_change_pct": 0.07,
+    "cmp": 2719.7,
+    "day_change_pct": -0.92,
     "fifty_two_week_high": 2488.0,
     "fifty_two_week_low": 917.95,
     "dist_from_52w_high": 6.0,
@@ -188,8 +188,8 @@
       "Institutional and FPI commodity participation growth",
       "New electricity and base metal index derivative launches"
     ],
-    "cmp": 4125.4,
-    "day_change_pct": 2.76,
+    "cmp": 4140.5,
+    "day_change_pct": 2.16,
     "baseline_conviction": 8.4,
     "conviction_source": "Live Auto-Synced"
   },
@@ -211,8 +211,8 @@
       "Kakinada mega-facility commercial batch commencement",
       "EBITDA margins reverting to historical 38-40% band"
     ],
-    "cmp": 12731.0,
-    "day_change_pct": 0.1,
+    "cmp": 12655.0,
+    "day_change_pct": -0.62,
     "fifty_two_week_high": 11824.0,
     "fifty_two_week_low": 5647.5,
     "dist_from_52w_high": 5.7,
@@ -289,7 +289,7 @@
     "cmp": 420.0,
     "day_change_pct": 0.02,
     "baseline_conviction": 9.0,
-    "conviction_source": "Live Auto-Synced"
+    "conviction_source": "Core Curated"
   },
   {
     "symbol": "TRENT",
@@ -315,7 +315,7 @@
     "fifty_two_week_low": 2183.667,
     "dist_from_52w_high": 28.1,
     "baseline_conviction": 9.3,
-    "conviction_source": "Live Auto-Synced"
+    "conviction_source": "Core Curated"
   },
   {
     "symbol": "HAL",
@@ -387,8 +387,8 @@
       "Airline and airport digital modernization deals",
       "BFSI generative AI testing contracts scale"
     ],
-    "cmp": 2260.6,
-    "day_change_pct": 1.0,
+    "cmp": 2330.0,
+    "day_change_pct": 3.19,
     "baseline_conviction": 7.4,
     "conviction_source": "Live Auto-Synced"
   },
@@ -410,8 +410,8 @@
       "BFSI tech modernization spending rebound",
       "High margin software IP solutions ramp-up"
     ],
-    "cmp": 6167.5,
-    "day_change_pct": 1.21,
+    "cmp": 6429.0,
+    "day_change_pct": 3.78,
     "baseline_conviction": 8.0,
     "conviction_source": "Live Auto-Synced"
   },
@@ -433,8 +433,8 @@
       "Surge in IPO listings driving corporate fee revenues",
       "Insurance electronic depository (e-IA) policy adoption"
     ],
-    "cmp": 1425.1,
-    "day_change_pct": -0.07,
+    "cmp": 1416.3,
+    "day_change_pct": 0.02,
     "baseline_conviction": 6.6,
     "conviction_source": "Live Auto-Synced"
   },
@@ -449,15 +449,15 @@
     "target_1y": 1150.0,
     "stop_loss": 880.0,
     "risk_reward": "1:2.9",
-    "cio_conviction": 7.4,
+    "cio_conviction": 7.5,
     "institutional_thesis": "Duopoly registrar and transfer agent (RTA) for Indian mutual funds, pensions, and alternatives. Direct beneficiary of structural growth in Indian household SIPs and corporate IPO registries. Asset-light balance sheet with zero debt, 30.6% ROCE, and rapid expansion into Southeast Asia / Middle East asset servicing.",
     "catalysts": [
       "International asset management outsourcing expansion",
       "Record new mutual fund folio and SIP inflows",
       "Alternative Investment Fund (AIF) administration fees growth"
     ],
-    "cmp": 1000.75,
-    "day_change_pct": 0.7,
+    "cmp": 1015.0,
+    "day_change_pct": 1.96,
     "baseline_conviction": 7.2,
     "conviction_source": "Live Auto-Synced"
   },
@@ -479,8 +479,8 @@
       "Execution of new electric two-wheeler and three-wheeler motor orders",
       "North America and Europe supply agreement expansions"
     ],
-    "cmp": 998.5,
-    "day_change_pct": -1.08,
+    "cmp": 984.2,
+    "day_change_pct": -2.07,
     "baseline_conviction": 6.8,
     "conviction_source": "Live Auto-Synced"
   }
