@@ -7,25 +7,25 @@
   "inflection_score": 4.1,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "15299",
-    "current_price": "481",
-    "stock_pe": "49.5",
+    "market_cap_cr": "15431",
+    "current_price": "485",
+    "stock_pe": "49.9",
     "book_value": "47.1",
     "dividend_yield_pct": "0.88",
     "roce_pct": "34.1",
     "roe_pct": "25.2",
     "debt_to_equity": "0.02",
     "face_value": "1",
-    "pb_ratio": "10.21",
-    "market_cap_num": 15299.0,
-    "current_price_num": 481.0,
-    "pe_num": 49.5,
+    "pb_ratio": "10.30",
+    "market_cap_num": 15431.0,
+    "current_price_num": 485.0,
+    "pe_num": 49.9,
     "book_value_num": 47.1,
     "roce_num": 34.1,
     "roe_num": 25.2,
-    "pb_num": 10.21,
-    "peg_ratio": "1.98",
-    "peg_num": 1.98
+    "pb_num": 10.3,
+    "peg_ratio": "2.00",
+    "peg_num": 2.0
   },
   "ranges": {
     "sales_cagr_3y": 20.0,
@@ -94,6 +94,6 @@
     "Working Capital Stretch (Debtor Days +41d)",
     "Operating Margin Compression (-1000 bps YoY)",
     "Quarterly Earnings Contraction (-41.8% YoY)",
-    "Stock is trading at 10.2 times its book value"
+    "Stock is trading at 10.3 times its book value"
   ]
 }

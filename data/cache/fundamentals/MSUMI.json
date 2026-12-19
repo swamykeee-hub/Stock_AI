@@ -1,0 +1,54 @@
+{
+  "schema_version": 4,
+  "data_source": "yfinance",
+  "is_consolidated": false,
+  "score": 8.0,
+  "quality_score": 9.7,
+  "inflection_score": 6.5,
+  "valuation_score": 6.8,
+  "metrics": {
+    "market_cap_cr": "28191",
+    "market_cap_num": 28191.0,
+    "current_price": "42.51",
+    "current_price_num": 42.51,
+    "stock_pe": "40.9",
+    "pe_num": 40.88,
+    "book_value": "N/A",
+    "dividend_yield_pct": "136.0",
+    "roce_pct": "34.4",
+    "roce_num": 34.4,
+    "roe_pct": "34.4",
+    "roe_num": 34.4,
+    "debt_to_equity": "0.14",
+    "debt_to_equity_num": 0.14,
+    "face_value": "N/A",
+    "pb_ratio": "13.05",
+    "pb_num": 13.05,
+    "peg_ratio": "1.14",
+    "peg_num": 1.14
+  },
+  "ranges": {},
+  "inflection": {
+    "qtr_sales_yoy_pct": 46.7,
+    "qtr_pat_yoy_pct": 36.0,
+    "opm_latest_pct": 6.7,
+    "is_financial_sector": false
+  },
+  "balance_inst": {
+    "is_financial_sector": false,
+    "debt_to_equity": 0.14,
+    "promoter_pct": 61.75,
+    "inst_total_pct": 20.74,
+    "inst_4q_delta_pct": 0.0,
+    "promoter_pledge_pct": 0.0
+  },
+  "strengths": [
+    "Elite Capital Efficiency (ROCE: 34.4%)",
+    "Superior ROE: 34.4%",
+    "Fortress Balance Sheet (D/E: 0.14x)",
+    "Reasonable GARP Multiple (PEG: 1.14x)"
+  ],
+  "red_flags": [
+    "Standard market & execution risks apply"
+  ]
+}

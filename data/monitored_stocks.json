@@ -23,49 +23,49 @@
     "day_change_pct": 1.36
   },
   {
-    "symbol": "RUBICON",
-    "name": "Rubicon Research Ltd.",
-    "sector": "Healthcare",
+    "symbol": "ENGINERSIN",
+    "name": "Engineers India Ltd.",
+    "sector": "Construction",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b91931.7 \u2014 \u20b92201.95)",
-    "entry_trigger": 2191.0,
-    "target_3m": 2453.92,
-    "target_1y": 2892.12,
-    "stop_loss": 1777.46,
-    "risk_reward": "1:0.64",
-    "cio_conviction": 9.3,
+    "monitoring_status": "Auto-Discovered Entry (\u20b9297.48 \u2014 \u20b9305.07)",
+    "entry_trigger": 303.55,
+    "target_3m": 339.98,
+    "target_1y": 400.69,
+    "stop_loss": 283.44,
+    "risk_reward": "1:1.81",
+    "cio_conviction": 9.4,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +231.3%, ROCE 28.4%, OPM +200 bps, Qtr PAT +66.7% YoY, and FII+DII 4Q accumulation +7.3%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +47.1%, ROCE 29.1%, OPM +800 bps, Qtr PAT +56.5% YoY, and FII+DII 4Q accumulation +4.0%.",
     "catalysts": [
-      "Elite Capital Efficiency (ROCE: 28.4%)",
-      "Superior ROE: 27.0%",
-      "Cash Generative Profits (CFO/EBITDA: 78%)"
+      "Elite Capital Efficiency (ROCE: 29.1%)",
+      "Superior ROE: 22.1%",
+      "Fortress Balance Sheet (D/E: 0.00x)"
     ],
-    "cmp": 2191.0,
-    "day_change_pct": 1.28
+    "cmp": 303.55,
+    "day_change_pct": 1.52
   },
   {
     "symbol": "ANTHEM",
     "name": "Anthem Biosciences Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b91006.35 \u2014 \u20b91059.17)",
-    "entry_trigger": 1053.9,
-    "target_3m": 1180.37,
-    "target_1y": 1391.15,
+    "monitoring_status": "Auto-Discovered Entry (\u20b91006.35 \u2014 \u20b91059.27)",
+    "entry_trigger": 1054.0,
+    "target_3m": 1180.48,
+    "target_1y": 1391.28,
     "stop_loss": 944.7,
     "risk_reward": "1:1.16",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +61.0%, ROCE 30.4%, OPM +600 bps, Qtr PAT +22.0% YoY, and FII+DII 4Q accumulation +7.0%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +61.1%, ROCE 30.4%, OPM +600 bps, Qtr PAT +22.0% YoY, and FII+DII 4Q accumulation +7.0%.",
     "catalysts": [
       "Elite Capital Efficiency (ROCE: 30.4%)",
       "Superior ROE: 22.3%",
       "Fortress Balance Sheet (D/E: 0.01x)"
     ],
-    "cmp": 1053.9,
+    "cmp": 1054.0,
     "day_change_pct": 1.57
   },
   {
@@ -73,23 +73,23 @@
     "name": "Gland Pharma Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b93282.51 \u2014 \u20b93366.25)",
-    "entry_trigger": 3349.5,
-    "target_3m": 3751.44,
-    "target_1y": 4421.34,
-    "stop_loss": 3177.04,
-    "risk_reward": "1:2.33",
+    "monitoring_status": "Auto-Discovered Entry (\u20b93279.77 \u2014 \u20b93363.43)",
+    "entry_trigger": 3346.7,
+    "target_3m": 3748.3,
+    "target_1y": 4417.64,
+    "stop_loss": 3183.58,
+    "risk_reward": "1:2.46",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +95.2%, ROCE 15.1%, OPM +500 bps, Qtr PAT +58.2% YoY, and FII+DII 4Q accumulation +3.0%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +95.1%, ROCE 15.1%, OPM +500 bps, Qtr PAT +58.2% YoY, and FII+DII 4Q accumulation +3.0%.",
     "catalysts": [
       "Strong Capital Return (ROCE: 15.1%)",
       "Fortress Balance Sheet (D/E: 0.02x)",
       "Cash Generative Profits (CFO/EBITDA: 91%)"
     ],
-    "cmp": 3349.5,
-    "day_change_pct": 0.75
+    "cmp": 3346.7,
+    "day_change_pct": -0.11
   },
   {
     "symbol": "BSE",
@@ -212,7 +212,7 @@
       "EBITDA margins reverting to historical 38-40% band"
     ],
     "cmp": 12655.0,
-    "day_change_pct": 1.05,
+    "day_change_pct": -0.62,
     "fifty_two_week_high": 11824.0,
     "fifty_two_week_low": 5647.5,
     "dist_from_52w_high": 5.7,
@@ -269,6 +269,29 @@
     "conviction_source": "Core Curated"
   },
   {
+    "symbol": "PERSISTENT",
+    "name": "Persistent Systems Ltd.",
+    "sector": "Information Technology / AI & Cloud Services",
+    "setup_type": "AI Engineering Outperformance & Margin Expansion",
+    "monitoring_status": "Stage-2 Bull Mark-Up Breakout Watch",
+    "entry_trigger": 6280.0,
+    "target_3m": 6600.0,
+    "target_1y": 7400.0,
+    "stop_loss": 5950.0,
+    "risk_reward": "1:2.8",
+    "cio_conviction": 8.6,
+    "institutional_thesis": "Outperforming Tier-1 IT services giants with consistent 14%+ constant currency revenue growth. Deep enterprise expertise in AI software engineering, cloud modernization, and BFSI digital transformation. High capital efficiency (ROCE 35.6%, ROE 26.8%) with expanding client contract wallet sizes.",
+    "catalysts": [
+      "Enterprise GenAI adoption contracts",
+      "BFSI tech modernization spending rebound",
+      "High margin software IP solutions ramp-up"
+    ],
+    "cmp": 6429.0,
+    "day_change_pct": 3.78,
+    "baseline_conviction": 8.0,
+    "conviction_source": "Live Auto-Synced"
+  },
+  {
     "symbol": "BEL",
     "name": "Bharat Electronics Ltd.",
     "sector": "Defense Electronics & Radar Systems",
@@ -290,6 +313,32 @@
     "day_change_pct": 0.02,
     "baseline_conviction": 9.0,
     "conviction_source": "Core Curated"
+  },
+  {
+    "symbol": "HAL",
+    "name": "Hindustan Aeronautics Ltd.",
+    "sector": "Defense & Aerospace Manufacturing",
+    "setup_type": "Multi-Year Indigenization Super-Cycle",
+    "monitoring_status": "Consolidation Accumulation (\u20b94,850 - \u20b95,000)",
+    "entry_trigger": 4980.0,
+    "target_3m": 5700.0,
+    "target_1y": 6800.0,
+    "stop_loss": 4620.0,
+    "risk_reward": "1:3.1",
+    "cio_conviction": 8.4,
+    "institutional_thesis": "Monopoly aircraft & helicopter manufacturer for Indian Armed Forces. Order book visibility exceeding \u20b91.2 lakh crore covering Tejas Mk1A, Prachand LCH, and ALH. High return on equity (>28%), zero debt, and robust dividend yield.",
+    "catalysts": [
+      "Tejas Mk1A engine delivery acceleration",
+      "Export agreements with friendly foreign nations (SE Asia / Africa)",
+      "Fifth-generation AMCA fighter jet development milestone"
+    ],
+    "cmp": 5561.5,
+    "day_change_pct": 2.5,
+    "fifty_two_week_high": 5149.9,
+    "fifty_two_week_low": 3479.1,
+    "dist_from_52w_high": 8.2,
+    "baseline_conviction": 9.2,
+    "conviction_source": "Live Auto-Synced"
   },
   {
     "symbol": "TRENT",
@@ -315,32 +364,6 @@
     "fifty_two_week_low": 2183.667,
     "dist_from_52w_high": 28.1,
     "baseline_conviction": 9.3,
-    "conviction_source": "Core Curated"
-  },
-  {
-    "symbol": "HAL",
-    "name": "Hindustan Aeronautics Ltd.",
-    "sector": "Defense & Aerospace Manufacturing",
-    "setup_type": "Multi-Year Indigenization Super-Cycle",
-    "monitoring_status": "Consolidation Accumulation (\u20b94,850 - \u20b95,000)",
-    "entry_trigger": 4980.0,
-    "target_3m": 5700.0,
-    "target_1y": 6800.0,
-    "stop_loss": 4620.0,
-    "risk_reward": "1:3.1",
-    "cio_conviction": 8.2,
-    "institutional_thesis": "Monopoly aircraft & helicopter manufacturer for Indian Armed Forces. Order book visibility exceeding \u20b91.2 lakh crore covering Tejas Mk1A, Prachand LCH, and ALH. High return on equity (>28%), zero debt, and robust dividend yield.",
-    "catalysts": [
-      "Tejas Mk1A engine delivery acceleration",
-      "Export agreements with friendly foreign nations (SE Asia / Africa)",
-      "Fifth-generation AMCA fighter jet development milestone"
-    ],
-    "cmp": 5426.0,
-    "day_change_pct": -0.54,
-    "fifty_two_week_high": 5149.9,
-    "fifty_two_week_low": 3479.1,
-    "dist_from_52w_high": 8.2,
-    "baseline_conviction": 9.2,
     "conviction_source": "Core Curated"
   },
   {
@@ -393,29 +416,6 @@
     "conviction_source": "Live Auto-Synced"
   },
   {
-    "symbol": "PERSISTENT",
-    "name": "Persistent Systems Ltd.",
-    "sector": "Information Technology / AI & Cloud Services",
-    "setup_type": "AI Engineering Outperformance & Margin Expansion",
-    "monitoring_status": "Stage-2 Bull Mark-Up Breakout Watch",
-    "entry_trigger": 6280.0,
-    "target_3m": 6600.0,
-    "target_1y": 7400.0,
-    "stop_loss": 5950.0,
-    "risk_reward": "1:2.8",
-    "cio_conviction": 8.0,
-    "institutional_thesis": "Outperforming Tier-1 IT services giants with consistent 14%+ constant currency revenue growth. Deep enterprise expertise in AI software engineering, cloud modernization, and BFSI digital transformation. High capital efficiency (ROCE 35.6%, ROE 26.8%) with expanding client contract wallet sizes.",
-    "catalysts": [
-      "Enterprise GenAI adoption contracts",
-      "BFSI tech modernization spending rebound",
-      "High margin software IP solutions ramp-up"
-    ],
-    "cmp": 6429.0,
-    "day_change_pct": 3.78,
-    "baseline_conviction": 8.0,
-    "conviction_source": "Live Auto-Synced"
-  },
-  {
     "symbol": "CDSL",
     "name": "Central Depository Services (India) Ltd.",
     "sector": "Financial Market Infrastructure / Depository",
@@ -457,7 +457,7 @@
       "Alternative Investment Fund (AIF) administration fees growth"
     ],
     "cmp": 1015.0,
-    "day_change_pct": 0.66,
+    "day_change_pct": 1.96,
     "baseline_conviction": 7.2,
     "conviction_source": "Live Auto-Synced"
   },

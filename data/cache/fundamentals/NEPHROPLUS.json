@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "6953",
-    "current_price": "689",
-    "stock_pe": "54.3",
+    "market_cap_cr": "6945",
+    "current_price": "688",
+    "stock_pe": "54.2",
     "book_value": "118",
     "dividend_yield_pct": "0",
     "roce_pct": "15.3",
     "roe_pct": "8.83",
     "debt_to_equity": "0.13",
     "face_value": "2",
-    "pb_ratio": "5.84",
-    "market_cap_num": 6953.0,
-    "current_price_num": 689.0,
-    "pe_num": 54.3,
+    "pb_ratio": "5.83",
+    "market_cap_num": 6945.0,
+    "current_price_num": 688.0,
+    "pe_num": 54.2,
     "book_value_num": 118.0,
     "roce_num": 15.3,
     "roe_num": 8.83,
-    "pb_num": 5.84,
-    "peg_ratio": "0.84",
-    "peg_num": 0.84
+    "pb_num": 5.83,
+    "peg_ratio": "0.83",
+    "peg_num": 0.83
   },
   "ranges": {
     "sales_cagr_3y": 32.0,
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "Operating Margin Compression (-500 bps YoY)",
-    "Stock is trading at 5.77 times its book value",
+    "Stock is trading at 5.82 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Promoter holding has decreased over last quarter: -5.53%"
   ]

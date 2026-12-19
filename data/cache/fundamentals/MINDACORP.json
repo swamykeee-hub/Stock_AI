@@ -7,25 +7,25 @@
   "inflection_score": 8.2,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "19954",
-    "current_price": "809",
-    "stock_pe": "43.2",
+    "market_cap_cr": "20464",
+    "current_price": "829",
+    "stock_pe": "44.4",
     "book_value": "124",
     "dividend_yield_pct": "0.17",
     "roce_pct": "12.7",
     "roe_pct": "14.8",
     "debt_to_equity": "0.58",
     "face_value": "2",
-    "pb_ratio": "6.52",
-    "market_cap_num": 19954.0,
-    "current_price_num": 809.0,
-    "pe_num": 43.2,
+    "pb_ratio": "6.69",
+    "market_cap_num": 20464.0,
+    "current_price_num": 829.0,
+    "pe_num": 44.4,
     "book_value_num": 124.0,
     "roce_num": 12.7,
     "roe_num": 14.8,
-    "pb_num": 6.52,
-    "peg_ratio": "0.66",
-    "peg_num": 0.66
+    "pb_num": 6.69,
+    "peg_ratio": "0.68",
+    "peg_num": 0.68
   },
   "ranges": {
     "sales_cagr_3y": 13.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 73.0,
     "roe_3y": 13.0,
     "roe_5y": 14.0,
-    "price_cagr_3y": 26.0,
-    "price_cagr_5y": 37.0
+    "price_cagr_3y": 30.0,
+    "price_cagr_5y": 39.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 43.0,
@@ -87,11 +87,11 @@
     "Cash Generative Profits (CFO/EBITDA: 110%)",
     "Explosive Quarterly PAT Surge (+68.2% YoY)",
     "Promoter Stake Increased (+1.09%)",
-    "Deep GARP Value (PEG: 0.66x)",
+    "Deep GARP Value (PEG: 0.68x)",
     "Company is expected to give good quarter"
   ],
   "red_flags": [
-    "Stock is trading at 6.44 times its book value",
+    "Stock is trading at 6.66 times its book value",
     "Company has a low return on equity of 13.3% over last 3 years.",
     "Dividend payout has been low at 12.4% of profits over last 3 years"
   ]

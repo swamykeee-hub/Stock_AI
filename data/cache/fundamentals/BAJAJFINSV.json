@@ -7,8 +7,8 @@
   "inflection_score": 9.4,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "298440",
-    "current_price": "1863",
+    "market_cap_cr": "297999",
+    "current_price": "1860",
     "stock_pe": "115",
     "book_value": "80.5",
     "dividend_yield_pct": "0.08",
@@ -16,14 +16,14 @@
     "roe_pct": "15.4",
     "debt_to_equity": "0.00",
     "face_value": "1",
-    "pb_ratio": "23.14",
-    "market_cap_num": 298440.0,
-    "current_price_num": 1863.0,
+    "pb_ratio": "23.11",
+    "market_cap_num": 297999.0,
+    "current_price_num": 1860.0,
     "pe_num": 115.0,
     "book_value_num": 80.5,
     "roce_num": 19.2,
     "roe_num": 15.4,
-    "pb_num": 23.14,
+    "pb_num": 23.11,
     "peg_ratio": "3.33",
     "peg_num": 3.33
   },
@@ -91,7 +91,7 @@
     "Company is almost debt free."
   ],
   "red_flags": [
-    "Stock is trading at 23.0 times its book value",
+    "Stock is trading at 23.1 times its book value",
     "Working capital days have increased from 42.6 days to 66.8 days"
   ]
 }

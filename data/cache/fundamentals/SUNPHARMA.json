@@ -7,25 +7,25 @@
   "inflection_score": 4.1,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "510087",
-    "current_price": "2126",
-    "stock_pe": "41.4",
+    "market_cap_cr": "520848",
+    "current_price": "2171",
+    "stock_pe": "42.3",
     "book_value": "372",
-    "dividend_yield_pct": "0.78",
+    "dividend_yield_pct": "0.74",
     "roce_pct": "20.5",
     "roe_pct": "16",
     "debt_to_equity": "0.04",
     "face_value": "1",
-    "pb_ratio": "5.72",
-    "market_cap_num": 510087.0,
-    "current_price_num": 2126.0,
-    "pe_num": 41.4,
+    "pb_ratio": "5.84",
+    "market_cap_num": 520848.0,
+    "current_price_num": 2171.0,
+    "pe_num": 42.3,
     "book_value_num": 372.0,
     "roce_num": 20.5,
     "roe_num": 16.0,
-    "pb_num": 5.72,
-    "peg_ratio": "3.18",
-    "peg_num": 3.18
+    "pb_num": 5.84,
+    "peg_ratio": "3.25",
+    "peg_num": 3.25
   },
   "ranges": {
     "sales_cagr_3y": 10.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 7.0,
     "roe_3y": 16.0,
     "roe_5y": 16.0,
-    "price_cagr_3y": 19.0,
-    "price_cagr_5y": 22.0
+    "price_cagr_3y": 21.0,
+    "price_cagr_5y": 23.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 12.0,
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "Quarterly Earnings Contraction (-36.2% YoY)",
-    "Expensive Valuation vs Growth (PEG: 3.18x)",
+    "Expensive Valuation vs Growth (PEG: 3.25x)",
     "Promoter holding has decreased over last quarter: -1.80%",
     "The company has delivered a poor sales growth of 11.8% over past five years."
   ]

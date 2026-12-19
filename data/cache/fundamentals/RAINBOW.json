@@ -7,25 +7,25 @@
   "inflection_score": 6.6,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "13326",
-    "current_price": "1312",
-    "stock_pe": "45.4",
+    "market_cap_cr": "13527",
+    "current_price": "1332",
+    "stock_pe": "46.1",
     "book_value": "169",
-    "dividend_yield_pct": "0.27",
+    "dividend_yield_pct": "0.26",
     "roce_pct": "17.4",
     "roe_pct": "16.7",
     "debt_to_equity": "0.56",
     "face_value": "10",
-    "pb_ratio": "7.76",
-    "market_cap_num": 13326.0,
-    "current_price_num": 1312.0,
-    "pe_num": 45.4,
+    "pb_ratio": "7.88",
+    "market_cap_num": 13527.0,
+    "current_price_num": 1332.0,
+    "pe_num": 46.1,
     "book_value_num": 169.0,
     "roce_num": 17.4,
     "roe_num": 16.7,
-    "pb_num": 7.76,
-    "peg_ratio": "4.32",
-    "peg_num": 4.32
+    "pb_num": 7.88,
+    "peg_ratio": "4.39",
+    "peg_num": 4.39
   },
   "ranges": {
     "sales_cagr_3y": 13.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 16.0,
     "roe_3y": 17.0,
     "roe_5y": 20.0,
-    "price_cagr_3y": 4.0,
+    "price_cagr_3y": 6.0,
     "price_cagr_5y": null
   },
   "inflection": {
@@ -90,7 +90,7 @@
     "Company's median sales growth is 22.8% of last 10 years"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 4.32x)",
-    "Stock is trading at 7.73 times its book value"
+    "Expensive Valuation vs Growth (PEG: 4.39x)",
+    "Stock is trading at 7.89 times its book value"
   ]
 }

@@ -7,23 +7,23 @@
   "inflection_score": 7.9,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "47383",
-    "current_price": "2797",
+    "market_cap_cr": "47425",
+    "current_price": "2800",
     "stock_pe": "41.6",
     "book_value": "110",
-    "dividend_yield_pct": "2.02",
+    "dividend_yield_pct": "2.04",
     "roce_pct": "61.3",
     "roe_pct": "45.4",
     "debt_to_equity": "0.02",
     "face_value": "10",
-    "pb_ratio": "25.43",
-    "market_cap_num": 47383.0,
-    "current_price_num": 2797.0,
+    "pb_ratio": "25.45",
+    "market_cap_num": 47425.0,
+    "current_price_num": 2800.0,
     "pe_num": 41.6,
     "book_value_num": 110.0,
     "roce_num": 61.3,
     "roe_num": 45.4,
-    "pb_num": 25.43,
+    "pb_num": 25.45,
     "peg_ratio": "2.08",
     "peg_num": 2.08
   },
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 20.0,
     "roe_3y": 43.0,
     "roe_5y": 47.0,
-    "price_cagr_3y": 17.0,
+    "price_cagr_3y": 18.0,
     "price_cagr_5y": 10.0
   },
   "inflection": {
@@ -91,7 +91,7 @@
     "Accelerating Multi-Quarter YoY Earnings Growth"
   ],
   "red_flags": [
-    "Stock is trading at 25.5 times its book value",
+    "Stock is trading at 25.4 times its book value",
     "The company has delivered a poor sales growth of 5.35% over past five years."
   ]
 }

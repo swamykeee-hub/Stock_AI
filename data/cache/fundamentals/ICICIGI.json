@@ -1,0 +1,50 @@
+{
+  "schema_version": 4,
+  "data_source": "yfinance",
+  "is_consolidated": false,
+  "score": 5.8,
+  "quality_score": 6.5,
+  "inflection_score": 5.3,
+  "valuation_score": 5.0,
+  "metrics": {
+    "market_cap_cr": "82447",
+    "market_cap_num": 82447.0,
+    "current_price": "1650",
+    "current_price_num": 1650.0,
+    "stock_pe": "32.3",
+    "pe_num": 32.3,
+    "book_value": "N/A",
+    "dividend_yield_pct": "85.0",
+    "roce_pct": "13.6",
+    "roce_num": 13.6,
+    "roe_pct": "13.6",
+    "roe_num": 13.6,
+    "debt_to_equity": "0.00",
+    "debt_to_equity_num": 0.0,
+    "face_value": "N/A",
+    "pb_ratio": "3.95",
+    "pb_num": 3.95,
+    "peg_ratio": "N/A"
+  },
+  "ranges": {},
+  "inflection": {
+    "qtr_sales_yoy_pct": 18.9,
+    "qtr_pat_yoy_pct": 15.3,
+    "opm_latest_pct": 11.8,
+    "is_financial_sector": true
+  },
+  "balance_inst": {
+    "is_financial_sector": true,
+    "debt_to_equity": 0.0,
+    "promoter_pct": 2.35,
+    "inst_total_pct": 85.69,
+    "inst_4q_delta_pct": 0.0,
+    "promoter_pledge_pct": 0.0
+  },
+  "strengths": [
+    "Established market presence"
+  ],
+  "red_flags": [
+    "Standard market & execution risks apply"
+  ]
+}

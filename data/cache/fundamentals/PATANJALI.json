@@ -7,23 +7,23 @@
   "inflection_score": 4.6,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "34063",
-    "current_price": "313",
+    "market_cap_cr": "33884",
+    "current_price": "311",
     "stock_pe": "16.4",
     "book_value": "124",
-    "dividend_yield_pct": "1.59",
+    "dividend_yield_pct": "1.61",
     "roce_pct": "12.1",
     "roe_pct": "16",
     "debt_to_equity": "0.22",
     "face_value": "2",
-    "pb_ratio": "2.52",
-    "market_cap_num": 34063.0,
-    "current_price_num": 313.0,
+    "pb_ratio": "2.51",
+    "market_cap_num": 33884.0,
+    "current_price_num": 311.0,
     "pe_num": 16.4,
     "book_value_num": 124.0,
     "roce_num": 12.1,
     "roe_num": 16.0,
-    "pb_num": 2.52,
+    "pb_num": 2.51,
     "peg_ratio": "0.36",
     "peg_num": 0.36
   },
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 45.0,
     "roe_3y": null,
     "roe_5y": null,
-    "price_cagr_3y": -16.0,
-    "price_cagr_5y": 1.0
+    "price_cagr_3y": -15.0,
+    "price_cagr_5y": 2.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 16.0,
@@ -93,6 +93,6 @@
     "Weak Operating Cash Conversion (3Y CFO/PAT: 0.03x)",
     "Quarterly Earnings Contraction (-18.8% YoY)",
     "Institutional Distribution (FII+DII -4.3% over 4Q)",
-    "Stock is trading at 2.53 times its book value"
+    "Stock is trading at 2.52 times its book value"
   ]
 }
