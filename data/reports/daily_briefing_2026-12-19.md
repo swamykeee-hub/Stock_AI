@@ -1,5 +1,5 @@
 # Daily Indian Market AI Intelligence Briefing
-**Generated:** 2026-12-19 08:45:03 | **Powered by Stock AI Agent (CIO Intelligence)**
+**Generated:** 2026-12-19 09:15:03 | **Powered by Stock AI Agent (CIO Intelligence)**
 
 ---
 ## 1. Domestic & Global Market Overview
@@ -32,7 +32,7 @@
 | **Silver (₹/kg)** | 164900.0 | -0.06% |
 | **Gold ($/oz)** | 3675.1 | -1.59% |
 | **Silver ($/oz)** | 43.1 | -1.41% |
-| **USD / INR** | 92.3 | +0.01% |
+| **USD / INR** | 92.31 | +0.03% |
 
 ## 2. Multi-Timeframe Super-Trend & Momentum Leaders (3M / 1Y / 3Y)
 | Symbol | CMP (₹) | 3M Return | 6M Return | 1Y Return | 3Y Return | Trend Status |

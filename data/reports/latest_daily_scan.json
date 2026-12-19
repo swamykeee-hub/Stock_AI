@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19 08:45:03",
+  "timestamp": "2026-12-19 09:15:03",
   "indices": {
     "NIFTY 50": {
       "value": 25728.55,
@@ -155,16 +155,16 @@
         "change_pct": -1.41
       },
       "USD / INR": {
-        "price": 92.3,
-        "change": 0.01,
-        "change_pct": 0.01
+        "price": 92.31,
+        "change": 0.03,
+        "change_pct": 0.03
       }
     },
     "fund_manager_takeaways": [
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 4.98%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-19 08:45:14"
+    "timestamp": "2026-12-19 09:15:16"
   },
   "market_regime": {
     "nifty_cmp": 25728.55,
@@ -227,7 +227,7 @@
         "month_pct": -5.16
       }
     ],
-    "timestamp": "2026-12-19 08:45:18"
+    "timestamp": "2026-12-19 09:15:19"
   },
   "top_momentum_stocks": [
     {
@@ -5812,8 +5812,8 @@
       "fii_dii_delta_pct": 0.69,
       "fund_score": 9.2,
       "inflection_score": 10.0,
-      "latest_catalyst": "",
-      "filings_count": 0,
+      "latest_catalyst": "[NSE Filing: Acquisition] Tech Mahindra Limited has informed the Exchange about Acquisition",
+      "filings_count": 1,
       "quality": "\ud83c\udfaf Buy-on-Dip Pullback Setup",
       "quality_badge": "#7c3aed",
       "conviction": "Optimal Risk-Reward Entry",
@@ -8458,8 +8458,8 @@
       "target_1": 1076.1,
       "target_2": 1268.26,
       "risk_reward": "1:1.46",
-      "latest_catalyst": "",
-      "filings_count": 0,
+      "latest_catalyst": "[NSE Filing: Acquisition] Tech Mahindra Limited has informed the Exchange about Acquisition",
+      "filings_count": 1,
       "bullish_signals": [
         "Price trading above 20-Day EMA (Short-term Bullish)",
         "20 EMA above 50 EMA (Medium-term Bullish Trend)",
@@ -34686,8 +34686,8 @@
       "target_2": 1229.82,
       "stop_loss": 868.17,
       "risk_reward": "1:1.24",
-      "latest_catalyst": "",
-      "filings_count": 0,
+      "latest_catalyst": "[NSE Filing: Acquisition] Tech Mahindra Limited has informed the Exchange about Acquisition",
+      "filings_count": 1,
       "thesis": "Strong Capital Return (ROCE: 23.1%); Fortress Balance Sheet (D/E: 0.07x); Cash Generative Profits (CFO/EBITDA: 87%)"
     },
     {
@@ -37727,7 +37727,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-19 08:49:23",
+    "timestamp": "2026-12-19 09:18:18",
     "fii_dii_latest": {
       "date": "2026-12-18",
       "formatted_date": "Fri 18 Dec, 2026",
@@ -37918,7 +37918,7 @@
     "sentiment_rationale": "Nifty PCR is balanced at 0.92 around Max Pain strike (25750.0). Institutions active with FII 4,126.17 Cr and DII -150.79 Cr."
   },
   "corporate_actions": {
-    "timestamp": "2026-12-19 08:49:26",
+    "timestamp": "2026-12-19 09:18:22",
     "dividends": [
       {
         "stock_name": "GAIL",
@@ -37972,7 +37972,7 @@
     "total_events": 5
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-19 08:49:30",
+    "timestamp": "2026-12-19 09:18:25",
     "total_picks_tracked": 84,
     "win_rate_pct": 72.2,
     "resolved_trades_count": 36,
@@ -38449,7 +38449,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-19 08:49:31",
+    "timestamp": "2026-12-19 09:18:27",
     "top_gainers": [
       {
         "symbol": "BSE",
@@ -38788,16 +38788,16 @@
   "total_screened": 755,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-19 08:49:31 IST",
-    "healthy_count": 5,
+    "checked_at": "2026-12-19 09:18:27 IST",
+    "healthy_count": 6,
     "total_feeds": 6,
     "feeds": [
       {
         "feed": "Yahoo NSE Quotes",
-        "status": "STALE",
-        "color": "#f59e0b",
-        "age": "14.0h ago",
-        "updated_at": "18-Dec 18:46 IST",
+        "status": "CACHED",
+        "color": "#38bdf8",
+        "age": "28m ago",
+        "updated_at": "19-Dec 08:49 IST",
         "detail": "14 indices, 179 picks"
       },
       {
@@ -38805,7 +38805,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "1m ago",
-        "updated_at": "19-Dec 08:48 IST",
+        "updated_at": "19-Dec 09:17 IST",
         "detail": "8/8 Live NAVs"
       },
       {
@@ -38813,7 +38813,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "8s ago",
-        "updated_at": "19-Dec 08:49 IST",
+        "updated_at": "19-Dec 09:18 IST",
         "detail": "PCR 0.92 (LIVE)"
       },
       {
@@ -38821,7 +38821,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "19-Dec 08:49 IST",
+        "updated_at": "19-Dec 09:18 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
@@ -38829,7 +38829,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "5s ago",
-        "updated_at": "19-Dec 08:49 IST",
+        "updated_at": "19-Dec 09:18 IST",
         "detail": "5 events tracked"
       },
       {
@@ -38837,7 +38837,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "11s ago",
-        "updated_at": "19-Dec 08:49 IST",
+        "updated_at": "19-Dec 09:18 IST",
         "detail": "29 IPOs (8 Open)"
       }
     ]
