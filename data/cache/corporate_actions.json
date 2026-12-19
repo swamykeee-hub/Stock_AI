@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18 18:05:16",
+  "timestamp": "2026-12-19 08:49:26",
   "dividends": [
     {
       "stock_name": "GAIL",
@@ -24,12 +24,12 @@
   ],
   "earnings": [
     {
-      "date": "18 Dec",
-      "stock_name": "Ansal Properties & Infrastructure",
-      "symbol": "API02",
+      "date": "19 Dec",
+      "stock_name": "RBM Infracon",
+      "symbol": "RI45",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b93.80",
-      "market_cap": "\u20b959.81 Cr"
+      "ltp": "\u20b9128.05",
+      "market_cap": "\u20b9136.16 Cr"
     }
   ],
   "splits_and_actions": [
@@ -48,15 +48,7 @@
       "ex_date": "29/12/2026",
       "ratio": "10:1",
       "announcement_date": "13/11/2026"
-    },
-    {
-      "stock_name": "Camlin Fine",
-      "symbol": "CFC03",
-      "action_type": "Rights Issue",
-      "ex_date": "18/12/2026",
-      "ratio": "51:290",
-      "announcement_date": "03/11/2026"
     }
   ],
-  "total_events": 6
+  "total_events": 5
 }
