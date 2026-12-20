@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "data_source": "screener.in",
-  "is_consolidated": false,
+  "is_consolidated": true,
   "score": 6.0,
   "quality_score": 3.3,
   "inflection_score": 10.0,
@@ -13,7 +13,7 @@
     "book_value": "156",
     "dividend_yield_pct": "0",
     "roce_pct": "7.51",
-    "roe_pct": "5.89",
+    "roe_pct": "5.86",
     "debt_to_equity": "N/A",
     "face_value": "2",
     "pb_ratio": "3.47",
@@ -22,21 +22,21 @@
     "pe_num": 47.0,
     "book_value_num": 156.0,
     "roce_num": 7.51,
-    "roe_num": 5.89,
+    "roe_num": 5.86,
     "pb_num": 3.47,
     "peg_ratio": "N/A"
   },
   "ranges": {
     "sales_cagr_3y": 46.0,
-    "sales_cagr_5y": 30.0,
+    "sales_cagr_5y": 24.0,
     "sales_growth_ttm": 75.0,
-    "profit_cagr_3y": -2.0,
+    "profit_cagr_3y": 5.0,
     "profit_cagr_5y": 24.0,
     "profit_growth_ttm": 399.0,
     "roe_3y": 6.0,
-    "roe_5y": 7.0,
+    "roe_5y": 6.0,
     "price_cagr_3y": 7.0,
-    "price_cagr_5y": 24.0
+    "price_cagr_5y": 23.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 70.2,
@@ -71,7 +71,7 @@
     "cfo_positive_3y_cnt": 0,
     "fcf_latest_cr": -21887.0,
     "cfo_ebitda_pct": null,
-    "cfo_to_pat_3y": -15.74,
+    "cfo_to_pat_3y": -18.76,
     "promoter_pct": 55.09,
     "promoter_qoq_delta_pct": -3.92,
     "promoter_4q_delta_pct": -8.86,
@@ -91,7 +91,7 @@
   ],
   "red_flags": [
     "Weak Financial ROE (5.9%)",
-    "Stock is trading at 3.48 times its book value",
+    "Stock is trading at 3.47 times its book value",
     "Company has low interest coverage ratio.",
     "Promoter holding has decreased over last quarter: -3.93%"
   ]

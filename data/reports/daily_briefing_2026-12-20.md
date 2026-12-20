@@ -1,5 +1,5 @@
 # Daily Indian Market AI Intelligence Briefing
-**Generated:** 2026-12-20 09:15:02 | **Powered by Stock AI Agent (CIO Intelligence)**
+**Generated:** 2026-12-20 18:00:02 | **Powered by Stock AI Agent (CIO Intelligence)**
 
 ---
 ## 1. Domestic & Global Market Overview
@@ -97,9 +97,9 @@
 | IPO Name | Status | Price Band | GMP (%) | Verdict |
 | :--- | :--- | :--- | :--- | :--- |
 | **Anjali Labtech** | Open | ₹512–₹539 | +49.35% | 🔥 STRONG APPLY (High Listing Gain) |
-| **Carlsberg India Limited** | Open | ₹404–₹425 | +21.18% | ✅ APPLY (Moderate Listing Gain) |
-| **Ujin Pharma** | Open | ₹145–₹153 | +3.73% | ℹ️ CAUTIOUS / LONG TERM ONLY |
-| **APPL Containers** | Open | ₹774–₹819 | +3.3% | ℹ️ CAUTIOUS / LONG TERM ONLY |
+| **Carlsberg India Limited** | Open | ₹404–₹425 | +20.94% | ✅ APPLY (Moderate Listing Gain) |
+| **Ujin Pharma** | Open | ₹145–₹153 | +3.92% | ℹ️ CAUTIOUS / LONG TERM ONLY |
+| **APPL Containers** | Open | ₹774–₹819 | +3.79% | ℹ️ CAUTIOUS / LONG TERM ONLY |
 | **Apar Advertisers** | Open | ₹71–₹75 | +1.33% | ℹ️ CAUTIOUS / LONG TERM ONLY |
 | **Harit Industries** | Open | ₹114–₹120 | +0.83% | ℹ️ CAUTIOUS / LONG TERM ONLY |
 | **Hotel Polo Towers** | Open | ₹255–₹268 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
