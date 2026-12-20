@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20 08:45:02",
+  "timestamp": "2026-12-20 09:15:02",
   "indices": {
     "NIFTY 50": {
       "value": 25728.55,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 4.98%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-20 08:45:14"
+    "timestamp": "2026-12-20 09:15:14"
   },
   "market_regime": {
     "nifty_cmp": 25728.55,
@@ -227,7 +227,7 @@
         "month_pct": -5.16
       }
     ],
-    "timestamp": "2026-12-20 08:45:17"
+    "timestamp": "2026-12-20 09:15:18"
   },
   "top_momentum_stocks": [
     {
@@ -2821,41 +2821,6 @@
       "rs_rank_pct": 18
     },
     {
-      "symbol": "ASTRAL",
-      "name": "Astral Ltd.",
-      "sector": "Capital Goods",
-      "market_cap_type": "Small / High Growth",
-      "cmp": 1221.3,
-      "ret_1m": -0.4,
-      "ret_3m": -9.1,
-      "ret_6m": -11.8,
-      "ret_1y": -16.0,
-      "ret_2y": -24.7,
-      "ret_3y": -33.7,
-      "ret_5y": -33.2,
-      "fifty_two_week_high": 1768.7,
-      "fifty_two_week_low": 1215.5,
-      "distance_from_52w_high": 30.9,
-      "ema_10w": 1267.28,
-      "ema_20w": 1326.0,
-      "ema_40w": 1390.62,
-      "ema_40w_rising": false,
-      "pct_above_ema20w": -7.9,
-      "weekly_rsi": 33.1,
-      "volume_surge": 0.07,
-      "vol_trend_4w": 0.44,
-      "avg_daily_turnover_cr": 84.13,
-      "is_vcp_tight": false,
-      "max_drawdown_1y": 27.7,
-      "rs_vs_nifty_3m": -23.8,
-      "rs_vs_nifty_6m": -17.8,
-      "rs_vs_nifty_1y": -13.7,
-      "rs_vs_nifty_3y": -52.2,
-      "trend_status": "\u23f8\ufe0f Base Building",
-      "conviction": "Moderate",
-      "rs_rank_pct": 17
-    },
-    {
       "symbol": "VOLTAS",
       "name": "Voltas Ltd.",
       "sector": "Consumer Durables",
@@ -2889,6 +2854,41 @@
       "trend_status": "\ud83c\udf31 Early Stage-1\u21922 Reversal",
       "conviction": "Turnaround Breakout Watch",
       "rs_rank_pct": 35
+    },
+    {
+      "symbol": "ASTRAL",
+      "name": "Astral Ltd.",
+      "sector": "Capital Goods",
+      "market_cap_type": "Small / High Growth",
+      "cmp": 1221.3,
+      "ret_1m": -0.4,
+      "ret_3m": -9.1,
+      "ret_6m": -11.8,
+      "ret_1y": -16.0,
+      "ret_2y": -24.7,
+      "ret_3y": -33.7,
+      "ret_5y": -33.2,
+      "fifty_two_week_high": 1768.7,
+      "fifty_two_week_low": 1215.5,
+      "distance_from_52w_high": 30.9,
+      "ema_10w": 1267.28,
+      "ema_20w": 1326.0,
+      "ema_40w": 1390.62,
+      "ema_40w_rising": false,
+      "pct_above_ema20w": -7.9,
+      "weekly_rsi": 33.1,
+      "volume_surge": 0.07,
+      "vol_trend_4w": 0.44,
+      "avg_daily_turnover_cr": 84.13,
+      "is_vcp_tight": false,
+      "max_drawdown_1y": 27.7,
+      "rs_vs_nifty_3m": -23.8,
+      "rs_vs_nifty_6m": -17.8,
+      "rs_vs_nifty_1y": -13.7,
+      "rs_vs_nifty_3y": -52.2,
+      "trend_status": "\u23f8\ufe0f Base Building",
+      "conviction": "Moderate",
+      "rs_rank_pct": 17
     },
     {
       "symbol": "TATAPOWER",
@@ -28860,60 +28860,6 @@
       "filings_count": 0
     },
     {
-      "symbol": "FEDFINA",
-      "name": "Fedbank Financial Services Ltd.",
-      "sector": "Financial Services",
-      "cmp": 130.31,
-      "h52": 178.48,
-      "dist_52w": 27.0,
-      "day_change_pct": 0.0,
-      "ret_3m": -13.0,
-      "ret_1y": -18.9,
-      "base_screener_cmp": 130.31,
-      "base_mcap_cr": 0.0,
-      "base_pe": 0.0,
-      "base_peg": null,
-      "is_financial_sector": true,
-      "pe": 0.0,
-      "pb": 0.0,
-      "peg": null,
-      "mcap_cr": 0.0,
-      "debt_to_equity": null,
-      "vol_surge": 0.35,
-      "vol_trend_4w": 1.06,
-      "flag_vol": false,
-      "promoter_pct": 60.64,
-      "promoter_qoq_delta": -0.03,
-      "promoter_4q_delta": -0.24,
-      "inst_total_pct": 21.58,
-      "inst_4q_delta": 1.05,
-      "flag_promoter": false,
-      "flag_smart_money": true,
-      "qtr_pat_qoq_pct": 14.9,
-      "qtr_pat_yoy_pct": 63.7,
-      "qtr_sales_yoy_pct": 34.4,
-      "opm_latest_pct": 27.0,
-      "opm_expansion_bps": 500.0,
-      "flag_pat_qoq": true,
-      "flag_pat_yoy": true,
-      "flag_profit_high": true,
-      "roce_latest": 0.0,
-      "roce_prev": null,
-      "roce_delta": null,
-      "roe_latest": 0.0,
-      "roe_3y": null,
-      "roe_delta": null,
-      "flag_roce_up": false,
-      "flag_roe_up": false,
-      "flag_eff_up": false,
-      "flag_low_value": true,
-      "valuation_tag": "\ud83c\udfaf Discounted Turnaround",
-      "matches_count": 2,
-      "factor_score": 5.9,
-      "latest_catalyst": "",
-      "filings_count": 0
-    },
-    {
       "symbol": "TATACAP",
       "name": "Tata Capital Ltd.",
       "sector": "Financial Services",
@@ -28962,6 +28908,60 @@
       "flag_eff_up": false,
       "flag_low_value": true,
       "valuation_tag": "\ud83c\udff7\ufe0f Undervalued / Low Multiple",
+      "matches_count": 2,
+      "factor_score": 5.9,
+      "latest_catalyst": "",
+      "filings_count": 0
+    },
+    {
+      "symbol": "FEDFINA",
+      "name": "Fedbank Financial Services Ltd.",
+      "sector": "Financial Services",
+      "cmp": 130.31,
+      "h52": 178.48,
+      "dist_52w": 27.0,
+      "day_change_pct": 0.0,
+      "ret_3m": -13.0,
+      "ret_1y": -18.9,
+      "base_screener_cmp": 130.31,
+      "base_mcap_cr": 0.0,
+      "base_pe": 0.0,
+      "base_peg": null,
+      "is_financial_sector": true,
+      "pe": 0.0,
+      "pb": 0.0,
+      "peg": null,
+      "mcap_cr": 0.0,
+      "debt_to_equity": null,
+      "vol_surge": 0.35,
+      "vol_trend_4w": 1.06,
+      "flag_vol": false,
+      "promoter_pct": 60.64,
+      "promoter_qoq_delta": -0.03,
+      "promoter_4q_delta": -0.24,
+      "inst_total_pct": 21.58,
+      "inst_4q_delta": 1.05,
+      "flag_promoter": false,
+      "flag_smart_money": true,
+      "qtr_pat_qoq_pct": 14.9,
+      "qtr_pat_yoy_pct": 63.7,
+      "qtr_sales_yoy_pct": 34.4,
+      "opm_latest_pct": 27.0,
+      "opm_expansion_bps": 500.0,
+      "flag_pat_qoq": true,
+      "flag_pat_yoy": true,
+      "flag_profit_high": true,
+      "roce_latest": 0.0,
+      "roce_prev": null,
+      "roce_delta": null,
+      "roe_latest": 0.0,
+      "roe_3y": null,
+      "roe_delta": null,
+      "flag_roce_up": false,
+      "flag_roe_up": false,
+      "flag_eff_up": false,
+      "flag_low_value": true,
+      "valuation_tag": "\ud83c\udfaf Discounted Turnaround",
       "matches_count": 2,
       "factor_score": 5.9,
       "latest_catalyst": "",
@@ -37635,7 +37635,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-20 08:49:35",
+    "timestamp": "2026-12-20 09:18:09",
     "fii_dii_latest": {
       "date": "2026-12-18",
       "formatted_date": "Fri 18 Dec, 2026",
@@ -37826,7 +37826,7 @@
     "sentiment_rationale": "Nifty PCR is balanced at 0.92 around Max Pain strike (25750.0). Institutions active with FII 4,126.17 Cr and DII -150.79 Cr."
   },
   "corporate_actions": {
-    "timestamp": "2026-12-20 08:49:38",
+    "timestamp": "2026-12-20 09:18:11",
     "dividends": [
       {
         "stock_name": "GAIL",
@@ -37888,7 +37888,7 @@
     "total_events": 6
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-20 08:49:43",
+    "timestamp": "2026-12-20 09:18:15",
     "total_picks_tracked": 87,
     "win_rate_pct": 72.2,
     "resolved_trades_count": 36,
@@ -38365,7 +38365,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-20 08:49:44",
+    "timestamp": "2026-12-20 09:18:17",
     "top_gainers": [
       {
         "symbol": "BSE",
@@ -38704,32 +38704,32 @@
   "total_screened": 755,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-20 08:49:44 IST",
-    "healthy_count": 5,
+    "checked_at": "2026-12-20 09:18:17 IST",
+    "healthy_count": 6,
     "total_feeds": 6,
     "feeds": [
       {
         "feed": "Yahoo NSE Quotes",
-        "status": "STALE",
-        "color": "#f59e0b",
-        "age": "14.7h ago",
-        "updated_at": "19-Dec 18:10 IST",
-        "detail": "14 indices, 177 picks"
+        "status": "CACHED",
+        "color": "#38bdf8",
+        "age": "28m ago",
+        "updated_at": "20-Dec 08:49 IST",
+        "detail": "14 indices, 179 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
         "age": "1m ago",
-        "updated_at": "20-Dec 08:48 IST",
+        "updated_at": "20-Dec 09:17 IST",
         "detail": "8/8 Live NAVs"
       },
       {
         "feed": "FII/DII & Nifty PCR",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "9s ago",
-        "updated_at": "20-Dec 08:49 IST",
+        "age": "7s ago",
+        "updated_at": "20-Dec 09:18 IST",
         "detail": "PCR 0.92 (LIVE)"
       },
       {
@@ -38737,23 +38737,23 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "20-Dec 08:49 IST",
+        "updated_at": "20-Dec 09:18 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
         "feed": "Corporate Actions",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6s ago",
-        "updated_at": "20-Dec 08:49 IST",
+        "age": "5s ago",
+        "updated_at": "20-Dec 09:18 IST",
         "detail": "6 events tracked"
       },
       {
         "feed": "IPO & GMP Feed",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "12s ago",
-        "updated_at": "20-Dec 08:49 IST",
+        "age": "10s ago",
+        "updated_at": "20-Dec 09:18 IST",
         "detail": "29 IPOs (8 Open)"
       }
     ]
