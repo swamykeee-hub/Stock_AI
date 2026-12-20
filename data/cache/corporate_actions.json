@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19 18:10:36",
+  "timestamp": "2026-12-20 08:49:38",
   "dividends": [
     {
       "stock_name": "GAIL",
@@ -24,12 +24,20 @@
   ],
   "earnings": [
     {
-      "date": "19 Dec",
-      "stock_name": "RBM Infracon",
-      "symbol": "RI45",
+      "date": "17 Nov",
+      "stock_name": "Core4 Engineers",
+      "symbol": "CORE4",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9128.05",
-      "market_cap": "\u20b9136.16 Cr"
+      "ltp": "\u20b982.90",
+      "market_cap": "\u20b9171 Cr"
+    },
+    {
+      "date": "18 Nov",
+      "stock_name": "Tata Consumer Products",
+      "symbol": "TATACONSUM",
+      "result_type": "Board Meeting / Results",
+      "ltp": "\u20b9942.50",
+      "market_cap": "\u20b987,500 Cr"
     }
   ],
   "splits_and_actions": [
@@ -50,5 +58,5 @@
       "announcement_date": "13/11/2026"
     }
   ],
-  "total_events": 5
+  "total_events": 6
 }
