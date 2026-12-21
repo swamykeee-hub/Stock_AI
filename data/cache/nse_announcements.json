@@ -1,4 +1,100 @@
 {
+  "TSFINV": [
+    {
+      "title": "[NSE Filing: Copy of Newspaper Publication] TSF INVESTMENTS LIMITED has informed the Exchange about Copy of Newspaper Publication",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "21-Dec-2026 09:07:55",
+      "link": "https://nsearchives.nseindia.in/corporate/SUNDARMHLD_21122026090710_NEWSPAPERADIEPF.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "BLUECLOUDS": [
+    {
+      "title": "[NSE Filing: Press Release] Blue Cloud Softech Solutions Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Intimation under R",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "21-Dec-2026 09:07:42",
+      "link": "https://nsearchives.nseindia.in/corporate/BLUECLOUD_21122026090704_Final_Press_release.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "STEELXIND": [
+    {
+      "title": "[NSE Filing: General Updates] STEEL EXCHANGE INDIA LIMITED has informed the Exchange about Intimation under Regulation 30 of SEBI (LODR) Regulations, 2015-Foundation Ston",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "21-Dec-2026 09:06:34",
+      "link": "https://nsearchives.nseindia.in/corporate/STEELXIND_21122026090503_Intimation_under-Regulation_30_21122026_Final.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "PROSTARM": [
+    {
+      "title": "[NSE Filing: General Updates] Prostarm Info Systems Limited has informed the Exchange about Press Release   Prostarm Info Systems signs strategic agreements with US-based",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "21-Dec-2026 08:58:43",
+      "link": "https://nsearchives.nseindia.in/corporate/PROSTARM_21122026085821_SE_PR_S.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "SWSOLAR": [
+    {
+      "title": "[NSE Filing: Press Release] Sterling and Wilson Renewable Energy Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"SWREL secu",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "21-Dec-2026 08:58:21",
+      "link": "https://nsearchives.nseindia.in/corporate/SWSOLAR_21122026085556_PressRelease.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "CROMPTON": [
+    {
+      "title": "[NSE Filing: Bagging/Receiving of orders/contracts] Crompton Greaves Consumer Electricals Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "21-Dec-2026 08:56:09",
+      "link": "https://nsearchives.nseindia.in/corporate/Crompton123_21122026085534_SEIntimation.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
   "AZAD": [
     {
       "title": "[NSE Filing: Bagging/Receiving of orders/contracts] Azad Engineering Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
@@ -10,20 +106,6 @@
       "recency_mult": 1.0,
       "age_days": 0,
       "catalyst_type": "Order Win / Contract",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    },
-    {
-      "title": "[NSE Filing: Analysts/Institutional Investor Meet/Con. Call Updates] Azad Engineering Limited has informed the Exchange about Schedule of meet",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "20-Dec-2026 12:29:10",
-      "link": "https://nsearchives.nseindia.in/corporate/AZAD2356_20122026122327_Intimation.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
       "is_strict_governance": false,
       "is_critical": false,
       "is_exchange_filing": true
@@ -234,84 +316,6 @@
       "catalyst_type": "Exchange Filing",
       "is_strict_governance": false,
       "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "J&KBANK": [
-    {
-      "title": "[NSE Filing: Shareholders meeting] The Jammu & Kashmir Bank Limited has informed the Exchange regarding Proceedings of  Postal Ballot along with a copy of minutes.",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "20-Dec-2026 11:57:26",
-      "link": "https://nsearchives.nseindia.in/corporate/TUFAIL_20122026115424_Postal_Ballot_Proceedings.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "MAANALU": [
-    {
-      "title": "[NSE Filing: Trading Window] Maan Aluminium Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regu",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "20-Dec-2026 10:54:15",
-      "link": "https://nsearchives.nseindia.in/corporate/MAANALU_20122026105402_letter.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "DSKULKARNI": [
-    {
-      "title": "[NSE Filing: General Updates] DS Kulkarni Developers Limited has informed the Exchange about Board Excerpts on fine levied by the Exchange",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "20-Dec-2026 10:39:48",
-      "link": "https://nsearchives.nseindia.in/corporate/DSKULKARNI_20122026103923_DSK_BoardExcerpts.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    },
-    {
-      "title": "[NSE Filing: General Updates] DS Kulkarni Developers Limited has informed the Exchange about General Updates",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "20-Dec-2026 10:36:31",
-      "link": "https://nsearchives.nseindia.in/corporate/DSKULKARNI_20122026103444_DSK_BoardExcerpts.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "JSWSTEEL": [
-    {
-      "title": "[NSE Filing: Updates] JSW Steel Limited has informed the Exchange regarding 'Intimation under Regulation 30 of SEBI LODR'.",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "20-Dec-2026 10:29:43",
-      "link": "https://nsearchives.nseindia.in/corporate/DivyaMascarenhas_20122026102807_JSWSLReg30disclosureESOP.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
       "is_exchange_filing": true
     }
   ]

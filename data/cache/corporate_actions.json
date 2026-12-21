@@ -1,25 +1,32 @@
 {
-  "timestamp": "2026-12-21 08:53:48",
+  "timestamp": "2026-12-21 09:19:24",
   "dividends": [
     {
-      "stock_name": "GAIL",
-      "symbol": "GAIL",
+      "stock_name": "Power Finance Corp",
+      "symbol": "PFC",
       "event_type": "Dividend - Interim",
-      "ex_date": "22/12/2026",
-      "dividend_amount": "\u20b95.00",
-      "cmp": "\u20b9189.53",
-      "estimated_yield": "2.64%",
-      "announcement_date": "11/12/2026"
+      "ex_date": "17/11/2026",
+      "dividend_amount": "\u20b94.10",
+      "cmp": "\u20b9328.70",
+      "estimated_yield": "1.25%"
     },
     {
-      "stock_name": "Bambino Agro",
-      "symbol": "BAI02",
-      "event_type": "Dividend - Final",
-      "ex_date": "23/12/2026",
-      "dividend_amount": "\u20b91.60",
-      "cmp": "\u20b9230.80",
-      "estimated_yield": "0.69%",
-      "announcement_date": "12/08/2026"
+      "stock_name": "MRF Ltd",
+      "symbol": "MRF",
+      "event_type": "Dividend - Interim",
+      "ex_date": "17/11/2026",
+      "dividend_amount": "\u20b93.00",
+      "cmp": "\u20b9128,830.00",
+      "estimated_yield": "0.01%"
+    },
+    {
+      "stock_name": "Coal India Ltd",
+      "symbol": "COALINDIA",
+      "event_type": "Dividend - Interim",
+      "ex_date": "24/11/2026",
+      "dividend_amount": "\u20b915.75",
+      "cmp": "\u20b9418.50",
+      "estimated_yield": "3.76%"
     }
   ],
   "earnings": [
@@ -28,8 +35,8 @@
       "stock_name": "Travelstack Tech",
       "symbol": "TTL05",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9165.96",
-      "market_cap": "\u20b92613 Cr"
+      "ltp": "\u20b9165.30",
+      "market_cap": "\u20b92602.61 Cr"
     },
     {
       "date": "21 Dec",
@@ -58,5 +65,5 @@
       "announcement_date": "13/11/2026"
     }
   ],
-  "total_events": 6
+  "total_events": 7
 }
