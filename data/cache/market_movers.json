@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21 11:53:13",
+  "timestamp": "2026-12-21 11:57:09",
   "top_gainers": [
     {
       "symbol": "BELRISE",
@@ -134,17 +134,6 @@
       "volume": "1,438,729"
     },
     {
-      "symbol": "AIIL",
-      "name": "Authum Invest",
-      "price": "\u20b9529.50",
-      "price_raw": "529.50",
-      "change_pct": "+2.54%",
-      "change_val": "13.10",
-      "high": "536.80",
-      "low": "513.80",
-      "volume": "105,254"
-    },
-    {
       "symbol": "VMM",
       "name": "Vishal Mega Mar",
       "price": "\u20b984.70",
@@ -154,6 +143,17 @@
       "high": "84.94",
       "low": "82.60",
       "volume": "7,737,855"
+    },
+    {
+      "symbol": "AIIL",
+      "name": "Authum Invest",
+      "price": "\u20b9529.50",
+      "price_raw": "529.50",
+      "change_pct": "+2.54%",
+      "change_val": "13.10",
+      "high": "536.80",
+      "low": "513.80",
+      "volume": "105,254"
     },
     {
       "symbol": "SHYAMMETL",
