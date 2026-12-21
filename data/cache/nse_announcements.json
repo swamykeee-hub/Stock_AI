@@ -1,4 +1,130 @@
 {
+  "RACE": [
+    {
+      "title": "[NSE Filing: Scheme of Arrangement] Race Eco Chain Limited has informed the Exchange about Intimation of  Filing of joint Company Application before the Hon ble National Compan",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "21-Dec-2026 13:51:45",
+      "link": "https://nsearchives.nseindia.in/corporate/RACEECOCHAIN_21122026135111_Intimation.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "BBTCL": [
+    {
+      "title": "[NSE Filing: Trading Window] B&B Triplewall Containers Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tr",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "21-Dec-2026 13:49:21",
+      "link": "https://nsearchives.nseindia.in/corporate/BBTCL_21122026134714_TradingWindowClosure.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    },
+    {
+      "title": "[NSE Filing: Trading Window] B&B Triplewall Containers Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tr",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "21-Dec-2026 13:10:27",
+      "link": "https://nsearchives.nseindia.in/corporate/BBTCL_21122026130947_TradingWindowClosure.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "YATRA": [
+    {
+      "title": "[NSE Filing: General Updates] Yatra Online Limited has informed the Exchange about General Updates",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "21-Dec-2026 13:45:31",
+      "link": "https://nsearchives.nseindia.in/corporate/YATRA2022_21122026134437_Regulation_30_DPS_Intimation_Signed.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "MCLEODRUSS": [
+    {
+      "title": "[NSE Filing: Trading Window] Mcleod Russel India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading)",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "21-Dec-2026 13:42:28",
+      "link": "https://nsearchives.nseindia.in/corporate/MCLEODRUSS_21122026134116_Intimation.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "BANKA": [
+    {
+      "title": "[NSE Filing: Trading Window] Banka BioLoo Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regula",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "21-Dec-2026 13:26:41",
+      "link": "https://nsearchives.nseindia.in/corporate/BANKA_21122026132526_Intimation.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "ALLTIME": [
+    {
+      "title": "[NSE Filing: Appointment] All Time Plastics Limited has informed the Exchange regarding Appointment of  Mr. Akshay Chawda as Other (General Manager   Operations)of th",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "21-Dec-2026 13:25:20",
+      "link": "https://nsearchives.nseindia.in/corporate/ALLTIMEPLASTICSLIMITED_21122026132509_IntimationAkshayChawdaappointment21122026.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "INDIANB": [
+    {
+      "title": "[NSE Filing: Change in Auditors] Indian Bank has informed the Exchange regarding Change in Auditors of the company.",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "21-Dec-2026 13:24:16",
+      "link": "https://nsearchives.nseindia.in/corporate/INDIANB_21122026132315_SCAappoinment21122026.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
   "BLISSGVS": [
     {
       "title": "[NSE Filing: Copy of Newspaper Publication] Bliss GVS Pharma Limited has informed the Exchange about Copy of Newspaper Publication for the EXTENSION OF SPECIAL WINDOW FOR RE-LODGEMENT",
@@ -12,22 +138,6 @@
       "catalyst_type": "Exchange Filing",
       "is_strict_governance": false,
       "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "BBTCL": [
-    {
-      "title": "[NSE Filing: Trading Window] B&B Triplewall Containers Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tr",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "21-Dec-2026 13:10:27",
-      "link": "https://nsearchives.nseindia.in/corporate/BBTCL_21122026130947_TradingWindowClosure.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
       "is_exchange_filing": true
     }
   ],
@@ -204,118 +314,6 @@
       "catalyst_type": "Governance / Regulatory",
       "is_strict_governance": true,
       "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "SPARC": [
-    {
-      "title": "[NSE Filing: Trading Window] Sun Pharma Advanced Research Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "21-Dec-2026 12:46:42",
-      "link": "https://nsearchives.nseindia.in/corporate/SPARC_21122026124610_IntimationClosureofTradingWindowQ3.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "DDEVPLSTIK": [
-    {
-      "title": "[NSE Filing: Trading Window] Ddev Plastiks Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tra",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "21-Dec-2026 12:44:48",
-      "link": "https://nsearchives.nseindia.in/corporate/DDEVPLASTIKS_21122026124419_Trading_Window.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "HAPPSTMNDS": [
-    {
-      "title": "[NSE Filing: Trading Window] Happiest Minds Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "21-Dec-2026 12:42:13",
-      "link": "https://nsearchives.nseindia.in/corporate/Mayuri_T_21122026124102_TradingWindowClosure21122026.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "RICOAUTO": [
-    {
-      "title": "[NSE Filing: Trading Window] Rico Auto Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "21-Dec-2026 12:38:40",
-      "link": "https://nsearchives.nseindia.in/corporate/RICOAUTO_21122026123800_Closure_of_Trading_Window.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "LALPATHLAB": [
-    {
-      "title": "[NSE Filing: Copy of Newspaper Publication] Dr. Lal Path Labs Ltd. has informed the Exchange about Copy of Newspaper Publication",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "21-Dec-2026 12:37:25",
-      "link": "https://nsearchives.nseindia.in/corporate/LALPATHLAB_21122026123642_newspaper_21122026.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "TEJASNET": [
-    {
-      "title": "[NSE Filing: Press Release] Tejas Networks Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Tejas Networks successfully deli",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "21-Dec-2026 12:35:33",
-      "link": "https://nsearchives.nseindia.in/corporate/TEJAS2000_21122026123414_Tejas_Networks_PowerTel_PR_-_Dec26_SD.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "AVANTEL": [
-    {
-      "title": "[NSE Filing: ESOP/ESOS/ESPS] Avantel Limited has informed the Exchange regarding Allotment of 314200  Shares.",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "21-Dec-2026 12:35:16",
-      "link": "https://nsearchives.nseindia.in/corporate/AVANTEL_21122026123430_NSEUpload.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
       "is_exchange_filing": true
     }
   ]
