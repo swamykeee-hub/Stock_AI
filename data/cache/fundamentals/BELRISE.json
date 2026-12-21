@@ -7,25 +7,25 @@
   "inflection_score": 8.1,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "23357",
-    "current_price": "242",
-    "stock_pe": "43",
+    "market_cap_cr": "27048",
+    "current_price": "280",
+    "stock_pe": "49.7",
     "book_value": "73.7",
     "dividend_yield_pct": "0",
     "roce_pct": "14.5",
     "roe_pct": "12.6",
     "debt_to_equity": "0.20",
     "face_value": "5",
-    "pb_ratio": "3.28",
-    "market_cap_num": 23357.0,
-    "current_price_num": 242.0,
-    "pe_num": 43.0,
+    "pb_ratio": "3.80",
+    "market_cap_num": 27048.0,
+    "current_price_num": 280.0,
+    "pe_num": 49.7,
     "book_value_num": 73.7,
     "roce_num": 14.5,
     "roe_num": 12.6,
-    "pb_num": 3.28,
-    "peg_ratio": "2.26",
-    "peg_num": 2.26
+    "pb_num": 3.8,
+    "peg_ratio": "2.62",
+    "peg_num": 2.62
   },
   "ranges": {
     "sales_cagr_3y": 13.0,
@@ -91,7 +91,7 @@
     "Company has reduced debt."
   ],
   "red_flags": [
-    "Stock is trading at 3.26 times its book value",
+    "Stock is trading at 3.80 times its book value",
     "Promoter holding has decreased over last quarter: -5.32%",
     "Company has a low return on equity of 13.3% over last 3 years."
   ]

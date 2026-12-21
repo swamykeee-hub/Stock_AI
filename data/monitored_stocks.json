@@ -4,92 +4,92 @@
     "name": "Petronet LNG Ltd.",
     "sector": "Oil Gas & Consumable Fuels",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b9332.49 \u2014 \u20b9341.75)",
-    "entry_trigger": 340.05,
-    "target_3m": 380.86,
-    "target_1y": 448.87,
-    "stop_loss": 316.54,
-    "risk_reward": "1:1.74",
+    "monitoring_status": "Auto-Discovered Entry (\u20b9325.85 \u2014 \u20b9334.16)",
+    "entry_trigger": 332.5,
+    "target_3m": 372.4,
+    "target_1y": 438.9,
+    "stop_loss": 316.1,
+    "risk_reward": "1:2.43",
     "cio_conviction": 9.5,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +16.8%, ROCE 22.6%, OPM +1300 bps, Qtr PAT +51.3% YoY, and FII+DII 4Q accumulation +0.5%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +14.2%, ROCE 22.6%, OPM +1300 bps, Qtr PAT +51.3% YoY, and FII+DII 4Q accumulation +0.5%.",
     "catalysts": [
       "Strong Capital Return (ROCE: 22.6%)",
       "Fortress Balance Sheet (D/E: 0.09x)",
       "Cash Generative Profits (CFO/EBITDA: 112%)"
     ],
-    "cmp": 340.05,
-    "day_change_pct": -1.01
-  },
-  {
-    "symbol": "ANTHEM",
-    "name": "Anthem Biosciences Ltd.",
-    "sector": "Healthcare",
-    "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b91008.12 \u2014 \u20b91059.27)",
-    "entry_trigger": 1054.0,
-    "target_3m": 1180.48,
-    "target_1y": 1391.28,
-    "stop_loss": 947.44,
-    "risk_reward": "1:1.19",
-    "cio_conviction": 9.3,
-    "conviction_source": "Auto-Promoted Discovery",
-    "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +61.1%, ROCE 30.4%, OPM +600 bps, Qtr PAT +22.0% YoY, and FII+DII 4Q accumulation +7.0%.",
-    "catalysts": [
-      "Elite Capital Efficiency (ROCE: 30.4%)",
-      "Superior ROE: 22.3%",
-      "Fortress Balance Sheet (D/E: 0.01x)"
-    ],
-    "cmp": 1054.0,
-    "day_change_pct": -2.26
-  },
-  {
-    "symbol": "GLAND",
-    "name": "Gland Pharma Ltd.",
-    "sector": "Healthcare",
-    "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b93279.77 \u2014 \u20b93363.43)",
-    "entry_trigger": 3346.7,
-    "target_3m": 3748.3,
-    "target_1y": 4417.64,
-    "stop_loss": 3181.03,
-    "risk_reward": "1:2.42",
-    "cio_conviction": 9.3,
-    "conviction_source": "Auto-Promoted Discovery",
-    "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +95.1%, ROCE 15.1%, OPM +500 bps, Qtr PAT +58.2% YoY, and FII+DII 4Q accumulation +3.0%.",
-    "catalysts": [
-      "Strong Capital Return (ROCE: 15.1%)",
-      "Fortress Balance Sheet (D/E: 0.02x)",
-      "Cash Generative Profits (CFO/EBITDA: 91%)"
-    ],
-    "cmp": 3346.7,
-    "day_change_pct": -2.46
+    "cmp": 332.5,
+    "day_change_pct": -2.22
   },
   {
     "symbol": "ACUTAAS",
     "name": "Acutaas Chemicals Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b94138.29 \u2014 \u20b94274.87)",
-    "entry_trigger": 4253.6,
-    "target_3m": 4764.03,
-    "target_1y": 5614.75,
-    "stop_loss": 3858.19,
-    "risk_reward": "1:1.29",
-    "cio_conviction": 9.3,
+    "monitoring_status": "Auto-Discovered Entry (\u20b94151.13 \u2014 \u20b94377.88)",
+    "entry_trigger": 4356.1,
+    "target_3m": 4878.83,
+    "target_1y": 5750.05,
+    "stop_loss": 3863.42,
+    "risk_reward": "1:1.06",
+    "cio_conviction": 9.4,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +143.2%, ROCE 31.6%, OPM +900 bps, Qtr PAT +70.8% YoY, and FII+DII 4Q accumulation +2.6%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +149.0%, ROCE 31.6%, OPM +900 bps, Qtr PAT +70.8% YoY, and FII+DII 4Q accumulation +2.6%.",
     "catalysts": [
       "Elite Capital Efficiency (ROCE: 31.6%)",
       "Superior ROE: 24.0%",
       "Fortress Balance Sheet (D/E: 0.01x)"
     ],
-    "cmp": 4253.6,
-    "day_change_pct": -0.77
+    "cmp": 4356.1,
+    "day_change_pct": 2.41
+  },
+  {
+    "symbol": "RUBICON",
+    "name": "Rubicon Research Ltd.",
+    "sector": "Healthcare",
+    "setup_type": "Auto-Promoted Laurus-Type Inflection",
+    "monitoring_status": "Auto-Discovered Entry (\u20b91966.18 \u2014 \u20b92089.8)",
+    "entry_trigger": 2079.4,
+    "target_3m": 2328.93,
+    "target_1y": 2744.81,
+    "stop_loss": 1802.42,
+    "risk_reward": "1:0.9",
+    "cio_conviction": 9.3,
+    "conviction_source": "Auto-Promoted Discovery",
+    "auto_promoted": true,
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +214.4%, ROCE 28.4%, OPM +200 bps, Qtr PAT +66.7% YoY, and FII+DII 4Q accumulation +7.3%.",
+    "catalysts": [
+      "Elite Capital Efficiency (ROCE: 28.4%)",
+      "Superior ROE: 27.0%",
+      "Cash Generative Profits (CFO/EBITDA: 78%)"
+    ],
+    "cmp": 2079.4,
+    "day_change_pct": -5.09
+  },
+  {
+    "symbol": "GLAND",
+    "name": "Gland Pharma Ltd.",
+    "sector": "Healthcare",
+    "setup_type": "Auto-Promoted Laurus-Type Inflection",
+    "monitoring_status": "Auto-Discovered Entry (\u20b93223.22 \u2014 \u20b93305.44)",
+    "entry_trigger": 3289.0,
+    "target_3m": 3683.68,
+    "target_1y": 4341.48,
+    "stop_loss": 3118.83,
+    "risk_reward": "1:2.32",
+    "cio_conviction": 9.3,
+    "conviction_source": "Auto-Promoted Discovery",
+    "auto_promoted": true,
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +91.7%, ROCE 15.1%, OPM +500 bps, Qtr PAT +58.2% YoY, and FII+DII 4Q accumulation +3.0%.",
+    "catalysts": [
+      "Strong Capital Return (ROCE: 15.1%)",
+      "Fortress Balance Sheet (D/E: 0.02x)",
+      "Cash Generative Profits (CFO/EBITDA: 91%)"
+    ],
+    "cmp": 3289.0,
+    "day_change_pct": -1.81
   },
   {
     "symbol": "BSE",
@@ -109,8 +109,8 @@
       "Monetization of StAR MF platform transaction fees",
       "New commodity and interest rate derivative product rollouts"
     ],
-    "cmp": 4317.1,
-    "day_change_pct": 0.99,
+    "cmp": 4288.0,
+    "day_change_pct": -0.67,
     "fifty_two_week_high": 4446.8,
     "fifty_two_week_low": 2377.4,
     "dist_from_52w_high": 13.1,
@@ -136,8 +136,8 @@
       "US FDA non-critical inspection clearance",
       "Non-ARV API diversification"
     ],
-    "cmp": 2719.7,
-    "day_change_pct": -0.4,
+    "cmp": 2690.6,
+    "day_change_pct": -1.07,
     "fifty_two_week_high": 2488.0,
     "fifty_two_week_low": 917.95,
     "dist_from_52w_high": 6.0,
@@ -188,9 +188,35 @@
       "Institutional and FPI commodity participation growth",
       "New electricity and base metal index derivative launches"
     ],
-    "cmp": 4140.5,
-    "day_change_pct": -0.66,
+    "cmp": 4054.2,
+    "day_change_pct": -2.08,
     "baseline_conviction": 8.4,
+    "conviction_source": "Live Auto-Synced"
+  },
+  {
+    "symbol": "TRENT",
+    "name": "Trent Ltd. (Tata Group)",
+    "sector": "Retail & Fast Fashion",
+    "setup_type": "Structural Trend Compounder",
+    "monitoring_status": "Accumulate on 20/50 EMA Pullbacks",
+    "entry_trigger": 7100.0,
+    "target_3m": 3652.7,
+    "target_1y": 4383.3,
+    "stop_loss": 2954.0,
+    "risk_reward": "1:2.8",
+    "cio_conviction": 8.9,
+    "institutional_thesis": "Zudio format represents the biggest retail success story in India with phenomenal unit economics. Westside maintaining industry-leading same-store sales growth. Zero long-term debt and continuous internal cash flow funding 200+ store additions annually.",
+    "catalysts": [
+      "Zudio international expansion (Dubai/Middle East)",
+      "Star Bazaar grocery retail turning EBITDA positive",
+      "Rapid store addition pace accelerating market share"
+    ],
+    "cmp": 3235.0,
+    "day_change_pct": 1.22,
+    "fifty_two_week_high": 4417.8,
+    "fifty_two_week_low": 2183.667,
+    "dist_from_52w_high": 28.1,
+    "baseline_conviction": 9.3,
     "conviction_source": "Live Auto-Synced"
   },
   {
@@ -211,8 +237,8 @@
       "Kakinada mega-facility commercial batch commencement",
       "EBITDA margins reverting to historical 38-40% band"
     ],
-    "cmp": 12655.0,
-    "day_change_pct": 0.38,
+    "cmp": 12600.0,
+    "day_change_pct": -0.43,
     "fifty_two_week_high": 11824.0,
     "fifty_two_week_low": 5647.5,
     "dist_from_52w_high": 5.7,
@@ -279,17 +305,17 @@
     "target_1y": 480.0,
     "stop_loss": 375.0,
     "risk_reward": "1:3.0",
-    "cio_conviction": 8.4,
+    "cio_conviction": 8.6,
     "institutional_thesis": "Leading aerospace and defense electronics manufacturer with order book exceeding \u20b976,000 Crore. Sole vendor for indigenous radar systems, naval sonar, and electronic warfare suites. Fortress balance sheet with zero debt, high ROCE (37.0%), and steady 20%+ operating margins.",
     "catalysts": [
       "Quick Reaction Surface-to-Air Missile (QRSAM) order finalization",
       "Railway Kavach collision avoidance electronics rollout",
       "Defense export orders expansion to Southeast Asia and Middle East"
     ],
-    "cmp": 420.0,
-    "day_change_pct": 0.02,
+    "cmp": 426.15,
+    "day_change_pct": 1.66,
     "baseline_conviction": 9.0,
-    "conviction_source": "Core Curated"
+    "conviction_source": "Live Auto-Synced"
   },
   {
     "symbol": "HAL",
@@ -309,39 +335,13 @@
       "Export agreements with friendly foreign nations (SE Asia / Africa)",
       "Fifth-generation AMCA fighter jet development milestone"
     ],
-    "cmp": 5561.5,
-    "day_change_pct": 2.94,
+    "cmp": 5762.5,
+    "day_change_pct": 3.61,
     "fifty_two_week_high": 5149.9,
     "fifty_two_week_low": 3479.1,
     "dist_from_52w_high": 8.2,
     "baseline_conviction": 9.2,
     "conviction_source": "Live Auto-Synced"
-  },
-  {
-    "symbol": "TRENT",
-    "name": "Trent Ltd. (Tata Group)",
-    "sector": "Retail & Fast Fashion",
-    "setup_type": "Structural Trend Compounder",
-    "monitoring_status": "Accumulate on 20/50 EMA Pullbacks",
-    "entry_trigger": 7100.0,
-    "target_3m": 3652.7,
-    "target_1y": 4383.3,
-    "stop_loss": 2954.0,
-    "risk_reward": "1:2.8",
-    "cio_conviction": 8.2,
-    "institutional_thesis": "Zudio format represents the biggest retail success story in India with phenomenal unit economics. Westside maintaining industry-leading same-store sales growth. Zero long-term debt and continuous internal cash flow funding 200+ store additions annually.",
-    "catalysts": [
-      "Zudio international expansion (Dubai/Middle East)",
-      "Star Bazaar grocery retail turning EBITDA positive",
-      "Rapid store addition pace accelerating market share"
-    ],
-    "cmp": 3197.3,
-    "day_change_pct": 0.27,
-    "fifty_two_week_high": 4417.8,
-    "fifty_two_week_low": 2183.667,
-    "dist_from_52w_high": 28.1,
-    "baseline_conviction": 9.3,
-    "conviction_source": "Core Curated"
   },
   {
     "symbol": "DIXON",
@@ -387,8 +387,8 @@
       "Airline and airport digital modernization deals",
       "BFSI generative AI testing contracts scale"
     ],
-    "cmp": 2330.0,
-    "day_change_pct": -1.2,
+    "cmp": 2309.0,
+    "day_change_pct": -0.9,
     "baseline_conviction": 7.4,
     "conviction_source": "Live Auto-Synced"
   },
@@ -410,8 +410,8 @@
       "BFSI tech modernization spending rebound",
       "High margin software IP solutions ramp-up"
     ],
-    "cmp": 6429.0,
-    "day_change_pct": -0.51,
+    "cmp": 6330.0,
+    "day_change_pct": -1.54,
     "baseline_conviction": 8.0,
     "conviction_source": "Live Auto-Synced"
   },
@@ -433,8 +433,8 @@
       "Surge in IPO listings driving corporate fee revenues",
       "Insurance electronic depository (e-IA) policy adoption"
     ],
-    "cmp": 1416.3,
-    "day_change_pct": -0.4,
+    "cmp": 1403.6,
+    "day_change_pct": -0.9,
     "baseline_conviction": 6.6,
     "conviction_source": "Live Auto-Synced"
   },
@@ -456,8 +456,8 @@
       "Record new mutual fund folio and SIP inflows",
       "Alternative Investment Fund (AIF) administration fees growth"
     ],
-    "cmp": 1015.0,
-    "day_change_pct": -1.28,
+    "cmp": 1004.0,
+    "day_change_pct": -1.08,
     "baseline_conviction": 7.2,
     "conviction_source": "Live Auto-Synced"
   },
@@ -479,8 +479,8 @@
       "Execution of new electric two-wheeler and three-wheeler motor orders",
       "North America and Europe supply agreement expansions"
     ],
-    "cmp": 984.2,
-    "day_change_pct": -0.6,
+    "cmp": 985.0,
+    "day_change_pct": 0.08,
     "baseline_conviction": 6.8,
     "conviction_source": "Live Auto-Synced"
   }

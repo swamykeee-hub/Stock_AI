@@ -1,32 +1,25 @@
 {
-  "timestamp": "2026-12-21 09:19:24",
+  "timestamp": "2026-12-21 18:05:33",
   "dividends": [
     {
-      "stock_name": "Power Finance Corp",
-      "symbol": "PFC",
+      "stock_name": "GAIL",
+      "symbol": "GAIL",
       "event_type": "Dividend - Interim",
-      "ex_date": "17/11/2026",
-      "dividend_amount": "\u20b94.10",
-      "cmp": "\u20b9328.70",
-      "estimated_yield": "1.25%"
+      "ex_date": "22/12/2026",
+      "dividend_amount": "\u20b95.00",
+      "cmp": "\u20b9186.50",
+      "estimated_yield": "2.68%",
+      "announcement_date": "11/12/2026"
     },
     {
-      "stock_name": "MRF Ltd",
-      "symbol": "MRF",
-      "event_type": "Dividend - Interim",
-      "ex_date": "17/11/2026",
-      "dividend_amount": "\u20b93.00",
-      "cmp": "\u20b9128,830.00",
-      "estimated_yield": "0.01%"
-    },
-    {
-      "stock_name": "Coal India Ltd",
-      "symbol": "COALINDIA",
-      "event_type": "Dividend - Interim",
-      "ex_date": "24/11/2026",
-      "dividend_amount": "\u20b915.75",
-      "cmp": "\u20b9418.50",
-      "estimated_yield": "3.76%"
+      "stock_name": "Bambino Agro",
+      "symbol": "BAI02",
+      "event_type": "Dividend - Final",
+      "ex_date": "23/12/2026",
+      "dividend_amount": "\u20b91.60",
+      "cmp": "\u20b9238.00",
+      "estimated_yield": "0.67%",
+      "announcement_date": "12/08/2026"
     }
   ],
   "earnings": [
@@ -35,16 +28,16 @@
       "stock_name": "Travelstack Tech",
       "symbol": "TTL05",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9165.30",
-      "market_cap": "\u20b92602.61 Cr"
+      "ltp": "\u20b9168.19",
+      "market_cap": "\u20b92648.11 Cr"
     },
     {
       "date": "21 Dec",
       "stock_name": "Nirman Agri Genetics",
       "symbol": "NAG",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b923.45",
-      "market_cap": "\u20b918.78 Cr"
+      "ltp": "\u20b923.10",
+      "market_cap": "\u20b918.5 Cr"
     }
   ],
   "splits_and_actions": [
@@ -65,5 +58,5 @@
       "announcement_date": "13/11/2026"
     }
   ],
-  "total_events": 7
+  "total_events": 6
 }

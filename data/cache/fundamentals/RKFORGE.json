@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "17160",
-    "current_price": "925",
-    "stock_pe": "88",
+    "market_cap_cr": "16851",
+    "current_price": "908",
+    "stock_pe": "86.4",
     "book_value": "194",
     "dividend_yield_pct": "0.22",
     "roce_pct": "5.6",
     "roe_pct": "2.51",
     "debt_to_equity": "0.64",
     "face_value": "2",
-    "pb_ratio": "4.77",
-    "market_cap_num": 17160.0,
-    "current_price_num": 925.0,
-    "pe_num": 88.0,
+    "pb_ratio": "4.68",
+    "market_cap_num": 16851.0,
+    "current_price_num": 908.0,
+    "pe_num": 86.4,
     "book_value_num": 194.0,
     "roce_num": 5.6,
     "roe_num": 2.51,
-    "pb_num": 4.77,
-    "peg_ratio": "1.35",
-    "peg_num": 1.35
+    "pb_num": 4.68,
+    "peg_ratio": "1.33",
+    "peg_num": 1.33
   },
   "ranges": {
     "sales_cagr_3y": 10.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": -13.0,
     "roe_3y": 10.0,
     "roe_5y": 12.0,
-    "price_cagr_3y": 9.0,
-    "price_cagr_5y": 39.0
+    "price_cagr_3y": 8.0,
+    "price_cagr_5y": 38.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 55.0,
@@ -88,12 +88,12 @@
     "Sharp Margin Inflection (OPM +500 bps YoY)",
     "Explosive Quarterly PAT Surge (+100.0% YoY)",
     "Capex Capacity Runway Active (CWIP: \u20b9484 Cr)",
-    "Reasonable GARP Multiple (PEG: 1.35x)"
+    "Reasonable GARP Multiple (PEG: 1.33x)"
   ],
   "red_flags": [
     "Sub-par ROCE (5.6%)",
     "Institutional Distribution (FII+DII -3.4% over 4Q)",
-    "Stock is trading at 4.77 times its book value",
+    "Stock is trading at 4.68 times its book value",
     "Promoter holding has decreased over last quarter: -2.47%"
   ]
 }

@@ -7,12 +7,12 @@
   "inflection_score": 4.5,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "8634",
-    "market_cap_num": 8634.0,
-    "current_price": "1088.7",
-    "current_price_num": 1088.7,
-    "stock_pe": "12.2",
-    "pe_num": 12.23,
+    "market_cap_cr": "8695",
+    "market_cap_num": 8695.0,
+    "current_price": "1096.4",
+    "current_price_num": 1096.4,
+    "stock_pe": "12.3",
+    "pe_num": 12.31,
     "book_value": "N/A",
     "dividend_yield_pct": "N/A",
     "roce_pct": "14",
@@ -22,10 +22,10 @@
     "debt_to_equity": "3.05",
     "debt_to_equity_num": 3.05,
     "face_value": "N/A",
-    "pb_ratio": "1.60",
-    "pb_num": 1.6,
-    "peg_ratio": "1.12",
-    "peg_num": 1.12
+    "pb_ratio": "1.61",
+    "pb_num": 1.61,
+    "peg_ratio": "1.13",
+    "peg_num": 1.13
   },
   "ranges": {},
   "inflection": {
@@ -43,7 +43,7 @@
     "promoter_pledge_pct": 0.0
   },
   "strengths": [
-    "Reasonable GARP Multiple (PEG: 1.12x)"
+    "Reasonable GARP Multiple (PEG: 1.13x)"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 3.05x)"

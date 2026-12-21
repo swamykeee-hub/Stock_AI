@@ -7,23 +7,23 @@
   "inflection_score": 8.3,
   "valuation_score": 6.4,
   "metrics": {
-    "market_cap_cr": "1176097",
-    "current_price": "1636",
-    "stock_pe": "19.9",
+    "market_cap_cr": "1167544",
+    "current_price": "1624",
+    "stock_pe": "19.8",
     "book_value": "540",
-    "dividend_yield_pct": "0.73",
+    "dividend_yield_pct": "0.74",
     "roce_pct": "7.18",
     "roe_pct": "15.9",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "3.03",
-    "market_cap_num": 1176097.0,
-    "current_price_num": 1636.0,
-    "pe_num": 19.9,
+    "pb_ratio": "3.01",
+    "market_cap_num": 1167544.0,
+    "current_price_num": 1624.0,
+    "pe_num": 19.8,
     "book_value_num": 540.0,
     "roce_num": 7.18,
     "roe_num": 15.9,
-    "pb_num": 3.03,
+    "pb_num": 3.01,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -36,7 +36,7 @@
     "roe_3y": 17.0,
     "roe_5y": 17.0,
     "price_cagr_3y": 18.0,
-    "price_cagr_5y": 18.0
+    "price_cagr_5y": 17.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 16.2,
@@ -89,7 +89,7 @@
   "red_flags": [
     "High Non-Core Other Income (202% of PAT)",
     "Institutional Distribution (FII+DII -14.2% over 4Q)",
-    "Stock is trading at 3.03 times its book value",
+    "Stock is trading at 3.01 times its book value",
     "Company has low interest coverage ratio."
   ]
 }

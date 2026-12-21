@@ -7,25 +7,25 @@
   "inflection_score": 7.1,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "33343",
-    "current_price": "25305",
-    "stock_pe": "32",
+    "market_cap_cr": "34219",
+    "current_price": "25970",
+    "stock_pe": "32.8",
     "book_value": "3520",
-    "dividend_yield_pct": "0.2",
+    "dividend_yield_pct": "0.19",
     "roce_pct": "36",
     "roe_pct": "29.2",
-    "debt_to_equity": "-0.00",
+    "debt_to_equity": "0.00",
     "face_value": "10",
-    "pb_ratio": "7.19",
-    "market_cap_num": 33343.0,
-    "current_price_num": 25305.0,
-    "pe_num": 32.0,
+    "pb_ratio": "7.38",
+    "market_cap_num": 34219.0,
+    "current_price_num": 25970.0,
+    "pe_num": 32.8,
     "book_value_num": 3520.0,
     "roce_num": 36.0,
     "roe_num": 29.2,
-    "pb_num": 7.19,
-    "peg_ratio": "0.49",
-    "peg_num": 0.49
+    "pb_num": 7.38,
+    "peg_ratio": "0.50",
+    "peg_num": 0.5
   },
   "ranges": {
     "sales_cagr_3y": 22.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 27.0,
     "roe_3y": 24.0,
     "roe_5y": 16.0,
-    "price_cagr_3y": 91.0,
+    "price_cagr_3y": 93.0,
     "price_cagr_5y": 84.0
   },
   "inflection": {
@@ -57,7 +57,7 @@
   },
   "balance_inst": {
     "is_financial_sector": false,
-    "debt_to_equity": -0.0,
+    "debt_to_equity": 0.0,
     "interest_coverage": 494.67,
     "other_income_pct_pat": 26.5,
     "debtor_days_latest": 8.0,
@@ -86,12 +86,12 @@
   "strengths": [
     "Elite Capital Efficiency (ROCE: 36.0%)",
     "Superior ROE: 29.2%",
-    "Fortress Balance Sheet (D/E: -0.00x)",
+    "Fortress Balance Sheet (D/E: 0.00x)",
     "Cash Generative Profits (CFO/EBITDA: 116%)",
     "Multi-Year Profit Compounding (3Y CAGR: +221%)"
   ],
   "red_flags": [
     "Quarterly Earnings Contraction (-16.2% YoY)",
-    "Stock is trading at 7.19 times its book value"
+    "Stock is trading at 7.42 times its book value"
   ]
 }
