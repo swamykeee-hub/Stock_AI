@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20 18:04:25",
+  "timestamp": "2026-12-21 08:53:48",
   "dividends": [
     {
       "stock_name": "GAIL",
@@ -17,27 +17,27 @@
       "event_type": "Dividend - Final",
       "ex_date": "23/12/2026",
       "dividend_amount": "\u20b91.60",
-      "cmp": "\u20b9230.00",
-      "estimated_yield": "0.7%",
+      "cmp": "\u20b9230.80",
+      "estimated_yield": "0.69%",
       "announcement_date": "12/08/2026"
     }
   ],
   "earnings": [
     {
-      "date": "17 Nov",
-      "stock_name": "Core4 Engineers",
-      "symbol": "CORE4",
+      "date": "21 Dec",
+      "stock_name": "Travelstack Tech",
+      "symbol": "TTL05",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b982.90",
-      "market_cap": "\u20b9171 Cr"
+      "ltp": "\u20b9165.96",
+      "market_cap": "\u20b92613 Cr"
     },
     {
-      "date": "18 Nov",
-      "stock_name": "Tata Consumer Products",
-      "symbol": "TATACONSUM",
-      "result_type": "Board Meeting / Results",
-      "ltp": "\u20b9942.50",
-      "market_cap": "\u20b987,500 Cr"
+      "date": "21 Dec",
+      "stock_name": "Nirman Agri Genetics",
+      "symbol": "NAG",
+      "result_type": "Q2 FY26-27",
+      "ltp": "\u20b923.45",
+      "market_cap": "\u20b918.78 Cr"
     }
   ],
   "splits_and_actions": [

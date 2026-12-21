@@ -1,0 +1,51 @@
+{
+  "schema_version": 4,
+  "data_source": "yfinance",
+  "is_consolidated": false,
+  "score": 5.6,
+  "quality_score": 3.8,
+  "inflection_score": 6.5,
+  "valuation_score": 8.0,
+  "metrics": {
+    "market_cap_cr": "9529",
+    "market_cap_num": 9529.0,
+    "current_price": "910.15",
+    "current_price_num": 910.15,
+    "stock_pe": "15.2",
+    "pe_num": 15.24,
+    "book_value": "N/A",
+    "dividend_yield_pct": "58.0",
+    "roce_pct": "14.3",
+    "roce_num": 14.3,
+    "roe_pct": "14.3",
+    "roe_num": 14.3,
+    "debt_to_equity": "2.63",
+    "debt_to_equity_num": 2.63,
+    "face_value": "N/A",
+    "pb_ratio": "2.04",
+    "pb_num": 2.04,
+    "peg_ratio": "0.53",
+    "peg_num": 0.53
+  },
+  "ranges": {},
+  "inflection": {
+    "qtr_sales_yoy_pct": 25.8,
+    "qtr_pat_yoy_pct": 28.7,
+    "opm_latest_pct": 67.0,
+    "is_financial_sector": false
+  },
+  "balance_inst": {
+    "is_financial_sector": false,
+    "debt_to_equity": 2.63,
+    "promoter_pct": 9.3,
+    "inst_total_pct": 66.19,
+    "inst_4q_delta_pct": 0.0,
+    "promoter_pledge_pct": 0.0
+  },
+  "strengths": [
+    "Deep GARP Value (PEG: 0.53x)"
+  ],
+  "red_flags": [
+    "Elevated Leverage (D/E: 2.63x)"
+  ]
+}
