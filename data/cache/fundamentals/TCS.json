@@ -7,25 +7,25 @@
   "inflection_score": 4.5,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "909479",
-    "current_price": "2514",
-    "stock_pe": "16.6",
+    "market_cap_cr": "916462",
+    "current_price": "2533",
+    "stock_pe": "16.8",
     "book_value": "329",
-    "dividend_yield_pct": "2.55",
+    "dividend_yield_pct": "2.53",
     "roce_pct": "63",
     "roe_pct": "51.8",
     "debt_to_equity": "0.10",
     "face_value": "1",
-    "pb_ratio": "7.64",
-    "market_cap_num": 909479.0,
-    "current_price_num": 2514.0,
-    "pe_num": 16.6,
+    "pb_ratio": "7.70",
+    "market_cap_num": 916462.0,
+    "current_price_num": 2533.0,
+    "pe_num": 16.8,
     "book_value_num": 329.0,
     "roce_num": 63.0,
     "roe_num": 51.8,
-    "pb_num": 7.64,
-    "peg_ratio": "1.84",
-    "peg_num": 1.84
+    "pb_num": 7.7,
+    "peg_ratio": "1.87",
+    "peg_num": 1.87
   },
   "ranges": {
     "sales_cagr_3y": 6.0,
@@ -91,7 +91,7 @@
     "Company has a good return on equity (ROE) track record: 3 Years ROE 51.9%"
   ],
   "red_flags": [
-    "Stock is trading at 7.64 times its book value",
+    "Stock is trading at 7.70 times its book value",
     "The company has delivered a poor sales growth of 10.2% over past five years."
   ]
 }

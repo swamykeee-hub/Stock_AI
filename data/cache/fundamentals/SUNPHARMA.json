@@ -7,25 +7,25 @@
   "inflection_score": 4.1,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "518256",
-    "current_price": "2160",
-    "stock_pe": "42.1",
+    "market_cap_cr": "515857",
+    "current_price": "2150",
+    "stock_pe": "41.9",
     "book_value": "372",
     "dividend_yield_pct": "0.74",
     "roce_pct": "20.5",
     "roe_pct": "16",
     "debt_to_equity": "0.04",
     "face_value": "1",
-    "pb_ratio": "5.81",
-    "market_cap_num": 518256.0,
-    "current_price_num": 2160.0,
-    "pe_num": 42.1,
+    "pb_ratio": "5.78",
+    "market_cap_num": 515857.0,
+    "current_price_num": 2150.0,
+    "pe_num": 41.9,
     "book_value_num": 372.0,
     "roce_num": 20.5,
     "roe_num": 16.0,
-    "pb_num": 5.81,
-    "peg_ratio": "3.24",
-    "peg_num": 3.24
+    "pb_num": 5.78,
+    "peg_ratio": "3.22",
+    "peg_num": 3.22
   },
   "ranges": {
     "sales_cagr_3y": 10.0,
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "Quarterly Earnings Contraction (-36.2% YoY)",
-    "Expensive Valuation vs Growth (PEG: 3.24x)",
+    "Expensive Valuation vs Growth (PEG: 3.22x)",
     "Promoter holding has decreased over last quarter: -1.80%",
     "The company has delivered a poor sales growth of 11.8% over past five years."
   ]

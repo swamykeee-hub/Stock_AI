@@ -7,25 +7,25 @@
   "inflection_score": 7.8,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "76342",
-    "current_price": "328",
-    "stock_pe": "50.7",
+    "market_cap_cr": "75585",
+    "current_price": "324",
+    "stock_pe": "50.2",
     "book_value": "77.3",
-    "dividend_yield_pct": "0.27",
+    "dividend_yield_pct": "0.28",
     "roce_pct": "13.6",
     "roe_pct": "15.3",
     "debt_to_equity": "0.47",
     "face_value": "2",
-    "pb_ratio": "4.24",
-    "market_cap_num": 76342.0,
-    "current_price_num": 328.0,
-    "pe_num": 50.7,
+    "pb_ratio": "4.19",
+    "market_cap_num": 75585.0,
+    "current_price_num": 324.0,
+    "pe_num": 50.2,
     "book_value_num": 77.3,
     "roce_num": 13.6,
     "roe_num": 15.3,
-    "pb_num": 4.24,
-    "peg_ratio": "1.75",
-    "peg_num": 1.75
+    "pb_num": 4.19,
+    "peg_ratio": "1.73",
+    "peg_num": 1.73
   },
   "ranges": {
     "sales_cagr_3y": 19.0,
@@ -88,9 +88,9 @@
     "Multi-Year Profit Compounding (3Y CAGR: +29%)",
     "Smart Money Accumulation (FII+DII +11.2% over 4Q)",
     "Capex Capacity Runway Active (CWIP: \u20b94,071 Cr)",
-    "Reasonable GARP Multiple (PEG: 1.75x)"
+    "Reasonable GARP Multiple (PEG: 1.73x)"
   ],
   "red_flags": [
-    "Stock is trading at 4.21 times its book value"
+    "Stock is trading at 4.20 times its book value"
   ]
 }

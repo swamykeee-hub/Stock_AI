@@ -7,12 +7,12 @@
   "inflection_score": 5.7,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "73760",
-    "market_cap_num": 73760.0,
-    "current_price": "1475.2",
-    "current_price_num": 1475.2,
-    "stock_pe": "37.9",
-    "pe_num": 37.93,
+    "market_cap_cr": "75420",
+    "market_cap_num": 75420.0,
+    "current_price": "1508.4",
+    "current_price_num": 1508.4,
+    "stock_pe": "38.3",
+    "pe_num": 38.31,
     "book_value": "N/A",
     "dividend_yield_pct": "120.0",
     "roce_pct": "29",
@@ -22,10 +22,10 @@
     "debt_to_equity": "0.82",
     "debt_to_equity_num": 0.82,
     "face_value": "N/A",
-    "pb_ratio": "10.09",
-    "pb_num": 10.09,
-    "peg_ratio": "1.10",
-    "peg_num": 1.1
+    "pb_ratio": "10.31",
+    "pb_num": 10.31,
+    "peg_ratio": "1.11",
+    "peg_num": 1.11
   },
   "ranges": {},
   "inflection": {
@@ -45,7 +45,7 @@
   "strengths": [
     "Elite Capital Efficiency (ROCE: 29.0%)",
     "Superior ROE: 29.0%",
-    "Reasonable GARP Multiple (PEG: 1.10x)"
+    "Reasonable GARP Multiple (PEG: 1.11x)"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 0.82x)"

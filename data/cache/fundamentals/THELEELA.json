@@ -7,25 +7,25 @@
   "inflection_score": 8.7,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "26281",
-    "current_price": "787",
-    "stock_pe": "56.1",
+    "market_cap_cr": "26012",
+    "current_price": "779",
+    "stock_pe": "55.5",
     "book_value": "196",
     "dividend_yield_pct": "0",
     "roce_pct": "8.73",
     "roe_pct": "8.21",
     "debt_to_equity": "0.28",
     "face_value": "10",
-    "pb_ratio": "4.02",
-    "market_cap_num": 26281.0,
-    "current_price_num": 787.0,
-    "pe_num": 56.1,
+    "pb_ratio": "3.97",
+    "market_cap_num": 26012.0,
+    "current_price_num": 779.0,
+    "pe_num": 55.5,
     "book_value_num": 196.0,
     "roce_num": 8.73,
     "roe_num": 8.21,
-    "pb_num": 4.02,
-    "peg_ratio": "0.86",
-    "peg_num": 0.86
+    "pb_num": 3.97,
+    "peg_ratio": "0.85",
+    "peg_num": 0.85
   },
   "ranges": {
     "sales_cagr_3y": 21.0,
@@ -86,7 +86,7 @@
   "strengths": [
     "Cash Generative Profits (CFO/EBITDA: 111%)",
     "Multi-Year Profit Compounding (3Y CAGR: +106%)",
-    "Deep GARP Value (PEG: 0.86x)",
+    "Deep GARP Value (PEG: 0.85x)",
     "Company has reduced debt."
   ],
   "red_flags": [

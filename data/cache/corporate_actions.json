@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22 09:19:39",
+  "timestamp": "2026-12-22 18:05:35",
   "dividends": [
     {
       "stock_name": "GAIL",
@@ -7,8 +7,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "22/12/2026",
       "dividend_amount": "\u20b95.00",
-      "cmp": "\u20b9186.50",
-      "estimated_yield": "2.68%",
+      "cmp": "\u20b9182.62",
+      "estimated_yield": "2.74%",
       "announcement_date": "11/12/2026"
     },
     {
@@ -17,7 +17,7 @@
       "event_type": "Dividend - Final",
       "ex_date": "23/12/2026",
       "dividend_amount": "\u20b91.60",
-      "cmp": "\u20b9236.10",
+      "cmp": "\u20b9233.95",
       "estimated_yield": "0.68%",
       "announcement_date": "12/08/2026"
     },
@@ -27,19 +27,27 @@
       "event_type": "Dividend - Interim",
       "ex_date": "24/12/2026",
       "dividend_amount": "\u20b90.27",
-      "cmp": "\u20b979.00",
-      "estimated_yield": "0.34%",
+      "cmp": "\u20b978.10",
+      "estimated_yield": "0.35%",
       "announcement_date": "18/12/2026"
     }
   ],
   "earnings": [
     {
-      "date": "22 Dec",
-      "stock_name": "Sabar Flex India",
-      "symbol": "SFI06",
+      "date": "17 Nov",
+      "stock_name": "Core4 Engineers",
+      "symbol": "CORE4",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b97.45",
-      "market_cap": "\u20b914.32 Cr"
+      "ltp": "\u20b982.90",
+      "market_cap": "\u20b9171 Cr"
+    },
+    {
+      "date": "18 Nov",
+      "stock_name": "Tata Consumer Products",
+      "symbol": "TATACONSUM",
+      "result_type": "Board Meeting / Results",
+      "ltp": "\u20b9942.50",
+      "market_cap": "\u20b987,500 Cr"
     }
   ],
   "splits_and_actions": [
@@ -60,5 +68,5 @@
       "announcement_date": "13/11/2026"
     }
   ],
-  "total_events": 6
+  "total_events": 7
 }
