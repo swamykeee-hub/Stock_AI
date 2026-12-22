@@ -7,25 +7,25 @@
   "inflection_score": 5.9,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "231774",
-    "current_price": "3553",
-    "stock_pe": "74.4",
+    "market_cap_cr": "229520",
+    "current_price": "3518",
+    "stock_pe": "73.6",
     "book_value": "400",
     "dividend_yield_pct": "0",
     "roce_pct": "17.2",
     "roe_pct": "12.9",
     "debt_to_equity": "0.16",
     "face_value": "10",
-    "pb_ratio": "8.88",
-    "market_cap_num": 231774.0,
-    "current_price_num": 3553.0,
-    "pe_num": 74.4,
+    "pb_ratio": "8.79",
+    "market_cap_num": 229520.0,
+    "current_price_num": 3518.0,
+    "pe_num": 73.6,
     "book_value_num": 400.0,
     "roce_num": 17.2,
     "roe_num": 12.9,
-    "pb_num": 8.88,
-    "peg_ratio": "8.75",
-    "peg_num": 8.75
+    "pb_num": 8.79,
+    "peg_ratio": "8.66",
+    "peg_num": 8.66
   },
   "ranges": {
     "sales_cagr_3y": 17.0,
@@ -89,8 +89,8 @@
     "Cash Generative Profits (CFO/EBITDA: 87%)"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 8.75x)",
-    "Stock is trading at 8.88 times its book value",
+    "Expensive Valuation vs Growth (PEG: 8.66x)",
+    "Stock is trading at 8.85 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Company has a low return on equity of 13.6% over last 3 years."
   ]

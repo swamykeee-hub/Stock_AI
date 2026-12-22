@@ -7,23 +7,23 @@
   "inflection_score": 5.5,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "27467",
-    "current_price": "676",
-    "stock_pe": "41.8",
+    "market_cap_cr": "26972",
+    "current_price": "664",
+    "stock_pe": "41.1",
     "book_value": "94.4",
-    "dividend_yield_pct": "1.23",
+    "dividend_yield_pct": "1.26",
     "roce_pct": "20.9",
     "roe_pct": "16.3",
     "debt_to_equity": "0.29",
     "face_value": "2",
-    "pb_ratio": "7.16",
-    "market_cap_num": 27467.0,
-    "current_price_num": 676.0,
-    "pe_num": 41.8,
+    "pb_ratio": "7.03",
+    "market_cap_num": 26972.0,
+    "current_price_num": 664.0,
+    "pe_num": 41.1,
     "book_value_num": 94.4,
     "roce_num": 20.9,
     "roe_num": 16.3,
-    "pb_num": 7.16,
+    "pb_num": 7.03,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -64,9 +64,9 @@
     "roce_latest_tbl_pct": 21.0,
     "roce_prev_pct": 26.0,
     "roce_delta_pct": -5.0,
-    "cwip_cr": 0.0,
+    "cwip_cr": -0.0,
     "cwip_growth_pct": -100.0,
-    "cwip_to_fixed_assets_pct": 0.0,
+    "cwip_to_fixed_assets_pct": -0.0,
     "cfo_latest_cr": 776.0,
     "cfo_positive_3y_cnt": 3,
     "fcf_latest_cr": 743.0,
@@ -89,6 +89,6 @@
     "Company has been maintaining a healthy dividend payout of 72.3%"
   ],
   "red_flags": [
-    "Stock is trading at 7.17 times its book value"
+    "Stock is trading at 7.03 times its book value"
   ]
 }
