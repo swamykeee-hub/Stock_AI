@@ -7,25 +7,25 @@
   "inflection_score": 4.5,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "511647",
-    "current_price": "2178",
-    "stock_pe": "45.7",
+    "market_cap_cr": "509638",
+    "current_price": "2169",
+    "stock_pe": "45.5",
     "book_value": "208",
-    "dividend_yield_pct": "1.88",
+    "dividend_yield_pct": "1.89",
     "roce_pct": "28.4",
     "roe_pct": "31",
     "debt_to_equity": "0.03",
     "face_value": "1",
-    "pb_ratio": "10.47",
-    "market_cap_num": 511647.0,
-    "current_price_num": 2178.0,
-    "pe_num": 45.7,
+    "pb_ratio": "10.43",
+    "market_cap_num": 509638.0,
+    "current_price_num": 2169.0,
+    "pe_num": 45.5,
     "book_value_num": 208.0,
     "roce_num": 28.4,
     "roe_num": 31.0,
-    "pb_num": 10.47,
-    "peg_ratio": "9.14",
-    "peg_num": 9.14
+    "pb_num": 10.43,
+    "peg_ratio": "9.10",
+    "peg_num": 9.1
   },
   "ranges": {
     "sales_cagr_3y": 2.0,
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "High Non-Core Other Income (33% of PAT)",
-    "Expensive Valuation vs Growth (PEG: 9.14x)",
+    "Expensive Valuation vs Growth (PEG: 9.10x)",
     "Stock is trading at 10.5 times its book value",
     "The company has delivered a poor sales growth of 6.51% over past five years."
   ]

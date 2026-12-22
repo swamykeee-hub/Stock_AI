@@ -7,8 +7,8 @@
   "inflection_score": 3.3,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "7210",
-    "current_price": "50.7",
+    "market_cap_cr": "7102",
+    "current_price": "49.9",
     "stock_pe": "",
     "book_value": "67.4",
     "dividend_yield_pct": "0",
@@ -16,14 +16,14 @@
     "roe_pct": "-9.19",
     "debt_to_equity": "0.68",
     "face_value": "2",
-    "pb_ratio": "0.75",
-    "market_cap_num": 7210.0,
-    "current_price_num": 50.7,
+    "pb_ratio": "0.74",
+    "market_cap_num": 7102.0,
+    "current_price_num": 49.9,
     "pe_num": null,
     "book_value_num": 67.4,
     "roce_num": -2.44,
     "roe_num": -9.19,
-    "pb_num": 0.75,
+    "pb_num": 0.74,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,7 +35,7 @@
     "profit_growth_ttm": -474.0,
     "roe_3y": -7.0,
     "roe_5y": -7.0,
-    "price_cagr_3y": -17.0,
+    "price_cagr_3y": -18.0,
     "price_cagr_5y": -21.0
   },
   "inflection": {
@@ -84,7 +84,7 @@
   },
   "strengths": [
     "Promoter Stake Increased (+1.32%)",
-    "Stock is trading at 0.75 times its book value",
+    "Stock is trading at 0.74 times its book value",
     "Promoter holding has increased by 1.34% over last quarter."
   ],
   "red_flags": [

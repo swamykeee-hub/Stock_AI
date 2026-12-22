@@ -7,25 +7,25 @@
   "inflection_score": 2.8,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "3485",
-    "current_price": "157",
-    "stock_pe": "2112",
+    "market_cap_cr": "3401",
+    "current_price": "153",
+    "stock_pe": "2061",
     "book_value": "146",
     "dividend_yield_pct": "0",
     "roce_pct": "0.85",
     "roe_pct": "0.01",
     "debt_to_equity": "0.07",
     "face_value": "1",
-    "pb_ratio": "1.08",
-    "market_cap_num": 3485.0,
-    "current_price_num": 157.0,
-    "pe_num": 2112.0,
+    "pb_ratio": "1.05",
+    "market_cap_num": 3401.0,
+    "current_price_num": 153.0,
+    "pe_num": 2061.0,
     "book_value_num": 146.0,
     "roce_num": 0.85,
     "roe_num": 0.01,
-    "pb_num": 1.08,
-    "peg_ratio": "32.49",
-    "peg_num": 32.49
+    "pb_num": 1.05,
+    "peg_ratio": "31.71",
+    "peg_num": 31.71
   },
   "ranges": {
     "sales_cagr_3y": 10.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 104.0,
     "roe_3y": -1.0,
     "roe_5y": -3.0,
-    "price_cagr_3y": -3.0,
+    "price_cagr_3y": -4.0,
     "price_cagr_5y": null
   },
   "inflection": {
@@ -88,7 +88,7 @@
     "Multi-Year Profit Compounding (3Y CAGR: +26%)",
     "Company has reduced debt.",
     "Company is almost debt free.",
-    "Stock is trading at 1.07 times its book value"
+    "Stock is trading at 1.05 times its book value"
   ],
   "red_flags": [
     "Sub-par ROCE (0.8%)",
