@@ -7,8 +7,8 @@
   "inflection_score": 9.9,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "690336",
-    "current_price": "1088",
+    "market_cap_cr": "688433",
+    "current_price": "1085",
     "stock_pe": "35.4",
     "book_value": "178",
     "dividend_yield_pct": "0.5",
@@ -16,14 +16,14 @@
     "roe_pct": "17.1",
     "debt_to_equity": "N/A",
     "face_value": "1",
-    "pb_ratio": "6.11",
-    "market_cap_num": 690336.0,
-    "current_price_num": 1088.0,
+    "pb_ratio": "6.10",
+    "market_cap_num": 688433.0,
+    "current_price_num": 1085.0,
     "pe_num": 35.4,
     "book_value_num": 178.0,
     "roce_num": 11.2,
     "roe_num": 17.1,
-    "pb_num": 6.11,
+    "pb_num": 6.1,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -36,7 +36,7 @@
     "roe_3y": 18.0,
     "roe_5y": 18.0,
     "price_cagr_3y": 14.0,
-    "price_cagr_5y": 10.0
+    "price_cagr_5y": 9.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 22.9,
@@ -90,6 +90,6 @@
     "Company's median sales growth is 29.1% of last 10 years"
   ],
   "red_flags": [
-    "Stock is trading at 6.11 times its book value"
+    "Stock is trading at 6.09 times its book value"
   ]
 }

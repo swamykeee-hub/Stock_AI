@@ -8,8 +8,8 @@
     "entry_trigger": 332.5,
     "target_3m": 372.4,
     "target_1y": 438.9,
-    "stop_loss": 316.1,
-    "risk_reward": "1:2.43",
+    "stop_loss": 315.93,
+    "risk_reward": "1:2.41",
     "cio_conviction": 9.5,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -20,19 +20,19 @@
       "Cash Generative Profits (CFO/EBITDA: 112%)"
     ],
     "cmp": 332.5,
-    "day_change_pct": -2.22
+    "day_change_pct": 1.36
   },
   {
     "symbol": "ACUTAAS",
     "name": "Acutaas Chemicals Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b94151.13 \u2014 \u20b94377.88)",
+    "monitoring_status": "Auto-Discovered Entry (\u20b94131.85 \u2014 \u20b94377.88)",
     "entry_trigger": 4356.1,
     "target_3m": 4878.83,
     "target_1y": 5750.05,
-    "stop_loss": 3863.42,
-    "risk_reward": "1:1.06",
+    "stop_loss": 3845.97,
+    "risk_reward": "1:1.02",
     "cio_conviction": 9.4,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -43,7 +43,7 @@
       "Fortress Balance Sheet (D/E: 0.01x)"
     ],
     "cmp": 4356.1,
-    "day_change_pct": 2.41
+    "day_change_pct": 1.08
   },
   {
     "symbol": "RUBICON",
@@ -59,7 +59,7 @@
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +214.4%, ROCE 28.4%, OPM +200 bps, Qtr PAT +66.7% YoY, and FII+DII 4Q accumulation +7.3%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +219.7%, ROCE 28.4%, OPM +200 bps, Qtr PAT +66.7% YoY, and FII+DII 4Q accumulation +7.3%.",
     "catalysts": [
       "Elite Capital Efficiency (ROCE: 28.4%)",
       "Superior ROE: 27.0%",
@@ -69,27 +69,27 @@
     "day_change_pct": -5.09
   },
   {
-    "symbol": "GLAND",
-    "name": "Gland Pharma Ltd.",
+    "symbol": "ANTHEM",
+    "name": "Anthem Biosciences Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b93223.22 \u2014 \u20b93305.44)",
-    "entry_trigger": 3289.0,
-    "target_3m": 3683.68,
-    "target_1y": 4341.48,
-    "stop_loss": 3118.83,
-    "risk_reward": "1:2.32",
+    "monitoring_status": "Auto-Discovered Entry (\u20b91004.99 \u2014 \u20b91030.63)",
+    "entry_trigger": 1025.5,
+    "target_3m": 1148.56,
+    "target_1y": 1353.66,
+    "stop_loss": 947.26,
+    "risk_reward": "1:1.57",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +91.7%, ROCE 15.1%, OPM +500 bps, Qtr PAT +58.2% YoY, and FII+DII 4Q accumulation +3.0%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +62.9%, ROCE 30.4%, OPM +600 bps, Qtr PAT +22.0% YoY, and FII+DII 4Q accumulation +7.0%.",
     "catalysts": [
-      "Strong Capital Return (ROCE: 15.1%)",
-      "Fortress Balance Sheet (D/E: 0.02x)",
-      "Cash Generative Profits (CFO/EBITDA: 91%)"
+      "Elite Capital Efficiency (ROCE: 30.4%)",
+      "Superior ROE: 22.3%",
+      "Fortress Balance Sheet (D/E: 0.01x)"
     ],
-    "cmp": 3289.0,
-    "day_change_pct": -1.81
+    "cmp": 1025.5,
+    "day_change_pct": -2.69
   },
   {
     "symbol": "BSE",
@@ -128,7 +128,7 @@
     "target_1y": 3200.0,
     "stop_loss": 2180.0,
     "risk_reward": "1:3.2",
-    "cio_conviction": 9.1,
+    "cio_conviction": 9.2,
     "institutional_thesis": "Turnaround leader in CDMO & Active Pharmaceutical Ingredients (API). Operating leverage kicking in post-capex with strong recovery in commercial batches. US FDA clearance at Visakhapatnam formulations unit provides multi-year revenue visibility. High relative strength (+139% 1Y return) with sustained institutional accumulation.",
     "catalysts": [
       "Biotech CDMO commercial ramp-up",
@@ -230,7 +230,7 @@
     "target_1y": 13500.0,
     "stop_loss": 9700.0,
     "risk_reward": "1:2.8",
-    "cio_conviction": 8.8,
+    "cio_conviction": 8.9,
     "institutional_thesis": "Global leader in custom synthesis for top 10 pharmaceutical multinationals. Heavy investments into GLP-1 peptide intermediates creating huge multi-year revenue runway. Near-monopoly in contrast media APIs with fortress balance sheet.",
     "catalysts": [
       "GLP-1 peptide commercial scale-up for global weight loss drugs",
@@ -328,7 +328,7 @@
     "target_1y": 6800.0,
     "stop_loss": 4620.0,
     "risk_reward": "1:3.1",
-    "cio_conviction": 8.4,
+    "cio_conviction": 8.5,
     "institutional_thesis": "Monopoly aircraft & helicopter manufacturer for Indian Armed Forces. Order book visibility exceeding \u20b91.2 lakh crore covering Tejas Mk1A, Prachand LCH, and ALH. High return on equity (>28%), zero debt, and robust dividend yield.",
     "catalysts": [
       "Tejas Mk1A engine delivery acceleration",
@@ -341,6 +341,29 @@
     "fifty_two_week_low": 3479.1,
     "dist_from_52w_high": 8.2,
     "baseline_conviction": 9.2,
+    "conviction_source": "Live Auto-Synced"
+  },
+  {
+    "symbol": "COFORGE",
+    "name": "Coforge Ltd.",
+    "sector": "Information Technology / Travel & BFSI Cloud",
+    "setup_type": "High-Growth Cloud & AI Transformation Breakout",
+    "monitoring_status": "Pullback Entry near 20-EMA (\u20b92,050 - \u20b92,120)",
+    "entry_trigger": 2140.0,
+    "target_3m": 2280.0,
+    "target_1y": 2600.0,
+    "stop_loss": 2040.0,
+    "risk_reward": "1:2.7",
+    "cio_conviction": 8.2,
+    "institutional_thesis": "Industry-leading organic order intake across Travel, Transportation, and Insurance verticals. Strategic acquisition of Cigniti Technologies expanding market share in digital engineering, AI testing, and US enterprise clients. Strong multi-year execution with sustainable 18%+ operating margins.",
+    "catalysts": [
+      "Cigniti acquisition revenue synergies realization",
+      "Airline and airport digital modernization deals",
+      "BFSI generative AI testing contracts scale"
+    ],
+    "cmp": 2309.0,
+    "day_change_pct": -0.9,
+    "baseline_conviction": 7.4,
     "conviction_source": "Live Auto-Synced"
   },
   {
@@ -368,29 +391,6 @@
     "dist_from_52w_high": 17.1,
     "baseline_conviction": 9.1,
     "conviction_source": "Core Curated"
-  },
-  {
-    "symbol": "COFORGE",
-    "name": "Coforge Ltd.",
-    "sector": "Information Technology / Travel & BFSI Cloud",
-    "setup_type": "High-Growth Cloud & AI Transformation Breakout",
-    "monitoring_status": "Pullback Entry near 20-EMA (\u20b92,050 - \u20b92,120)",
-    "entry_trigger": 2140.0,
-    "target_3m": 2280.0,
-    "target_1y": 2600.0,
-    "stop_loss": 2040.0,
-    "risk_reward": "1:2.7",
-    "cio_conviction": 8.1,
-    "institutional_thesis": "Industry-leading organic order intake across Travel, Transportation, and Insurance verticals. Strategic acquisition of Cigniti Technologies expanding market share in digital engineering, AI testing, and US enterprise clients. Strong multi-year execution with sustainable 18%+ operating margins.",
-    "catalysts": [
-      "Cigniti acquisition revenue synergies realization",
-      "Airline and airport digital modernization deals",
-      "BFSI generative AI testing contracts scale"
-    ],
-    "cmp": 2309.0,
-    "day_change_pct": -0.9,
-    "baseline_conviction": 7.4,
-    "conviction_source": "Live Auto-Synced"
   },
   {
     "symbol": "PERSISTENT",
@@ -436,7 +436,7 @@
     "cmp": 1403.6,
     "day_change_pct": -0.9,
     "baseline_conviction": 6.6,
-    "conviction_source": "Live Auto-Synced"
+    "conviction_source": "Core Curated"
   },
   {
     "symbol": "KFINTECH",
@@ -457,7 +457,7 @@
       "Alternative Investment Fund (AIF) administration fees growth"
     ],
     "cmp": 1004.0,
-    "day_change_pct": -1.08,
+    "day_change_pct": 1.96,
     "baseline_conviction": 7.2,
     "conviction_source": "Live Auto-Synced"
   },
@@ -472,7 +472,7 @@
     "target_1y": 1080.0,
     "stop_loss": 840.0,
     "risk_reward": "1:2.8",
-    "cio_conviction": 7.1,
+    "cio_conviction": 7.2,
     "institutional_thesis": "India's premier Tier-1 electric vehicle drivetrain and traction motor supplier to global automotive OEMs. EV order book contribution exceeding 30% with strong expansion into commercial EV and hybrid platforms. High export revenue share with industry-leading EBITDA margins (>26%).",
     "catalysts": [
       "Global OEM electric passenger vehicle production ramp-up",

@@ -7,25 +7,25 @@
   "inflection_score": 6.6,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "18592",
-    "current_price": "1834",
-    "stock_pe": "58.8",
+    "market_cap_cr": "19115",
+    "current_price": "1886",
+    "stock_pe": "60.5",
     "book_value": "322",
     "dividend_yield_pct": "0.19",
     "roce_pct": "12.5",
     "roe_pct": "9.8",
     "debt_to_equity": "0.13",
     "face_value": "5",
-    "pb_ratio": "5.70",
-    "market_cap_num": 18592.0,
-    "current_price_num": 1834.0,
-    "pe_num": 58.8,
+    "pb_ratio": "5.86",
+    "market_cap_num": 19115.0,
+    "current_price_num": 1886.0,
+    "pe_num": 60.5,
     "book_value_num": 322.0,
     "roce_num": 12.5,
     "roe_num": 9.8,
-    "pb_num": 5.7,
-    "peg_ratio": "3.09",
-    "peg_num": 3.09
+    "pb_num": 5.86,
+    "peg_ratio": "3.18",
+    "peg_num": 3.18
   },
   "ranges": {
     "sales_cagr_3y": 19.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": -13.0,
     "roe_3y": 13.0,
     "roe_5y": 14.0,
-    "price_cagr_3y": 8.0,
+    "price_cagr_3y": 9.0,
     "price_cagr_5y": 15.0
   },
   "inflection": {
@@ -90,7 +90,7 @@
   "red_flags": [
     "High Non-Core Other Income (37% of PAT)",
     "Working Capital Stretch (Debtor Days +27d)",
-    "Expensive Valuation vs Growth (PEG: 3.09x)",
+    "Expensive Valuation vs Growth (PEG: 3.18x)",
     "Company has a low return on equity of 13.3% over last 3 years."
   ]
 }

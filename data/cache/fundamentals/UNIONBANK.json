@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 7.6,
   "metrics": {
-    "market_cap_cr": "157634",
-    "current_price": "206",
-    "stock_pe": "7.17",
+    "market_cap_cr": "148939",
+    "current_price": "195",
+    "stock_pe": "6.77",
     "book_value": "189",
-    "dividend_yield_pct": "2.42",
+    "dividend_yield_pct": "2.56",
     "roce_pct": "6.3",
     "roe_pct": "15.7",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "1.09",
-    "market_cap_num": 157634.0,
-    "current_price_num": 206.0,
-    "pe_num": 7.17,
+    "pb_ratio": "1.03",
+    "market_cap_num": 148939.0,
+    "current_price_num": 195.0,
+    "pe_num": 6.77,
     "book_value_num": 189.0,
     "roce_num": 6.3,
     "roe_num": 15.7,
-    "pb_num": 1.09,
+    "pb_num": 1.03,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 19.0,
     "roe_3y": 16.0,
     "roe_5y": 14.0,
-    "price_cagr_3y": 20.0,
-    "price_cagr_5y": 37.0
+    "price_cagr_3y": 18.0,
+    "price_cagr_5y": 34.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 8.3,
@@ -86,8 +86,8 @@
     "Sharp Margin Inflection (OPM +800 bps YoY)",
     "Accelerating Multi-Quarter YoY Earnings Growth",
     "Multi-Year Profit Compounding (3Y CAGR: +32%)",
-    "Attractive Financial P/B (1.09x on 15.7% ROE)",
-    "Stock is trading at 1.09 times its book value"
+    "Attractive Financial P/B (1.03x on 15.7% ROE)",
+    "Stock is trading at 1.03 times its book value"
   ],
   "red_flags": [
     "High Non-Core Other Income (111% of PAT)",

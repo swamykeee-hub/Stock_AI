@@ -7,24 +7,24 @@
   "inflection_score": 4.3,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "15902",
-    "current_price": "223",
-    "stock_pe": "23.8",
+    "market_cap_cr": "15411",
+    "current_price": "216",
+    "stock_pe": "23.1",
     "book_value": "\u20b9",
-    "dividend_yield_pct": "0.94",
+    "dividend_yield_pct": "0.97",
     "roce_pct": "%",
     "roe_pct": "32.7",
     "debt_to_equity": "0.00",
     "face_value": "2",
     "pb_ratio": "N/A",
-    "market_cap_num": 15902.0,
-    "current_price_num": 223.0,
-    "pe_num": 23.8,
+    "market_cap_num": 15411.0,
+    "current_price_num": 216.0,
+    "pe_num": 23.1,
     "book_value_num": null,
     "roce_num": null,
     "roe_num": 32.7,
-    "peg_ratio": "0.72",
-    "peg_num": 0.72
+    "peg_ratio": "0.70",
+    "peg_num": 0.7
   },
   "ranges": {
     "sales_cagr_3y": null,
@@ -86,7 +86,7 @@
     "Superior ROE: 32.7%",
     "Fortress Balance Sheet (D/E: 0.00x)",
     "Cash Generative Profits (CFO/EBITDA: 102%)",
-    "Deep GARP Value (PEG: 0.72x)",
+    "Deep GARP Value (PEG: 0.70x)",
     "Company is almost debt free."
   ],
   "red_flags": [

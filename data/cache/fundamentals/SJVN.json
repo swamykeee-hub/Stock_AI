@@ -7,25 +7,25 @@
   "inflection_score": 9.2,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "21040",
-    "current_price": "53.5",
-    "stock_pe": "21.3",
+    "market_cap_cr": "20903",
+    "current_price": "53.2",
+    "stock_pe": "21.1",
     "book_value": "38.1",
-    "dividend_yield_pct": "2.8",
+    "dividend_yield_pct": "2.82",
     "roce_pct": "5.73",
     "roe_pct": "4.58",
     "debt_to_equity": "2.25",
     "face_value": "10",
     "pb_ratio": "1.40",
-    "market_cap_num": 21040.0,
-    "current_price_num": 53.5,
-    "pe_num": 21.3,
+    "market_cap_num": 20903.0,
+    "current_price_num": 53.2,
+    "pe_num": 21.1,
     "book_value_num": 38.1,
     "roce_num": 5.73,
     "roe_num": 4.58,
     "pb_num": 1.4,
-    "peg_ratio": "0.33",
-    "peg_num": 0.33
+    "peg_ratio": "0.32",
+    "peg_num": 0.32
   },
   "ranges": {
     "sales_cagr_3y": 16.0,
@@ -37,7 +37,7 @@
     "roe_3y": 5.0,
     "roe_5y": 7.0,
     "price_cagr_3y": -16.0,
-    "price_cagr_5y": 14.0
+    "price_cagr_5y": 13.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 117.0,
@@ -88,7 +88,7 @@
     "Explosive Quarterly PAT Surge (+113.6% YoY)",
     "Expanding ROCE Efficiency (+1.0% YoY)",
     "Capex Capacity Runway Active (CWIP: \u20b915,911 Cr)",
-    "Deep GARP Value (PEG: 0.33x)"
+    "Deep GARP Value (PEG: 0.32x)"
   ],
   "red_flags": [
     "Sub-par ROCE (5.7%)",

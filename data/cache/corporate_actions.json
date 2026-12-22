@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21 18:05:33",
+  "timestamp": "2026-12-22 08:51:59",
   "dividends": [
     {
       "stock_name": "GAIL",
@@ -17,27 +17,29 @@
       "event_type": "Dividend - Final",
       "ex_date": "23/12/2026",
       "dividend_amount": "\u20b91.60",
-      "cmp": "\u20b9238.00",
-      "estimated_yield": "0.67%",
+      "cmp": "\u20b9236.10",
+      "estimated_yield": "0.68%",
       "announcement_date": "12/08/2026"
+    },
+    {
+      "stock_name": "Exim Routes",
+      "symbol": "ERL",
+      "event_type": "Dividend - Interim",
+      "ex_date": "24/12/2026",
+      "dividend_amount": "\u20b90.27",
+      "cmp": "\u20b979.00",
+      "estimated_yield": "0.34%",
+      "announcement_date": "18/12/2026"
     }
   ],
   "earnings": [
     {
-      "date": "21 Dec",
-      "stock_name": "Travelstack Tech",
-      "symbol": "TTL05",
+      "date": "22 Dec",
+      "stock_name": "Sabar Flex India",
+      "symbol": "SFI06",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9168.19",
-      "market_cap": "\u20b92648.11 Cr"
-    },
-    {
-      "date": "21 Dec",
-      "stock_name": "Nirman Agri Genetics",
-      "symbol": "NAG",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b923.10",
-      "market_cap": "\u20b918.5 Cr"
+      "ltp": "\u20b97.20",
+      "market_cap": "\u20b913.84 Cr"
     }
   ],
   "splits_and_actions": [

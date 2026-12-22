@@ -7,25 +7,25 @@
   "inflection_score": 7.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "13207",
-    "current_price": "291",
-    "stock_pe": "43",
+    "market_cap_cr": "13050",
+    "current_price": "288",
+    "stock_pe": "42.4",
     "book_value": "39.1",
     "dividend_yield_pct": "0.31",
     "roce_pct": "25.6",
     "roe_pct": "19.8",
     "debt_to_equity": "0.01",
     "face_value": "1",
-    "pb_ratio": "7.44",
-    "market_cap_num": 13207.0,
-    "current_price_num": 291.0,
-    "pe_num": 43.0,
+    "pb_ratio": "7.37",
+    "market_cap_num": 13050.0,
+    "current_price_num": 288.0,
+    "pe_num": 42.4,
     "book_value_num": 39.1,
     "roce_num": 25.6,
     "roe_num": 19.8,
-    "pb_num": 7.44,
-    "peg_ratio": "1.00",
-    "peg_num": 1.0
+    "pb_num": 7.37,
+    "peg_ratio": "0.99",
+    "peg_num": 0.99
   },
   "ranges": {
     "sales_cagr_3y": 27.0,
@@ -93,7 +93,7 @@
   "red_flags": [
     "High Non-Core Other Income (34% of PAT)",
     "Operating Margin Compression (-500 bps YoY)",
-    "Stock is trading at 7.45 times its book value",
+    "Stock is trading at 7.36 times its book value",
     "Earnings include an other income of Rs.118 Cr."
   ]
 }

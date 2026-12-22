@@ -7,25 +7,25 @@
   "inflection_score": 7.3,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "38206",
-    "current_price": "3008",
-    "stock_pe": "33.8",
+    "market_cap_cr": "37727",
+    "current_price": "2970",
+    "stock_pe": "33.4",
     "book_value": "503",
-    "dividend_yield_pct": "1.2",
+    "dividend_yield_pct": "1.21",
     "roce_pct": "20.7",
     "roe_pct": "15.8",
     "debt_to_equity": "0.01",
     "face_value": "2",
-    "pb_ratio": "5.98",
-    "market_cap_num": 38206.0,
-    "current_price_num": 3008.0,
-    "pe_num": 33.8,
+    "pb_ratio": "5.90",
+    "market_cap_num": 37727.0,
+    "current_price_num": 2970.0,
+    "pe_num": 33.4,
     "book_value_num": 503.0,
     "roce_num": 20.7,
     "roe_num": 15.8,
-    "pb_num": 5.98,
-    "peg_ratio": "1.02",
-    "peg_num": 1.02
+    "pb_num": 5.9,
+    "peg_ratio": "1.01",
+    "peg_num": 1.01
   },
   "ranges": {
     "sales_cagr_3y": 7.0,
@@ -88,7 +88,7 @@
     "Fortress Balance Sheet (D/E: 0.01x)",
     "Cash Generative Profits (CFO/EBITDA: 95%)",
     "Explosive Quarterly PAT Surge (+58.8% YoY)",
-    "Reasonable GARP Multiple (PEG: 1.02x)"
+    "Reasonable GARP Multiple (PEG: 1.01x)"
   ],
   "red_flags": [
     "Standard market & execution risks apply"

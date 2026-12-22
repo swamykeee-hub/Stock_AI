@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "64977",
-    "current_price": "418",
-    "stock_pe": "53.9",
+    "market_cap_cr": "63454",
+    "current_price": "408",
+    "stock_pe": "52.7",
     "book_value": "279",
     "dividend_yield_pct": "0.24",
     "roce_pct": "5.81",
     "roe_pct": "5.43",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "1.50",
-    "market_cap_num": 64977.0,
-    "current_price_num": 418.0,
-    "pe_num": 53.9,
+    "pb_ratio": "1.46",
+    "market_cap_num": 63454.0,
+    "current_price_num": 408.0,
+    "pe_num": 52.7,
     "book_value_num": 279.0,
     "roce_num": 5.81,
     "roe_num": 5.43,
-    "pb_num": 1.5,
+    "pb_num": 1.46,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 123.0,
     "roe_3y": 6.0,
     "roe_5y": 5.0,
-    "price_cagr_3y": 15.0,
-    "price_cagr_5y": 20.0
+    "price_cagr_3y": 14.0,
+    "price_cagr_5y": 18.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 23.2,

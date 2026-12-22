@@ -7,24 +7,24 @@
   "inflection_score": 6.1,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "10176",
-    "current_price": "345",
-    "stock_pe": "65",
+    "market_cap_cr": "10021",
+    "current_price": "339",
+    "stock_pe": "64",
     "book_value": "\u20b9",
-    "dividend_yield_pct": "0.58",
+    "dividend_yield_pct": "0.59",
     "roce_pct": "17",
     "roe_pct": "16",
     "debt_to_equity": "N/A",
     "face_value": "1",
     "pb_ratio": "N/A",
-    "market_cap_num": 10176.0,
-    "current_price_num": 345.0,
-    "pe_num": 65.0,
+    "market_cap_num": 10021.0,
+    "current_price_num": 339.0,
+    "pe_num": 64.0,
     "book_value_num": null,
     "roce_num": 17.0,
     "roe_num": 16.0,
-    "peg_ratio": "1.00",
-    "peg_num": 1.0
+    "peg_ratio": "0.98",
+    "peg_num": 0.98
   },
   "ranges": {
     "sales_cagr_3y": 105.0,
@@ -85,7 +85,7 @@
   "strengths": [
     "Strong Capital Return (ROCE: 17.0%)",
     "Multi-Year Profit Compounding (3Y CAGR: +125%)",
-    "Deep GARP Value (PEG: 1.00x)"
+    "Deep GARP Value (PEG: 0.98x)"
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -7.38x)",

@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 7.6,
   "metrics": {
-    "market_cap_cr": "72301",
-    "current_price": "94",
-    "stock_pe": "9.03",
+    "market_cap_cr": "67563",
+    "current_price": "87.8",
+    "stock_pe": "8.44",
     "book_value": "48.6",
-    "dividend_yield_pct": "2.34",
+    "dividend_yield_pct": "2.5",
     "roce_pct": "6.03",
     "roe_pct": "22.6",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "1.93",
-    "market_cap_num": 72301.0,
-    "current_price_num": 94.0,
-    "pe_num": 9.03,
+    "pb_ratio": "1.81",
+    "market_cap_num": 67563.0,
+    "current_price_num": 87.8,
+    "pe_num": 8.44,
     "book_value_num": 48.6,
     "roce_num": 6.03,
     "roe_num": 22.6,
-    "pb_num": 1.93,
+    "pb_num": 1.81,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 31.0,
     "roe_3y": 23.0,
     "roe_5y": 20.0,
-    "price_cagr_3y": 27.0,
-    "price_cagr_5y": 37.0
+    "price_cagr_3y": 24.0,
+    "price_cagr_5y": 35.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 20.7,
@@ -87,7 +87,7 @@
     "Sharp Margin Inflection (OPM +400 bps YoY)",
     "Multi-Year Profit Compounding (3Y CAGR: +39%)",
     "Smart Money Accumulation (FII+DII +7.8% over 4Q)",
-    "Attractive Financial P/B (1.93x on 22.6% ROE)"
+    "Attractive Financial P/B (1.81x on 22.6% ROE)"
   ],
   "red_flags": [
     "High Non-Core Other Income (50% of PAT)",

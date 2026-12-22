@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 7.6,
   "metrics": {
-    "market_cap_cr": "209196",
-    "current_price": "889",
-    "stock_pe": "16.5",
+    "market_cap_cr": "207996",
+    "current_price": "884",
+    "stock_pe": "16.4",
     "book_value": "474",
-    "dividend_yield_pct": "1.21",
+    "dividend_yield_pct": "1.22",
     "roce_pct": "11.5",
     "roe_pct": "16.4",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "1.88",
-    "market_cap_num": 209196.0,
-    "current_price_num": 889.0,
-    "pe_num": 16.5,
+    "pb_ratio": "1.86",
+    "market_cap_num": 207996.0,
+    "current_price_num": 884.0,
+    "pe_num": 16.4,
     "book_value_num": 474.0,
     "roce_num": 11.5,
     "roe_num": 16.4,
-    "pb_num": 1.88,
+    "pb_num": 1.86,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -36,7 +36,7 @@
     "roe_3y": 16.0,
     "roe_5y": 16.0,
     "price_cagr_3y": 29.0,
-    "price_cagr_5y": 31.0
+    "price_cagr_5y": 30.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 15.8,
@@ -87,7 +87,7 @@
     "Sharp Margin Inflection (OPM +900 bps YoY)",
     "Explosive Quarterly PAT Surge (+59.2% YoY)",
     "Smart Money Accumulation (FII+DII +6.4% over 4Q)",
-    "Attractive Financial P/B (1.88x on 16.4% ROE)"
+    "Attractive Financial P/B (1.86x on 16.4% ROE)"
   ],
   "red_flags": [
     "Company has low interest coverage ratio.",
