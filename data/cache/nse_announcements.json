@@ -1,4 +1,36 @@
 {
+  "DABUR": [
+    {
+      "title": "[NSE Filing: Trading Window] Dabur India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulat",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "23-Dec-2026 09:47:39",
+      "link": "https://nsearchives.nseindia.in/corporate/DABURA_23122026094705_TW.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "LMW": [
+    {
+      "title": "[NSE Filing: Trading Window] LMW Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 20",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "23-Dec-2026 09:14:58",
+      "link": "https://nsearchives.nseindia.in/corporate/LAXMIMACH_23122026091426_Closureoftradingwindow.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
   "PRISMOYO": [
     {
       "title": "[NSE Filing: Updates] Oravel Stays Limited has informed the Exchange regarding 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Req",
@@ -280,38 +312,6 @@
       "catalyst_type": "Governance / Regulatory",
       "is_strict_governance": true,
       "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "NETWORK18": [
-    {
-      "title": "[NSE Filing: Sale or disposal] Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015   sale of 100% stake in Web18",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "22-Dec-2026 21:40:05",
-      "link": "https://nsearchives.nseindia.in/corporate/Shambhu_22122026213155_Network18_Sale_of_stake_in_Web18.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "RELIANCE": [
-    {
-      "title": "[NSE Filing: Credit Rating] Reliance Industries Limited has informed the Exchange about Credit Rating",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "22-Dec-2026 21:35:01",
-      "link": "https://nsearchives.nseindia.in/corporate/Bparekh_22122026213401_RIL_SELetter_22122026.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
       "is_exchange_filing": true
     }
   ]
