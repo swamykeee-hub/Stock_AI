@@ -7,23 +7,23 @@
   "inflection_score": 3.6,
   "valuation_score": 7.6,
   "metrics": {
-    "market_cap_cr": "31463",
-    "current_price": "112",
-    "stock_pe": "16",
+    "market_cap_cr": "32138",
+    "current_price": "114",
+    "stock_pe": "16.3",
     "book_value": "51",
-    "dividend_yield_pct": "1.21",
+    "dividend_yield_pct": "1.18",
     "roce_pct": "8.69",
     "roe_pct": "15.6",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "2.20",
-    "market_cap_num": 31463.0,
-    "current_price_num": 112.0,
-    "pe_num": 16.0,
+    "pb_ratio": "2.24",
+    "market_cap_num": 32138.0,
+    "current_price_num": 114.0,
+    "pe_num": 16.3,
     "book_value_num": 51.0,
     "roce_num": 8.69,
     "roe_num": 15.6,
-    "pb_num": 2.2,
+    "pb_num": 2.24,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 14.0,
     "roe_3y": 16.0,
     "roe_5y": null,
-    "price_cagr_3y": 1.0,
+    "price_cagr_3y": 0.0,
     "price_cagr_5y": null
   },
   "inflection": {
@@ -83,7 +83,7 @@
     "public_4q_delta_pct": -0.61
   },
   "strengths": [
-    "Attractive Financial P/B (2.20x on 15.6% ROE)"
+    "Attractive Financial P/B (2.24x on 15.6% ROE)"
   ],
   "red_flags": [
     "Operating Margin Compression (-400 bps YoY)",

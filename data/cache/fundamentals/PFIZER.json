@@ -7,25 +7,25 @@
   "inflection_score": 5.2,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "16949",
-    "current_price": "3705",
-    "stock_pe": "111",
+    "market_cap_cr": "16757",
+    "current_price": "3663",
+    "stock_pe": "109",
     "book_value": "302",
-    "dividend_yield_pct": "2.02",
+    "dividend_yield_pct": "2.05",
     "roce_pct": "27.2",
     "roe_pct": "19.8",
     "debt_to_equity": "0.00",
     "face_value": "10",
-    "pb_ratio": "12.27",
-    "market_cap_num": 16949.0,
-    "current_price_num": 3705.0,
-    "pe_num": 111.0,
+    "pb_ratio": "12.13",
+    "market_cap_num": 16757.0,
+    "current_price_num": 3663.0,
+    "pe_num": 109.0,
     "book_value_num": 302.0,
     "roce_num": 27.2,
     "roe_num": 19.8,
-    "pb_num": 12.27,
-    "peg_ratio": "18.50",
-    "peg_num": 18.5
+    "pb_num": 12.13,
+    "peg_ratio": "18.17",
+    "peg_num": 18.17
   },
   "ranges": {
     "sales_cagr_3y": null,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 6.0,
     "roe_3y": 24.0,
     "roe_5y": null,
-    "price_cagr_3y": -4.0,
+    "price_cagr_3y": -5.0,
     "price_cagr_5y": -6.0
   },
   "inflection": {
@@ -92,8 +92,8 @@
   ],
   "red_flags": [
     "High Non-Core Other Income (171% of PAT)",
-    "Expensive Valuation vs Growth (PEG: 18.50x)",
-    "Stock is trading at 12.3 times its book value",
+    "Expensive Valuation vs Growth (PEG: 18.17x)",
+    "Stock is trading at 12.1 times its book value",
     "Earnings include an other income of Rs.512 Cr."
   ]
 }

@@ -7,25 +7,25 @@
   "inflection_score": 8.1,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "22373",
-    "current_price": "1310",
-    "stock_pe": "19.3",
+    "market_cap_cr": "22237",
+    "current_price": "1302",
+    "stock_pe": "19.2",
     "book_value": "497",
     "dividend_yield_pct": "0.84",
     "roce_pct": "18.3",
     "roe_pct": "13.7",
     "debt_to_equity": "0.35",
     "face_value": "2",
-    "pb_ratio": "2.64",
-    "market_cap_num": 22373.0,
-    "current_price_num": 1310.0,
-    "pe_num": 19.3,
+    "pb_ratio": "2.62",
+    "market_cap_num": 22237.0,
+    "current_price_num": 1302.0,
+    "pe_num": 19.2,
     "book_value_num": 497.0,
     "roce_num": 18.3,
     "roe_num": 13.7,
-    "pb_num": 2.64,
-    "peg_ratio": "0.54",
-    "peg_num": 0.54
+    "pb_num": 2.62,
+    "peg_ratio": "0.53",
+    "peg_num": 0.53
   },
   "ranges": {
     "sales_cagr_3y": 18.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 41.0,
     "roe_3y": 12.0,
     "roe_5y": 11.0,
-    "price_cagr_3y": 28.0,
+    "price_cagr_3y": 27.0,
     "price_cagr_5y": 29.0
   },
   "inflection": {
@@ -88,7 +88,7 @@
     "Cash Generative Profits (CFO/EBITDA: 79%)",
     "Multi-Year Profit Compounding (3Y CAGR: +36%)",
     "Expanding ROCE Efficiency (+2.0% YoY)",
-    "Deep GARP Value (PEG: 0.54x)"
+    "Deep GARP Value (PEG: 0.53x)"
   ],
   "red_flags": [
     "Company has a low return on equity of 11.5% over last 3 years.",

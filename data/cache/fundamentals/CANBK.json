@@ -7,17 +7,17 @@
   "inflection_score": 7.4,
   "valuation_score": 7.6,
   "metrics": {
-    "market_cap_cr": "112657",
+    "market_cap_cr": "112476",
     "current_price": "124",
     "stock_pe": "5.52",
     "book_value": "141",
-    "dividend_yield_pct": "3.38",
+    "dividend_yield_pct": "3.39",
     "roce_pct": "6.52",
     "roe_pct": "16.1",
     "debt_to_equity": "N/A",
     "face_value": "2",
     "pb_ratio": "0.88",
-    "market_cap_num": 112657.0,
+    "market_cap_num": 112476.0,
     "current_price_num": 124.0,
     "pe_num": 5.52,
     "book_value_num": 141.0,
@@ -36,7 +36,7 @@
     "roe_3y": 17.0,
     "roe_5y": 16.0,
     "price_cagr_3y": 13.0,
-    "price_cagr_5y": 25.0
+    "price_cagr_5y": 26.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 9.6,
@@ -87,7 +87,7 @@
     "Sharp Margin Inflection (OPM +1400 bps YoY)",
     "Attractive Financial P/B (0.88x on 16.1% ROE)",
     "Stock is trading at 0.88 times its book value",
-    "Stock is providing a good dividend yield of 3.38%."
+    "Stock is providing a good dividend yield of 3.39%."
   ],
   "red_flags": [
     "High Non-Core Other Income (136% of PAT)",

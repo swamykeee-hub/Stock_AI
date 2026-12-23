@@ -7,8 +7,8 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "22451",
-    "current_price": "7299",
+    "market_cap_cr": "22499",
+    "current_price": "7314",
     "stock_pe": "165",
     "book_value": "267",
     "dividend_yield_pct": "0",
@@ -16,14 +16,14 @@
     "roe_pct": "12.4",
     "debt_to_equity": "0.46",
     "face_value": "10",
-    "pb_ratio": "27.34",
-    "market_cap_num": 22451.0,
-    "current_price_num": 7299.0,
+    "pb_ratio": "27.39",
+    "market_cap_num": 22499.0,
+    "current_price_num": 7314.0,
     "pe_num": 165.0,
     "book_value_num": 267.0,
     "roce_num": 15.1,
     "roe_num": 12.4,
-    "pb_num": 27.34,
+    "pb_num": 27.39,
     "peg_ratio": "2.54",
     "peg_num": 2.54
   },
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 130.0,
     "roe_3y": 10.0,
     "roe_5y": 11.0,
-    "price_cagr_3y": 48.0,
-    "price_cagr_5y": 26.0
+    "price_cagr_3y": 49.0,
+    "price_cagr_5y": 27.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 130.0,
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "Working Capital Stretch (Debtor Days +27d)",
-    "Stock is trading at 27.3 times its book value",
+    "Stock is trading at 27.4 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Company has a low return on equity of 9.52% over last 3 years."
   ]
