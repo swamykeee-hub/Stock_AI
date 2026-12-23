@@ -7,7 +7,7 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "10046",
+    "market_cap_cr": "10047",
     "current_price": "797",
     "stock_pe": "66.2",
     "book_value": "135",
@@ -17,7 +17,7 @@
     "debt_to_equity": "0.03",
     "face_value": "1",
     "pb_ratio": "5.90",
-    "market_cap_num": 10046.0,
+    "market_cap_num": 10047.0,
     "current_price_num": 797.0,
     "pe_num": 66.2,
     "book_value_num": 135.0,
@@ -37,7 +37,7 @@
     "roe_3y": 8.0,
     "roe_5y": null,
     "price_cagr_3y": 23.0,
-    "price_cagr_5y": 122.0
+    "price_cagr_5y": 118.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": -8.0,
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "High Non-Core Other Income (62% of PAT)",
-    "Stock is trading at 5.87 times its book value",
+    "Stock is trading at 5.90 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Company has a low return on equity of 7.57% over last 3 years."
   ]

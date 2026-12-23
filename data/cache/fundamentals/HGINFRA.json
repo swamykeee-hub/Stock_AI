@@ -7,23 +7,23 @@
   "inflection_score": 9.2,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "2351",
-    "current_price": "361",
-    "stock_pe": "8.2",
+    "market_cap_cr": "2331",
+    "current_price": "358",
+    "stock_pe": "8.13",
     "book_value": "504",
-    "dividend_yield_pct": "0.55",
+    "dividend_yield_pct": "0.56",
     "roce_pct": "11.3",
     "roe_pct": "9.61",
     "debt_to_equity": "1.52",
     "face_value": "10",
-    "pb_ratio": "0.72",
-    "market_cap_num": 2351.0,
-    "current_price_num": 361.0,
-    "pe_num": 8.2,
+    "pb_ratio": "0.71",
+    "market_cap_num": 2331.0,
+    "current_price_num": 358.0,
+    "pe_num": 8.13,
     "book_value_num": 504.0,
     "roce_num": 11.3,
     "roe_num": 9.61,
-    "pb_num": 0.72,
+    "pb_num": 0.71,
     "peg_ratio": "0.15",
     "peg_num": 0.15
   },
@@ -37,7 +37,7 @@
     "roe_3y": 16.0,
     "roe_5y": 20.0,
     "price_cagr_3y": -24.0,
-    "price_cagr_5y": -9.0
+    "price_cagr_5y": -10.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 8.0,
@@ -88,7 +88,7 @@
     "Explosive Quarterly PAT Surge (+53.8% YoY)",
     "Capex Capacity Runway Active (CWIP: \u20b9440 Cr)",
     "Deep GARP Value (PEG: 0.15x)",
-    "Stock is trading at 0.72 times its book value"
+    "Stock is trading at 0.71 times its book value"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 1.52x)",

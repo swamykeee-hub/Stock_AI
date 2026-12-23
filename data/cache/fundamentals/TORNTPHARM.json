@@ -7,25 +7,25 @@
   "inflection_score": 7.3,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "194920",
-    "current_price": "5124",
-    "stock_pe": "89.8",
+    "market_cap_cr": "194178",
+    "current_price": "5105",
+    "stock_pe": "89.4",
     "book_value": "483",
     "dividend_yield_pct": "0.74",
     "roce_pct": "15.2",
     "roe_pct": "27.4",
     "debt_to_equity": "0.77",
     "face_value": "5",
-    "pb_ratio": "10.61",
-    "market_cap_num": 194920.0,
-    "current_price_num": 5124.0,
-    "pe_num": 89.8,
+    "pb_ratio": "10.57",
+    "market_cap_num": 194178.0,
+    "current_price_num": 5105.0,
+    "pe_num": 89.4,
     "book_value_num": 483.0,
     "roce_num": 15.2,
     "roe_num": 27.4,
-    "pb_num": 10.61,
-    "peg_ratio": "4.08",
-    "peg_num": 4.08
+    "pb_num": 10.57,
+    "peg_ratio": "4.06",
+    "peg_num": 4.06
   },
   "ranges": {
     "sales_cagr_3y": 13.0,
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 0.77x)",
-    "Expensive Valuation vs Growth (PEG: 4.08x)",
+    "Expensive Valuation vs Growth (PEG: 4.06x)",
     "Stock is trading at 10.6 times its book value",
     "Promoter holding has decreased over last quarter: -7.53%"
   ]

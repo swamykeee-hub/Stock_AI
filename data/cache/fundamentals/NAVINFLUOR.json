@@ -2,30 +2,30 @@
   "schema_version": 4,
   "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 8.9,
+  "score": 9.1,
   "quality_score": 8.9,
   "inflection_score": 10.0,
-  "valuation_score": 6.8,
+  "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "60250",
-    "current_price": "11736",
-    "stock_pe": "65.8",
+    "market_cap_cr": "59737",
+    "current_price": "11636",
+    "stock_pe": "65.2",
     "book_value": "870",
     "dividend_yield_pct": "0.13",
     "roce_pct": "21",
     "roe_pct": "19.8",
     "debt_to_equity": "0.28",
     "face_value": "2",
-    "pb_ratio": "13.49",
-    "market_cap_num": 60250.0,
-    "current_price_num": 11736.0,
-    "pe_num": 65.8,
+    "pb_ratio": "13.37",
+    "market_cap_num": 59737.0,
+    "current_price_num": 11636.0,
+    "pe_num": 65.2,
     "book_value_num": 870.0,
     "roce_num": 21.0,
     "roe_num": 19.8,
-    "pb_num": 13.49,
-    "peg_ratio": "1.01",
-    "peg_num": 1.01
+    "pb_num": 13.37,
+    "peg_ratio": "1.00",
+    "peg_num": 1.0
   },
   "ranges": {
     "sales_cagr_3y": 17.0,
@@ -91,6 +91,6 @@
     "Multi-Year Profit Compounding (3Y CAGR: +21%)"
   ],
   "red_flags": [
-    "Stock is trading at 13.5 times its book value"
+    "Stock is trading at 13.4 times its book value"
   ]
 }

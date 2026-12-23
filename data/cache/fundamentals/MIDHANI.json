@@ -7,25 +7,25 @@
   "inflection_score": 7.9,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "7532",
-    "current_price": "402",
-    "stock_pe": "50.5",
+    "market_cap_cr": "7438",
+    "current_price": "397",
+    "stock_pe": "49.8",
     "book_value": "84.1",
     "dividend_yield_pct": "0.21",
     "roce_pct": "11.4",
     "roe_pct": "8.88",
     "debt_to_equity": "0.19",
     "face_value": "10",
-    "pb_ratio": "4.78",
-    "market_cap_num": 7532.0,
-    "current_price_num": 402.0,
-    "pe_num": 50.5,
+    "pb_ratio": "4.72",
+    "market_cap_num": 7438.0,
+    "current_price_num": 397.0,
+    "pe_num": 49.8,
     "book_value_num": 84.1,
     "roce_num": 11.4,
     "roe_num": 8.88,
-    "pb_num": 4.78,
-    "peg_ratio": "0.78",
-    "peg_num": 0.78
+    "pb_num": 4.72,
+    "peg_ratio": "0.77",
+    "peg_num": 0.77
   },
   "ranges": {
     "sales_cagr_3y": 12.0,
@@ -37,7 +37,7 @@
     "roe_3y": 8.0,
     "roe_5y": 10.0,
     "price_cagr_3y": 0.0,
-    "price_cagr_5y": 18.0
+    "price_cagr_5y": 17.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 41.0,
@@ -87,12 +87,12 @@
     "Fortress Balance Sheet (D/E: 0.19x)",
     "Cash Generative Profits (CFO/EBITDA: 84%)",
     "Explosive Quarterly PAT Surge (+115.4% YoY)",
-    "Deep GARP Value (PEG: 0.78x)",
+    "Deep GARP Value (PEG: 0.77x)",
     "Company is expected to give good quarter"
   ],
   "red_flags": [
     "Working Capital Stretch (Debtor Days +28d)",
-    "Stock is trading at 4.78 times its book value",
+    "Stock is trading at 4.72 times its book value",
     "The company has delivered a poor sales growth of 8.25% over past five years.",
     "Company has a low return on equity of 8.02% over last 3 years."
   ]

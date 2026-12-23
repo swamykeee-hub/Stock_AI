@@ -7,23 +7,23 @@
   "inflection_score": 9.8,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "285246",
-    "current_price": "10380",
-    "stock_pe": "21.8",
+    "market_cap_cr": "284669",
+    "current_price": "10359",
+    "stock_pe": "21.7",
     "book_value": "1332",
     "dividend_yield_pct": "1.45",
     "roce_pct": "28.2",
     "roe_pct": "29.2",
     "debt_to_equity": "0.72",
     "face_value": "10",
-    "pb_ratio": "7.79",
-    "market_cap_num": 285246.0,
-    "current_price_num": 10380.0,
-    "pe_num": 21.8,
+    "pb_ratio": "7.78",
+    "market_cap_num": 284669.0,
+    "current_price_num": 10359.0,
+    "pe_num": 21.7,
     "book_value_num": 1332.0,
     "roce_num": 28.2,
     "roe_num": 29.2,
-    "pb_num": 7.79,
+    "pb_num": 7.78,
     "peg_ratio": "0.38",
     "peg_num": 0.38
   },
@@ -92,6 +92,6 @@
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: 0.30x)",
-    "Stock is trading at 7.79 times its book value"
+    "Stock is trading at 7.78 times its book value"
   ]
 }

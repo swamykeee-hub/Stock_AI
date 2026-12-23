@@ -7,8 +7,8 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "15524",
-    "current_price": "418",
+    "market_cap_cr": "15596",
+    "current_price": "420",
     "stock_pe": "112",
     "book_value": "40.9",
     "dividend_yield_pct": "0.06",
@@ -16,14 +16,14 @@
     "roe_pct": "11.8",
     "debt_to_equity": "0.44",
     "face_value": "1",
-    "pb_ratio": "10.22",
-    "market_cap_num": 15524.0,
-    "current_price_num": 418.0,
+    "pb_ratio": "10.27",
+    "market_cap_num": 15596.0,
+    "current_price_num": 420.0,
     "pe_num": 112.0,
     "book_value_num": 40.9,
     "roce_num": 14.5,
     "roe_num": 11.8,
-    "pb_num": 10.22,
+    "pb_num": 10.27,
     "peg_ratio": "1.72",
     "peg_num": 1.72
   },
@@ -37,7 +37,7 @@
     "roe_3y": 10.0,
     "roe_5y": 9.0,
     "price_cagr_3y": 54.0,
-    "price_cagr_5y": 105.0
+    "price_cagr_5y": 101.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 72.0,
@@ -94,6 +94,6 @@
     "Weak Operating Cash Conversion (3Y CFO/PAT: -1.01x)",
     "Working Capital Stretch (Debtor Days +39d)",
     "High Promoter Pledge Risk (35.6%)",
-    "Stock is trading at 10.2 times its book value"
+    "Stock is trading at 10.3 times its book value"
   ]
 }
