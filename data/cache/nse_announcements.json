@@ -1,4 +1,50 @@
 {
+  "PRISMOYO": [
+    {
+      "title": "[NSE Filing: Updates] Oravel Stays Limited has informed the Exchange regarding 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Req",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "23-Dec-2026 09:05:06",
+      "link": "https://nsearchives.nseindia.in/corporate/OYO_23122026090423_PRISM_Reg_30_Intimation_-_Prepayment_Notice_to_Lenders_-Signed.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    },
+    {
+      "title": "[NSE Filing: Updates] Oravel Stays Limited has informed the Exchange regarding 'The disclosure dated 22 December 2026 received from RA Hospitality Holdings (Cayma",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "23-Dec-2026 08:58:10",
+      "link": "https://nsearchives.nseindia.in/corporate/OYO_23122026085557_PRISM_Covering_Letter_with_Reg_31_Disclosure_enclosed.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "BASF": [
+    {
+      "title": "[NSE Filing: Shareholders meeting] BASF India Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange re",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "23-Dec-2026 09:01:13",
+      "link": "https://nsearchives.nseindia.in/corporate/BASFIL_23122026085955_pb.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
   "HFCL": [
     {
       "title": "[NSE Filing: Updates] HFCL Limited has informed the Exchange regarding 'Disclosures under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeover",
@@ -266,54 +312,6 @@
       "catalyst_type": "Exchange Filing",
       "is_strict_governance": false,
       "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "AFFORDABLE": [
-    {
-      "title": "[NSE Filing: Shareholders meeting] Affordable Robotic & Automation Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has inf",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "22-Dec-2026 21:15:40",
-      "link": "https://nsearchives.nseindia.in/corporate/AFFORDABLE_22122026211412_Scrutinizerreport.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "TRAVELPLUS": [
-    {
-      "title": "[NSE Filing: Analysts/Institutional Investor Meet/Con. Call Updates] Travelstack Tech Limited has informed the Exchange about Link of Recording",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "22-Dec-2026 21:01:19",
-      "link": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026205235_Audiorecording22122026.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "CRAFTSMAN": [
-    {
-      "title": "[NSE Filing: General Updates] Craftsman Automation Limited has informed the Exchange that pursuant to Regulation 30 read with Schedule III of the Securities and Exchange",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "22-Dec-2026 20:54:32",
-      "link": "https://nsearchives.nseindia.in/corporate/CRAFTSMAN_22122026205043_SEIntimationSBSaleofAssetsofBawallant22122026signed.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
       "is_exchange_filing": true
     }
   ]
