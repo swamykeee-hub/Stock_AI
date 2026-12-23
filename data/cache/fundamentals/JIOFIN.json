@@ -7,25 +7,25 @@
   "inflection_score": 5.1,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "138283",
-    "current_price": "202",
-    "stock_pe": "80.8",
+    "market_cap_cr": "140147",
+    "current_price": "204",
+    "stock_pe": "81.9",
     "book_value": "196",
-    "dividend_yield_pct": "0.3",
+    "dividend_yield_pct": "0.29",
     "roce_pct": "1.86",
     "roe_pct": "1.19",
     "debt_to_equity": "0.32",
     "face_value": "10",
-    "pb_ratio": "1.03",
-    "market_cap_num": 138283.0,
-    "current_price_num": 202.0,
-    "pe_num": 80.8,
+    "pb_ratio": "1.04",
+    "market_cap_num": 140147.0,
+    "current_price_num": 204.0,
+    "pe_num": 81.9,
     "book_value_num": 196.0,
     "roce_num": 1.86,
     "roe_num": 1.19,
-    "pb_num": 1.03,
-    "peg_ratio": "1.24",
-    "peg_num": 1.24
+    "pb_num": 1.04,
+    "peg_ratio": "1.26",
+    "peg_num": 1.26
   },
   "ranges": {
     "sales_cagr_3y": 328.0,
@@ -87,8 +87,8 @@
     "Multi-Year Profit Compounding (3Y CAGR: +293%)",
     "Promoter Stake Increased (+1.86%)",
     "Expanding ROCE Efficiency (+1.0% YoY)",
-    "Reasonable GARP Multiple (PEG: 1.24x)",
-    "Stock is trading at 1.03 times its book value"
+    "Reasonable GARP Multiple (PEG: 1.26x)",
+    "Stock is trading at 1.04 times its book value"
   ],
   "red_flags": [
     "Sub-par ROCE (1.9%)",

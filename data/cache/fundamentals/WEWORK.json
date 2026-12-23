@@ -7,25 +7,25 @@
   "inflection_score": 9.5,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "8875",
-    "current_price": "639",
-    "stock_pe": "86.6",
+    "market_cap_cr": "9112",
+    "current_price": "656",
+    "stock_pe": "88.9",
     "book_value": "24.5",
     "dividend_yield_pct": "0",
     "roce_pct": "12.7",
     "roe_pct": "29.8",
     "debt_to_equity": "16.49",
     "face_value": "10",
-    "pb_ratio": "26.08",
-    "market_cap_num": 8875.0,
-    "current_price_num": 639.0,
-    "pe_num": 86.6,
+    "pb_ratio": "26.78",
+    "market_cap_num": 9112.0,
+    "current_price_num": 656.0,
+    "pe_num": 88.9,
     "book_value_num": 24.5,
     "roce_num": 12.7,
     "roe_num": 29.8,
-    "pb_num": 26.08,
-    "peg_ratio": "1.33",
-    "peg_num": 1.33
+    "pb_num": 26.78,
+    "peg_ratio": "1.37",
+    "peg_num": 1.37
   },
   "ranges": {
     "sales_cagr_3y": 23.0,
@@ -88,12 +88,12 @@
     "Cash Generative Profits (CFO/EBITDA: 111%)",
     "Explosive Quarterly PAT Surge (+233.3% YoY)",
     "Multi-Year Profit Compounding (3Y CAGR: +36%)",
-    "Reasonable GARP Multiple (PEG: 1.33x)"
+    "Reasonable GARP Multiple (PEG: 1.37x)"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 16.49x)",
     "High Non-Core Other Income (64% of PAT)",
     "High Promoter Pledge Risk (35.0%)",
-    "Stock is trading at 26.0 times its book value"
+    "Stock is trading at 26.7 times its book value"
   ]
 }

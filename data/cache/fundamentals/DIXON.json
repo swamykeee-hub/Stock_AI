@@ -7,25 +7,25 @@
   "inflection_score": 6.4,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "77153",
-    "current_price": "12605",
-    "stock_pe": "49.8",
+    "market_cap_cr": "76021",
+    "current_price": "12420",
+    "stock_pe": "49",
     "book_value": "961",
     "dividend_yield_pct": "0.08",
     "roce_pct": "29.2",
     "roe_pct": "25.2",
     "debt_to_equity": "0.21",
     "face_value": "2",
-    "pb_ratio": "13.12",
-    "market_cap_num": 77153.0,
-    "current_price_num": 12605.0,
-    "pe_num": 49.8,
+    "pb_ratio": "12.92",
+    "market_cap_num": 76021.0,
+    "current_price_num": 12420.0,
+    "pe_num": 49.0,
     "book_value_num": 961.0,
     "roce_num": 29.2,
     "roe_num": 25.2,
-    "pb_num": 13.12,
-    "peg_ratio": "0.89",
-    "peg_num": 0.89
+    "pb_num": 12.92,
+    "peg_ratio": "0.88",
+    "peg_num": 0.88
   },
   "ranges": {
     "sales_cagr_3y": 59.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 20.0,
     "roe_3y": 27.0,
     "roe_5y": 26.0,
-    "price_cagr_3y": 25.0,
-    "price_cagr_5y": 19.0
+    "price_cagr_3y": 24.0,
+    "price_cagr_5y": 18.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 47.0,
@@ -93,7 +93,7 @@
   "red_flags": [
     "High Non-Core Other Income (44% of PAT)",
     "Quarterly Earnings Contraction (-44.9% YoY)",
-    "Stock is trading at 13.1 times its book value",
+    "Stock is trading at 12.9 times its book value",
     "Earnings include an other income of Rs.838 Cr."
   ]
 }

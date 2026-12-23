@@ -7,25 +7,25 @@
   "inflection_score": 9.7,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "115325",
-    "current_price": "2792",
-    "stock_pe": "49.4",
+    "market_cap_cr": "117316",
+    "current_price": "2840",
+    "stock_pe": "50.3",
     "book_value": "426",
     "dividend_yield_pct": "0.04",
     "roce_pct": "13.5",
     "roe_pct": "13.1",
     "debt_to_equity": "0.31",
     "face_value": "1",
-    "pb_ratio": "6.55",
-    "market_cap_num": 115325.0,
-    "current_price_num": 2792.0,
-    "pe_num": 49.4,
+    "pb_ratio": "6.67",
+    "market_cap_num": 117316.0,
+    "current_price_num": 2840.0,
+    "pe_num": 50.3,
     "book_value_num": 426.0,
     "roce_num": 13.5,
     "roe_num": 13.1,
-    "pb_num": 6.55,
-    "peg_ratio": "1.50",
-    "peg_num": 1.5
+    "pb_num": 6.67,
+    "peg_ratio": "1.52",
+    "peg_num": 1.52
   },
   "ranges": {
     "sales_cagr_3y": 18.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 33.0,
     "roe_3y": 16.0,
     "roe_5y": 17.0,
-    "price_cagr_3y": 13.0,
+    "price_cagr_3y": 14.0,
     "price_cagr_5y": null
   },
   "inflection": {
@@ -87,7 +87,7 @@
     "Cash Generative Profits (CFO/EBITDA: 102%)",
     "Expanding Operating Margins (+200 bps)",
     "Accelerating Multi-Quarter YoY Earnings Growth",
-    "Reasonable GARP Multiple (PEG: 1.50x)",
+    "Reasonable GARP Multiple (PEG: 1.52x)",
     "Company has reduced debt."
   ],
   "red_flags": [

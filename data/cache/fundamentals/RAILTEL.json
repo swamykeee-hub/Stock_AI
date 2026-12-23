@@ -7,25 +7,25 @@
   "inflection_score": 6.9,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "7515",
-    "current_price": "234",
-    "stock_pe": "40.1",
+    "market_cap_cr": "7632",
+    "current_price": "238",
+    "stock_pe": "40.7",
     "book_value": "53.7",
-    "dividend_yield_pct": "1.39",
+    "dividend_yield_pct": "1.37",
     "roce_pct": "16.2",
     "roe_pct": "12",
     "debt_to_equity": "0.03",
     "face_value": "10",
-    "pb_ratio": "4.36",
-    "market_cap_num": 7515.0,
-    "current_price_num": 234.0,
-    "pe_num": 40.1,
+    "pb_ratio": "4.43",
+    "market_cap_num": 7632.0,
+    "current_price_num": 238.0,
+    "pe_num": 40.7,
     "book_value_num": 53.7,
     "roce_num": 16.2,
     "roe_num": 12.0,
-    "pb_num": 4.36,
-    "peg_ratio": "1.70",
-    "peg_num": 1.7
+    "pb_num": 4.43,
+    "peg_ratio": "1.72",
+    "peg_num": 1.72
   },
   "ranges": {
     "sales_cagr_3y": 20.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": -2.0,
     "roe_3y": 11.0,
     "roe_5y": 12.0,
-    "price_cagr_3y": -8.0,
-    "price_cagr_5y": 15.0
+    "price_cagr_3y": -7.0,
+    "price_cagr_5y": 16.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 40.0,
@@ -88,7 +88,7 @@
     "Fortress Balance Sheet (D/E: 0.03x)",
     "Cash Generative Profits (CFO/EBITDA: 69%)",
     "Capex Capacity Runway Active (CWIP: \u20b9217 Cr)",
-    "Reasonable GARP Multiple (PEG: 1.70x)"
+    "Reasonable GARP Multiple (PEG: 1.72x)"
   ],
   "red_flags": [
     "Working Capital Stretch (Debtor Days +34d)",

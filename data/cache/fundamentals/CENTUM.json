@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "7963",
-    "current_price": "5394",
-    "stock_pe": "78",
+    "market_cap_cr": "8040",
+    "current_price": "5446",
+    "stock_pe": "78.8",
     "book_value": "312",
     "dividend_yield_pct": "0.09",
     "roce_pct": "25.5",
     "roe_pct": "-12.5",
     "debt_to_equity": "0.29",
     "face_value": "10",
-    "pb_ratio": "17.29",
-    "market_cap_num": 7963.0,
-    "current_price_num": 5394.0,
-    "pe_num": 78.0,
+    "pb_ratio": "17.46",
+    "market_cap_num": 8040.0,
+    "current_price_num": 5446.0,
+    "pe_num": 78.8,
     "book_value_num": 312.0,
     "roce_num": 25.5,
     "roe_num": -12.5,
-    "pb_num": 17.29,
-    "peg_ratio": "1.20",
-    "peg_num": 1.2
+    "pb_num": 17.46,
+    "peg_ratio": "1.21",
+    "peg_num": 1.21
   },
   "ranges": {
     "sales_cagr_3y": 1.0,
@@ -37,7 +37,7 @@
     "roe_3y": 1.0,
     "roe_5y": 2.0,
     "price_cagr_3y": 58.0,
-    "price_cagr_5y": 56.0
+    "price_cagr_5y": 58.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 13.0,
@@ -91,7 +91,7 @@
     "Expanding ROCE Efficiency (+9.0% YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 17.3 times its book value",
+    "Stock is trading at 17.5 times its book value",
     "The company has delivered a poor sales growth of 3.11% over past five years.",
     "Company has a low return on equity of 0.55% over last 3 years.",
     "Promoter holding has decreased over last 3 years: -12.0%"
