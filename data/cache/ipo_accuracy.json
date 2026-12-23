@@ -1,11 +1,48 @@
 {
   "year_summary": {
     "year": "2026",
-    "ipos": "—",
-    "directional_accuracy": "—",
-    "avg_price_accuracy": "—"
+    "ipos": "232",
+    "directional_accuracy": "181 of 232 ( 78 %)",
+    "avg_price_accuracy": "89 %"
   },
-  "buckets": [],
+  "buckets": [
+    {
+      "range": "<5%",
+      "ipos": "115",
+      "directional": "73 of 115 ( 63 %)",
+      "price_accuracy": "93 %"
+    },
+    {
+      "range": "5-10%",
+      "ipos": "22",
+      "directional": "18 of 22 ( 82 %)",
+      "price_accuracy": "89 %"
+    },
+    {
+      "range": "10-20%",
+      "ipos": "24",
+      "directional": "21 of 24 ( 88 %)",
+      "price_accuracy": "85 %"
+    },
+    {
+      "range": "20-30%",
+      "ipos": "22",
+      "directional": "22 of 22 ( 100 %)",
+      "price_accuracy": "85 %"
+    },
+    {
+      "range": "30-50%",
+      "ipos": "32",
+      "directional": "30 of 32 ( 94 %)",
+      "price_accuracy": "82 %"
+    },
+    {
+      "range": ">50%",
+      "ipos": "17",
+      "directional": "17 of 17 ( 100 %)",
+      "price_accuracy": "80 %"
+    }
+  ],
   "terms": [
     {
       "term": "GMP",
@@ -24,5 +61,5 @@
     }
   ],
   "disclaimer": "GMP is unofficial, unverified & unregulated. SEBI advises investors not to treat GMP as an assured listing forecast.",
-  "updated_at": "2026-12-23 08:52"
+  "updated_at": "2026-12-23 09:01"
 }
