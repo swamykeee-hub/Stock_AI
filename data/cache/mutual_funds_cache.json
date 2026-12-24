@@ -75,10 +75,10 @@
     "expense_ratio_pct": 0.68,
     "fund_manager": "Niket Shah",
     "benchmark": "NIFTY Midcap 150 TRI",
-    "return_1y": 3.9,
-    "return_3y_cagr": 14.4,
-    "return_5y_cagr": 19.5,
-    "sharpe_ratio": 0.44,
+    "return_1y": 5.2,
+    "return_3y_cagr": 14.7,
+    "return_5y_cagr": 19.9,
+    "sharpe_ratio": 0.46,
     "alpha": 9.4,
     "beta": 0.98,
     "top_holdings": [
@@ -91,8 +91,8 @@
     ],
     "cio_rationale": "High active-share, concentrated mid-cap strategy targeting businesses at the inflection point of exponential earnings growth. Heavily participated in multibaggers like Trent, Dixon, Persistent Systems, and healthcare leaders.",
     "suitable_for": "Aggressive growth investors wanting direct institutional exposure to explosive midcap market leaders.",
-    "nav": 120.7,
-    "nav_date": "22-Dec-2026",
+    "nav": 121.55,
+    "nav_date": "23-Dec-2026",
     "is_live_nav": true
   },
   {
@@ -200,10 +200,10 @@
     "expense_ratio_pct": 0.95,
     "fund_manager": "Sailesh Raj Bhan",
     "benchmark": "BSE Healthcare TRI",
-    "return_1y": 22.6,
-    "return_3y_cagr": 18.7,
-    "return_5y_cagr": 16.8,
-    "sharpe_ratio": 0.92,
+    "return_1y": 23.7,
+    "return_3y_cagr": 18.9,
+    "return_5y_cagr": 17.2,
+    "sharpe_ratio": 0.94,
     "alpha": 5.4,
     "beta": 0.79,
     "top_holdings": [
@@ -216,8 +216,8 @@
     ],
     "cio_rationale": "Direct sectoral vehicle capturing the multi-year secular bull run in Indian CDMO, API manufacturing, and formulations benefiting from China+1 outsourcing and specialty launches.",
     "suitable_for": "Tactical thematic investors wanting focused participation in the pharmaceutical and CDMO supercycle.",
-    "nav": 703.44,
-    "nav_date": "22-Dec-2026",
+    "nav": 708.09,
+    "nav_date": "23-Dec-2026",
     "is_live_nav": true
   },
   {
@@ -232,10 +232,10 @@
     "expense_ratio_pct": 0.92,
     "fund_manager": "Ihab Dalwai",
     "benchmark": "NIFTY Infrastructure TRI",
-    "return_1y": -1.9,
-    "return_3y_cagr": 11.1,
-    "return_5y_cagr": 20.5,
-    "sharpe_ratio": 0.28,
+    "return_1y": -1.8,
+    "return_3y_cagr": 11.3,
+    "return_5y_cagr": 20.9,
+    "sharpe_ratio": 0.3,
     "alpha": 11.2,
     "beta": 0.96,
     "top_holdings": [
@@ -248,8 +248,8 @@
     ],
     "cio_rationale": "Riding India's massive National Infrastructure Pipeline, power transmission, railways, and defense fabrication backed by record multi-year capex order books.",
     "suitable_for": "Investors seeking high-octane growth driven by domestic industrial capex revitalization.",
-    "nav": 208.83,
-    "nav_date": "22-Dec-2026",
+    "nav": 209.58,
+    "nav_date": "23-Dec-2026",
     "is_live_nav": true
   }
 ]

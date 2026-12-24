@@ -212,7 +212,7 @@
       "Rapid store addition pace accelerating market share"
     ],
     "cmp": 3203.5,
-    "day_change_pct": -0.67,
+    "day_change_pct": -0.3,
     "fifty_two_week_high": 4417.8,
     "fifty_two_week_low": 2183.667,
     "dist_from_52w_high": 28.1,
@@ -344,29 +344,6 @@
     "conviction_source": "Live Auto-Synced"
   },
   {
-    "symbol": "COFORGE",
-    "name": "Coforge Ltd.",
-    "sector": "Information Technology / Travel & BFSI Cloud",
-    "setup_type": "High-Growth Cloud & AI Transformation Breakout",
-    "monitoring_status": "Pullback Entry near 20-EMA (\u20b92,050 - \u20b92,120)",
-    "entry_trigger": 2140.0,
-    "target_3m": 2280.0,
-    "target_1y": 2600.0,
-    "stop_loss": 2040.0,
-    "risk_reward": "1:2.7",
-    "cio_conviction": 8.2,
-    "institutional_thesis": "Industry-leading organic order intake across Travel, Transportation, and Insurance verticals. Strategic acquisition of Cigniti Technologies expanding market share in digital engineering, AI testing, and US enterprise clients. Strong multi-year execution with sustainable 18%+ operating margins.",
-    "catalysts": [
-      "Cigniti acquisition revenue synergies realization",
-      "Airline and airport digital modernization deals",
-      "BFSI generative AI testing contracts scale"
-    ],
-    "cmp": 2288.0,
-    "day_change_pct": -0.94,
-    "baseline_conviction": 7.4,
-    "conviction_source": "Live Auto-Synced"
-  },
-  {
     "symbol": "DIXON",
     "name": "Dixon Technologies Ltd.",
     "sector": "Electronics Manufacturing Services (EMS)",
@@ -472,7 +449,7 @@
     "target_1y": 1080.0,
     "stop_loss": 840.0,
     "risk_reward": "1:2.8",
-    "cio_conviction": 7.0,
+    "cio_conviction": 7.2,
     "institutional_thesis": "India's premier Tier-1 electric vehicle drivetrain and traction motor supplier to global automotive OEMs. EV order book contribution exceeding 30% with strong expansion into commercial EV and hybrid platforms. High export revenue share with industry-leading EBITDA margins (>26%).",
     "catalysts": [
       "Global OEM electric passenger vehicle production ramp-up",
@@ -482,6 +459,29 @@
     "cmp": 978.8,
     "day_change_pct": 1.33,
     "baseline_conviction": 6.8,
+    "conviction_source": "Live Auto-Synced"
+  },
+  {
+    "symbol": "COFORGE",
+    "name": "Coforge Ltd.",
+    "sector": "Information Technology / Travel & BFSI Cloud",
+    "setup_type": "High-Growth Cloud & AI Transformation Breakout",
+    "monitoring_status": "Pullback Entry near 20-EMA (\u20b92,050 - \u20b92,120)",
+    "entry_trigger": 2140.0,
+    "target_3m": 2280.0,
+    "target_1y": 2600.0,
+    "stop_loss": 2040.0,
+    "risk_reward": "1:2.7",
+    "cio_conviction": 7.1,
+    "institutional_thesis": "Industry-leading organic order intake across Travel, Transportation, and Insurance verticals. Strategic acquisition of Cigniti Technologies expanding market share in digital engineering, AI testing, and US enterprise clients. Strong multi-year execution with sustainable 18%+ operating margins.",
+    "catalysts": [
+      "Cigniti acquisition revenue synergies realization",
+      "Airline and airport digital modernization deals",
+      "BFSI generative AI testing contracts scale"
+    ],
+    "cmp": 2288.0,
+    "day_change_pct": -0.94,
+    "baseline_conviction": 7.4,
     "conviction_source": "Live Auto-Synced"
   }
 ]

@@ -1,317 +1,309 @@
 {
-  "MASTEK": [
+  "BOSCHLTD": [
     {
-      "title": "[NSE Filing: Appointment] Mastek Limited has informed the Exchange regarding Appointment of Mrs Rupa Vora as Non- Executive Independent Director of the company w.e.f.",
+      "title": "[NSE Filing: General Updates] Bosch Limited has informed the Exchange about General Updates - Allotment of Bonus Equity Shares",
+      "source": "NSE Exchange Filing (Results / Corporate Action)",
+      "pubDate": "24-Dec-2026 08:38:15",
+      "link": "https://nsearchives.nseindia.in/corporate/BOSCHLTD2024_24122026083757_Letter2SEintimationofallotment.pdf",
+      "sentiment": "Bullish",
+      "weight": 1.2,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Results / Corporate Action",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "SMARTLINK": [
+    {
+      "title": "[NSE Filing: Action(s) initiated or orders passed] Smartlink Holdings Limited has informed the Exchange about Action(s) initiated or orders passed",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "24-Dec-2026 01:18:45",
+      "link": "https://nsearchives.nseindia.in/corporate/SMARTLINK_24122026011820_SmartlinkIntimation_GST_order_24122026.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "BAJAJELEC": [
+    {
+      "title": "[NSE Filing: Action(s) taken or orders passed] Bajaj Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "24-Dec-2026 00:33:06",
+      "link": "https://nsearchives.nseindia.in/corporate/BAJAJELEC_24122026002819_SignedSEIntimation575MP23122026.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    },
+    {
+      "title": "[NSE Filing: Action(s) taken or orders passed] Bajaj Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "24-Dec-2026 00:22:43",
+      "link": "https://nsearchives.nseindia.in/corporate/BAJAJELEC_24122026001843_SignedSEIntimation881MP23122026.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "IIFL": [
+    {
+      "title": "[NSE Filing: Press Release] IIFL Finance Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Bombay High Court stays proceeding",
       "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "23-Dec-2026 17:59:10",
-      "link": "https://nsearchives.nseindia.in/corporate/MASTEK12_23122026175823_Board_Meeting_Outcome_sd.pdf",
+      "pubDate": "23-Dec-2026 23:49:47",
+      "link": "https://nsearchives.nseindia.in/corporate/IIFL_23122026234611_SEIntimation_Press_Release_-_Final.pdf",
       "sentiment": "Neutral",
       "weight": 0.0,
       "recency_mult": 1.0,
-      "age_days": 0,
+      "age_days": 1,
       "catalyst_type": "Exchange Filing",
       "is_strict_governance": false,
       "is_critical": false,
       "is_exchange_filing": true
     },
     {
-      "title": "[NSE Filing: Outcome of Board Meeting] Mastek Limited has informed the Exchange regarding Outcome of Board Meeting held on December 23, 2026.",
+      "title": "[NSE Filing: General Updates] IIFL Finance Limited has informed the Exchanges regarding intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Require",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "23-Dec-2026 23:43:57",
+      "link": "https://nsearchives.nseindia.in/corporate/IIFL_23122026233953_SE_Intimation_Update_to_Rumour_-_Clean.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "SHAH": [
+    {
+      "title": "[NSE Filing: General Updates] Shah Metacorp Limited has informed the Exchange about General Updates",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "23-Dec-2026 23:38:08",
+      "link": "https://nsearchives.nseindia.in/corporate/GAL_23122026233738_INTIMATION_Tradingapproval.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "CHALET": [
+    {
+      "title": "[NSE Filing: Press Release] Chalet Hotels Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Chalet Hotels Enters the Ultra-Lu",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "23-Dec-2026 23:24:04",
+      "link": "https://nsearchives.nseindia.in/corporate/CHALET_23122026232349_PressRelease23122026.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "LEMONTREE": [
+    {
+      "title": "[NSE Filing: Action(s) taken or orders passed] Lemon Tree Hotels Limited has informed the Exchange about Action(s) taken or orders passed",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "23-Dec-2026 23:19:52",
+      "link": "https://nsearchives.nseindia.in/corporate/LEMONTREE_23122026231855_Stx_Disclosure.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    },
+    {
+      "title": "[NSE Filing: Press Release] Lemon Tree Hotels Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Opening of Lemon Tree Hotel,",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "23-Dec-2026 22:51:50",
+      "link": "https://nsearchives.nseindia.in/corporate/LEMONTREE_23122026225115_Stx_disclosure_sasan_gir.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "ASMS": [
+    {
+      "title": "[NSE Filing: Rights Issue] Avio Smart Market Stack Limited has informed the Exchange that Board of Directors at its meeting held on December 23, 2026, has decided to i",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "23-Dec-2026 23:07:35",
+      "link": "https://nsearchives.nseindia.in/corporate/BARTRONICS1_23122026230659_Outcome_of_BM.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "MAXIND": [
+    {
+      "title": "[NSE Filing: General Updates] Max India Limited has informed the Exchange about Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) R",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "23-Dec-2026 23:06:02",
+      "link": "https://nsearchives.nseindia.in/corporate/MAXIND_23122026230529_Reg30DisclosureRestructuringRationalisation.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "POLICYBZR": [
+    {
+      "title": "[NSE Filing: Outcome of Board Meeting] PB Fintech Limited has informed the Exchange regarding Outcome of Board Meeting held on December 23, 2026.",
       "source": "NSE Exchange Filing (Results / Corporate Action)",
-      "pubDate": "23-Dec-2026 17:53:43",
-      "link": "https://nsearchives.nseindia.in/corporate/MASTEK12_23122026175235_Board_Meeting_Outcome_sd.pdf",
+      "pubDate": "23-Dec-2026 22:56:50",
+      "link": "https://nsearchives.nseindia.in/corporate/POLICYBZR_23122026225635_ContactDetailsofpersonnel30_5_.pdf",
       "sentiment": "Bullish",
       "weight": 1.2,
       "recency_mult": 1.0,
-      "age_days": 0,
+      "age_days": 1,
+      "catalyst_type": "Results / Corporate Action",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    },
+    {
+      "title": "[NSE Filing: Outcome of Board Meeting] PB Fintech Limited has informed the Exchange regarding Outcome of Board Meeting held on December 23, 2026.",
+      "source": "NSE Exchange Filing (Results / Corporate Action)",
+      "pubDate": "23-Dec-2026 22:49:33",
+      "link": "https://nsearchives.nseindia.in/corporate/POLICYBZR_23122026224924_Outcome23122026POLICYBZR.pdf",
+      "sentiment": "Bullish",
+      "weight": 1.2,
+      "recency_mult": 1.0,
+      "age_days": 1,
       "catalyst_type": "Results / Corporate Action",
       "is_strict_governance": false,
       "is_critical": false,
       "is_exchange_filing": true
     }
   ],
-  "CLEANMAX": [
+  "ARIS": [
     {
-      "title": "[NSE Filing: Press Release] Clean Max Enviro Energy Solutions Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Gujarat Alkal",
+      "title": "[NSE Filing: Giving guarantees/indemnity/ becoming a surety for third party] Arisinfra Solutions Limited has informed the Exchange about providing a corporate guarantee on behalf of JS Infra Core Private Limited, a Su",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "23-Dec-2026 22:34:06",
+      "link": "https://nsearchives.nseindia.in/corporate/ARISINFRA2024_23122026222652_Intimation.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "JUBLINGREA": [
+    {
+      "title": "[NSE Filing: General Updates] Jubilant Ingrevia Limited has informed the Exchange about Strategic Manufacturing Arrangement for Supply of High-Value Specialty Molecule fo",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "23-Dec-2026 22:16:22",
+      "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026221615_Stock_exchange_intimation-CMA.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    },
+    {
+      "title": "[NSE Filing: Agreements] Jubilant Ingrevia Limited has informed the Exchange about Strategic Manufacturing Arrangement for Supply of High-Value Specialty Molecule fo",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "23-Dec-2026 22:15:01",
+      "link": "https://nsearchives.nseindia.in/corporate/JUBLINGREA_23122026221407_Stock_exchange_intimation-CMA.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "POONAWALLA": [
+    {
+      "title": "[NSE Filing: Copy of Newspaper Publication] Poonawalla Fincorp Limited has informed the Exchange about Copy of Newspaper Publication",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "23-Dec-2026 22:13:18",
+      "link": "https://nsearchives.nseindia.in/corporate/POONAWALLA_23122026221148_PFLDraftintimationNewspaperAdv23122026.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "IFGLEXPOR": [
+    {
+      "title": "[NSE Filing: General Updates] IFGL Refractories Limited has informed the Exchange about General Updates",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "23-Dec-2026 22:10:49",
+      "link": "https://nsearchives.nseindia.in/corporate/IFGLEXPOR_23122026220706_Disclosure_signed.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 1,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "FISCHER": [
+    {
+      "title": "[NSE Filing: Press Release] Fischer Medical Ventures Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Press Release on expan",
       "source": "NSE Exchange Filing (Capex / Expansion / M&A)",
-      "pubDate": "23-Dec-2026 17:58:51",
-      "link": "https://nsearchives.nseindia.in/corporate/CLEANMAX_23122026175728_SE_Intimation.pdf",
+      "pubDate": "23-Dec-2026 22:05:29",
+      "link": "https://nsearchives.nseindia.in/corporate/FISCHER_23122026220505_Pressrelease23122026Fischer.pdf",
       "sentiment": "Strong Bullish",
       "weight": 2.5,
       "recency_mult": 1.0,
-      "age_days": 0,
+      "age_days": 1,
       "catalyst_type": "Capex / Expansion / M&A",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "HITECHCORP": [
-    {
-      "title": "[NSE Filing: General Updates] Hitech Corporation Limited has informed the Exchange about receipt of Exit letter of offer from Kreo Capital Private Limited (Manager to the",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "23-Dec-2026 17:58:43",
-      "link": "https://nsearchives.nseindia.in/corporate/HITECHCORP_23122026175656_IntimationSE23122026.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "SHUKRAMED": [
-    {
-      "title": "[NSE Filing: Bonus] Shukra Medtech Limited has informed the Exchange that the Board of Directors at its meeting held on December 23, 2026, have considered and a",
-      "source": "NSE Exchange Filing (Results / Corporate Action)",
-      "pubDate": "23-Dec-2026 17:58:33",
-      "link": "https://nsearchives.nseindia.in/corporate/SHUKRA_23122026175705_Shukra_BM_Outcome_Revised.pdf",
-      "sentiment": "Bullish",
-      "weight": 1.2,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Results / Corporate Action",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "PRAXIS": [
-    {
-      "title": "[NSE Filing: Trading Window] Praxis Home Retail Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading)",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "23-Dec-2026 17:58:02",
-      "link": "https://nsearchives.nseindia.in/corporate/PRAXIS_23122026175711_SEIntimation23122026_sg.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "TCIEXP": [
-    {
-      "title": "[NSE Filing: Updates] TCI Express Limited has informed the Exchange regarding 'change in the Company's trading symbol from  TCIEXP  to  TCIEXG '.",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "23-Dec-2026 17:57:32",
-      "link": "https://nsearchives.nseindia.in/corporate/TCIEXP_23122026175719_StockExchangeTradingSymbol.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "JYOTISTRUC": [
-    {
-      "title": "[NSE Filing: Copy of Newspaper Publication] Jyoti Structures Limited has informed the Exchange about Copy of Newspaper Publication for Notice of Extraordinary General Meeting",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "23-Dec-2026 17:57:23",
-      "link": "https://nsearchives.nseindia.in/corporate/JYOTISTRUC_23122026175705_NewspaperPublication.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "ROSSARI": [
-    {
-      "title": "[NSE Filing: Trading Window] Rossari Biotech Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Reg",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "23-Dec-2026 17:55:53",
-      "link": "https://nsearchives.nseindia.in/corporate/ROSSARI_23122026175428_20261223_Intimation_for_Closure_of_Trading_Window_31122026.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "AFFLE": [
-    {
-      "title": "[NSE Filing: Analysts/Institutional Investor Meet/Con. Call Updates] Affle 3i Limited has informed the Exchange about Schedule of meet",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "23-Dec-2026 17:54:15",
-      "link": "https://nsearchives.nseindia.in/corporate/AFFLE_23122026175322_IntimationofAnalystInvestorMeetings23122026.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "INA": [
-    {
-      "title": "[NSE Filing: Shareholders meeting] Insolation Energy Limited has informed the Exchange regarding Notice of Extraordinary General Meeting to be held on January 16, 2027",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "23-Dec-2026 17:54:00",
-      "link": "https://nsearchives.nseindia.in/corporate/INA_23122026175123_NSE_BSE_intimation_EGM_Notice_23_12_2026_Signed.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "SSRETAIL": [
-    {
-      "title": "[NSE Filing: Trading Window] SS Retail Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulatio",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "23-Dec-2026 17:53:59",
-      "link": "https://nsearchives.nseindia.in/corporate/SSRETAIL_23122026175316_TradingWindow.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "UCAL": [
-    {
-      "title": "[NSE Filing: Trading Window] UCAL LIMITED has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "23-Dec-2026 17:53:56",
-      "link": "https://nsearchives.nseindia.in/corporate/UCALFUEL_23122026175340_31122026tradingwindowclosure.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "HEXAGON": [
-    {
-      "title": "[NSE Filing: Updates] Hexagon Nutrition Limited has informed the Exchange regarding 'Acquisition of 19,400 Equity Shares by Dr. Nikhil Kelkar, Promoter & Joint Ma",
-      "source": "NSE Exchange Filing (Capex / Expansion / M&A)",
-      "pubDate": "23-Dec-2026 17:52:08",
-      "link": "https://nsearchives.nseindia.in/corporate/HEXAGONNUTRITION_23122026175035_HNL-Promoter-NK-signed.pdf",
-      "sentiment": "Strong Bullish",
-      "weight": 2.5,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Capex / Expansion / M&A",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "ZENITHEXPO": [
-    {
-      "title": "[NSE Filing: Updates] Zenith Exports Limited has informed the Exchange regarding 'Sub: - Intimation - Report under Regulation 10(7) of SEBI (Substantial Acquisiti",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "23-Dec-2026 17:52:06",
-      "link": "https://nsearchives.nseindia.in/corporate/ZENITHEXPO_23122026175141_intimationpdf.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "UTLSOLAR": [
-    {
-      "title": "[NSE Filing: Press Release] Fujiyama Power Systems Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Fujiyama Commissions 0.5",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "23-Dec-2026 17:51:44",
-      "link": "https://nsearchives.nseindia.in/corporate/UTLSOLAR2024_23122026175030_NSE_PressReleaseHathras.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "AXISCADES": [
-    {
-      "title": "[NSE Filing: Trading Window] AXISCADES Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tradi",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "23-Dec-2026 17:51:21",
-      "link": "https://nsearchives.nseindia.in/corporate/AXISCADES_23122026175056_TWC_Q3FY27.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "GODAVARIB": [
-    {
-      "title": "[NSE Filing: Trading Window] Godavari Biorefineries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tradi",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "23-Dec-2026 17:49:12",
-      "link": "https://nsearchives.nseindia.in/corporate/GODAVARIBIO_23122026174841_Trading_window_dec.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "CENTEXT": [
-    {
-      "title": "[NSE Filing: General Updates] Century Extrusions Limited has informed the Exchange about General Updates",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "23-Dec-2026 17:48:57",
-      "link": "https://nsearchives.nseindia.in/corporate/CENTEXT_23122026174828_IntimationofDispatch23122026.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "THOMASCOOK": [
-    {
-      "title": "[NSE Filing: Press Release] Thomas Cook  (India)  Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Thomas Cook India, SOTC T",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "23-Dec-2026 17:48:08",
-      "link": "https://nsearchives.nseindia.in/corporate/THOMASCOOK_23122026174333_Stock_Exchange_Intimation_-_Press_Release_23-12-2026.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
       "is_strict_governance": false,
       "is_critical": false,
       "is_exchange_filing": true

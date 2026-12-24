@@ -1,16 +1,6 @@
 {
-  "timestamp": "2026-12-23 18:05:56",
+  "timestamp": "2026-12-24 08:49:30",
   "dividends": [
-    {
-      "stock_name": "Bambino Agro",
-      "symbol": "BAI02",
-      "event_type": "Dividend - Final",
-      "ex_date": "23/12/2026",
-      "dividend_amount": "\u20b91.60",
-      "cmp": "\u20b9224.05",
-      "estimated_yield": "0.71%",
-      "announcement_date": "12/08/2026"
-    },
     {
       "stock_name": "Exim Routes",
       "symbol": "ERL",
@@ -20,51 +10,29 @@
       "cmp": "\u20b978.65",
       "estimated_yield": "0.34%",
       "announcement_date": "18/12/2026"
+    },
+    {
+      "stock_name": "Can Fin Homes",
+      "symbol": "CANFINHOME",
+      "event_type": "Dividend - Interim",
+      "ex_date": "29/12/2026",
+      "dividend_amount": "\u20b98.50",
+      "cmp": "\u20b9749.50",
+      "estimated_yield": "1.13%",
+      "announcement_date": "22/12/2026"
     }
   ],
   "earnings": [
     {
-      "date": "23 Dec",
-      "stock_name": "Integris Medtech",
-      "symbol": "IML03",
+      "date": "24 Dec",
+      "stock_name": "Matangi Rubber",
+      "symbol": "MRL01",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9551.10",
-      "market_cap": "\u20b96669.58 Cr"
-    },
-    {
-      "date": "23 Dec",
-      "stock_name": "Swara Baby Products",
-      "symbol": "SBP05",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b993.75",
-      "market_cap": "\u20b92670.32 Cr"
-    },
-    {
-      "date": "23 Dec",
-      "stock_name": "Shree Siddhivinayak Greentech Industries",
-      "symbol": "SSG03",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b953.05",
-      "market_cap": "\u20b999.98 Cr"
-    },
-    {
-      "date": "23 Dec",
-      "stock_name": "Ansal Properties & Infrastructure",
-      "symbol": "API02",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b94.01",
-      "market_cap": "\u20b963.12 Cr"
+      "ltp": "\u20b9148.46",
+      "market_cap": "\u20b9424.85 Cr"
     }
   ],
   "splits_and_actions": [
-    {
-      "stock_name": "Bosch",
-      "symbol": "BOSCHLTD",
-      "action_type": "Stock Split",
-      "ex_date": "23/12/2026",
-      "ratio": "10:2",
-      "announcement_date": "06/11/2026"
-    },
     {
       "stock_name": "SC Agrotech",
       "symbol": "SI17",
@@ -106,5 +74,5 @@
       "announcement_date": "18/08/2026"
     }
   ],
-  "total_events": 12
+  "total_events": 8
 }

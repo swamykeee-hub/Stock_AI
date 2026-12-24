@@ -7,25 +7,25 @@
   "inflection_score": 6.4,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "41309",
-    "current_price": "2488",
-    "stock_pe": "90.9",
+    "market_cap_cr": "41544",
+    "current_price": "2502",
+    "stock_pe": "91.4",
     "book_value": "77.3",
     "dividend_yield_pct": "0.26",
     "roce_pct": "59.2",
     "roe_pct": "47.3",
     "debt_to_equity": "0.05",
     "face_value": "5",
-    "pb_ratio": "32.19",
-    "market_cap_num": 41309.0,
-    "current_price_num": 2488.0,
-    "pe_num": 90.9,
+    "pb_ratio": "32.37",
+    "market_cap_num": 41544.0,
+    "current_price_num": 2502.0,
+    "pe_num": 91.4,
     "book_value_num": 77.3,
     "roce_num": 59.2,
     "roe_num": 47.3,
-    "pb_num": 32.19,
-    "peg_ratio": "2.75",
-    "peg_num": 2.75
+    "pb_num": 32.37,
+    "peg_ratio": "2.77",
+    "peg_num": 2.77
   },
   "ranges": {
     "sales_cagr_3y": 31.0,
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "Operating Margin Compression (-1200 bps YoY)",
-    "Stock is trading at 32.2 times its book value",
+    "Stock is trading at 32.4 times its book value",
     "Promoter holding has decreased over last quarter: -0.42%",
     "Earnings include an other income of Rs.207 Cr."
   ]
