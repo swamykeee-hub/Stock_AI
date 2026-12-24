@@ -7,9 +7,9 @@
   "inflection_score": 10.0,
   "valuation_score": 7.6,
   "metrics": {
-    "market_cap_cr": "150000",
-    "current_price": "196",
-    "stock_pe": "6.82",
+    "market_cap_cr": "150115",
+    "current_price": "197",
+    "stock_pe": "6.83",
     "book_value": "189",
     "dividend_yield_pct": "2.54",
     "roce_pct": "6.3",
@@ -17,9 +17,9 @@
     "debt_to_equity": "N/A",
     "face_value": "10",
     "pb_ratio": "1.04",
-    "market_cap_num": 150000.0,
-    "current_price_num": 196.0,
-    "pe_num": 6.82,
+    "market_cap_num": 150115.0,
+    "current_price_num": 197.0,
+    "pe_num": 6.83,
     "book_value_num": 189.0,
     "roce_num": 6.3,
     "roe_num": 15.7,
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 19.0,
     "roe_3y": 16.0,
     "roe_5y": 14.0,
-    "price_cagr_3y": 18.0,
+    "price_cagr_3y": 19.0,
     "price_cagr_5y": 35.0
   },
   "inflection": {
@@ -87,7 +87,7 @@
     "Accelerating Multi-Quarter YoY Earnings Growth",
     "Multi-Year Profit Compounding (3Y CAGR: +32%)",
     "Attractive Financial P/B (1.04x on 15.7% ROE)",
-    "Stock is trading at 1.03 times its book value"
+    "Stock is trading at 1.04 times its book value"
   ],
   "red_flags": [
     "High Non-Core Other Income (111% of PAT)",

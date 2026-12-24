@@ -7,25 +7,25 @@
   "inflection_score": 5.4,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "27770",
-    "current_price": "1449",
-    "stock_pe": "67",
+    "market_cap_cr": "27654",
+    "current_price": "1443",
+    "stock_pe": "66.7",
     "book_value": "118",
     "dividend_yield_pct": "0.35",
     "roce_pct": "25.6",
     "roe_pct": "20.2",
     "debt_to_equity": "0.60",
     "face_value": "1",
-    "pb_ratio": "12.28",
-    "market_cap_num": 27770.0,
-    "current_price_num": 1449.0,
-    "pe_num": 67.0,
+    "pb_ratio": "12.23",
+    "market_cap_num": 27654.0,
+    "current_price_num": 1443.0,
+    "pe_num": 66.7,
     "book_value_num": 118.0,
     "roce_num": 25.6,
     "roe_num": 20.2,
-    "pb_num": 12.28,
-    "peg_ratio": "2.91",
-    "peg_num": 2.91
+    "pb_num": 12.23,
+    "peg_ratio": "2.90",
+    "peg_num": 2.9
   },
   "ranges": {
     "sales_cagr_3y": null,
@@ -92,6 +92,6 @@
   ],
   "red_flags": [
     "Institutional Distribution (FII+DII -4.3% over 4Q)",
-    "Stock is trading at 12.3 times its book value"
+    "Stock is trading at 12.2 times its book value"
   ]
 }

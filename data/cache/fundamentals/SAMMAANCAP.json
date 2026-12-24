@@ -7,8 +7,8 @@
   "inflection_score": 8.1,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "14870",
-    "current_price": "119",
+    "market_cap_cr": "14769",
+    "current_price": "118",
     "stock_pe": "",
     "book_value": "167",
     "dividend_yield_pct": "0",
@@ -17,8 +17,8 @@
     "debt_to_equity": "N/A",
     "face_value": "2",
     "pb_ratio": "0.71",
-    "market_cap_num": 14870.0,
-    "current_price_num": 119.0,
+    "market_cap_num": 14769.0,
+    "current_price_num": 118.0,
     "pe_num": null,
     "book_value_num": 167.0,
     "roce_num": 4.92,
@@ -36,7 +36,7 @@
     "roe_3y": -2.0,
     "roe_5y": 1.0,
     "price_cagr_3y": -14.0,
-    "price_cagr_5y": -9.0
+    "price_cagr_5y": -10.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": -17.8,
@@ -85,7 +85,7 @@
   "strengths": [
     "Sharp Margin Inflection (OPM +500 bps YoY)",
     "Promoter Stake Increased (+4.98%)",
-    "Stock is trading at 0.71 times its book value"
+    "Stock is trading at 0.70 times its book value"
   ],
   "red_flags": [
     "Weak Financial ROE (-3.2%)",

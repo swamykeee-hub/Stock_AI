@@ -7,8 +7,8 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "210734",
-    "current_price": "5450",
+    "market_cap_cr": "210367",
+    "current_price": "5440",
     "stock_pe": "",
     "book_value": "129",
     "dividend_yield_pct": "0",
@@ -16,14 +16,14 @@
     "roe_pct": "-27.1",
     "debt_to_equity": "17.47",
     "face_value": "10",
-    "pb_ratio": "42.25",
-    "market_cap_num": 210734.0,
-    "current_price_num": 5450.0,
+    "pb_ratio": "42.17",
+    "market_cap_num": 210367.0,
+    "current_price_num": 5440.0,
     "pe_num": null,
     "book_value_num": 129.0,
     "roce_num": 5.24,
     "roe_num": -27.1,
-    "pb_num": 42.25,
+    "pb_num": 42.17,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -36,7 +36,7 @@
     "roe_3y": null,
     "roe_5y": null,
     "price_cagr_3y": 24.0,
-    "price_cagr_5y": 23.0
+    "price_cagr_5y": 22.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 26.0,
@@ -91,6 +91,6 @@
     "Sub-par ROCE (5.2%)",
     "Elevated Leverage (D/E: 17.47x)",
     "Tight Interest Coverage (2.0x)",
-    "Stock is trading at 42.4 times its book value"
+    "Stock is trading at 41.9 times its book value"
   ]
 }
