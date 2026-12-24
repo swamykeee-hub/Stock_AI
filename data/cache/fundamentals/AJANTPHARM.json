@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "41005",
-    "current_price": "3282",
-    "stock_pe": "32.5",
+    "market_cap_cr": "41396",
+    "current_price": "3313",
+    "stock_pe": "32.8",
     "book_value": "389",
-    "dividend_yield_pct": "0.98",
+    "dividend_yield_pct": "0.97",
     "roce_pct": "34.5",
     "roe_pct": "27.1",
     "debt_to_equity": "0.03",
     "face_value": "2",
-    "pb_ratio": "8.44",
-    "market_cap_num": 41005.0,
-    "current_price_num": 3282.0,
-    "pe_num": 32.5,
+    "pb_ratio": "8.52",
+    "market_cap_num": 41396.0,
+    "current_price_num": 3313.0,
+    "pe_num": 32.8,
     "book_value_num": 389.0,
     "roce_num": 34.5,
     "roe_num": 27.1,
-    "pb_num": 8.44,
-    "peg_ratio": "1.08",
-    "peg_num": 1.08
+    "pb_num": 8.52,
+    "peg_ratio": "1.09",
+    "peg_num": 1.09
   },
   "ranges": {
     "sales_cagr_3y": 13.0,
@@ -37,7 +37,7 @@
     "roe_3y": 25.0,
     "roe_5y": 23.0,
     "price_cagr_3y": 19.0,
-    "price_cagr_5y": 18.0
+    "price_cagr_5y": 19.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 33.0,
@@ -92,6 +92,6 @@
   ],
   "red_flags": [
     "Working Capital Stretch (Debtor Days +31d)",
-    "Stock is trading at 8.44 times its book value"
+    "Stock is trading at 8.52 times its book value"
   ]
 }

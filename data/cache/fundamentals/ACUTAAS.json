@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "37047",
-    "current_price": "4525",
-    "stock_pe": "84.4",
+    "market_cap_cr": "37169",
+    "current_price": "4540",
+    "stock_pe": "84.6",
     "book_value": "227",
     "dividend_yield_pct": "0.06",
     "roce_pct": "31.6",
     "roe_pct": "24",
     "debt_to_equity": "0.01",
     "face_value": "5",
-    "pb_ratio": "19.93",
-    "market_cap_num": 37047.0,
-    "current_price_num": 4525.0,
-    "pe_num": 84.4,
+    "pb_ratio": "20.00",
+    "market_cap_num": 37169.0,
+    "current_price_num": 4540.0,
+    "pe_num": 84.6,
     "book_value_num": 227.0,
     "roce_num": 31.6,
     "roe_num": 24.0,
-    "pb_num": 19.93,
+    "pb_num": 20.0,
     "peg_ratio": "1.30",
     "peg_num": 1.3
   },
@@ -91,7 +91,7 @@
     "Sharp Margin Inflection (OPM +900 bps YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 19.9 times its book value",
+    "Stock is trading at 20.0 times its book value",
     "Promoter holding has decreased over last 3 years: -6.27%"
   ]
 }

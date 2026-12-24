@@ -7,25 +7,25 @@
   "inflection_score": 3.3,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "17409",
-    "current_price": "2590",
-    "stock_pe": "65.5",
+    "market_cap_cr": "18211",
+    "current_price": "2709",
+    "stock_pe": "68.5",
     "book_value": "734",
     "dividend_yield_pct": "0",
     "roce_pct": "12.7",
     "roe_pct": "9.07",
     "debt_to_equity": "0.40",
     "face_value": "10",
-    "pb_ratio": "3.53",
-    "market_cap_num": 17409.0,
-    "current_price_num": 2590.0,
-    "pe_num": 65.5,
+    "pb_ratio": "3.69",
+    "market_cap_num": 18211.0,
+    "current_price_num": 2709.0,
+    "pe_num": 68.5,
     "book_value_num": 734.0,
     "roce_num": 12.7,
     "roe_num": 9.07,
-    "pb_num": 3.53,
-    "peg_ratio": "1.21",
-    "peg_num": 1.21
+    "pb_num": 3.69,
+    "peg_ratio": "1.27",
+    "peg_num": 1.27
   },
   "ranges": {
     "sales_cagr_3y": 48.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": -29.0,
     "roe_3y": 10.0,
     "roe_5y": 11.0,
-    "price_cagr_3y": -2.0,
+    "price_cagr_3y": 0.0,
     "price_cagr_5y": null
   },
   "inflection": {
@@ -86,7 +86,7 @@
   "strengths": [
     "Multi-Year Profit Compounding (3Y CAGR: +54%)",
     "Capex Capacity Runway Active (CWIP: \u20b9706 Cr)",
-    "Reasonable GARP Multiple (PEG: 1.21x)",
+    "Reasonable GARP Multiple (PEG: 1.27x)",
     "Company has delivered good profit growth of 106% CAGR over last 5 years"
   ],
   "red_flags": [

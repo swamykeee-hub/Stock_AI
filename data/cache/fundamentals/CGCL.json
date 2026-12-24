@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 6.4,
   "metrics": {
-    "market_cap_cr": "25336",
-    "current_price": "226",
-    "stock_pe": "19.3",
+    "market_cap_cr": "24252",
+    "current_price": "216",
+    "stock_pe": "18.5",
     "book_value": "82.7",
     "dividend_yield_pct": "0.09",
     "roce_pct": "11.7",
     "roe_pct": "16.5",
     "debt_to_equity": "N/A",
     "face_value": "1",
-    "pb_ratio": "2.73",
-    "market_cap_num": 25336.0,
-    "current_price_num": 226.0,
-    "pe_num": 19.3,
+    "pb_ratio": "2.61",
+    "market_cap_num": 24252.0,
+    "current_price_num": 216.0,
+    "pe_num": 18.5,
     "book_value_num": 82.7,
     "roce_num": 11.7,
     "roe_num": 16.5,
-    "pb_num": 2.73,
+    "pb_num": 2.61,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 83.0,
     "roe_3y": 13.0,
     "roe_5y": 12.0,
-    "price_cagr_3y": 5.0,
-    "price_cagr_5y": 14.0
+    "price_cagr_3y": 4.0,
+    "price_cagr_5y": 13.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 59.2,
@@ -90,7 +90,7 @@
     "Smart Money Accumulation (FII+DII +13.0% over 4Q)"
   ],
   "red_flags": [
-    "Stock is trading at 2.73 times its book value",
+    "Stock is trading at 2.61 times its book value",
     "Company has low interest coverage ratio.",
     "Promoter holding has decreased over last quarter: -8.50%",
     "Company has a low return on equity of 12.6% over last 3 years."

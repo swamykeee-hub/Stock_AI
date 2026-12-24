@@ -7,9 +7,9 @@
   "inflection_score": 6.5,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "6763",
-    "current_price": "375",
-    "stock_pe": "30",
+    "market_cap_cr": "6728",
+    "current_price": "373",
+    "stock_pe": "29.8",
     "book_value": "672",
     "dividend_yield_pct": "0.27",
     "roce_pct": "4.07",
@@ -17,15 +17,15 @@
     "debt_to_equity": "0.04",
     "face_value": "10",
     "pb_ratio": "0.56",
-    "market_cap_num": 6763.0,
-    "current_price_num": 375.0,
-    "pe_num": 30.0,
+    "market_cap_num": 6728.0,
+    "current_price_num": 373.0,
+    "pe_num": 29.8,
     "book_value_num": 672.0,
     "roce_num": 4.07,
     "roe_num": 2.37,
     "pb_num": 0.56,
-    "peg_ratio": "1.06",
-    "peg_num": 1.06
+    "peg_ratio": "1.05",
+    "peg_num": 1.05
   },
   "ranges": {
     "sales_cagr_3y": 4.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 12.0,
     "roe_3y": 3.0,
     "roe_5y": 4.0,
-    "price_cagr_3y": 19.0,
+    "price_cagr_3y": 21.0,
     "price_cagr_5y": 41.0
   },
   "inflection": {
@@ -87,7 +87,7 @@
     "Fortress Balance Sheet (D/E: 0.04x)",
     "Cash Generative Profits (CFO/EBITDA: 98%)",
     "Accelerating Multi-Quarter YoY Earnings Growth",
-    "Reasonable GARP Multiple (PEG: 1.06x)",
+    "Reasonable GARP Multiple (PEG: 1.05x)",
     "Company has reduced debt."
   ],
   "red_flags": [

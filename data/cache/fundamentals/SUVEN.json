@@ -7,8 +7,8 @@
   "inflection_score": 4.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "8895",
-    "current_price": "315",
+    "market_cap_cr": "8271",
+    "current_price": "293",
     "stock_pe": "",
     "book_value": "16",
     "dividend_yield_pct": "0",
@@ -16,14 +16,14 @@
     "roe_pct": "-81.5",
     "debt_to_equity": "0.04",
     "face_value": "1",
-    "pb_ratio": "19.69",
-    "market_cap_num": 8895.0,
-    "current_price_num": 315.0,
+    "pb_ratio": "18.31",
+    "market_cap_num": 8271.0,
+    "current_price_num": 293.0,
     "pe_num": null,
     "book_value_num": 16.0,
     "roce_num": -79.5,
     "roe_num": -81.5,
-    "pb_num": 19.69,
+    "pb_num": 18.31,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,8 +35,8 @@
     "profit_growth_ttm": -80.0,
     "roe_3y": -66.0,
     "roe_5y": -68.0,
-    "price_cagr_3y": 57.0,
-    "price_cagr_5y": 30.0
+    "price_cagr_3y": 55.0,
+    "price_cagr_5y": 29.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 30.0,
@@ -92,6 +92,6 @@
     "Sub-par ROCE (-79.5%)",
     "Operating Margin Compression (-57100 bps YoY)",
     "Quarterly Earnings Contraction (-39.0% YoY)",
-    "Stock is trading at 19.0 times its book value"
+    "Stock is trading at 18.2 times its book value"
   ]
 }

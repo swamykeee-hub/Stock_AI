@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "57982",
-    "current_price": "18.5",
-    "stock_pe": "13.8",
+    "market_cap_cr": "61813",
+    "current_price": "19.7",
+    "stock_pe": "14.7",
     "book_value": "17",
     "dividend_yield_pct": "0",
     "roce_pct": "5.98",
     "roe_pct": "7.1",
     "debt_to_equity": "N/A",
     "face_value": "2",
-    "pb_ratio": "1.09",
-    "market_cap_num": 57982.0,
-    "current_price_num": 18.5,
-    "pe_num": 13.8,
+    "pb_ratio": "1.16",
+    "market_cap_num": 61813.0,
+    "current_price_num": 19.7,
+    "pe_num": 14.7,
     "book_value_num": 17.0,
     "roce_num": 5.98,
     "roe_num": 7.1,
-    "pb_num": 1.09,
+    "pb_num": 1.16,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 48.0,
     "roe_3y": 5.0,
     "roe_5y": 4.0,
-    "price_cagr_3y": -4.0,
-    "price_cagr_5y": 7.0
+    "price_cagr_3y": -2.0,
+    "price_cagr_5y": 8.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 17.1,
@@ -87,7 +87,7 @@
     "Explosive Quarterly PAT Surge (+63.3% YoY)",
     "Multi-Year Profit Compounding (3Y CAGR: +69%)",
     "Smart Money Accumulation (FII+DII +5.2% over 4Q)",
-    "Stock is trading at 1.09 times its book value"
+    "Stock is trading at 1.16 times its book value"
   ],
   "red_flags": [
     "Weak Financial ROE (7.1%)",

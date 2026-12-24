@@ -7,25 +7,25 @@
   "inflection_score": 6.2,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "102236",
-    "current_price": "1406",
-    "stock_pe": "56.4",
+    "market_cap_cr": "97160",
+    "current_price": "1336",
+    "stock_pe": "53.6",
     "book_value": "125",
-    "dividend_yield_pct": "1.21",
+    "dividend_yield_pct": "1.27",
     "roce_pct": "26.4",
     "roe_pct": "21.4",
     "debt_to_equity": "0.05",
     "face_value": "2",
-    "pb_ratio": "11.25",
-    "market_cap_num": 102236.0,
-    "current_price_num": 1406.0,
-    "pe_num": 56.4,
+    "pb_ratio": "10.69",
+    "market_cap_num": 97160.0,
+    "current_price_num": 1336.0,
+    "pe_num": 53.6,
     "book_value_num": 125.0,
     "roce_num": 26.4,
     "roe_num": 21.4,
-    "pb_num": 11.25,
-    "peg_ratio": "2.45",
-    "peg_num": 2.45
+    "pb_num": 10.69,
+    "peg_ratio": "2.33",
+    "peg_num": 2.33
   },
   "ranges": {
     "sales_cagr_3y": 6.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 3.0,
     "roe_3y": 21.0,
     "roe_5y": 20.0,
-    "price_cagr_3y": 9.0,
-    "price_cagr_5y": 10.0
+    "price_cagr_3y": 7.0,
+    "price_cagr_5y": 9.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 3.0,
@@ -91,7 +91,7 @@
     "Multi-Year Profit Compounding (3Y CAGR: +23%)"
   ],
   "red_flags": [
-    "Stock is trading at 11.3 times its book value",
+    "Stock is trading at 10.7 times its book value",
     "The company has delivered a poor sales growth of 8.92% over past five years."
   ]
 }
