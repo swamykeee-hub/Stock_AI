@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "34667",
-    "current_price": "2093",
-    "stock_pe": "107",
+    "market_cap_cr": "35612",
+    "current_price": "2150",
+    "stock_pe": "110",
     "book_value": "85.6",
     "dividend_yield_pct": "0.07",
     "roce_pct": "28.4",
     "roe_pct": "27",
     "debt_to_equity": "0.35",
     "face_value": "1",
-    "pb_ratio": "24.45",
-    "market_cap_num": 34667.0,
-    "current_price_num": 2093.0,
-    "pe_num": 107.0,
+    "pb_ratio": "25.12",
+    "market_cap_num": 35612.0,
+    "current_price_num": 2150.0,
+    "pe_num": 110.0,
     "book_value_num": 85.6,
     "roce_num": 28.4,
     "roe_num": 27.0,
-    "pb_num": 24.45,
-    "peg_ratio": "1.65",
-    "peg_num": 1.65
+    "pb_num": 25.12,
+    "peg_ratio": "1.69",
+    "peg_num": 1.69
   },
   "ranges": {
     "sales_cagr_3y": 65.0,
@@ -91,7 +91,7 @@
     "Explosive Quarterly PAT Surge (+66.7% YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 24.5 times its book value",
+    "Stock is trading at 25.1 times its book value",
     "Promoter holding has decreased over last quarter: -8.51%",
     "Working capital days have increased from 68.8 days to 104 days"
   ]

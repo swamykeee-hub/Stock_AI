@@ -1,77 +1,62 @@
 {
-  "timestamp": "2026-12-24 09:12:06",
+  "timestamp": "2026-12-24 09:15:59",
   "top_gainers": [
     {
-      "symbol": "FIRSTCRY",
-      "name": "Brainbees Solutions",
-      "price": "\u20b9178.97",
-      "change_pct": "+12.85%",
-      "change_val": "+20.38"
+      "symbol": "WAAREEENER",
+      "name": "Waaree Energies",
+      "price": "\u20b91,940.60",
+      "price_raw": "1940.60",
+      "change_pct": "+0.59%",
+      "change_val": "11.40",
+      "high": "1,950.00",
+      "low": "1,932.50",
+      "volume": "21,611"
     },
     {
-      "symbol": "SIGNATURE",
-      "name": "SignatureGlobal",
-      "price": "\u20b9835.60",
-      "change_pct": "+9.12%",
-      "change_val": "+69.80"
-    },
-    {
-      "symbol": "WELSPUNLIV",
-      "name": "Welspun Living",
-      "price": "\u20b9265.62",
-      "change_pct": "+7.45%",
-      "change_val": "+18.40"
-    },
-    {
-      "symbol": "DFP",
-      "name": "Deepak Fertilizers",
-      "price": "\u20b91,443.70",
-      "change_pct": "+6.80%",
-      "change_val": "+91.80"
-    },
-    {
-      "symbol": "LAURUSLABS",
-      "name": "Laurus Labs",
-      "price": "\u20b92,338.00",
-      "change_pct": "+4.80%",
-      "change_val": "+107.00"
+      "symbol": "VMM",
+      "name": "Vishal Mega Mar",
+      "price": "\u20b985.91",
+      "price_raw": "85.91",
+      "change_pct": "+0.12%",
+      "change_val": "0.10",
+      "high": "86.49",
+      "low": "85.45",
+      "volume": "164,856"
     }
   ],
   "top_losers": [
     {
-      "symbol": "URBANCO",
-      "name": "Urban Company",
-      "price": "\u20b9161.63",
-      "change_pct": "-5.86%",
-      "change_val": "-10.07"
+      "symbol": "ALKEM",
+      "name": "Alkem Lab",
+      "price": "\u20b95,301.00",
+      "price_raw": "5301.00",
+      "change_pct": "-0.38%",
+      "change_val": "-20.00",
+      "high": "5,301.00",
+      "low": "5,301.00",
+      "volume": "112"
     },
     {
-      "symbol": "INDIACEM",
-      "name": "India Cements",
-      "price": "\u20b9321.50",
-      "change_pct": "-4.56%",
-      "change_val": "-15.35"
+      "symbol": "UPL",
+      "name": "UPL",
+      "price": "\u20b9485.00",
+      "price_raw": "485.00",
+      "change_pct": "-0.27%",
+      "change_val": "-1.30",
+      "high": "485.00",
+      "low": "485.00",
+      "volume": "1,137"
     },
     {
-      "symbol": "CONCORDBIO",
-      "name": "Concord Biotech",
-      "price": "\u20b9554.80",
-      "change_pct": "-4.51%",
-      "change_val": "-26.20"
-    },
-    {
-      "symbol": "APARINDS",
-      "name": "Apar Industries",
-      "price": "\u20b914,171.00",
-      "change_pct": "-4.45%",
-      "change_val": "-660.00"
-    },
-    {
-      "symbol": "SAMMAANCAP",
-      "name": "Sammaan Capital",
-      "price": "\u20b9131.29",
-      "change_pct": "-4.42%",
-      "change_val": "-6.07"
+      "symbol": "TATAPOWER",
+      "name": "Tata Power",
+      "price": "\u20b9318.80",
+      "price_raw": "318.80",
+      "change_pct": "-0.03%",
+      "change_val": "-0.10",
+      "high": "318.80",
+      "low": "318.80",
+      "volume": "5,285"
     }
   ]
 }
