@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25 09:07:11",
+  "timestamp": "2026-12-25 09:13:36",
   "indices": {
     "NIFTY 50": {
       "value": 25280.4,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 5.03%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-25 09:07:35"
+    "timestamp": "2026-12-25 09:14:00"
   },
   "market_regime": {
     "nifty_cmp": 25280.4,
@@ -37309,7 +37309,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-25 09:10:36",
+    "timestamp": "2026-12-25 09:18:14",
     "fii_dii_latest": {
       "date": "2026-12-24",
       "formatted_date": "Thu 24 Dec, 2026",
@@ -37598,7 +37598,7 @@
     "total_events": 10
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-25 09:10:36",
+    "timestamp": "2026-12-25 09:18:15",
     "total_picks_tracked": 98,
     "win_rate_pct": 69.8,
     "resolved_trades_count": 43,
@@ -38083,7 +38083,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-25 09:10:35",
+    "timestamp": "2026-12-25 09:18:15",
     "top_gainers": [
       {
         "symbol": "JUBLINGREA",
@@ -38422,7 +38422,7 @@
   "total_screened": 755,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-25 09:10:36 IST",
+    "checked_at": "2026-12-25 09:18:15 IST",
     "healthy_count": 6,
     "total_feeds": 6,
     "feeds": [
@@ -38430,15 +38430,15 @@
         "feed": "Yahoo NSE Quotes",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "6s ago",
-        "updated_at": "25-Dec 09:10 IST",
+        "age": "4s ago",
+        "updated_at": "25-Dec 09:18 IST",
         "detail": "14 indices, 174 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "21m ago",
+        "age": "29m ago",
         "updated_at": "25-Dec 08:48 IST",
         "detail": "8/8 Live NAVs"
       },
@@ -38447,7 +38447,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "25-Dec 09:10 IST",
+        "updated_at": "25-Dec 09:18 IST",
         "detail": "PCR 0.64 (LIVE)"
       },
       {
@@ -38455,14 +38455,14 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "25-Dec 09:10 IST",
+        "updated_at": "25-Dec 09:18 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
         "feed": "Corporate Actions",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "20m ago",
+        "age": "27m ago",
         "updated_at": "25-Dec 08:50 IST",
         "detail": "10 events tracked"
       },
@@ -38471,7 +38471,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "3s ago",
-        "updated_at": "25-Dec 09:10 IST",
+        "updated_at": "25-Dec 09:18 IST",
         "detail": "23 IPOs (0 Open)"
       }
     ]

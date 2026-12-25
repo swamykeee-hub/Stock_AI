@@ -7,8 +7,8 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "319670",
-    "current_price": "1307",
+    "market_cap_cr": "320208",
+    "current_price": "1309",
     "stock_pe": "20.4",
     "book_value": "463",
     "dividend_yield_pct": "0.54",
@@ -16,14 +16,14 @@
     "roe_pct": "10.2",
     "debt_to_equity": "0.62",
     "face_value": "1",
-    "pb_ratio": "2.82",
-    "market_cap_num": 319670.0,
-    "current_price_num": 1307.0,
+    "pb_ratio": "2.83",
+    "market_cap_num": 320208.0,
+    "current_price_num": 1309.0,
     "pe_num": 20.4,
     "book_value_num": 463.0,
     "roce_num": 11.0,
     "roe_num": 10.2,
-    "pb_num": 2.82,
+    "pb_num": 2.83,
     "peg_ratio": "0.31",
     "peg_num": 0.31
   },
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "High Non-Core Other Income (72% of PAT)",
-    "Stock is trading at 2.82 times its book value",
+    "Stock is trading at 2.83 times its book value",
     "Company has a low return on equity of 8.97% over last 3 years.",
     "Earnings include an other income of Rs.19,430 Cr."
   ]

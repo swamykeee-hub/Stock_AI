@@ -7,25 +7,25 @@
   "inflection_score": 5.6,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "8195",
-    "current_price": "132",
-    "stock_pe": "13.5",
+    "market_cap_cr": "8112",
+    "current_price": "131",
+    "stock_pe": "13.4",
     "book_value": "122",
-    "dividend_yield_pct": "1.51",
+    "dividend_yield_pct": "1.53",
     "roce_pct": "11.8",
     "roe_pct": "9.04",
     "debt_to_equity": "0.02",
     "face_value": "2",
-    "pb_ratio": "1.08",
-    "market_cap_num": 8195.0,
-    "current_price_num": 132.0,
-    "pe_num": 13.5,
+    "pb_ratio": "1.07",
+    "market_cap_num": 8112.0,
+    "current_price_num": 131.0,
+    "pe_num": 13.4,
     "book_value_num": 122.0,
     "roce_num": 11.8,
     "roe_num": 9.04,
-    "pb_num": 1.08,
-    "peg_ratio": "0.39",
-    "peg_num": 0.39
+    "pb_num": 1.07,
+    "peg_ratio": "0.38",
+    "peg_num": 0.38
   },
   "ranges": {
     "sales_cagr_3y": -2.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 26.0,
     "roe_3y": 8.0,
     "roe_5y": 9.0,
-    "price_cagr_3y": -14.0,
-    "price_cagr_5y": -8.0
+    "price_cagr_3y": -15.0,
+    "price_cagr_5y": -9.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 27.0,
@@ -87,7 +87,7 @@
     "Fortress Balance Sheet (D/E: 0.02x)",
     "Multi-Year Profit Compounding (3Y CAGR: +35%)",
     "Expanding ROCE Efficiency (+3.0% YoY)",
-    "Deep GARP Value (PEG: 0.39x)",
+    "Deep GARP Value (PEG: 0.38x)",
     "Company has reduced debt."
   ],
   "red_flags": [

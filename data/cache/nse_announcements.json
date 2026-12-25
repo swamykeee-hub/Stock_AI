@@ -1,4 +1,20 @@
 {
+  "PARKHOSPS": [
+    {
+      "title": "[NSE Filing: Copy of Newspaper Publication] Park Medi World Limited has informed the Exchange about Copy of Newspaper advertisements regarding Postal Ballot Notice and e-voting informa",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "25-Dec-2026 09:10:05",
+      "link": "https://nsearchives.nseindia.in/corporate/PARKMEDIWORLD2025_25122026090938_newspaper2512.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
   "HEALTHX": [
     {
       "title": "[NSE Filing: General Updates] Health X Platform Limited has informed the Exchange about Disclosure under Regulation 30 read with Schedule III of SEBI LODR Regulations   I",
@@ -290,22 +306,6 @@
       "recency_mult": 1.0,
       "age_days": 1,
       "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "GABRIEL": [
-    {
-      "title": "[NSE Filing: General Updates] Update on Joint Venture with Faurecia Automotive Seating India Private Limited.",
-      "source": "NSE Exchange Filing (Capex / Expansion / M&A)",
-      "pubDate": "24-Dec-2026 22:07:29",
-      "link": "https://nsearchives.nseindia.in/corporate/GABRIEL_24122026220442_SE_Intimation_JVA_execution_signed.pdf",
-      "sentiment": "Strong Bullish",
-      "weight": 2.5,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Capex / Expansion / M&A",
       "is_strict_governance": false,
       "is_critical": false,
       "is_exchange_filing": true

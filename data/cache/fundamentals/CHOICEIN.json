@@ -7,25 +7,25 @@
   "inflection_score": 7.3,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "16416",
-    "current_price": "368",
-    "stock_pe": "68.5",
+    "market_cap_cr": "16351",
+    "current_price": "366",
+    "stock_pe": "68.2",
     "book_value": "40.5",
     "dividend_yield_pct": "0",
     "roce_pct": "17.9",
     "roe_pct": "16.1",
     "debt_to_equity": "0.67",
     "face_value": "10",
-    "pb_ratio": "9.09",
-    "market_cap_num": 16416.0,
-    "current_price_num": 368.0,
-    "pe_num": 68.5,
+    "pb_ratio": "9.04",
+    "market_cap_num": 16351.0,
+    "current_price_num": 366.0,
+    "pe_num": 68.2,
     "book_value_num": 40.5,
     "roce_num": 17.9,
     "roe_num": 16.1,
-    "pb_num": 9.09,
-    "peg_ratio": "2.14",
-    "peg_num": 2.14
+    "pb_num": 9.04,
+    "peg_ratio": "2.13",
+    "peg_num": 2.13
   },
   "ranges": {
     "sales_cagr_3y": 43.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 32.0,
     "roe_3y": 18.0,
     "roe_5y": 18.0,
-    "price_cagr_3y": 50.0,
+    "price_cagr_3y": 49.0,
     "price_cagr_5y": 87.0
   },
   "inflection": {
@@ -94,6 +94,6 @@
     "Weak Operating Cash Conversion (3Y CFO/PAT: -1.34x)",
     "Working Capital Stretch (Debtor Days +31d)",
     "Institutional Distribution (FII+DII -3.0% over 4Q)",
-    "Stock is trading at 9.07 times its book value"
+    "Stock is trading at 9.04 times its book value"
   ]
 }

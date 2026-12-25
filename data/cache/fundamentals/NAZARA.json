@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "15058",
-    "current_price": "369",
-    "stock_pe": "1120",
+    "market_cap_cr": "15424",
+    "current_price": "378",
+    "stock_pe": "1148",
     "book_value": "99.6",
     "dividend_yield_pct": "0",
     "roce_pct": "27.1",
     "roe_pct": "30.6",
     "debt_to_equity": "0.06",
     "face_value": "2",
-    "pb_ratio": "3.70",
-    "market_cap_num": 15058.0,
-    "current_price_num": 369.0,
-    "pe_num": 1120.0,
+    "pb_ratio": "3.80",
+    "market_cap_num": 15424.0,
+    "current_price_num": 378.0,
+    "pe_num": 1148.0,
     "book_value_num": 99.6,
     "roce_num": 27.1,
     "roe_num": 30.6,
-    "pb_num": 3.7,
-    "peg_ratio": "17.23",
-    "peg_num": 17.23
+    "pb_num": 3.8,
+    "peg_ratio": "17.66",
+    "peg_num": 17.66
   },
   "ranges": {
     "sales_cagr_3y": 19.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 116.0,
     "roe_3y": 15.0,
     "roe_5y": 13.0,
-    "price_cagr_3y": 19.0,
-    "price_cagr_5y": 5.0
+    "price_cagr_3y": 21.0,
+    "price_cagr_5y": 6.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 53.0,
@@ -94,6 +94,6 @@
     "Tight Interest Coverage (-1.2x)",
     "High Non-Core Other Income (418% of PAT)",
     "High Promoter Pledge Risk (87.7%)",
-    "Stock is trading at 3.70 times its book value"
+    "Stock is trading at 3.79 times its book value"
   ]
 }
