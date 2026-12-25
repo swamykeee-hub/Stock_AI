@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25 09:00:49",
+  "timestamp": "2026-12-25 09:07:11",
   "indices": {
     "NIFTY 50": {
       "value": 25280.4,
@@ -164,7 +164,7 @@
       "\u26a0\ufe0f Elevated Crude Oil (> $85): Margin headwinds for Paints, Aviation, and OMCs; adds pressure on CAD.",
       "\u2139\ufe0f US 10-Yr Yield at 5.03%: Kept tight global liquidity; favors domestic earnings compounders over speculative valuation multiples."
     ],
-    "timestamp": "2026-12-25 09:01:12"
+    "timestamp": "2026-12-25 09:07:35"
   },
   "market_regime": {
     "nifty_cmp": 25280.4,
@@ -20520,60 +20520,6 @@
       "cap_tier": "Mid Cap"
     },
     {
-      "symbol": "PARADEEP",
-      "name": "Paradeep Phosphates Ltd.",
-      "sector": "Chemicals",
-      "cmp": 144.92,
-      "h52": 170.5,
-      "dist_52w": 15.0,
-      "day_change_pct": 0.0,
-      "ret_3m": -1.2,
-      "ret_1y": -2.0,
-      "base_screener_cmp": 147.0,
-      "base_mcap_cr": 15230.0,
-      "base_pe": 17.6,
-      "base_peg": 0.37,
-      "is_financial_sector": false,
-      "pe": 17.4,
-      "pb": 2.14,
-      "peg": 0.37,
-      "mcap_cr": 15015.0,
-      "debt_to_equity": 1.38,
-      "vol_surge": 0.07,
-      "vol_trend_4w": 1.68,
-      "flag_vol": true,
-      "promoter_pct": 57.85,
-      "promoter_qoq_delta": -0.01,
-      "promoter_4q_delta": 0.65,
-      "inst_total_pct": 25.04,
-      "inst_4q_delta": -4.53,
-      "flag_promoter": true,
-      "flag_smart_money": true,
-      "qtr_pat_qoq_pct": -69.2,
-      "qtr_pat_yoy_pct": -64.6,
-      "qtr_sales_yoy_pct": 7.0,
-      "opm_latest_pct": 6.0,
-      "opm_expansion_bps": -400.0,
-      "flag_pat_qoq": false,
-      "flag_pat_yoy": false,
-      "flag_profit_high": false,
-      "roce_latest": 15.4,
-      "roce_prev": 15.0,
-      "roce_delta": 0.0,
-      "roe_latest": 16.2,
-      "roe_3y": 12.0,
-      "roe_delta": 4.2,
-      "flag_roce_up": false,
-      "flag_roe_up": true,
-      "flag_eff_up": true,
-      "flag_low_value": true,
-      "valuation_tag": "\ud83d\udc8e Deep Undervalued GARP",
-      "matches_count": 4,
-      "factor_score": 9.1,
-      "latest_catalyst": "",
-      "filings_count": 0
-    },
-    {
       "symbol": "APLAPOLLO",
       "name": "APL Apollo Tubes Ltd.",
       "sector": "Capital Goods",
@@ -20629,6 +20575,63 @@
       "day_change": -19.0,
       "l52": 1342.2,
       "cap_tier": "Large Cap"
+    },
+    {
+      "symbol": "PARADEEP",
+      "name": "Paradeep Phosphates Ltd.",
+      "sector": "Chemicals",
+      "cmp": 144.92,
+      "h52": 170.5,
+      "dist_52w": 15.0,
+      "day_change_pct": -1.55,
+      "ret_3m": -1.2,
+      "ret_1y": -2.0,
+      "base_screener_cmp": 147.0,
+      "base_mcap_cr": 15230.0,
+      "base_pe": 17.6,
+      "base_peg": 0.37,
+      "is_financial_sector": false,
+      "pe": 17.4,
+      "pb": 2.14,
+      "peg": 0.37,
+      "mcap_cr": 15015.0,
+      "debt_to_equity": 1.38,
+      "vol_surge": 0.07,
+      "vol_trend_4w": 1.68,
+      "flag_vol": true,
+      "promoter_pct": 57.85,
+      "promoter_qoq_delta": -0.01,
+      "promoter_4q_delta": 0.65,
+      "inst_total_pct": 25.04,
+      "inst_4q_delta": -4.53,
+      "flag_promoter": true,
+      "flag_smart_money": true,
+      "qtr_pat_qoq_pct": -69.2,
+      "qtr_pat_yoy_pct": -64.6,
+      "qtr_sales_yoy_pct": 7.0,
+      "opm_latest_pct": 6.0,
+      "opm_expansion_bps": -400.0,
+      "flag_pat_qoq": false,
+      "flag_pat_yoy": false,
+      "flag_profit_high": false,
+      "roce_latest": 15.4,
+      "roce_prev": 15.0,
+      "roce_delta": 0.0,
+      "roe_latest": 16.2,
+      "roe_3y": 12.0,
+      "roe_delta": 4.2,
+      "flag_roce_up": false,
+      "flag_roe_up": true,
+      "flag_eff_up": true,
+      "flag_low_value": true,
+      "valuation_tag": "\ud83d\udc8e Deep Undervalued GARP",
+      "matches_count": 4,
+      "factor_score": 9.1,
+      "latest_catalyst": "",
+      "filings_count": 0,
+      "day_change": -2.28,
+      "l52": 99.7,
+      "cap_tier": "Mid Cap"
     },
     {
       "symbol": "IOB",
@@ -37306,7 +37309,7 @@
     }
   ],
   "institutional_flow": {
-    "timestamp": "2026-12-25 09:04:11",
+    "timestamp": "2026-12-25 09:10:36",
     "fii_dii_latest": {
       "date": "2026-12-24",
       "formatted_date": "Thu 24 Dec, 2026",
@@ -37595,7 +37598,7 @@
     "total_events": 10
   },
   "performance_scorecard": {
-    "timestamp": "2026-12-25 09:04:11",
+    "timestamp": "2026-12-25 09:10:36",
     "total_picks_tracked": 98,
     "win_rate_pct": 69.8,
     "resolved_trades_count": 43,
@@ -38080,7 +38083,7 @@
     ]
   },
   "market_movers": {
-    "timestamp": "2026-12-25 09:04:11",
+    "timestamp": "2026-12-25 09:10:35",
     "top_gainers": [
       {
         "symbol": "JUBLINGREA",
@@ -38419,7 +38422,7 @@
   "total_screened": 755,
   "disclaimer": "Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.",
   "feed_health": {
-    "checked_at": "2026-12-25 09:04:11 IST",
+    "checked_at": "2026-12-25 09:10:36 IST",
     "healthy_count": 6,
     "total_feeds": 6,
     "feeds": [
@@ -38428,14 +38431,14 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "6s ago",
-        "updated_at": "25-Dec 09:04 IST",
+        "updated_at": "25-Dec 09:10 IST",
         "detail": "14 indices, 174 picks"
       },
       {
         "feed": "AMFI Live NAVs",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "15m ago",
+        "age": "21m ago",
         "updated_at": "25-Dec 08:48 IST",
         "detail": "8/8 Live NAVs"
       },
@@ -38444,7 +38447,7 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "25-Dec 09:04 IST",
+        "updated_at": "25-Dec 09:10 IST",
         "detail": "PCR 0.64 (LIVE)"
       },
       {
@@ -38452,14 +38455,14 @@
         "status": "FRESH",
         "color": "#10b981",
         "age": "0s ago",
-        "updated_at": "25-Dec 09:04 IST",
+        "updated_at": "25-Dec 09:10 IST",
         "detail": "15 gainers / 15 losers"
       },
       {
         "feed": "Corporate Actions",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "13m ago",
+        "age": "20m ago",
         "updated_at": "25-Dec 08:50 IST",
         "detail": "10 events tracked"
       },
@@ -38467,8 +38470,8 @@
         "feed": "IPO & GMP Feed",
         "status": "FRESH",
         "color": "#10b981",
-        "age": "1s ago",
-        "updated_at": "25-Dec 09:04 IST",
+        "age": "3s ago",
+        "updated_at": "25-Dec 09:10 IST",
         "detail": "23 IPOs (0 Open)"
       }
     ]
