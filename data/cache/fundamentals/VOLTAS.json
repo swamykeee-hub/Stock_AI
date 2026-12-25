@@ -7,25 +7,25 @@
   "inflection_score": 7.8,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "38955",
-    "current_price": "1177",
-    "stock_pe": "80.3",
+    "market_cap_cr": "37241",
+    "current_price": "1126",
+    "stock_pe": "76.7",
     "book_value": "204",
-    "dividend_yield_pct": "0.34",
+    "dividend_yield_pct": "0.36",
     "roce_pct": "9.04",
     "roe_pct": "6.1",
     "debt_to_equity": "0.23",
     "face_value": "1",
-    "pb_ratio": "5.77",
-    "market_cap_num": 38955.0,
-    "current_price_num": 1177.0,
-    "pe_num": 80.3,
+    "pb_ratio": "5.52",
+    "market_cap_num": 37241.0,
+    "current_price_num": 1126.0,
+    "pe_num": 76.7,
     "book_value_num": 204.0,
     "roce_num": 9.04,
     "roe_num": 6.1,
-    "pb_num": 5.77,
-    "peg_ratio": "1.61",
-    "peg_num": 1.61
+    "pb_num": 5.52,
+    "peg_ratio": "1.53",
+    "peg_num": 1.53
   },
   "ranges": {
     "sales_cagr_3y": 14.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": -11.0,
     "roe_3y": 8.0,
     "roe_5y": 8.0,
-    "price_cagr_3y": 8.0,
-    "price_cagr_5y": 0.0
+    "price_cagr_3y": 5.0,
+    "price_cagr_5y": -1.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 15.0,
@@ -87,13 +87,13 @@
     "Fortress Balance Sheet (D/E: 0.23x)",
     "Expanding Operating Margins (+180 bps)",
     "Explosive Quarterly PAT Surge (+50.0% YoY)",
-    "Reasonable GARP Multiple (PEG: 1.61x)",
+    "Reasonable GARP Multiple (PEG: 1.53x)",
     "Company has been maintaining a healthy dividend payout of 45.0%"
   ],
   "red_flags": [
     "High Non-Core Other Income (57% of PAT)",
     "Working Capital Stretch (Debtor Days +25d)",
-    "Stock is trading at 5.77 times its book value",
+    "Stock is trading at 5.52 times its book value",
     "Company has a low return on equity of 8.09% over last 3 years."
   ]
 }

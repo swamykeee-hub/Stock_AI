@@ -4,12 +4,12 @@
     "name": "Petronet LNG Ltd.",
     "sector": "Oil Gas & Consumable Fuels",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b9333.1 \u2014 \u20b9341.6)",
+    "monitoring_status": "Auto-Discovered Entry (\u20b9332.95 \u2014 \u20b9341.6)",
     "entry_trigger": 339.9,
     "target_3m": 380.69,
     "target_1y": 448.67,
-    "stop_loss": 318.36,
-    "risk_reward": "1:1.89",
+    "stop_loss": 317.69,
+    "risk_reward": "1:1.84",
     "cio_conviction": 9.5,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -20,19 +20,19 @@
       "Cash Generative Profits (CFO/EBITDA: 112%)"
     ],
     "cmp": 339.9,
-    "day_change_pct": 0.16
+    "day_change_pct": 0.55
   },
   {
     "symbol": "ACUTAAS",
     "name": "Acutaas Chemicals Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b94237.33 \u2014 \u20b94562.7)",
+    "monitoring_status": "Auto-Discovered Entry (\u20b94207.85 \u2014 \u20b94562.7)",
     "entry_trigger": 4540.0,
     "target_3m": 5084.8,
     "target_1y": 5992.8,
-    "stop_loss": 3928.24,
-    "risk_reward": "1:0.89",
+    "stop_loss": 3906.05,
+    "risk_reward": "1:0.86",
     "cio_conviction": 9.4,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -43,19 +43,19 @@
       "Fortress Balance Sheet (D/E: 0.01x)"
     ],
     "cmp": 4540.0,
-    "day_change_pct": 0.33
+    "day_change_pct": 1.83
   },
   {
     "symbol": "RUBICON",
     "name": "Rubicon Research Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b92001.53 \u2014 \u20b92109.19)",
+    "monitoring_status": "Auto-Discovered Entry (\u20b91992.41 \u2014 \u20b92109.19)",
     "entry_trigger": 2098.7,
     "target_3m": 2350.54,
     "target_1y": 2770.28,
-    "stop_loss": 1833.96,
-    "risk_reward": "1:0.95",
+    "stop_loss": 1824.44,
+    "risk_reward": "1:0.92",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -66,7 +66,7 @@
       "Cash Generative Profits (CFO/EBITDA: 78%)"
     ],
     "cmp": 2098.7,
-    "day_change_pct": -2.26
+    "day_change_pct": 2.59
   },
   {
     "symbol": "ANTHEM",
@@ -128,7 +128,7 @@
     "target_1y": 3200.0,
     "stop_loss": 2180.0,
     "risk_reward": "1:3.2",
-    "cio_conviction": 9.1,
+    "cio_conviction": 9.0,
     "institutional_thesis": "Turnaround leader in CDMO & Active Pharmaceutical Ingredients (API). Operating leverage kicking in post-capex with strong recovery in commercial batches. US FDA clearance at Visakhapatnam formulations unit provides multi-year revenue visibility. High relative strength (+139% 1Y return) with sustained institutional accumulation.",
     "catalysts": [
       "Biotech CDMO commercial ramp-up",
@@ -344,6 +344,29 @@
     "conviction_source": "Live Auto-Synced"
   },
   {
+    "symbol": "COFORGE",
+    "name": "Coforge Ltd.",
+    "sector": "Information Technology / Travel & BFSI Cloud",
+    "setup_type": "High-Growth Cloud & AI Transformation Breakout",
+    "monitoring_status": "Pullback Entry near 20-EMA (\u20b92,050 - \u20b92,120)",
+    "entry_trigger": 2140.0,
+    "target_3m": 2280.0,
+    "target_1y": 2600.0,
+    "stop_loss": 2040.0,
+    "risk_reward": "1:2.7",
+    "cio_conviction": 8.2,
+    "institutional_thesis": "Industry-leading organic order intake across Travel, Transportation, and Insurance verticals. Strategic acquisition of Cigniti Technologies expanding market share in digital engineering, AI testing, and US enterprise clients. Strong multi-year execution with sustainable 18%+ operating margins.",
+    "catalysts": [
+      "Cigniti acquisition revenue synergies realization",
+      "Airline and airport digital modernization deals",
+      "BFSI generative AI testing contracts scale"
+    ],
+    "cmp": 2180.0,
+    "day_change_pct": -4.72,
+    "baseline_conviction": 7.4,
+    "conviction_source": "Live Auto-Synced"
+  },
+  {
     "symbol": "DIXON",
     "name": "Dixon Technologies Ltd.",
     "sector": "Electronics Manufacturing Services (EMS)",
@@ -390,7 +413,7 @@
     "cmp": 6035.0,
     "day_change_pct": -3.13,
     "baseline_conviction": 8.0,
-    "conviction_source": "Live Auto-Synced"
+    "conviction_source": "Core Curated"
   },
   {
     "symbol": "CDSL",
@@ -457,31 +480,8 @@
       "North America and Europe supply agreement expansions"
     ],
     "cmp": 973.95,
-    "day_change_pct": -0.5,
+    "day_change_pct": 1.33,
     "baseline_conviction": 6.8,
-    "conviction_source": "Live Auto-Synced"
-  },
-  {
-    "symbol": "COFORGE",
-    "name": "Coforge Ltd.",
-    "sector": "Information Technology / Travel & BFSI Cloud",
-    "setup_type": "High-Growth Cloud & AI Transformation Breakout",
-    "monitoring_status": "Pullback Entry near 20-EMA (\u20b92,050 - \u20b92,120)",
-    "entry_trigger": 2140.0,
-    "target_3m": 2280.0,
-    "target_1y": 2600.0,
-    "stop_loss": 2040.0,
-    "risk_reward": "1:2.7",
-    "cio_conviction": 7.1,
-    "institutional_thesis": "Industry-leading organic order intake across Travel, Transportation, and Insurance verticals. Strategic acquisition of Cigniti Technologies expanding market share in digital engineering, AI testing, and US enterprise clients. Strong multi-year execution with sustainable 18%+ operating margins.",
-    "catalysts": [
-      "Cigniti acquisition revenue synergies realization",
-      "Airline and airport digital modernization deals",
-      "BFSI generative AI testing contracts scale"
-    ],
-    "cmp": 2180.0,
-    "day_change_pct": -4.72,
-    "baseline_conviction": 7.4,
     "conviction_source": "Live Auto-Synced"
   }
 ]

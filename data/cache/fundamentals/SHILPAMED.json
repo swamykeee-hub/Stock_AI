@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "18847",
-    "current_price": "964",
-    "stock_pe": "58.9",
+    "market_cap_cr": "18683",
+    "current_price": "955",
+    "stock_pe": "58.4",
     "book_value": "141",
     "dividend_yield_pct": "0.06",
     "roce_pct": "10.9",
     "roe_pct": "9.3",
     "debt_to_equity": "0.24",
     "face_value": "1",
-    "pb_ratio": "6.84",
-    "market_cap_num": 18847.0,
-    "current_price_num": 964.0,
-    "pe_num": 58.9,
+    "pb_ratio": "6.77",
+    "market_cap_num": 18683.0,
+    "current_price_num": 955.0,
+    "pe_num": 58.4,
     "book_value_num": 141.0,
     "roce_num": 10.9,
     "roe_num": 9.3,
-    "pb_num": 6.84,
-    "peg_ratio": "0.91",
-    "peg_num": 0.91
+    "pb_num": 6.77,
+    "peg_ratio": "0.90",
+    "peg_num": 0.9
   },
   "ranges": {
     "sales_cagr_3y": 14.0,
@@ -91,7 +91,7 @@
     "Smart Money Accumulation (FII+DII +1.8% over 4Q)"
   ],
   "red_flags": [
-    "Stock is trading at 6.83 times its book value",
+    "Stock is trading at 6.77 times its book value",
     "The company has delivered a poor sales growth of 11.3% over past five years.",
     "Company has a low return on equity of 5.51% over last 3 years.",
     "Promoter holding has decreased over last 3 years: -9.88%"

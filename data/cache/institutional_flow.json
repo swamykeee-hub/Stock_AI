@@ -1,17 +1,28 @@
 {
-  "timestamp": "2026-12-24 18:09:01",
+  "timestamp": "2026-12-25 08:50:11",
   "fii_dii_latest": {
-    "date": "2026-12-23",
-    "formatted_date": "Wed 23 Dec, 2026",
-    "fii_cash_net": "14.33",
-    "dii_cash_net": "160.50",
-    "fii_index_futures": "-328.12",
-    "fii_index_options": "-1,795.97",
-    "fii_stock_futures": "414.33",
-    "nifty_close": "25,526",
-    "nifty_change_pct": "0.24"
+    "date": "2026-12-24",
+    "formatted_date": "Thu 24 Dec, 2026",
+    "fii_cash_net": "-1,855.15",
+    "dii_cash_net": "2,211.20",
+    "fii_index_futures": "-807.42",
+    "fii_index_options": "914.08",
+    "fii_stock_futures": "-1,747.13",
+    "nifty_close": "25,280.40",
+    "nifty_change_pct": "-0.96"
   },
   "fii_dii_history": [
+    {
+      "date": "2026-12-24",
+      "formatted_date": "Thu 24 Dec, 2026",
+      "fii_cash_net": "-1,855.15",
+      "dii_cash_net": "2,211.20",
+      "fii_index_futures": "-807.42",
+      "fii_index_options": "914.08",
+      "fii_stock_futures": "-1,747.13",
+      "nifty_close": "25,280.40",
+      "nifty_change_pct": "-0.96"
+    },
     {
       "date": "2026-12-23",
       "formatted_date": "Wed 23 Dec, 2026",
@@ -165,27 +176,16 @@
       "fii_stock_futures": "1,074.70",
       "nifty_close": "25,698.90",
       "nifty_change_pct": "0.20"
-    },
-    {
-      "date": "2026-12-03",
-      "formatted_date": "Thu 03 Dec, 2026",
-      "fii_cash_net": "-1,096.08",
-      "dii_cash_net": "18.03",
-      "fii_index_futures": "-759.30",
-      "fii_index_options": "132.24",
-      "fii_stock_futures": "2,187.27",
-      "nifty_close": "25,648.50",
-      "nifty_change_pct": "-0.08"
     }
   ],
   "derivatives": {
-    "pcr": 0.65,
-    "total_call_oi": 3934374,
-    "total_put_oi": 2549236,
+    "pcr": 0.64,
+    "total_call_oi": 3888426,
+    "total_put_oi": 2500646,
     "max_pain_strike": 25400.0,
     "status": "LIVE"
   },
   "smart_money_sentiment": "OVERSOLD_BOUNCE",
   "sentiment_badge": "\ud83d\udfe1 OVERSOLD / REVERSAL WATCH",
-  "sentiment_rationale": "Nifty PCR is deeply oversold at 0.65. Call heavy positioning historically leads to sharp short-covering rallies once support holds."
+  "sentiment_rationale": "Nifty PCR is deeply oversold at 0.64. Call heavy positioning historically leads to sharp short-covering rallies once support holds."
 }
