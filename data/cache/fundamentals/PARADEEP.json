@@ -7,25 +7,25 @@
   "inflection_score": 3.5,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "15230",
-    "current_price": "147",
-    "stock_pe": "17.6",
+    "market_cap_cr": "15050",
+    "current_price": "145",
+    "stock_pe": "17.4",
     "book_value": "68.8",
-    "dividend_yield_pct": "1.03",
+    "dividend_yield_pct": "1.04",
     "roce_pct": "15.4",
     "roe_pct": "16.2",
     "debt_to_equity": "1.38",
     "face_value": "10",
-    "pb_ratio": "2.14",
-    "market_cap_num": 15230.0,
-    "current_price_num": 147.0,
-    "pe_num": 17.6,
+    "pb_ratio": "2.11",
+    "market_cap_num": 15050.0,
+    "current_price_num": 145.0,
+    "pe_num": 17.4,
     "book_value_num": 68.8,
     "roce_num": 15.4,
     "roe_num": 16.2,
-    "pb_num": 2.14,
-    "peg_ratio": "0.37",
-    "peg_num": 0.37
+    "pb_num": 2.11,
+    "peg_ratio": "0.36",
+    "peg_num": 0.36
   },
   "ranges": {
     "sales_cagr_3y": 18.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": -17.0,
     "roe_3y": 12.0,
     "roe_5y": 13.0,
-    "price_cagr_3y": 29.0,
+    "price_cagr_3y": 28.0,
     "price_cagr_5y": null
   },
   "inflection": {
@@ -88,7 +88,7 @@
     "Cash Generative Profits (CFO/EBITDA: -33%)",
     "Multi-Year Profit Compounding (3Y CAGR: +48%)",
     "Promoter Stake Increased (+0.65%)",
-    "Deep GARP Value (PEG: 0.37x)"
+    "Deep GARP Value (PEG: 0.36x)"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 1.38x)",

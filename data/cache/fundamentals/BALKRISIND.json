@@ -7,23 +7,23 @@
   "inflection_score": 4.5,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "44838",
-    "current_price": "2319",
-    "stock_pe": "31.5",
+    "market_cap_cr": "43831",
+    "current_price": "2267",
+    "stock_pe": "30.8",
     "book_value": "603",
-    "dividend_yield_pct": "0.86",
+    "dividend_yield_pct": "0.88",
     "roce_pct": "11.2",
     "roe_pct": "10.4",
     "debt_to_equity": "0.52",
     "face_value": "2",
-    "pb_ratio": "3.85",
-    "market_cap_num": 44838.0,
-    "current_price_num": 2319.0,
-    "pe_num": 31.5,
+    "pb_ratio": "3.76",
+    "market_cap_num": 43831.0,
+    "current_price_num": 2267.0,
+    "pe_num": 30.8,
     "book_value_num": 603.0,
     "roce_num": 11.2,
     "roe_num": 10.4,
-    "pb_num": 3.85,
+    "pb_num": 3.76,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 3.0,
     "roe_3y": 14.0,
     "roe_5y": 15.0,
-    "price_cagr_3y": -2.0,
+    "price_cagr_3y": -3.0,
     "price_cagr_5y": 1.0
   },
   "inflection": {
@@ -89,7 +89,7 @@
   ],
   "red_flags": [
     "Operating Margin Compression (-300 bps YoY)",
-    "Stock is trading at 3.84 times its book value",
+    "Stock is trading at 3.76 times its book value",
     "Company has a low return on equity of 13.8% over last 3 years."
   ]
 }

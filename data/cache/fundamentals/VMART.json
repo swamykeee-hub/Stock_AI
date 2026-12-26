@@ -7,25 +7,25 @@
   "inflection_score": 6.4,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "5920",
-    "current_price": "744",
-    "stock_pe": "45.1",
+    "market_cap_cr": "5772",
+    "current_price": "725",
+    "stock_pe": "44",
     "book_value": "123",
-    "dividend_yield_pct": "0.13",
+    "dividend_yield_pct": "0.14",
     "roce_pct": "13.2",
     "roe_pct": "14.2",
     "debt_to_equity": "1.08",
     "face_value": "10",
-    "pb_ratio": "6.05",
-    "market_cap_num": 5920.0,
-    "current_price_num": 744.0,
-    "pe_num": 45.1,
+    "pb_ratio": "5.89",
+    "market_cap_num": 5772.0,
+    "current_price_num": 725.0,
+    "pe_num": 44.0,
     "book_value_num": 123.0,
     "roce_num": 13.2,
     "roe_num": 14.2,
-    "pb_num": 6.05,
-    "peg_ratio": "0.69",
-    "peg_num": 0.69
+    "pb_num": 5.89,
+    "peg_ratio": "0.68",
+    "peg_num": 0.68
   },
   "ranges": {
     "sales_cagr_3y": 15.0,
@@ -88,12 +88,12 @@
     "Multi-Year Profit Compounding (3Y CAGR: +144%)",
     "Expanding ROCE Efficiency (+5.0% YoY)",
     "Capex Capacity Runway Active (CWIP: \u20b913 Cr)",
-    "Deep GARP Value (PEG: 0.69x)"
+    "Deep GARP Value (PEG: 0.68x)"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 1.08x)",
     "Quarterly Earnings Contraction (-77.8% YoY)",
     "Institutional Distribution (FII+DII -2.5% over 4Q)",
-    "Stock is trading at 6.05 times its book value"
+    "Stock is trading at 5.90 times its book value"
   ]
 }

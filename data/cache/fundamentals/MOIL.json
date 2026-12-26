@@ -14,7 +14,7 @@
     "dividend_yield_pct": "2.24",
     "roce_pct": "%",
     "roe_pct": "9.87",
-    "debt_to_equity": "-0.00",
+    "debt_to_equity": "0.00",
     "face_value": "10",
     "pb_ratio": "1.71",
     "market_cap_num": 4840.0,
@@ -56,7 +56,7 @@
   },
   "balance_inst": {
     "is_financial_sector": false,
-    "debt_to_equity": -0.0,
+    "debt_to_equity": 0.0,
     "interest_coverage": null,
     "other_income_pct_pat": 34.8,
     "debtor_days_latest": 35.0,
@@ -83,7 +83,7 @@
     "public_4q_delta_pct": 5.05
   },
   "strengths": [
-    "Fortress Balance Sheet (D/E: -0.00x)",
+    "Fortress Balance Sheet (D/E: 0.00x)",
     "Cash Generative Profits (CFO/EBITDA: 58%)",
     "Sharp Margin Inflection (OPM +2790 bps YoY)",
     "Capex Capacity Runway Active (CWIP: \u20b9563 Cr)",

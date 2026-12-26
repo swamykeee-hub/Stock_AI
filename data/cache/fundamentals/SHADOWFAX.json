@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "19725",
-    "current_price": "335",
-    "stock_pe": "88",
+    "market_cap_cr": "18500",
+    "current_price": "314",
+    "stock_pe": "82.6",
     "book_value": "32.2",
     "dividend_yield_pct": "0",
     "roce_pct": "10",
     "roe_pct": "10.4",
     "debt_to_equity": "0.19",
     "face_value": "10",
-    "pb_ratio": "10.40",
-    "market_cap_num": 19725.0,
-    "current_price_num": 335.0,
-    "pe_num": 88.0,
+    "pb_ratio": "9.75",
+    "market_cap_num": 18500.0,
+    "current_price_num": 314.0,
+    "pe_num": 82.6,
     "book_value_num": 32.2,
     "roce_num": 10.0,
     "roe_num": 10.4,
-    "pb_num": 10.4,
-    "peg_ratio": "1.35",
-    "peg_num": 1.35
+    "pb_num": 9.75,
+    "peg_ratio": "1.27",
+    "peg_num": 1.27
   },
   "ranges": {
     "sales_cagr_3y": 44.0,
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "High Non-Core Other Income (32% of PAT)",
-    "Stock is trading at 10.1 times its book value",
+    "Stock is trading at 9.77 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Promoter holding is low: 16.5%"
   ]

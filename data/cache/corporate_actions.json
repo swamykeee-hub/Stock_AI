@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25 08:50:16",
+  "timestamp": "2026-12-26 08:53:43",
   "dividends": [
     {
       "stock_name": "Can Fin Homes",
@@ -20,6 +20,26 @@
       "cmp": "\u20b9146.69",
       "estimated_yield": "2.05%",
       "announcement_date": "23/12/2026"
+    },
+    {
+      "stock_name": "Rail Vikas",
+      "symbol": "RVNL",
+      "event_type": "Dividend - Interim",
+      "ex_date": "31/12/2026",
+      "dividend_amount": "\u20b91.00",
+      "cmp": "\u20b9183.50",
+      "estimated_yield": "0.54%",
+      "announcement_date": "24/12/2026"
+    },
+    {
+      "stock_name": "Ircon Internati",
+      "symbol": "IRCON",
+      "event_type": "Dividend - Interim",
+      "ex_date": "31/12/2026",
+      "dividend_amount": "\u20b92.00",
+      "cmp": "\u20b9106.16",
+      "estimated_yield": "1.88%",
+      "announcement_date": "24/12/2026"
     },
     {
       "stock_name": "SHUKRA MEDTECH",
@@ -44,20 +64,20 @@
   ],
   "earnings": [
     {
-      "date": "25 Dec",
-      "stock_name": "BF Utilities",
-      "symbol": "BFU",
+      "date": "17 Nov",
+      "stock_name": "Core4 Engineers",
+      "symbol": "CORE4",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9430.05",
-      "market_cap": "\u20b91619.9 Cr"
+      "ltp": "\u20b982.90",
+      "market_cap": "\u20b9171 Cr"
     },
     {
-      "date": "25 Dec",
-      "stock_name": "Mehta Hitech Industries",
-      "symbol": "MHI01",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9248.31",
-      "market_cap": "\u20b9597.23 Cr"
+      "date": "18 Nov",
+      "stock_name": "Tata Consumer Products",
+      "symbol": "TATACONSUM",
+      "result_type": "Board Meeting / Results",
+      "ltp": "\u20b9942.50",
+      "market_cap": "\u20b987,500 Cr"
     }
   ],
   "splits_and_actions": [
@@ -94,5 +114,5 @@
       "announcement_date": "29/10/2026"
     }
   ],
-  "total_events": 10
+  "total_events": 12
 }

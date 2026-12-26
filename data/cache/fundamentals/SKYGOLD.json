@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "15748",
-    "current_price": "900",
-    "stock_pe": "39.2",
+    "market_cap_cr": "15711",
+    "current_price": "898",
+    "stock_pe": "39.1",
     "book_value": "90.8",
     "dividend_yield_pct": "0",
     "roce_pct": "26.9",
     "roe_pct": "28.9",
     "debt_to_equity": "0.69",
     "face_value": "10",
-    "pb_ratio": "9.91",
-    "market_cap_num": 15748.0,
-    "current_price_num": 900.0,
-    "pe_num": 39.2,
+    "pb_ratio": "9.89",
+    "market_cap_num": 15711.0,
+    "current_price_num": 898.0,
+    "pe_num": 39.1,
     "book_value_num": 90.8,
     "roce_num": 26.9,
     "roe_num": 28.9,
-    "pb_num": 9.91,
+    "pb_num": 9.89,
     "peg_ratio": "0.60",
     "peg_num": 0.6
   },
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 117.0,
     "roe_3y": 27.0,
     "roe_5y": 26.0,
-    "price_cagr_3y": 111.0,
+    "price_cagr_3y": 108.0,
     "price_cagr_5y": 151.0
   },
   "inflection": {
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -1.04x)",
-    "Stock is trading at 9.94 times its book value",
+    "Stock is trading at 9.89 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Promoter holding has decreased over last quarter: -5.95%"
   ]
