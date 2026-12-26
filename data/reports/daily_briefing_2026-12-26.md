@@ -1,5 +1,5 @@
 # Daily Indian Market AI Intelligence Briefing
-**Generated:** 2026-12-26 09:15:03 | **Powered by Stock AI Agent (CIO Intelligence)**
+**Generated:** 2026-12-26 18:00:12 | **Powered by Stock AI Agent (CIO Intelligence)**
 
 ---
 ## 1. Domestic & Global Market Overview
@@ -27,9 +27,9 @@
 | **Brent Crude ($/bbl)** | 88.22 | -0.26% |
 | **US 10-Yr Yield (%)** | 5.03 | +0.00% |
 | **US Dollar Index (DXY)** | 106.06 | -0.28% |
-| **Gold 24K (₹/10g)** | 127270.0 | +0.01% |
-| **Gold 22K (₹/10g)** | 116660.0 | +0.01% |
-| **Silver (₹/kg)** | 165100.0 | +0.06% |
+| **Gold 24K (₹/10g)** | 127260.0 | +0.00% |
+| **Gold 22K (₹/10g)** | 116650.0 | +0.00% |
+| **Silver (₹/kg)** | 165000.0 | +0.00% |
 | **Gold ($/oz)** | 3646.7 | +0.78% |
 | **Silver ($/oz)** | 42.75 | +2.26% |
 | **USD / INR** | 92.93 | +0.11% |
@@ -108,17 +108,17 @@
 | **Supreet Chemicals** | Closed | ₹134–₹142 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
 | **Maharaja Polyfab** | Closed | TBA | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
 | **Ecofuel Systems India** | Closed | ₹102–₹108 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
-| **Anjali Labtech** | Closed | ₹512–₹539 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
 | **Apar Advertisers** | Closed | ₹71–₹75 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
+| **Anjali Labtech** | Closed | ₹512–₹539 | +0.0% | ⏸️ AVOID / WATCH SUBSCRIPTION |
 | **Carlsberg India** | Recently Listed | ₹425 | +19.76% | ✅ POSITIVE LISTING |
 | **Ujin Pharma** | Recently Listed | ₹153 | +8.5% | ✅ POSITIVE LISTING |
 | **APPL Containers** | Recently Listed | ₹819 | +3.79% | ✅ POSITIVE LISTING |
 | **Svatantra Microfin** | Recently Listed | ₹110 | +1.82% | ✅ POSITIVE LISTING |
+| **Paptech Corp** | Recently Listed | ₹100 | +0.08% | ✅ POSITIVE LISTING |
 | **Alps Digital Devices** | Recently Listed | ₹118 | +0.0% | ➖ FLAT LISTING |
 | **Harit Industries** | Recently Listed | ₹120 | +-5.0% | 🔴 DISCOUNT LISTING |
 | **Dasra Healthcare** | Recently Listed | ₹194 | +-7.22% | 🔴 DISCOUNT LISTING |
 | **Hotel Polo Towers** | Recently Listed | ₹268 | +-10.45% | 🔴 DISCOUNT LISTING |
-| **Meta Tech Ventures** | Recently Listed | ₹77 | +-20.0% | 🔴 DISCOUNT LISTING |
 
 ---
 *Application Designed and Developed by Swamy Chouhan - 9000632912. DISCLAIMER: This system is an AI-driven educational and research analytics tool. It does not provide SEBI-registered investment advice or guaranteed return recommendations. Stock markets involve risk. Always consult a certified financial advisor before trading.*

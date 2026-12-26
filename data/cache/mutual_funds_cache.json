@@ -200,10 +200,10 @@
     "expense_ratio_pct": 0.95,
     "fund_manager": "Sailesh Raj Bhan",
     "benchmark": "BSE Healthcare TRI",
-    "return_1y": 23.5,
-    "return_3y_cagr": 18.8,
-    "return_5y_cagr": 17.1,
-    "sharpe_ratio": 0.93,
+    "return_1y": 46.5,
+    "return_3y_cagr": 24.2,
+    "return_5y_cagr": 23.8,
+    "sharpe_ratio": 1.58,
     "alpha": 5.4,
     "beta": 0.79,
     "top_holdings": [
@@ -215,10 +215,7 @@
       "Lupin"
     ],
     "cio_rationale": "Direct sectoral vehicle capturing the multi-year secular bull run in Indian CDMO, API manufacturing, and formulations benefiting from China+1 outsourcing and specialty launches.",
-    "suitable_for": "Tactical thematic investors wanting focused participation in the pharmaceutical and CDMO supercycle.",
-    "nav": 705.13,
-    "nav_date": "24-Dec-2026",
-    "is_live_nav": true
+    "suitable_for": "Tactical thematic investors wanting focused participation in the pharmaceutical and CDMO supercycle."
   },
   {
     "id": "icici_infra",
