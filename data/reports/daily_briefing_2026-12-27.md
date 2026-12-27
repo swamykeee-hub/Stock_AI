@@ -1,5 +1,5 @@
 # Daily Indian Market AI Intelligence Briefing
-**Generated:** 2026-12-27 08:45:40 | **Powered by Stock AI Agent (CIO Intelligence)**
+**Generated:** 2026-12-27 09:15:26 | **Powered by Stock AI Agent (CIO Intelligence)**
 
 ---
 ## 1. Domestic & Global Market Overview
@@ -54,7 +54,7 @@
 | **PETRONET** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹333.1 — ₹341.6) | ₹339.9 | ₹380.69 | ₹448.67 | ₹318.36 |
 | **ACUTAAS** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹4237.33 — ₹4562.7) | ₹4540.0 | ₹5084.8 | ₹5992.8 | ₹3928.24 |
 | **RUBICON** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹2001.53 — ₹2108.29) | ₹2097.8 | ₹2349.54 | ₹2769.1 | ₹1833.96 |
-| **ANTHEM** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹1020.16 — ₹1071.83) | ₹1066.5 | ₹1194.48 | ₹1407.78 | ₹958.28 |
+| **GLAND** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹3293.78 — ₹3377.8) | ₹3361.0 | ₹3764.32 | ₹4436.52 | ₹3194.3 |
 | **BSE** | Market Share Re-Rating & Derivative Boom | Pullback Buy Zone near 20-EMA | ₹4251.0 | ₹4400.0 | ₹5200.0 | ₹3520.0 |
 | **LAURUSLABS** | Turnaround Growth & 52W Breakout | Active Accumulation Zone (₹2,828.5 - ₹2,930.6) | ₹2916.0 | ₹3353.4 | ₹4024.1 | ₹2653.6 |
 | **KAYNES** | High-Alpha High-Tech Breakout | Active Buy Zone (₹5,600 - ₹5,850) | ₹2709.0 | ₹3286.7 | ₹3944.0 | ₹2657.9 |
@@ -82,7 +82,7 @@
 | **ACUTAAS** | ₹4540.0 | 9.4/10 | 73.66 | ₹5084.8 | ₹3928.24 | 1:0.89 |
 | **BSE** | ₹4251.0 | 9.4/10 | 61.9 | ₹4761.12 | ₹3825.09 | 1:1.2 |
 | **RUBICON** | ₹2097.8 | 9.3/10 | 62.55 | ₹2349.54 | ₹1833.96 | 1:0.95 |
-| **ANTHEM** | ₹1066.5 | 9.3/10 | 62.12 | ₹1194.48 | ₹958.28 | 1:1.18 |
+| **GLAND** | ₹3361.0 | 9.3/10 | 53.05 | ₹3764.32 | ₹3194.3 | 1:2.42 |
 
 ## 5. Curated Mutual Fund Recommendations & Rationale
 | Fund Name | Category | 1Y Return | 3Y CAGR | 5Y CAGR | Sharpe | Key Rationale |
