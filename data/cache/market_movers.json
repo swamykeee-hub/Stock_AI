@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28 15:37:11",
+  "timestamp": "2026-12-28 15:41:23",
   "top_gainers": [
     {
       "symbol": "TENNIND",
@@ -21,7 +21,7 @@
       "change_val": "1.51",
       "high": "21.31",
       "low": "19.75",
-      "volume": "1,247,149"
+      "volume": "895,049,230"
     },
     {
       "symbol": "HEGAM",
@@ -76,7 +76,7 @@
       "change_val": "55.00",
       "high": "1,390.00",
       "low": "1,331.70",
-      "volume": "11,362"
+      "volume": "1,366,549"
     },
     {
       "symbol": "TEJASNET",
@@ -88,6 +88,28 @@
       "high": "420.65",
       "low": "384.00",
       "volume": "3,805,193"
+    },
+    {
+      "symbol": "SUZLON",
+      "name": "Suzlon Energy",
+      "price": "\u20b932.20",
+      "price_raw": "32.20",
+      "change_pct": "+3.87%",
+      "change_val": "1.20",
+      "high": "33.19",
+      "low": "30.72",
+      "volume": "153,151,015"
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "name": "Phoenix Mills",
+      "price": "\u20b92,385.00",
+      "price_raw": "2385.00",
+      "change_pct": "+3.84%",
+      "change_val": "88.10",
+      "high": "2,385.00",
+      "low": "2,279.40",
+      "volume": "903,108"
     },
     {
       "symbol": "GODIGIT",
@@ -123,15 +145,15 @@
       "volume": "13,723,033"
     },
     {
-      "symbol": "SUZLON",
-      "name": "Suzlon Energy",
-      "price": "\u20b932.08",
-      "price_raw": "32.08",
-      "change_pct": "+3.48%",
-      "change_val": "1.08",
-      "high": "33.19",
-      "low": "30.72",
-      "volume": "525,068"
+      "symbol": "VMM",
+      "name": "Vishal Mega Mar",
+      "price": "\u20b985.55",
+      "price_raw": "85.55",
+      "change_pct": "+3.43%",
+      "change_val": "2.84",
+      "high": "85.98",
+      "low": "82.72",
+      "volume": "17,888,763"
     },
     {
       "symbol": "ONESOURCE",
@@ -143,28 +165,6 @@
       "high": "1,379.10",
       "low": "1,310.90",
       "volume": "441,192"
-    },
-    {
-      "symbol": "VMM",
-      "name": "Vishal Mega Mar",
-      "price": "\u20b985.32",
-      "price_raw": "85.32",
-      "change_pct": "+3.16%",
-      "change_val": "2.61",
-      "high": "85.98",
-      "low": "82.72",
-      "volume": "105,562"
-    },
-    {
-      "symbol": "360ONE",
-      "name": "360 ONE WAM",
-      "price": "\u20b91,269.50",
-      "price_raw": "1269.50",
-      "change_pct": "+2.90%",
-      "change_val": "35.80",
-      "high": "1,270.00",
-      "low": "1,226.00",
-      "volume": "8,038"
     }
   ],
   "top_losers": [
@@ -193,13 +193,13 @@
     {
       "symbol": "BOSCHLTD",
       "name": "Bosch",
-      "price": "\u20b92,760.00",
-      "price_raw": "2760.00",
-      "change_pct": "-4.83%",
-      "change_val": "-140.00",
+      "price": "\u20b92,765.00",
+      "price_raw": "2765.00",
+      "change_pct": "-4.66%",
+      "change_val": "-135.00",
       "high": "2,860.00",
       "low": "2,745.00",
-      "volume": "6,144"
+      "volume": "2,992,193"
     },
     {
       "symbol": "GMDCLTD",
@@ -237,24 +237,13 @@
     {
       "symbol": "SYRMA",
       "name": "Syrma SGS",
-      "price": "\u20b91,620.00",
-      "price_raw": "1620.00",
-      "change_pct": "-3.74%",
-      "change_val": "-63.00",
+      "price": "\u20b91,623.90",
+      "price_raw": "1623.90",
+      "change_pct": "-3.51%",
+      "change_val": "-59.10",
       "high": "1,669.70",
       "low": "1,541.00",
-      "volume": "3,826"
-    },
-    {
-      "symbol": "NAUKRI",
-      "name": "Info Edge",
-      "price": "\u20b91,144.00",
-      "price_raw": "1144.00",
-      "change_pct": "-3.72%",
-      "change_val": "-44.20",
-      "high": "1,177.30",
-      "low": "1,135.00",
-      "volume": "13,875"
+      "volume": "3,448,578"
     },
     {
       "symbol": "SWANCORP",
@@ -266,6 +255,17 @@
       "high": "267.30",
       "low": "258.20",
       "volume": "339,500"
+    },
+    {
+      "symbol": "NAUKRI",
+      "name": "Info Edge",
+      "price": "\u20b91,149.70",
+      "price_raw": "1149.70",
+      "change_pct": "-3.24%",
+      "change_val": "-38.50",
+      "high": "1,177.30",
+      "low": "1,135.00",
+      "volume": "1,579,128"
     },
     {
       "symbol": "JUBLINGREA",
@@ -312,26 +312,26 @@
       "volume": "845,563"
     },
     {
-      "symbol": "LAURUSLABS",
-      "name": "Laurus Labs",
-      "price": "\u20b92,829.40",
-      "price_raw": "2829.40",
-      "change_pct": "-2.97%",
-      "change_val": "-86.60",
-      "high": "2,904.90",
-      "low": "2,800.00",
-      "volume": "23,457"
+      "symbol": "HEXT",
+      "name": "Hexaware Tech",
+      "price": "\u20b9457.90",
+      "price_raw": "457.90",
+      "change_pct": "-2.87%",
+      "change_val": "-13.55",
+      "high": "470.95",
+      "low": "451.00",
+      "volume": "408,049"
     },
     {
-      "symbol": "MCX",
-      "name": "MCX India",
-      "price": "\u20b93,823.00",
-      "price_raw": "3823.00",
-      "change_pct": "-2.97%",
-      "change_val": "-117.00",
-      "high": "3,942.20",
-      "low": "3,820.00",
-      "volume": "11,331"
+      "symbol": "ZEEL",
+      "name": "Zee Entertain",
+      "price": "\u20b957.68",
+      "price_raw": "57.68",
+      "change_pct": "-2.86%",
+      "change_val": "-1.70",
+      "high": "59.59",
+      "low": "57.29",
+      "volume": "13,451,689"
     }
   ]
 }
