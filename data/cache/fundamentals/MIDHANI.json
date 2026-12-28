@@ -7,25 +7,25 @@
   "inflection_score": 7.9,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "7379",
-    "current_price": "394",
-    "stock_pe": "49.2",
+    "market_cap_cr": "7269",
+    "current_price": "388",
+    "stock_pe": "48.5",
     "book_value": "84.2",
     "dividend_yield_pct": "0.22",
     "roce_pct": "11.4",
     "roe_pct": "8.92",
     "debt_to_equity": "0.19",
     "face_value": "10",
-    "pb_ratio": "4.68",
-    "market_cap_num": 7379.0,
-    "current_price_num": 394.0,
-    "pe_num": 49.2,
+    "pb_ratio": "4.61",
+    "market_cap_num": 7269.0,
+    "current_price_num": 388.0,
+    "pe_num": 48.5,
     "book_value_num": 84.2,
     "roce_num": 11.4,
     "roe_num": 8.92,
-    "pb_num": 4.68,
-    "peg_ratio": "0.76",
-    "peg_num": 0.76
+    "pb_num": 4.61,
+    "peg_ratio": "0.75",
+    "peg_num": 0.75
   },
   "ranges": {
     "sales_cagr_3y": 12.0,
@@ -87,12 +87,12 @@
     "Fortress Balance Sheet (D/E: 0.19x)",
     "Cash Generative Profits (CFO/EBITDA: 84%)",
     "Explosive Quarterly PAT Surge (+115.4% YoY)",
-    "Deep GARP Value (PEG: 0.76x)",
+    "Deep GARP Value (PEG: 0.75x)",
     "Company is expected to give good quarter"
   ],
   "red_flags": [
     "Working Capital Stretch (Debtor Days +28d)",
-    "Stock is trading at 4.68 times its book value",
+    "Stock is trading at 4.60 times its book value",
     "The company has delivered a poor sales growth of 8.25% over past five years.",
     "Company has a low return on equity of 8.06% over last 3 years."
   ]

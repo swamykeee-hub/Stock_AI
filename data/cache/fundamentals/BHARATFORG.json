@@ -7,25 +7,25 @@
   "inflection_score": 9.4,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "89959",
-    "current_price": "1841",
-    "stock_pe": "89.8",
+    "market_cap_cr": "90946",
+    "current_price": "1861",
+    "stock_pe": "90.8",
     "book_value": "235",
-    "dividend_yield_pct": "0.46",
+    "dividend_yield_pct": "0.45",
     "roce_pct": "12.6",
     "roe_pct": "12",
     "debt_to_equity": "0.68",
     "face_value": "2",
-    "pb_ratio": "7.83",
-    "market_cap_num": 89959.0,
-    "current_price_num": 1841.0,
-    "pe_num": 89.8,
+    "pb_ratio": "7.92",
+    "market_cap_num": 90946.0,
+    "current_price_num": 1861.0,
+    "pe_num": 90.8,
     "book_value_num": 235.0,
     "roce_num": 12.6,
     "roe_num": 12.0,
-    "pb_num": 7.83,
-    "peg_ratio": "2.72",
-    "peg_num": 2.72
+    "pb_num": 7.92,
+    "peg_ratio": "2.75",
+    "peg_num": 2.75
   },
   "ranges": {
     "sales_cagr_3y": 9.0,
@@ -91,7 +91,7 @@
     "Capex Capacity Runway Active (CWIP: \u20b91,343 Cr)"
   ],
   "red_flags": [
-    "Stock is trading at 7.82 times its book value",
+    "Stock is trading at 7.91 times its book value",
     "Promoter holding has decreased over last quarter: -0.95%",
     "Company has a low return on equity of 12.2% over last 3 years.",
     "Company might be capitalizing the interest cost"

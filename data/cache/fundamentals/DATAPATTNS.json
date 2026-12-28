@@ -7,14 +7,14 @@
   "inflection_score": 3.3,
   "valuation_score": 3.8,
   "metrics": {
-    "market_cap_cr": "29060",
-    "market_cap_num": 29060.0,
-    "current_price": "5190.7",
-    "current_price_num": 5190.7,
-    "stock_pe": "120.3",
-    "pe_num": 120.27,
+    "market_cap_cr": "29218",
+    "market_cap_num": 29218.0,
+    "current_price": "5219",
+    "current_price_num": 5219.0,
+    "stock_pe": "121.6",
+    "pe_num": 121.57,
     "book_value": "N/A",
-    "dividend_yield_pct": "20.0",
+    "dividend_yield_pct": "19.0",
     "roce_pct": "14.8",
     "roce_num": 14.8,
     "roe_pct": "14.8",
@@ -22,8 +22,8 @@
     "debt_to_equity": "0.00",
     "debt_to_equity_num": 0.0,
     "face_value": "N/A",
-    "pb_ratio": "17.02",
-    "pb_num": 17.02,
+    "pb_ratio": "17.12",
+    "pb_num": 17.12,
     "peg_ratio": "N/A"
   },
   "ranges": {},
@@ -46,6 +46,6 @@
   ],
   "red_flags": [
     "Quarterly Earnings Contraction (-56.1% YoY)",
-    "High Multiple Without Acceleration (P/E: 120.3x)"
+    "High Multiple Without Acceleration (P/E: 121.6x)"
   ]
 }

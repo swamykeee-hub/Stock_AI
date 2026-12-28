@@ -1,5 +1,5 @@
 # Daily Indian Market AI Intelligence Briefing
-**Generated:** 2026-12-27 09:15:26 | **Powered by Stock AI Agent (CIO Intelligence)**
+**Generated:** 2026-12-27 18:01:21 | **Powered by Stock AI Agent (CIO Intelligence)**
 
 ---
 ## 1. Domestic & Global Market Overview
@@ -30,8 +30,8 @@
 | **Gold 24K (₹/10g)** | 127260.0 | +0.00% |
 | **Gold 22K (₹/10g)** | 116650.0 | +0.00% |
 | **Silver (₹/kg)** | 165000.0 | +0.00% |
-| **Gold ($/oz)** | 3646.7 | +0.78% |
-| **Silver ($/oz)** | 42.75 | +2.26% |
+| **Gold ($/oz)** | 3651.5 | +0.13% |
+| **Silver ($/oz)** | 42.81 | +0.13% |
 | **USD / INR** | 92.93 | +0.11% |
 
 ## 2. Multi-Timeframe Super-Trend & Momentum Leaders (3M / 1Y / 3Y)
@@ -76,13 +76,13 @@
 | Symbol | CMP (₹) | Conviction | RSI | Target 1 (₹) | Stop Loss (₹) | R:R |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **MCX** | ₹3940.0 | 9.5/10 | 51.51 | ₹4412.8 | ₹3687.71 | 1:1.87 |
-| **ACE** | ₹1324.7 | 9.5/10 | 56.82 | ₹1483.66 | ₹1229.57 | 1:1.67 |
 | **EMCURE** | ₹2236.8 | 9.5/10 | 51.55 | ₹2505.22 | ₹2104.09 | 1:2.02 |
 | **PETRONET** | ₹339.9 | 9.5/10 | 56.01 | ₹380.69 | ₹318.36 | 1:1.89 |
 | **ACUTAAS** | ₹4540.0 | 9.4/10 | 73.66 | ₹5084.8 | ₹3928.24 | 1:0.89 |
 | **BSE** | ₹4251.0 | 9.4/10 | 61.9 | ₹4761.12 | ₹3825.09 | 1:1.2 |
 | **RUBICON** | ₹2097.8 | 9.3/10 | 62.55 | ₹2349.54 | ₹1833.96 | 1:0.95 |
 | **GLAND** | ₹3361.0 | 9.3/10 | 53.05 | ₹3764.32 | ₹3194.3 | 1:2.42 |
+| **TIMETECHNO** | ₹205.01 | 9.3/10 | 57.31 | ₹229.61 | ₹190.12 | 1:1.65 |
 
 ## 5. Curated Mutual Fund Recommendations & Rationale
 | Fund Name | Category | 1Y Return | 3Y CAGR | 5Y CAGR | Sharpe | Key Rationale |

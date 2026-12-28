@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "6923",
-    "current_price": "505",
-    "stock_pe": "27.1",
+    "market_cap_cr": "6821",
+    "current_price": "498",
+    "stock_pe": "26.8",
     "book_value": "150",
-    "dividend_yield_pct": "1.48",
+    "dividend_yield_pct": "1.49",
     "roce_pct": "12.1",
     "roe_pct": "8.97",
     "debt_to_equity": "0.09",
     "face_value": "1",
-    "pb_ratio": "3.37",
-    "market_cap_num": 6923.0,
-    "current_price_num": 505.0,
-    "pe_num": 27.1,
+    "pb_ratio": "3.32",
+    "market_cap_num": 6821.0,
+    "current_price_num": 498.0,
+    "pe_num": 26.8,
     "book_value_num": 150.0,
     "roce_num": 12.1,
     "roe_num": 8.97,
-    "pb_num": 3.37,
-    "peg_ratio": "0.42",
-    "peg_num": 0.42
+    "pb_num": 3.32,
+    "peg_ratio": "0.41",
+    "peg_num": 0.41
   },
   "ranges": {
     "sales_cagr_3y": 2.0,
@@ -88,10 +88,10 @@
     "Cash Generative Profits (CFO/EBITDA: 96%)",
     "Sharp Margin Inflection (OPM +400 bps YoY)",
     "Explosive Quarterly PAT Surge (+65.1% YoY)",
-    "Deep GARP Value (PEG: 0.42x)"
+    "Deep GARP Value (PEG: 0.41x)"
   ],
   "red_flags": [
-    "Stock is trading at 3.37 times its book value",
+    "Stock is trading at 3.34 times its book value",
     "The company has delivered a poor sales growth of 6.27% over past five years.",
     "Company has a low return on equity of 9.11% over last 3 years."
   ]

@@ -7,8 +7,8 @@
   "inflection_score": 8.8,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "1210910",
-    "current_price": "1940",
+    "market_cap_cr": "1211597",
+    "current_price": "1941",
     "stock_pe": "36.2",
     "book_value": "253",
     "dividend_yield_pct": "1.24",
@@ -17,8 +17,8 @@
     "debt_to_equity": "1.26",
     "face_value": "5",
     "pb_ratio": "7.67",
-    "market_cap_num": 1210910.0,
-    "current_price_num": 1940.0,
+    "market_cap_num": 1211597.0,
+    "current_price_num": 1941.0,
     "pe_num": 36.2,
     "book_value_num": 253.0,
     "roce_num": 17.6,
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 1.26x)",
-    "Stock is trading at 7.66 times its book value",
+    "Stock is trading at 7.68 times its book value",
     "Promoter holding has decreased over last 3 years: -4.68%"
   ]
 }

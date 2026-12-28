@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "18349",
-    "current_price": "1892",
-    "stock_pe": "84.9",
+    "market_cap_cr": "18180",
+    "current_price": "1875",
+    "stock_pe": "84.1",
     "book_value": "143",
     "dividend_yield_pct": "0.13",
     "roce_pct": "20.3",
     "roe_pct": "16",
     "debt_to_equity": "0.36",
     "face_value": "2",
-    "pb_ratio": "13.23",
-    "market_cap_num": 18349.0,
-    "current_price_num": 1892.0,
-    "pe_num": 84.9,
+    "pb_ratio": "13.11",
+    "market_cap_num": 18180.0,
+    "current_price_num": 1875.0,
+    "pe_num": 84.1,
     "book_value_num": 143.0,
     "roce_num": 20.3,
     "roe_num": 16.0,
-    "pb_num": 13.23,
-    "peg_ratio": "2.12",
-    "peg_num": 2.12
+    "pb_num": 13.11,
+    "peg_ratio": "2.10",
+    "peg_num": 2.1
   },
   "ranges": {
     "sales_cagr_3y": 13.0,
@@ -91,7 +91,7 @@
     "Multi-Year Profit Compounding (3Y CAGR: +40%)"
   ],
   "red_flags": [
-    "Stock is trading at 13.2 times its book value",
+    "Stock is trading at 13.1 times its book value",
     "Promoter holding is low: 6.45%",
     "Company has high debtors of 216 days."
   ]
