@@ -1,10 +1,10 @@
 {
-  "DYNPRO": [
+  "SHARDAMOTR": [
     {
-      "title": "[NSE Filing: Trading Window] Dynemic Products Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Re",
+      "title": "[NSE Filing: Trading Window] Sharda Motor Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trad",
       "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 12:03:02",
-      "link": "https://nsearchives.nseindia.in/corporate/DYNPRO_28122026120250_Intimation.pdf",
+      "pubDate": "28-Dec-2026 12:34:50",
+      "link": "https://nsearchives.nseindia.in/corporate/SHARDACHIRAG_28122026123441_TW28122026.pdf",
       "sentiment": "Critical Bearish",
       "weight": -4.0,
       "recency_mult": 1.0,
@@ -15,28 +15,280 @@
       "is_exchange_filing": true
     }
   ],
-  "MVELECTRO": [
+  "IRCTC": [
     {
-      "title": "[NSE Filing: Trading Window] MV Electrosystems Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) R",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 12:01:58",
-      "link": "https://nsearchives.nseindia.in/corporate/MVELECTROSYSTEMS_28122026120037_Covering.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "QUICKHEAL": [
-    {
-      "title": "[NSE Filing: Appointment] Quick Heal Technologies Limited has informed the Exchange regarding Appointment of  Mr. Swapnil Mahajan as Senior Director - Seqrite Labs of",
+      "title": "[NSE Filing: General Updates] Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about General Updates",
       "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "28-Dec-2026 12:01:56",
-      "link": "https://nsearchives.nseindia.in/corporate/QUICKHEAL_28122026120123_Intimation.pdf",
+      "pubDate": "28-Dec-2026 12:34:15",
+      "link": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026123359_BoardCommentonStockExchangepenalty.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    },
+    {
+      "title": "[NSE Filing: Record Date] Indian Railway Catering And Tourism Corporation Limited has informed the Exchange that Record date for the purpose of Dividend  is 01-Jan-20",
+      "source": "NSE Exchange Filing (Results / Corporate Action)",
+      "pubDate": "28-Dec-2026 12:30:32",
+      "link": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026123014_Outcome28122026.pdf",
+      "sentiment": "Bullish",
+      "weight": 1.2,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Results / Corporate Action",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    },
+    {
+      "title": "[NSE Filing: Dividend] Indian Railway Catering And Tourism Corporation Limited has informed the Exchange that Board of Directors at its meeting held on December 28",
+      "source": "NSE Exchange Filing (Results / Corporate Action)",
+      "pubDate": "28-Dec-2026 12:25:38",
+      "link": "https://nsearchives.nseindia.in/corporate/IRCTC_28122026122441_Outcome28122026.pdf",
+      "sentiment": "Bullish",
+      "weight": 1.2,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Results / Corporate Action",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "HEMIPROP": [
+    {
+      "title": "[NSE Filing: Trading Window] Hemisphere Properties India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "28-Dec-2026 12:33:46",
+      "link": "https://nsearchives.nseindia.in/corporate/HEMIPROP_28122026123329_TW.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "THEMISMED": [
+    {
+      "title": "[NSE Filing: Trading Window] Themis Medicare Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Reg",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "28-Dec-2026 12:32:49",
+      "link": "https://nsearchives.nseindia.in/corporate/THEMISMED_28122026123227_TradingWindowTML31122026.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "SPECTSTM": [
+    {
+      "title": "[NSE Filing: Action(s) taken or orders passed] Spectrum Talent Management Limited has informed the Exchange about Action(s) taken or orders passed",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "28-Dec-2026 12:32:20",
+      "link": "https://nsearchives.nseindia.in/corporate/STML_28122026123158_Reg_30_Order.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "JNKINDIA": [
+    {
+      "title": "[NSE Filing: Trading Window] JNK India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulatio",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "28-Dec-2026 12:31:22",
+      "link": "https://nsearchives.nseindia.in/corporate/JNKINDIA23_28122026122949_JNK_Trading_window_closure_Dec_2026.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "DMCC": [
+    {
+      "title": "[NSE Filing: Trading Window] DMCC SPECIALITY CHEMICALS LIMITED has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tr",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "28-Dec-2026 12:30:37",
+      "link": "https://nsearchives.nseindia.in/corporate/AYUSHI_28122026122918_DMCC122026tradingwindow.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "AMRUTANJAN": [
+    {
+      "title": "[NSE Filing: Trading Window] Amrutanjan Health Care Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tradi",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "28-Dec-2026 12:29:24",
+      "link": "https://nsearchives.nseindia.in/corporate/AMRUTANJAN_28122026122643_TradingWindowDec2026_Sd.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "YESBANK": [
+    {
+      "title": "[NSE Filing: News Verification] The Exchange has sought clarification from Yes Bank Limited with respect to recent news item captioned Japan's SMBC plans $8 billion acquisi",
+      "source": "NSE Exchange Filing (Capex / Expansion / M&A)",
+      "pubDate": "28-Dec-2026 12:28:28",
+      "link": "https://nsearchives.nseindia.in/corporate/YESBANK_28122026122716_NSE_Response_signed.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 2.5,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Capex / Expansion / M&A",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "FAZE3Q": [
+    {
+      "title": "[NSE Filing: Trading Window] Faze Three Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulati",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "28-Dec-2026 12:28:17",
+      "link": "https://nsearchives.nseindia.in/corporate/FAZETHREE_28122026122739_Intimation.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "KNRCON": [
+    {
+      "title": "[NSE Filing: Trading Window] KNR Constructions Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) R",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "28-Dec-2026 12:27:27",
+      "link": "https://nsearchives.nseindia.in/corporate/KNRCON_28122026122721_TWClosure.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "BIGBLOC": [
+    {
+      "title": "[NSE Filing: Trading Window] Bigbloc Construction Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "28-Dec-2026 12:26:32",
+      "link": "https://nsearchives.nseindia.in/corporate/BIGBLOC_28122026122604_BSENSE.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "MMTC": [
+    {
+      "title": "[NSE Filing: Spurt in Volume] Significant increase in volume has been observed in MMTC Limited. The Exchange, in order to ensure that investors have latest relevant infor",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "28-Dec-2026 12:26:21",
+      "link": "https://nsearchives.nseindia.in/corporate/ajaymisra_28122026111717_SPURT_IN_VOLUME_PDF_SD.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "PLAZACABLE": [
+    {
+      "title": "[NSE Filing: Trading Window] Plaza Wires Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulat",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "28-Dec-2026 12:25:56",
+      "link": "https://nsearchives.nseindia.in/corporate/PLAZAWIRES_28122026122544_Trading_window_closure.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "DRREDDY": [
+    {
+      "title": "[NSE Filing: Reply to Clarification- Financial results] The Exchange had sought clarification from Dr. Reddy's Laboratories Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "28-Dec-2026 12:25:43",
+      "link": "https://nsearchives.nseindia.in/corporate/DRREDDY_28122026121542_Clarification_NSE_Final.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "MARKOLINES": [
+    {
+      "title": "[NSE Filing: Trading Window] Markolines Pavement Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Ins",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "28-Dec-2026 12:25:33",
+      "link": "https://nsearchives.nseindia.in/corporate/MPTL2002_28122026122500_TradingWindowClosureDec26.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "BESTAGRO": [
+    {
+      "title": "[NSE Filing: Copy of Newspaper Publication] Best Agrolife Limited has informed the Exchange about Copy of Newspaper Publication for Special Window",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "28-Dec-2026 12:25:22",
+      "link": "https://nsearchives.nseindia.in/corporate/BESTAGRO_28122026122510_SE_Spl_window_281226.pdf",
       "sentiment": "Neutral",
       "weight": 0.0,
       "recency_mult": 1.0,
@@ -47,12 +299,12 @@
       "is_exchange_filing": true
     }
   ],
-  "GREENPLY": [
+  "CONSOFINVT": [
     {
-      "title": "[NSE Filing: General Updates] Greenply Industries Limited has informed the Exchange about General Updates refer to our earlier intimation dated July 24, 2026, the Account",
+      "title": "[NSE Filing: Copy of Newspaper Publication] Intimation regarding publication of Post Offer Public Announcement",
       "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "28-Dec-2026 12:01:53",
-      "link": "https://nsearchives.nseindia.in/corporate/GREEN_28122026115639_Intimation_28122026.pdf",
+      "pubDate": "28-Dec-2026 12:25:18",
+      "link": "https://nsearchives.nseindia.in/corporate/CONSOFINVT_28122026122345_IntimationPostOfferPA.pdf",
       "sentiment": "Neutral",
       "weight": 0.0,
       "recency_mult": 1.0,
@@ -60,262 +312,6 @@
       "catalyst_type": "Exchange Filing",
       "is_strict_governance": false,
       "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "EXIDEIND": [
-    {
-      "title": "[NSE Filing: Copy of Newspaper Publication] Exide Industries Limited has informed the Exchange about Copy of Newspaper Publication w.r.t notice of transfer of equity shares of the comp",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "28-Dec-2026 12:01:00",
-      "link": "https://nsearchives.nseindia.in/corporate/EXIDEIND_28122026115714_sdFinalSENP.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "BLUEJET": [
-    {
-      "title": "[NSE Filing: Trading Window] Blue Jet Healthcare Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading)",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 12:00:35",
-      "link": "https://nsearchives.nseindia.in/corporate/BLUEJET_28122026115957_Trading_Window_Closure_Signed.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "JASH": [
-    {
-      "title": "[NSE Filing: Trading Window] Jash Engineering Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Re",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 12:00:31",
-      "link": "https://nsearchives.nseindia.in/corporate/JASH_28122026115839_TRADINGWINDOW28122026SIGNED.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "LALBABA": [
-    {
-      "title": "[NSE Filing: Trading Window] Lalbaba Engineering Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading)",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:59:33",
-      "link": "https://nsearchives.nseindia.in/corporate/LALBABA_28122026115902_Lalbaba_Trading_Window_closure_for_December_2026_results.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "VIKRAN": [
-    {
-      "title": "[NSE Filing: Trading Window] Vikran Engineering Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading)",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:58:48",
-      "link": "https://nsearchives.nseindia.in/corporate/VIKRAN123_28122026115838_Intimation_of_closure_of_trading_window.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "SBCL": [
-    {
-      "title": "[NSE Filing: Appointment] Shivalik Bimetal Controls Limited has informed the Exchange regarding Appointment of  Mr. Rajesh Kumar as CFO. as Chief Financial Officer of",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "28-Dec-2026 11:58:04",
-      "link": "https://nsearchives.nseindia.in/corporate/SBCL_28122026115751_Outcome.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "PLATIND": [
-    {
-      "title": "[NSE Filing: Trading Window] Platinum Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading)",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:56:24",
-      "link": "https://nsearchives.nseindia.in/corporate/PLATINUM_28122026115600_Tradingwindowclosure_f.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "TINNARUBR": [
-    {
-      "title": "[NSE Filing: Trading Window] Tinna Rubber and Infrastructure Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insi",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:56:17",
-      "link": "https://nsearchives.nseindia.in/corporate/TINNARUBBER_28122026113801_SEIntimationTRILTWClosureQ3FY2627.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "TEMBO": [
-    {
-      "title": "[NSE Filing: Reply to Clarification- Financial results] The Exchange had sought clarification from Tembo Global Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 o",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:54:54",
-      "link": "https://nsearchives.nseindia.in/corporate/TEMBO_26122026152326_TGIL_clarification_letter_-_revised_XBRL_Sep_2026__4_.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "LORDSCHLO": [
-    {
-      "title": "[NSE Filing: Trading Window] Lords Chloro Alkali Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading)",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:54:52",
-      "link": "https://nsearchives.nseindia.in/corporate/LCAL_28122026115425_Trading_window_closure.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "ZENTEC": [
-    {
-      "title": "[NSE Filing: Trading Window] Zen Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Re",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:54:26",
-      "link": "https://nsearchives.nseindia.in/corporate/ZENTEC_28122026115005_Intimation_Trading_Window_Closure_Signed.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "ARSSBL": [
-    {
-      "title": "[NSE Filing: Trading Window] Anand Rathi Share and Stock Brokers Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:53:58",
-      "link": "https://nsearchives.nseindia.in/corporate/ARSSBL_2024_28122026115347_NSEBSEINTIMATION.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "JAMNAAUTO": [
-    {
-      "title": "[NSE Filing: Trading Window] Jamna Auto Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tradin",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:53:25",
-      "link": "https://nsearchives.nseindia.in/corporate/JAMNAAUTO_28122026115114_Intimation.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "THANGAMAYL": [
-    {
-      "title": "[NSE Filing: Trading Window] Thangamayil Jewellery Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tradin",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:53:10",
-      "link": "https://nsearchives.nseindia.in/corporate/THANGAMAYL_28122026115108_Intimation_to_SE.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "SIMPLEXINF": [
-    {
-      "title": "[NSE Filing: Trading Window] Simplex Infrastructures Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trad",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:50:58",
-      "link": "https://nsearchives.nseindia.in/corporate/SIMPLEXINF_28122026115019_Trading_Window_Closure_2_.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "SESHAPAPER": [
-    {
-      "title": "[NSE Filing: Trading Window] Seshasayee Paper and Boards Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 11:50:32",
-      "link": "https://nsearchives.nseindia.in/corporate/SESHAPAPER_28122026115008_CTW.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
       "is_exchange_filing": true
     }
   ]
