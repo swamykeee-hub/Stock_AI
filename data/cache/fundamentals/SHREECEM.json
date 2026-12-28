@@ -7,25 +7,25 @@
   "inflection_score": 3.4,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "79360",
-    "current_price": "21995",
-    "stock_pe": "50.1",
+    "market_cap_cr": "80460",
+    "current_price": "22300",
+    "stock_pe": "50.8",
     "book_value": "6614",
-    "dividend_yield_pct": "0.68",
+    "dividend_yield_pct": "0.67",
     "roce_pct": "10.3",
     "roe_pct": "7.62",
     "debt_to_equity": "0.09",
     "face_value": "10",
-    "pb_ratio": "3.33",
-    "market_cap_num": 79360.0,
-    "current_price_num": 21995.0,
-    "pe_num": 50.1,
+    "pb_ratio": "3.37",
+    "market_cap_num": 80460.0,
+    "current_price_num": 22300.0,
+    "pe_num": 50.8,
     "book_value_num": 6614.0,
     "roce_num": 10.3,
     "roe_num": 7.62,
-    "pb_num": 3.33,
-    "peg_ratio": "4.55",
-    "peg_num": 4.55
+    "pb_num": 3.37,
+    "peg_ratio": "4.62",
+    "peg_num": 4.62
   },
   "ranges": {
     "sales_cagr_3y": 5.0,
@@ -37,7 +37,7 @@
     "roe_3y": 8.0,
     "roe_5y": 9.0,
     "price_cagr_3y": -8.0,
-    "price_cagr_5y": -4.0
+    "price_cagr_5y": -3.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 24.0,
@@ -94,6 +94,6 @@
     "High Non-Core Other Income (38% of PAT)",
     "Operating Margin Compression (-300 bps YoY)",
     "Quarterly Earnings Contraction (-15.2% YoY)",
-    "Expensive Valuation vs Growth (PEG: 4.55x)"
+    "Expensive Valuation vs Growth (PEG: 4.62x)"
   ]
 }
