@@ -882,11 +882,33 @@ class OrderBlockAnalyst:
             + [r["symbol"] for r in boards["bearish_board"][:10]]
             + [r["symbol"] for r in boards["volume_surges_board"][:6]]
         )
-        precomputed_charts = {
+        precomputed_charts: Dict[str, Any] = {
             sym: full_results[sym]
             for sym in dict.fromkeys(precomputed_syms)
             if sym in full_results
         }
+        # Also precompute 15m and 1d charts for Top 6 Picks so timeframe switching works even offline on GitHub Pages
+        top_pick_syms = list(dict.fromkeys(
+            [r["symbol"] for r in boards["bullish_board"][:3]]
+            + [r["symbol"] for r in boards["bearish_board"][:3]]
+        ))
+        meta_by_sym = {u["symbol"]: u for u in universe}
+        for sym in top_pick_syms:
+            q = quotes_map.get(sym, {})
+            meta = meta_by_sym.get(sym, {})
+            for extra_tf in ("15m", "1d"):
+                try:
+                    tf_res = self.analyze_stock_order_block(
+                        sym,
+                        timeframe=extra_tf,
+                        quote=q,
+                        name=meta.get("name", sym),
+                        sector=meta.get("sector", "Equities"),
+                    )
+                    if tf_res and tf_res.get("candles"):
+                        precomputed_charts[f"{sym}_{extra_tf}"] = tf_res
+                except Exception:
+                    pass
 
         payload = {
             "timestamp": datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S"),
@@ -951,8 +973,9 @@ class OrderBlockAnalyst:
 
         recomputed = self._rank_and_pick_boards(updated_rows)
         precomputed = dict(board.get("precomputed_charts") or {})
-        for sym, chart_obj in precomputed.items():
-            q = quotes_map.get(sym, {})
+        for key, chart_obj in precomputed.items():
+            sym_lookup = str(chart_obj.get("symbol") or key.split("_")[0]).upper()
+            q = quotes_map.get(sym_lookup, {})
             if float(q.get("currentPrice") or 0.0) > 0:
                 chart_obj["cmp"] = round(float(q["currentPrice"]), 2)
                 chart_obj["day_change_pct"] = round(float(q.get("changePercent") or chart_obj.get("day_change_pct") or 0.0), 2)

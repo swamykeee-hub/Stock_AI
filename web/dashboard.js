@@ -2703,7 +2703,11 @@
             if (titleEl) titleEl.innerText = `🧱 ${sym} • Loading ${_obTimeframe.toUpperCase()} Order Block & Volume Profile...`;
 
             let detail = null;
+            let fallbackNotice = '';
             const cacheKey = `${sym}_${_obTimeframe}`;
+            if (_obChartCache[cacheKey] && _obChartCache[cacheKey].candles && _obChartCache[cacheKey].candles.length) {
+                detail = _obChartCache[cacheKey];
+            }
             if (tryNetwork && isDaemonOnline) {
                 try {
                     const controller = new AbortController();
@@ -2714,26 +2718,37 @@
                     });
                     clearTimeout(tid);
                     if (res.ok) {
-                        detail = await res.json();
-                        if (detail && detail.candles && detail.candles.length) {
-                            _obChartCache[cacheKey] = detail;
-                            if (_obTimeframe === '5m') _obChartCache[sym] = detail;
+                        const netDetail = await res.json();
+                        if (netDetail && netDetail.candles && netDetail.candles.length) {
+                            detail = netDetail;
+                            _obChartCache[cacheKey] = netDetail;
+                            if (_obTimeframe === '5m') _obChartCache[sym] = netDetail;
                         }
                     }
                 } catch (e) {}
             }
 
             if (!detail) {
-                detail = _obChartCache[cacheKey] || _obChartCache[sym] || _buildFallbackOrderBlockChart(sym, _obTimeframe);
+                const base5m = _obChartCache[`${sym}_5m`] || _obChartCache[sym];
+                if (base5m && Array.isArray(base5m.candles) && base5m.candles.length) {
+                    detail = base5m;
+                    if (_obTimeframe !== '5m') {
+                        fallbackNotice = ` • Showing real 5M data (start Sync Daemon :5005 for ${_obTimeframe.toUpperCase()} candles)`;
+                    }
+                } else {
+                    detail = _buildFallbackOrderBlockChart(sym, _obTimeframe);
+                    fallbackNotice = ' • Offline Telemetry Snapshot (click live daemon sync for full candles)';
+                }
             }
             _obCurrentDetail = detail;
 
             if (titleEl) {
                 const sCol = detail.side === 'BULLISH' ? '#10b981' : '#ef4444';
-                titleEl.innerHTML = `🧱 ${detail.symbol} &bull; <span style="color:${sCol};">${detail.side}</span> Order Block &amp; Volume Profile (${String(detail.timeframe || _obTimeframe).toUpperCase()})`;
+                const tfShown = String(detail.timeframe || _obTimeframe).toUpperCase();
+                titleEl.innerHTML = `🧱 ${detail.symbol} &bull; <span style="color:${sCol};">${detail.side}</span> Order Block &amp; Volume Profile (${tfShown})`;
             }
             if (subEl) {
-                subEl.innerText = `Z: ₹${detail.zone_level} | POC: ₹${detail.poc_price} | Buy Vol: ${detail.buy_vol_pct}% | Peak RVOL: ${detail.peak_rvol}x`;
+                subEl.innerText = `Z: ₹${detail.zone_level} | POC: ₹${detail.poc_price} | Buy Vol: ${detail.buy_vol_pct}% | Peak RVOL: ${detail.peak_rvol}x${fallbackNotice}`;
             }
 
             drawObChartAndVolumeProfile(detail);
@@ -2744,39 +2759,16 @@
             const allRows = (_obBoard && (_obBoard.bullish_board || []).concat(_obBoard.bearish_board || [])) || [];
             const match = allRows.find(r => r.symbol === sym) || {};
             const live = getLiveCMPForSymbol(sym);
-            const cmp = Number(match.cmp || (live && live.cmp) || 500);
-            const candles = [];
-            let cur = cmp * 0.98;
-            let cvd = 0;
-            for (let i = 0; i < 40; i++) {
-                const o = cur;
-                const c = i === 39 ? cmp : cur * (1 + (Math.sin(i * 0.4) * 0.004 + 0.0005));
-                const h = Math.max(o, c) * 1.003;
-                const l = Math.min(o, c) * 0.997;
-                const vol = Math.floor(40000 + (i % 7 === 0 ? 120000 : 25000));
-                const bs = (c - l) / Math.max(h - l, 0.01);
-                cvd += vol * (bs - (1 - bs));
-                cur = c;
-                candles.push({
-                    time: `${tf.toUpperCase()} #${i + 1}`,
-                    open: Math.round(o * 100) / 100,
-                    high: Math.round(h * 100) / 100,
-                    low: Math.round(l * 100) / 100,
-                    close: Math.round(c * 100) / 100,
-                    volume: vol,
-                    buy_vol: Math.round(vol * bs),
-                    sell_vol: Math.round(vol * (1 - bs)),
-                    buy_pct: Math.round(bs * 100),
-                    rvol: i % 7 === 0 ? 2.1 : 1.0,
-                    vwap: Math.round(((o + c + cmp) / 3) * 100) / 100,
-                    cvd: Math.round(cvd),
-                });
-            }
-            const lowP = Math.min(...candles.map(c => c.low));
-            const highP = Math.max(...candles.map(c => c.high));
-            const poc = Number(match.poc_price || ((lowP + highP) / 2).toFixed(2));
+            const cmp = Number(match.cmp || (live && live.cmp) || 0);
+            const obLow = Number(match.ob_low || (cmp ? (cmp * 0.99).toFixed(2) : 0));
+            const obHigh = Number(match.ob_high || (cmp ? (cmp * 0.995).toFixed(2) : 0));
+            const poc = Number(match.poc_price || cmp);
+            const stopLvl = Number(match.invalidation || (cmp ? (cmp * 0.982).toFixed(2) : 0));
+            const t1Lvl = Number(match.target_1 || (cmp ? (cmp * 1.02).toFixed(2) : 0));
+            const t2Lvl = Number(match.target_2 || (cmp ? (cmp * 1.04).toFixed(2) : 0));
             return {
                 ...match,
+                is_telemetry_only: true,
                 symbol: sym,
                 name: match.name || sym,
                 sector: match.sector || 'Equities',
@@ -2784,34 +2776,34 @@
                 cmp,
                 day_change_pct: Number(match.day_change_pct || (live && live.change_pct) || 0),
                 side: match.side || 'BULLISH',
-                strength_score: Number(match.strength_score || 1.2),
-                latest_vwap: Number(match.latest_vwap || cmp * 0.995),
+                strength_score: Number(match.strength_score || 0),
+                latest_vwap: Number(match.latest_vwap || cmp),
                 vwap_aligned: match.vwap_aligned !== undefined ? match.vwap_aligned : true,
-                rvol: Number(match.rvol || 1.1),
-                peak_rvol: Number(match.peak_rvol || 1.9),
-                buy_vol_pct: Number(match.buy_vol_pct || 58.0),
-                up_down_vol_ratio: Number(match.up_down_vol_ratio || 1.25),
+                rvol: Number(match.rvol || 1.0),
+                peak_rvol: Number(match.peak_rvol || 1.0),
+                buy_vol_pct: Number(match.buy_vol_pct || 50.0),
+                up_down_vol_ratio: Number(match.up_down_vol_ratio || 1.0),
                 poc_price: poc,
-                vah: Number(match.vah || highP * 0.998),
-                val: Number(match.val || lowP * 1.002),
-                zone_level: Number(match.zone_level || (cmp * 0.99).toFixed(2)),
-                ob_low: Number(match.ob_low || (cmp * 0.986).toFixed(2)),
-                ob_high: Number(match.ob_high || (cmp * 0.991).toFixed(2)),
-                ob_status: match.ob_status || 'Snapshot Preview',
-                invalidation: Number(match.invalidation || (cmp * 0.98).toFixed(2)),
-                target_1: Number(match.target_1 || (cmp * 1.02).toFixed(2)),
-                target_2: Number(match.target_2 || (cmp * 1.04).toFixed(2)),
-                rr_ratio: match.rr_ratio || '1 : 2.2',
-                risk_per_share: Number(match.risk_per_share || Math.max(1, cmp * 0.01).toFixed(2)),
-                sparkline: candles.slice(-20).map(c => c.close),
-                candles,
-                volume_profile: { poc_price: poc, buckets: [{ low: lowP, high: highP, mid: poc, pct_of_poc: 100, is_poc: true, is_hvn: true, buy_vol: 60, sell_vol: 40 }] },
-                bullish_obs: [{ direction: 'BULLISH', ob_idx: 12, ob_low: Number(match.ob_low || cmp * 0.986), ob_high: Number(match.ob_high || cmp * 0.991), is_active: true, status: match.ob_status || 'Active OB' }],
-                bearish_obs: [],
+                vah: Number(match.vah || cmp),
+                val: Number(match.val || cmp),
+                zone_level: Number(match.zone_level || cmp),
+                ob_low: obLow,
+                ob_high: obHigh,
+                ob_status: match.ob_status || 'Level Summary',
+                invalidation: stopLvl,
+                target_1: t1Lvl,
+                target_2: t2Lvl,
+                rr_ratio: match.rr_ratio || '1 : 2.0',
+                risk_per_share: Number(match.risk_per_share || Math.max(0.5, Math.abs(cmp - stopLvl)).toFixed(2)),
+                sparkline: [],
+                candles: [],
+                volume_profile: { poc_price: poc, buckets: [] },
+                bullish_obs: match.side !== 'BEARISH' ? [{ direction: 'BULLISH', ob_idx: 0, ob_low: obLow, ob_high: obHigh, is_active: true, status: match.ob_status || 'Active OB' }] : [],
+                bearish_obs: match.side === 'BEARISH' ? [{ direction: 'BEARISH', ob_idx: 0, ob_low: obLow, ob_high: obHigh, is_active: true, status: match.ob_status || 'Active OB' }] : [],
                 liquidity_lines: [
-                    { label: 'R1 Liquidity', price: Number(match.target_1 || (cmp * 1.02).toFixed(2)), kind: 'resistance' },
-                    { label: 'S1 Support', price: Number(match.invalidation || (cmp * 0.98).toFixed(2)), kind: 'support' },
-                ],
+                    { label: 'R1 / Target 1', price: t1Lvl, kind: 'resistance' },
+                    { label: 'Stop / Invalidation', price: stopLvl, kind: 'support' },
+                ].filter(l => l.price > 0),
                 sweeps: [],
                 big_player_events: [],
             };
@@ -2819,12 +2811,49 @@
 
         function drawObChartAndVolumeProfile(detail) {
             const canvas = document.getElementById('obChartCanvas');
-            if (!canvas || !detail || !Array.isArray(detail.candles) || !detail.candles.length) return;
+            if (!canvas || !detail) return;
             const ctx = canvas.getContext('2d');
             const width = canvas.width;
             const height = canvas.height;
-            const candles = detail.candles;
+            const candles = Array.isArray(detail.candles) ? detail.candles : [];
             const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+
+            if (!candles.length) {
+                ctx.clearRect(0, 0, width, height);
+                ctx.fillStyle = isDark ? 'rgba(15, 23, 42, 0.85)' : '#f8fafc';
+                ctx.fillRect(0, 0, width, height);
+                const levels = [
+                    { label: `Target 2`, price: Number(detail.target_2 || 0), color: '#10b981' },
+                    { label: `Target 1 / R1`, price: Number(detail.target_1 || 0), color: '#f59e0b' },
+                    { label: `CMP`, price: Number(detail.cmp || 0), color: '#38bdf8' },
+                    { label: `Huge-Vol POC`, price: Number(detail.poc_price || 0), color: '#06b6d4' },
+                    { label: `Order Block Zone Z`, price: Number(detail.zone_level || 0), color: '#14b8a6' },
+                    { label: `Stop Invalidation`, price: Number(detail.invalidation || 0), color: '#ef4444' },
+                ].filter(l => l.price > 0).sort((a, b) => b.price - a.price);
+                const minL = levels.length ? Math.min(...levels.map(l => l.price)) * 0.992 : 0;
+                const maxL = levels.length ? Math.max(...levels.map(l => l.price)) * 1.008 : 100;
+                const mapY = p => 56 + (height - 96) * (1 - ((p - minL) / Math.max(maxL - minL, 1e-6)));
+                ctx.fillStyle = isDark ? '#e2e8f0' : '#0f172a';
+                ctx.font = 'bold 13px sans-serif';
+                ctx.fillText(`${detail.symbol} — Live Institutional Level Map (${detail.side})`, 24, 30);
+                ctx.fillStyle = isDark ? '#94a3b8' : '#64748b';
+                ctx.font = '11px sans-serif';
+                ctx.fillText(`Real-time level summary (start Sync Daemon on Port 5005 for full ${String(detail.timeframe || '5M').toUpperCase()} candle bars on this rank)`, 24, 48);
+                levels.forEach(lv => {
+                    const y = mapY(lv.price);
+                    ctx.strokeStyle = lv.color;
+                    ctx.lineWidth = 1.6;
+                    ctx.setLineDash([6, 4]);
+                    ctx.beginPath(); ctx.moveTo(24, y); ctx.lineTo(width - 140, y); ctx.stroke();
+                    ctx.setLineDash([]);
+                    ctx.fillStyle = lv.color;
+                    ctx.font = 'bold 11px monospace';
+                    ctx.fillText(`${lv.label}: ₹${lv.price.toFixed(2)}`, 28, y - 5);
+                });
+                const tipEl = document.getElementById('obChartTooltip');
+                if (tipEl) tipEl.innerText = `Buy Vol: ${detail.buy_vol_pct}% | Peak RVOL: ${detail.peak_rvol}x | POC: ₹${detail.poc_price} | Stop: ₹${detail.invalidation}`;
+                return;
+            }
 
             let minP = Infinity, maxP = -Infinity, maxVol = 1;
             let minCvd = Infinity, maxCvd = -Infinity;
@@ -2872,19 +2901,23 @@
                     ctx.fillText('₹' + p.toFixed(1), padL + candleWTotal + vpW + 6, y + 3);
                 }
 
-                // Order Block Zones (Bullish emerald & Bearish rose)
+                // Order Block Zones (Bullish emerald & Bearish rose) with direct zone label
                 const drawOBBox = (ob, isBull) => {
                     const startX = padL + Math.max(0, ob.ob_idx || 0) * slot;
                     const endX = padL + candleWTotal;
                     const yTop = pY(ob.ob_high);
                     const yBot = pY(ob.ob_low);
-                    const bh = Math.max(4, Math.abs(yBot - yTop));
-                    ctx.fillStyle = isBull ? 'rgba(16, 185, 129, 0.19)' : 'rgba(239, 68, 68, 0.18)';
-                    ctx.fillRect(startX, Math.min(yTop, yBot), endX - startX, bh);
+                    const bh = Math.max(5, Math.abs(yBot - yTop));
+                    const boxY = Math.min(yTop, yBot);
+                    ctx.fillStyle = isBull ? 'rgba(16, 185, 129, 0.22)' : 'rgba(239, 68, 68, 0.20)';
+                    ctx.fillRect(startX, boxY, endX - startX, bh);
                     if (ob.is_active) {
                         ctx.strokeStyle = isBull ? '#10b981' : '#ef4444';
-                        ctx.lineWidth = 1.4;
-                        ctx.strokeRect(startX, Math.min(yTop, yBot), endX - startX, bh);
+                        ctx.lineWidth = 1.5;
+                        ctx.strokeRect(startX, boxY, endX - startX, bh);
+                        ctx.fillStyle = isBull ? '#34d399' : '#f87171';
+                        ctx.font = 'bold 9.5px sans-serif';
+                        ctx.fillText(`${isBull ? 'Bull OB' : 'Bear OB'} ₹${ob.ob_low}–${ob.ob_high}`, Math.min(startX + 4, endX - 150), Math.max(padT + 10, boxY - 3));
                     }
                 };
                 (detail.bullish_obs || []).forEach(ob => drawOBBox(ob, true));
@@ -2904,25 +2937,52 @@
                     ctx.restore();
                 });
 
-                // Right-Side Horizontal Volume Profile (HVN + POC huge volume indicator)
+                // Right-Side Horizontal Volume Profile (Split Buying vs Selling Vol + POC Shelf + 70% Value Area)
                 const vpX0 = padL + candleWTotal + 6;
+                if (detail.vah > 0 && detail.val > 0 && detail.vah > detail.val) {
+                    const vaTop = pY(detail.vah);
+                    const vaBot = pY(detail.val);
+                    ctx.fillStyle = isDark ? 'rgba(56, 189, 248, 0.08)' : 'rgba(2, 132, 199, 0.08)';
+                    ctx.fillRect(vpX0, Math.min(vaTop, vaBot), vpW, Math.abs(vaBot - vaTop));
+                }
                 const buckets = (detail.volume_profile && detail.volume_profile.buckets) || [];
                 buckets.forEach(bk => {
                     const y1 = pY(bk.high);
                     const y2 = pY(bk.low);
                     const bh = Math.max(2, Math.abs(y2 - y1) - 1);
-                    const bw = Math.max(2, (Number(bk.pct_of_poc || 0) / 100) * vpW);
-                    ctx.fillStyle = bk.is_poc ? '#38bdf8' : (bk.is_hvn ? 'rgba(251, 191, 36, 0.72)' : 'rgba(148, 163, 184, 0.32)');
-                    ctx.fillRect(vpX0, Math.min(y1, y2), bw, bh);
+                    const by = Math.min(y1, y2);
+                    const totalBw = Math.max(3, (Number(bk.pct_of_poc || 0) / 100) * vpW);
+                    const totBkVol = Math.max(1, Number(bk.buy_vol || 0) + Number(bk.sell_vol || 0));
+                    const buyFracBk = Math.max(0.1, Math.min(0.9, Number(bk.buy_vol || 0) / totBkVol));
+                    const buyBw = totalBw * buyFracBk;
+                    const sellBw = totalBw - buyBw;
+                    ctx.fillStyle = bk.is_poc ? 'rgba(16, 185, 129, 0.92)' : (bk.is_hvn ? 'rgba(16, 185, 129, 0.65)' : 'rgba(16, 185, 129, 0.35)');
+                    ctx.fillRect(vpX0, by, buyBw, bh);
+                    ctx.fillStyle = bk.is_poc ? 'rgba(239, 68, 68, 0.85)' : (bk.is_hvn ? 'rgba(239, 68, 68, 0.55)' : 'rgba(239, 68, 68, 0.28)');
+                    ctx.fillRect(vpX0 + buyBw, by, sellBw, bh);
+                    if (bk.is_poc) {
+                        ctx.strokeStyle = '#38bdf8';
+                        ctx.lineWidth = 1.4;
+                        ctx.strokeRect(vpX0, by, totalBw, bh);
+                    }
                 });
                 if (detail.poc_price > 0) {
                     const pocY = pY(detail.poc_price);
                     ctx.save();
                     ctx.setLineDash([2, 3]);
                     ctx.strokeStyle = '#38bdf8';
+                    ctx.lineWidth = 1.2;
                     ctx.beginPath(); ctx.moveTo(padL, pocY); ctx.lineTo(vpX0 + vpW, pocY); ctx.stroke();
+                    ctx.fillStyle = '#38bdf8';
+                    ctx.font = 'bold 9.5px sans-serif';
+                    ctx.fillText(`POC ₹${detail.poc_price}`, vpX0, Math.max(padT + 10, pocY - 3));
                     ctx.restore();
                 }
+
+                // Volume/CVD lower panel header
+                ctx.fillStyle = isDark ? '#94a3b8' : '#64748b';
+                ctx.font = 'bold 9.5px sans-serif';
+                ctx.fillText('Buy/Sell Vol & CVD', padL + 4, volTop + 9);
 
                 // Candlesticks + Bottom Buying/Selling Volume Split Bars
                 for (let i = 0; i < candles.length; i++) {
@@ -3049,6 +3109,10 @@
                 `<div style="font-size:11px; color:${ev.side === 'BUY_SURGE' ? '#10b981' : '#fbbf24'};">${ev.time} • <b>${ev.label}</b> @ ₹${ev.price}</div>`
             ).join('') || '<div style="font-size:11px; color:var(--text-muted);">No >=1.8x volume spikes in latest window.</div>';
 
+            const actionableEdge = isBull
+                ? `Buyers control <b>${d.buy_vol_pct}%</b> of volume (Peak <b>${d.peak_rvol}x</b> RVOL). Institutional demand rests at <b>₹${d.ob_low}–₹${d.ob_high}</b> near Huge-Vol POC <b>₹${d.poc_price}</b>; valid above <b>₹${d.invalidation}</b> stop.`
+                : `Sellers dominate (<b>${(100 - Number(d.buy_vol_pct || 50)).toFixed(1)}%</b> sell vol, Peak <b>${d.peak_rvol}x</b> RVOL). Supply Order Block overhead at <b>₹${d.ob_low}–₹${d.ob_high}</b> near POC <b>₹${d.poc_price}</b>; invalid above <b>₹${d.invalidation}</b>.`;
+
             box.innerHTML = `
                 <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding-bottom:10px; border-bottom:1px solid var(--border); margin-bottom:8px;">
                     <div>
@@ -3056,6 +3120,10 @@
                         <div style="font-size:13px;"><b>₹${Number(d.cmp || 0).toLocaleString('en-IN', {minimumFractionDigits:2})}</b> <span style="color:${mvCol}; font-weight:700;">${sign}${Number(d.day_change_pct || 0).toFixed(2)}%</span></div>
                     </div>
                     ${spark}
+                </div>
+
+                <div style="background: rgba(20, 184, 166, 0.09); border-left: 3px solid ${isBull ? '#10b981' : '#ef4444'}; padding: 7px 10px; border-radius: 6px; font-size: 11.5px; line-height: 1.45; margin-bottom: 8px; color: var(--text);">
+                    ${actionableEdge}
                 </div>
 
                 <div class="ob-inspector-row"><span style="color:var(--text-muted);">1. RANK & RULE</span><b>${d.rank_str || 'Live Rank'} &bull; <span style="color:#fbbf24;">${d.rule_badge || d.side}</span></b></div>

@@ -267,6 +267,8 @@ class TestHTMLReportGeneratorModular(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             ext_repo_test = config.BASE_DIR / "_test_ext_dashboard.html"
             standalone_test = Path(tmp) / "standalone_report.html"
+            stock_data_path = config.BASE_DIR / "web" / "stock_data.js"
+            orig_stock_data = stock_data_path.read_bytes() if stock_data_path.exists() else None
             try:
                 HTMLReportGenerator.generate(scan_data, [], [ext_repo_test, standalone_test])
                 ext_html = ext_repo_test.read_text(encoding="utf-8")
@@ -306,6 +308,8 @@ class TestHTMLReportGeneratorModular(unittest.TestCase):
             finally:
                 if ext_repo_test.exists():
                     ext_repo_test.unlink()
+                if orig_stock_data is not None:
+                    stock_data_path.write_bytes(orig_stock_data)
 
 
 class TestCandleRangeNormalization(unittest.TestCase):
@@ -1116,6 +1120,9 @@ class TestOrderBlockAnalyst(unittest.TestCase):
             self.assertIsNotNone(soup.select_one("#obBearishBoardTbody"))
             self.assertIsNotNone(soup.select_one("#obVolumeSurgesTbody"))
             self.assertIn("ORDER_BLOCK_DATA", txt)
+            prod_js = config.BASE_DIR / "web" / "stock_data.js"
+            if prod_js.exists():
+                self.assertNotIn('"SEC_B1"', prod_js.read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

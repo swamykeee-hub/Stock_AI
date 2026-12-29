@@ -74,7 +74,7 @@ class HTMLReportGenerator:
                             if k in ob_cached
                         }
                     raw_charts = ob_cached.get("precomputed_charts") or {}
-                    for k, v in list(raw_charts.items())[:16]:
+                    for k, v in list(raw_charts.items())[:36]:
                         order_block_charts[k] = v
         except Exception:
             pass
@@ -2498,10 +2498,13 @@ STOCK_AI_TELEGRAM_CHAT_ID=your_chat_id_here</pre>
             f"const SYNCED_PORTFOLIO_UPDATED = {synced_portfolio_ts_json};\n"
             f"const ORDER_BLOCK_DATA = {order_block_payload_json};\n"
         )
-        try:
-            stock_data_file.write_text(stock_data_js, encoding="utf-8")
-        except Exception as e:
-            print(f"Error saving stock_data.js: {e}")
+        repo_root = config.BASE_DIR.resolve()
+        has_repo_output = any(p.resolve().parent == repo_root for p in output_paths)
+        if has_repo_output:
+            try:
+                stock_data_file.write_text(stock_data_js, encoding="utf-8")
+            except Exception as e:
+                print(f"Error saving stock_data.js: {e}")
 
         import re
         css_content = styles_file.read_text(encoding="utf-8") if styles_file.exists() else ""
