@@ -152,50 +152,105 @@ class AdvancedGrowthScreener:
         up_down_vol: float,
         peg: Optional[float],
         other_inc_pct: Optional[float],
+        volume_price_score: Optional[float] = None,
+        buying_vol_increase_pct: float = 0.0,
+        pocket_pivot: bool = False,
     ) -> float:
-        """Computes composite 1–10 Advanced Growth Conviction Score."""
-        # 1. Earnings & Revenue Acceleration (max 3.8)
-        accel_pts = 1.4
-        accel_pts += min(1.0, max(0.0, pat_yoy) / 45.0)
-        accel_pts += min(0.7, max(0.0, sales_yoy) / 35.0)
+        """
+        Computes composite 1–10 Future Growth Conviction Score blending:
+          - Earnings & Reinvestment Acceleration
+          - Capital Efficiency & Institutional Accumulation
+          - Live Buying Volume Increase & Price-Action Structure
+        """
+        # 1. Earnings & Revenue Acceleration (max 3.4)
+        accel_pts = 1.2
+        accel_pts += min(0.95, max(0.0, pat_yoy) / 45.0)
+        accel_pts += min(0.65, max(0.0, sales_yoy) / 35.0)
         if seq_accel:
-            accel_pts += 0.4
+            accel_pts += 0.35
         if opm_bps >= 100:
-            accel_pts += 0.3
+            accel_pts += 0.25
 
-        # 2. Capital Efficiency & Reinvestment Runway (max 2.6)
-        eff_pts = 1.0
-        eff_pts += min(0.8, max(0.0, (roce - 12.0)) / 30.0)
-        eff_pts += min(0.4, max(0.0, (roe - 10.0)) / 25.0)
+        # 2. Capital Efficiency & Reinvestment Runway (max 2.3)
+        eff_pts = 0.85
+        eff_pts += min(0.7, max(0.0, (roce - 12.0)) / 30.0)
+        eff_pts += min(0.35, max(0.0, (roe - 10.0)) / 25.0)
         if cfo_pat is not None and cfo_pat >= 0.85:
-            eff_pts += 0.25
+            eff_pts += 0.2
         if cwip_to_fa >= 8.0:
-            eff_pts += 0.25
-        eff_pts = min(eff_pts, 2.6)
+            eff_pts += 0.2
+        eff_pts = min(eff_pts, 2.3)
 
-        # 3. Institutional Accumulation & GARP (max 1.8)
-        inst_pts = 0.7
+        # 3. Institutional Flow & GARP (max 1.5)
+        inst_pts = 0.55
         if inst_delta > 0.5:
-            inst_pts += min(0.5, inst_delta / 4.0)
+            inst_pts += min(0.4, inst_delta / 4.0)
         if prom_delta > 0.1:
-            inst_pts += 0.2
+            inst_pts += 0.15
         if up_down_vol >= 1.25:
             inst_pts += 0.25
         if peg is not None and peg <= 1.2:
-            inst_pts += 0.25
-        inst_pts = min(inst_pts, 1.8)
+            inst_pts += 0.2
+        inst_pts = min(inst_pts, 1.5)
 
-        # 4. Live Relative Strength & Technical Trend (max 1.8)
-        mom_pts = min(1.0, (max(0.0, rs_rank_pct - 30.0) / 70.0) * 1.0) + min(0.8, (tech_score / 10.0) * 0.8)
+        # 4. Volume Increase, Buying Pressure & Price-Action Structure (max 2.8)
+        vpa_val = float(volume_price_score) if volume_price_score is not None else min(10.0, max(1.0, (tech_score * 0.75) + (up_down_vol * 1.4)))
+        vpa_pts = (max(1.0, min(10.0, vpa_val)) / 10.0) * 1.8
+        vpa_pts += min(0.6, (max(0.0, rs_rank_pct - 35.0) / 65.0) * 0.6)
+        if buying_vol_increase_pct >= 20.0:
+            vpa_pts += 0.25
+        if pocket_pivot:
+            vpa_pts += 0.15
+        vpa_pts = min(vpa_pts, 2.8)
 
         penalty = 0.0
         if other_inc_pct is not None and other_inc_pct > 15.0:
             penalty += 0.4
         if up_down_vol <= 0.65:
-            penalty += 0.35
+            penalty += 0.45
+        if buying_vol_increase_pct <= -25.0 and up_down_vol < 0.9:
+            penalty += 0.3
 
-        total = accel_pts + eff_pts + inst_pts + mom_pts - penalty
+        total = accel_pts + eff_pts + inst_pts + vpa_pts - penalty
         return max(1.0, min(round(total, 1), 10.0))
+
+    @staticmethod
+    def _evaluate_future_growth_verdict(
+        growth_score: float,
+        volume_price_score: float,
+        buying_vol_increase_pct: float,
+        pocket_pivot: bool,
+        status_key: str,
+        up_down_vol: float,
+    ) -> Tuple[str, str]:
+        """Classifies actionable live future growth suggestion from growth + buying volume + price action."""
+        if growth_score >= 7.6 and volume_price_score >= 6.8 and status_key != "extended" and (buying_vol_increase_pct >= 10.0 or up_down_vol >= 1.25 or pocket_pivot):
+            return "🚀 STRONG BUY · Vol + Growth", "strong_buy"
+        if growth_score >= 6.5 and (buying_vol_increase_pct >= 8.0 or pocket_pivot or status_key in ("breakout", "pullback") or up_down_vol >= 1.2):
+            return "⚡ ACCUMULATE · Buying Vol ↑", "accumulate"
+        if status_key == "extended" and (volume_price_score >= 6.0 or growth_score >= 7.2):
+            return "👀 WAIT PULLBACK · Extended", "wait_pullback"
+        return "⏳ WATCHLIST · Base Forming", "watch"
+
+    @staticmethod
+    def _load_ob_snapshot_map() -> Dict[str, Dict[str, Any]]:
+        """Reads cached Order Block & Intraday Buying Flow rows if available (zero extra network calls)."""
+        ob_map: Dict[str, Dict[str, Any]] = {}
+        try:
+            ob_path = Path(config.SCHEDULE_CONFIG.get("ORDER_BLOCK_CACHE_FILE", config.CACHE_DIR / "order_block_cache.json"))
+            if ob_path.exists():
+                with open(ob_path, "r", encoding="utf-8") as f:
+                    ob_data = json.load(f)
+                rows = (ob_data or {}).get("all_compact_rows") or (
+                    list((ob_data or {}).get("bullish_board") or []) + list((ob_data or {}).get("bearish_board") or [])
+                )
+                for r in rows:
+                    s = str(r.get("symbol") or "").upper()
+                    if s:
+                        ob_map[s] = r
+        except Exception:
+            pass
+        return ob_map
 
     def _collect_candidate_pool(self, max_new_audits: int = 28) -> List[Dict[str, Any]]:
         """
@@ -285,12 +340,13 @@ class AdvancedGrowthScreener:
             day_chg_pct = float(q.get("changePercent") or 0.0)
 
             tech = self.tech_analyst.analyze(df) if (not df.empty and len(df) >= 30) else {}
+            vpa = TechnicalAnalyst.compute_volume_price_action(df) if (not df.empty and len(df) >= 12) else {}
             ema20 = float(tech.get("ema_20") or round(cmp * 0.98, 2))
             ema50 = float(tech.get("ema_50") or round(cmp * 0.95, 2))
             ema200 = float(tech.get("ema_200") or round(cmp * 0.90, 2))
             atr = float(tech.get("atr") or round(cmp * 0.025, 2))
-            vol_ratio = float(tech.get("volume_ratio") or 1.0)
-            up_down_vol = float(tech.get("up_down_vol_ratio") or TechnicalAnalyst.compute_up_down_volume_ratio(df))
+            vol_ratio = float(tech.get("volume_ratio") or vpa.get("rvol_today") or 1.0)
+            up_down_vol = float(tech.get("up_down_vol_ratio") or vpa.get("up_down_vol_ratio") or TechnicalAnalyst.compute_up_down_volume_ratio(df))
             rsi = TechnicalAnalyst.latest_wilder_rsi(df["Close"], 14) if not df.empty else 50.0
 
             ret_1m = float(weekly.get("ret_1m") or 0.0)
@@ -335,6 +391,10 @@ class AdvancedGrowthScreener:
             cfo_pat = bi.get("cfo_to_pat_3y")
             other_inc_pct = bi.get("other_income_pct_pat")
 
+            buy_inc_pct = float(vpa.get("buying_vol_increase_pct") or 0.0)
+            vpa_score = float(vpa.get("volume_price_score") or 5.5)
+            pocket_pivot = bool(vpa.get("pocket_pivot", False))
+
             growth_score = self._compute_growth_score(
                 sales_yoy=sales_yoy,
                 pat_yoy=pat_yoy,
@@ -351,6 +411,18 @@ class AdvancedGrowthScreener:
                 up_down_vol=up_down_vol,
                 peg=multiples["peg"],
                 other_inc_pct=other_inc_pct,
+                volume_price_score=vpa_score,
+                buying_vol_increase_pct=buy_inc_pct,
+                pocket_pivot=pocket_pivot,
+            )
+
+            verdict, verdict_key = self._evaluate_future_growth_verdict(
+                growth_score=growth_score,
+                volume_price_score=vpa_score,
+                buying_vol_increase_pct=buy_inc_pct,
+                pocket_pivot=pocket_pivot,
+                status_key=dyn["status_key"],
+                up_down_vol=up_down_vol,
             )
 
             archetype, archetype_key = self._classify_growth_archetype(
@@ -401,6 +473,22 @@ class AdvancedGrowthScreener:
                 "inst_4q_delta_pct": inst_delta,
                 "rs_rank_pct": round(rs_rank_pct, 1),
                 "up_down_vol_ratio": round(up_down_vol, 2),
+                "avg_vol_20d": int(vpa.get("avg_vol_20d") or 0),
+                "rvol_today": float(vpa.get("rvol_today") or vol_ratio or 1.0),
+                "vol_surge_5d": float(vpa.get("vol_surge_5d") or vol_ratio or 1.0),
+                "buy_share_5d_pct": float(vpa.get("buy_share_5d_pct") or 50.0),
+                "buy_share_20d_pct": float(vpa.get("buy_share_20d_pct") or 50.0),
+                "buy_share_delta_pct": float(vpa.get("buy_share_delta_pct") or 0.0),
+                "buying_vol_increase_pct": buy_inc_pct,
+                "pocket_pivot": pocket_pivot,
+                "closing_strength_pct": float(vpa.get("closing_strength_pct") or 50.0),
+                "vcp_tight_ratio": float(vpa.get("vcp_tight_ratio") or 1.0),
+                "price_action_pattern": vpa.get("price_action_pattern", "📈 Stage-2 Uptrend"),
+                "volume_price_score": vpa_score,
+                "accumulation_signal": vpa.get("accumulation_signal", "⚪ Neutral / Base"),
+                "future_growth_verdict": verdict,
+                "verdict_key": verdict_key,
+                "vpa_bars": vpa.get("vpa_bars", []),
                 "fund_score": float(fund.get("score") or 7.0),
                 "tech_score": dyn["tech_score"],
                 "growth_score": growth_score,
@@ -462,12 +550,47 @@ class AdvancedGrowthScreener:
             syms = [str(s["symbol"]).upper() for s in stocks if s.get("symbol")]
             quotes_map = self.market_data.batch_fetch_quotes(syms, max_workers=10) if syms else {}
 
+        ob_snap_map = self._load_ob_snapshot_map()
         updated: List[Dict[str, Any]] = []
         for s in stocks:
             row = dict(s)
             sym = str(row.get("symbol", "")).upper()
             q = quotes_map.get(sym, {})
             active_cmp = scale_live_valuation_fields(row, q)
+
+            # Live intraday RVOL & buying-pressure adjustment from quote volume and range
+            avg_vol_20d = float(row.get("avg_vol_20d") or 0.0)
+            live_vol = float(q.get("volume") or 0.0)
+            if live_vol > 0 and avg_vol_20d > 0:
+                live_rvol = round(live_vol / avg_vol_20d, 2)
+                row["rvol_today"] = live_rvol
+                row["volume_ratio"] = live_rvol
+                row["vol_surge_5d"] = round(max(float(row.get("vol_surge_5d") or 1.0), live_rvol), 2)
+
+            day_lo = float(q.get("dayLow") or 0.0)
+            day_hi = float(q.get("dayHigh") or 0.0)
+            day_chg = float(row.get("day_change") or 0.0)
+            if day_hi > day_lo > 0 and active_cmp > 0:
+                est_open = active_cmp - day_chg
+                live_bs = round(TechnicalAnalyst.compute_buy_sell_share(est_open, day_hi, day_lo, active_cmp) * 100.0, 1)
+                row["closing_strength_pct"] = round(max(0.0, min(100.0, ((active_cmp - day_lo) / (day_hi - day_lo)) * 100.0)), 1)
+                base_20 = float(row.get("buy_share_20d_pct") or 50.0)
+                if live_vol > 0 and avg_vol_20d > 0:
+                    blended_5d = round(0.75 * float(row.get("buy_share_5d_pct") or live_bs) + 0.25 * live_bs, 1)
+                    row["buy_share_5d_pct"] = blended_5d
+                    row["buy_share_delta_pct"] = round(blended_5d - base_20, 1)
+                    if live_bs >= 60.0 and float(row.get("rvol_today") or 1.0) >= 1.3:
+                        row["buying_vol_increase_pct"] = round(max(float(row.get("buying_vol_increase_pct") or 0.0), ((live_bs / max(base_20, 1.0)) * 100.0 - 100.0) + 18.0), 1)
+                        row["pocket_pivot"] = True
+
+            # Merge OrderBlock institutional POC / Buy Vol / OB Zone metadata when matched
+            ob_row = ob_snap_map.get(sym)
+            if ob_row:
+                row["ob_poc_price"] = ob_row.get("poc_price")
+                row["ob_zone_level"] = ob_row.get("zone_level")
+                row["ob_buy_vol_pct"] = ob_row.get("buy_vol_pct")
+                row["ob_peak_rvol"] = ob_row.get("peak_rvol")
+                row["ob_status"] = ob_row.get("ob_status")
 
             dyn = evaluate_dynamic_trade_setup(
                 cmp=active_cmp,
@@ -482,6 +605,18 @@ class AdvancedGrowthScreener:
                 up_down_vol=float(row.get("up_down_vol_ratio") or 1.0),
             )
             row.update(dyn)
+
+            # Ensure baseline VPA fields exist even on compact/older cache payloads
+            row.setdefault("price_action_pattern", "🔥 Stage-2 Uptrend" if dyn["status_key"] == "breakout" else ("🎯 Pullback Accumulation" if dyn["status_key"] == "pullback" else "⏳ Base Building"))
+            buy_inc = float(row.get("buying_vol_increase_pct") or 0.0)
+            p_pivot = bool(row.get("pocket_pivot", False))
+            ud_v = float(row.get("up_down_vol_ratio") or 1.0)
+            vpa_s = float(row.get("volume_price_score") or min(10.0, max(1.0, dyn["tech_score"] * 0.8 + ud_v * 1.2)))
+            if live_vol > 0 and avg_vol_20d > 0 and float(row.get("rvol_today") or 1.0) >= 1.4 and float(row.get("day_change_pct") or 0.0) > 1.0:
+                vpa_s = min(10.0, round(vpa_s + 0.5, 1))
+                row["accumulation_signal"] = "🟢 Strong Buying Surge"
+            row["volume_price_score"] = vpa_s
+            row.setdefault("accumulation_signal", "🟢 Strong Buying Surge" if vpa_s >= 7.2 else ("🟡 Rising Buy Volume" if buy_inc >= 5.0 or ud_v >= 1.2 else "⚪ Neutral / Base"))
 
             # Refresh catalyst metadata from local exchange/news cache (zero extra HTTP per tick)
             cat = attach_catalyst_metadata(sym, row.get("name", sym), self.news_analyst)
@@ -504,17 +639,32 @@ class AdvancedGrowthScreener:
                 prom_delta=float(row.get("promoter_4q_delta_pct") or 0.0),
                 rs_rank_pct=float(row.get("rs_rank_pct") or 60.0),
                 tech_score=float(row.get("tech_score") or 5.0),
-                up_down_vol=float(row.get("up_down_vol_ratio") or 1.0),
+                up_down_vol=ud_v,
                 peg=row.get("peg"),
                 other_inc_pct=row.get("other_income_pct_pat"),
+                volume_price_score=vpa_s,
+                buying_vol_increase_pct=buy_inc,
+                pocket_pivot=p_pivot,
             )
+            v_str, v_key = self._evaluate_future_growth_verdict(
+                growth_score=row["growth_score"],
+                volume_price_score=vpa_s,
+                buying_vol_increase_pct=buy_inc,
+                pocket_pivot=p_pivot,
+                status_key=dyn["status_key"],
+                up_down_vol=ud_v,
+            )
+            row["future_growth_verdict"] = v_str
+            row["verdict_key"] = v_key
             updated.append(row)
 
+        verdict_rank = {"strong_buy": 3, "accumulate": 2, "wait_pullback": 1, "watch": 0}
         updated.sort(
             key=lambda x: (
+                verdict_rank.get(x.get("verdict_key", "watch"), 0),
                 x.get("growth_score", 0.0),
                 1 if x.get("status_key") in ("breakout", "pullback") else 0,
-                x.get("qtr_pat_yoy_pct", 0.0),
+                x.get("buying_vol_increase_pct", 0.0),
                 x.get("day_change_pct", 0.0),
             ),
             reverse=True,
@@ -551,11 +701,23 @@ class AdvancedGrowthScreener:
                     if res is not None:
                         results.append(res)
 
+        ob_snap_map = self._load_ob_snapshot_map()
+        for r in results:
+            ob_row = ob_snap_map.get(r["symbol"])
+            if ob_row:
+                r["ob_poc_price"] = ob_row.get("poc_price")
+                r["ob_zone_level"] = ob_row.get("zone_level")
+                r["ob_buy_vol_pct"] = ob_row.get("buy_vol_pct")
+                r["ob_peak_rvol"] = ob_row.get("peak_rvol")
+                r["ob_status"] = ob_row.get("ob_status")
+
+        verdict_rank = {"strong_buy": 3, "accumulate": 2, "wait_pullback": 1, "watch": 0}
         results.sort(
             key=lambda x: (
+                verdict_rank.get(x.get("verdict_key", "watch"), 0),
                 x.get("growth_score", 0.0),
                 1 if x.get("status_key") in ("breakout", "pullback") else 0,
-                x.get("qtr_pat_yoy_pct", 0.0),
+                x.get("buying_vol_increase_pct", 0.0),
                 x.get("roce", 0.0),
             ),
             reverse=True,

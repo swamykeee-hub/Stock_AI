@@ -885,6 +885,23 @@ class TestAdvancedGrowthAndDynamicRefresh(unittest.TestCase):
         from core.factor_screener import SmartFactorScreener
         from core.bullish_scanner import BullishScanner
         from core.fifty_two_week_high_tracker import FiftyTwoWeekHighTracker
+        from core.technical_analyst import TechnicalAnalyst
+
+        # Volume + Buying Increase + Price Action analyzer detects pocket pivot & surge
+        dates_vpa = pd.date_range("2026-11-15", periods=25, freq="B")
+        df_vpa = pd.DataFrame({
+            "Date": dates_vpa,
+            "Open": [100.0] * 20 + [100.5, 101.2, 102.0, 103.5, 105.0],
+            "High": [101.5] * 20 + [102.0, 103.0, 104.2, 106.0, 108.5],
+            "Low": [99.0] * 20 + [100.2, 101.0, 101.8, 103.2, 104.8],
+            "Close": [100.0] * 20 + [101.6, 102.8, 104.0, 105.8, 108.2],
+            "Volume": [100000] * 20 + [140000, 180000, 220000, 290000, 360000],
+        })
+        vpa_res = TechnicalAnalyst.compute_volume_price_action(df_vpa)
+        self.assertGreater(vpa_res["buying_vol_increase_pct"], 50.0)
+        self.assertTrue(vpa_res["pocket_pivot"])
+        self.assertGreaterEqual(vpa_res["volume_price_score"], 7.5)
+        self.assertEqual(len(vpa_res["vpa_bars"]), 25)
 
         # Non-operating profit spike rejected by growth gate
         inflated = {
@@ -908,15 +925,17 @@ class TestAdvancedGrowthAndDynamicRefresh(unittest.TestCase):
             ag.news_analyst.get_fast_catalyst_summary.return_value = {"has_governance_risk": False, "latest_catalyst": "[NSE Filing] Record Q3 Profit", "filings_count": 1}
 
             rows = [
-                {"symbol": "FAST1", "name": "Fast One", "sector": "Capital Goods", "cmp": 500.0, "h52": 520.0, "base_screener_cmp": 500.0, "base_mcap_cr": 8000.0, "base_pe": 30.0, "base_peg": 0.8, "ema_20": 495.0, "ema_50": 470.0, "ema_200": 420.0, "atr": 12.0, "rsi": 59.0, "qtr_sales_yoy_pct": 25.0, "qtr_pat_yoy_pct": 40.0, "opm_expansion_bps": 180, "is_sequential_pat_accel": True, "roce": 26.0, "roe": 21.0, "rs_rank_pct": 88.0, "growth_score": 8.0, "volume_ratio": 1.6},
-                {"symbol": "SLOW2", "name": "Slow Two", "sector": "IT", "cmp": 400.0, "h52": 480.0, "base_screener_cmp": 400.0, "base_mcap_cr": 9000.0, "base_pe": 40.0, "base_peg": 1.5, "ema_20": 410.0, "ema_50": 420.0, "ema_200": 430.0, "atr": 10.0, "rsi": 42.0, "qtr_sales_yoy_pct": 12.0, "qtr_pat_yoy_pct": 18.0, "opm_expansion_bps": 20, "roce": 17.0, "roe": 14.0, "rs_rank_pct": 55.0, "growth_score": 6.5, "volume_ratio": 0.9},
+                {"symbol": "FAST1", "name": "Fast One", "sector": "Capital Goods", "cmp": 500.0, "h52": 520.0, "base_screener_cmp": 500.0, "base_mcap_cr": 8000.0, "base_pe": 30.0, "base_peg": 0.8, "ema_20": 495.0, "ema_50": 470.0, "ema_200": 420.0, "atr": 12.0, "rsi": 59.0, "avg_vol_20d": 100000, "buy_share_20d_pct": 50.0, "buying_vol_increase_pct": 35.0, "pocket_pivot": True, "volume_price_score": 8.2, "up_down_vol_ratio": 1.6, "qtr_sales_yoy_pct": 25.0, "qtr_pat_yoy_pct": 40.0, "opm_expansion_bps": 180, "is_sequential_pat_accel": True, "roce": 26.0, "roe": 21.0, "rs_rank_pct": 88.0, "growth_score": 8.0, "volume_ratio": 1.6},
+                {"symbol": "SLOW2", "name": "Slow Two", "sector": "IT", "cmp": 400.0, "h52": 480.0, "base_screener_cmp": 400.0, "base_mcap_cr": 9000.0, "base_pe": 40.0, "base_peg": 1.5, "ema_20": 410.0, "ema_50": 420.0, "ema_200": 430.0, "atr": 10.0, "rsi": 42.0, "avg_vol_20d": 100000, "buy_share_20d_pct": 50.0, "buying_vol_increase_pct": -12.0, "pocket_pivot": False, "volume_price_score": 4.2, "up_down_vol_ratio": 0.8, "qtr_sales_yoy_pct": 12.0, "qtr_pat_yoy_pct": 18.0, "opm_expansion_bps": 20, "roce": 17.0, "roe": 14.0, "rs_rank_pct": 55.0, "growth_score": 6.5, "volume_ratio": 0.9},
             ]
             qmap = {
-                "FAST1": {"currentPrice": 518.0, "change": 18.0, "changePercent": 3.6, "fiftyTwoWeekHigh": 520.0, "fiftyTwoWeekLow": 310.0},
-                "SLOW2": {"currentPrice": 395.0, "change": -5.0, "changePercent": -1.25, "fiftyTwoWeekHigh": 480.0, "fiftyTwoWeekLow": 350.0},
+                "FAST1": {"currentPrice": 518.0, "change": 18.0, "changePercent": 3.6, "dayLow": 502.0, "dayHigh": 519.0, "volume": 240000, "fiftyTwoWeekHigh": 520.0, "fiftyTwoWeekLow": 310.0},
+                "SLOW2": {"currentPrice": 395.0, "change": -5.0, "changePercent": -1.25, "dayLow": 392.0, "dayHigh": 401.0, "volume": 65000, "fiftyTwoWeekHigh": 480.0, "fiftyTwoWeekLow": 350.0},
             }
             refreshed = ag.refresh_live_market_movements(rows, quotes_map=qmap)
             self.assertEqual(refreshed[0]["symbol"], "FAST1")
+            self.assertEqual(refreshed[0]["verdict_key"], "strong_buy")
+            self.assertGreaterEqual(refreshed[0]["rvol_today"], 2.4)
             self.assertEqual(refreshed[0]["status_key"], "breakout")
             self.assertIn("Record Q3 Profit", refreshed[0]["latest_catalyst"])
 
@@ -988,6 +1007,9 @@ class TestAdvancedGrowthAndDynamicRefresh(unittest.TestCase):
             self.assertIsNotNone(soup.select_one("#tabBtnAdvancedGrowth"))
             self.assertIsNotNone(soup.select_one("#view-advanced_growth"))
             self.assertIsNotNone(soup.select_one("#advancedGrowthTable"))
+            self.assertIsNotNone(soup.select_one("#agSpotlightCards"))
+            self.assertIsNotNone(soup.select_one("#agVpaChartCanvas"))
+            self.assertIn("ADVANCED_GROWTH_DATA", html_out.read_text(encoding="utf-8"))
             self.assertIn("Record Q3 Profit", html_out.read_text(encoding="utf-8"))
 
 

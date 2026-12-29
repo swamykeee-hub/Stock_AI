@@ -128,14 +128,8 @@ class OrderBlockAnalyst:
 
     @staticmethod
     def _candle_buy_share(open_p: float, high_p: float, low_p: float, close_p: float) -> float:
-        """
-        Blends close-position-in-range (65%) with candle body direction (35%) so
-        gap/surge green candles aren't misread as heavy selling on small upper wicks.
-        """
-        rng = max(float(high_p) - float(low_p), 1e-6)
-        close_pos = max(0.0, min(1.0, (float(close_p) - float(low_p)) / rng))
-        body_dir = 1.0 if close_p > open_p else (0.0 if close_p < open_p else 0.5)
-        return max(0.05, min(0.95, 0.65 * close_pos + 0.35 * body_dir))
+        """Delegates to TechnicalAnalyst.compute_buy_sell_share to keep per-bar logic uniform."""
+        return TechnicalAnalyst.compute_buy_sell_share(open_p, high_p, low_p, close_p)
 
     @staticmethod
     def _pick_spaced_levels(levels: List[float], min_gap: float, max_count: int = 2) -> List[float]:

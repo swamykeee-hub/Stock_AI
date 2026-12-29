@@ -9,6 +9,9 @@
             if (viewName === 'order_block' && typeof initOrderBlockTerminal === 'function') {
                 initOrderBlockTerminal();
             }
+            if (viewName === 'advanced_growth' && typeof initAdvancedGrowthPanel === 'function') {
+                initAdvancedGrowthPanel();
+            }
             if (viewName === 'portfolio') {
                 renderPortfolio();
                 if (isDaemonOnline) {
@@ -202,12 +205,21 @@
                 const arch = (row.getAttribute('data-archetype') || '').toLowerCase();
                 const status = (row.getAttribute('data-status') || '').toLowerCase();
                 const cap = (row.getAttribute('data-cap') || '').toLowerCase();
+                const verdict = (row.getAttribute('data-verdict') || '').toLowerCase();
+                const volInc = parseFloat(row.getAttribute('data-volinc') || '0');
+                const isPocket = row.getAttribute('data-pocket') === '1';
 
                 const matchQuery = !query || sym.includes(query) || name.includes(query) || sector.includes(query);
                 const matchSector = !sectorVal || sector === sectorVal || sector.includes(sectorVal);
 
                 let matchPreset = true;
-                if (activeAdvancedGrowthFilter === 'breakout' || activeAdvancedGrowthFilter === 'pullback') {
+                if (activeAdvancedGrowthFilter === 'strong_buy') {
+                    matchPreset = verdict === 'strong_buy' || verdict === 'accumulate';
+                } else if (activeAdvancedGrowthFilter === 'vol_surge') {
+                    matchPreset = volInc >= 15 || isPocket;
+                } else if (activeAdvancedGrowthFilter === 'pocket_pivot') {
+                    matchPreset = isPocket;
+                } else if (activeAdvancedGrowthFilter === 'breakout' || activeAdvancedGrowthFilter === 'pullback') {
                     matchPreset = status === activeAdvancedGrowthFilter;
                 } else if (activeAdvancedGrowthFilter === 'small_mid') {
                     matchPreset = cap === 'small_mid';
@@ -3510,6 +3522,249 @@
                     <td><button class="chart-btn" onclick="selectOrderBlockStock('${j.symbol}', '${j.tf || '5m'}', true)">📈 View</button></td>
                 </tr>
             `).join('');
+        }
+
+        let _agSelectedSymbol = '';
+        let _agCurrentItem = null;
+        let _agZoomStart = 0;
+        let _agZoomEnd = -1;
+
+        function initAdvancedGrowthPanel() {
+            const list = (typeof ADVANCED_GROWTH_DATA !== 'undefined' && Array.isArray(ADVANCED_GROWTH_DATA)) ? ADVANCED_GROWTH_DATA : [];
+            renderAgSpotlightCards(list);
+            if (!_agSelectedSymbol && list.length) {
+                selectAgGrowthChart(list[0].symbol);
+            } else if (_agCurrentItem) {
+                drawAgVolumePriceChart(_agCurrentItem);
+            }
+        }
+
+        function renderAgSpotlightCards(list) {
+            const wrap = document.getElementById('agSpotlightCards');
+            if (!wrap) return;
+            const picks = (list || []).slice(0, 6);
+            if (!picks.length) {
+                wrap.innerHTML = '<div style="font-size:12px;color:var(--text-muted);">Click Refresh Live Data to load future growth picks.</div>';
+                return;
+            }
+            wrap.innerHTML = picks.map(item => {
+                const isSel = item.symbol === _agSelectedSymbol;
+                const dCol = Number(item.day_change_pct || 0) >= 0 ? '#10b981' : '#ef4444';
+                const dSign = Number(item.day_change_pct || 0) >= 0 ? '+' : '';
+                const vCol = item.verdict_key === 'strong_buy' ? '#10b981' : (item.verdict_key === 'accumulate' ? '#38bdf8' : '#f59e0b');
+                const buyInc = Number(item.buying_vol_increase_pct || 0);
+                const buyCol = buyInc >= 15 ? '#10b981' : (buyInc > 0 ? '#38bdf8' : '#94a3b8');
+                return `
+                    <div class="ag-spot-card ${isSel ? 'active' : ''}" onclick="selectAgGrowthChart('${item.symbol}')">
+                        <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
+                            <b style="font-size:13.5px; color:var(--text-heading);">${item.symbol} <span style="font-size:10px;color:var(--text-muted);">${item.cap_tier || ''}</span></b>
+                            <span style="font-size:11.5px; font-weight:800; color:${dCol};">₹${Number(item.cmp || 0).toFixed(1)} (${dSign}${Number(item.day_change_pct || 0).toFixed(1)}%)</span>
+                        </div>
+                        <div style="margin:4px 0; font-size:10.5px; font-weight:800; color:${vCol};">${item.future_growth_verdict || ''}</div>
+                        <div style="font-size:11px; color:var(--text);">${item.price_action_pattern || ''}</div>
+                        <div style="display:flex; justify-content:space-between; font-size:10.5px; margin-top:5px; color:var(--text-muted);">
+                            <span>Buy Vol &uarr;: <b style="color:${buyCol};">${buyInc >= 0 ? '+' : ''}${buyInc}%</b></span>
+                            <span>RVOL: <b style="color:#fbbf24;">${item.rvol_today || 1}x</b></span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; font-size:10px; margin-top:3px; color:var(--text-muted);">
+                            <span>Buy 5D: <b>${item.buy_share_5d_pct || 50}%</b></span>
+                            <span>Target: <b style="color:#10b981;">₹${Number(item.target_1 || 0).toFixed(0)}</b></span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function selectAgGrowthChart(symbol) {
+            const list = (typeof ADVANCED_GROWTH_DATA !== 'undefined' && Array.isArray(ADVANCED_GROWTH_DATA)) ? ADVANCED_GROWTH_DATA : [];
+            const item = list.find(x => x.symbol === symbol) || list[0];
+            if (!item) return;
+            _agSelectedSymbol = item.symbol;
+            _agCurrentItem = item;
+            _agZoomStart = 0;
+            _agZoomEnd = -1;
+            renderAgSpotlightCards(list);
+            const tEl = document.getElementById('agChartTitle');
+            const sEl = document.getElementById('agChartSub');
+            if (tEl) tEl.innerText = `📊 ${item.symbol} • ${item.future_growth_verdict || 'Future Growth'} (${item.growth_score}/10)`;
+            if (sEl) sEl.innerText = `Buy Vol ↑: ${item.buying_vol_increase_pct >= 0 ? '+' : ''}${item.buying_vol_increase_pct}% | 5D Buy Share: ${item.buy_share_5d_pct}% | RVOL: ${item.rvol_today}x | ${item.price_action_pattern}`;
+            drawAgVolumePriceChart(item);
+        }
+
+        function zoomAgChart(factor) {
+            const bars = (_agCurrentItem && _agCurrentItem.vpa_bars) || [];
+            if (bars.length < 8) return;
+            const total = bars.length;
+            const s = Math.max(0, _agZoomStart || 0);
+            const e = (_agZoomEnd >= 0 && _agZoomEnd < total) ? _agZoomEnd : (total - 1);
+            const newSpan = Math.max(Math.min(8, total), Math.min(total, Math.round((e - s + 1) * factor)));
+            _agZoomStart = Math.max(0, e - newSpan + 1);
+            _agZoomEnd = e;
+            drawAgVolumePriceChart(_agCurrentItem);
+        }
+
+        function setAgZoomLast(count) {
+            const bars = (_agCurrentItem && _agCurrentItem.vpa_bars) || [];
+            if (!bars.length) return;
+            const n = bars.length;
+            _agZoomStart = Math.max(0, n - Math.min(n, count));
+            _agZoomEnd = n - 1;
+            drawAgVolumePriceChart(_agCurrentItem);
+        }
+
+        function resetAgChartZoom() {
+            _agZoomStart = 0;
+            _agZoomEnd = -1;
+            if (_agCurrentItem) drawAgVolumePriceChart(_agCurrentItem);
+        }
+
+        function drawAgVolumePriceChart(item) {
+            const canvas = document.getElementById('agVpaChartCanvas');
+            if (!canvas || !item) return;
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            const width = Math.max(420, Math.round(canvas.clientWidth || 600));
+            const height = 310;
+            if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
+                canvas.width = Math.round(width * dpr);
+                canvas.height = Math.round(height * dpr);
+            }
+            const ctx = canvas.getContext('2d');
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            const bars = Array.isArray(item.vpa_bars) ? item.vpa_bars : [];
+            const isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+
+            if (!bars.length) {
+                ctx.clearRect(0, 0, width, height);
+                ctx.fillStyle = isDark ? '#94a3b8' : '#64748b';
+                ctx.font = '12px sans-serif';
+                ctx.fillText(`Run Live Sync to load 30-day Buying Volume & Price bars for ${item.symbol}.`, 16, 40);
+                return;
+            }
+
+            const total = bars.length;
+            const sIdx = Math.max(0, _agZoomStart || 0);
+            const eIdx = (_agZoomEnd >= 0 && _agZoomEnd < total) ? _agZoomEnd : (total - 1);
+            const vis = bars.slice(sIdx, eIdx + 1);
+
+            let minP = Infinity, maxP = -Infinity, maxV = 1;
+            vis.forEach(b => {
+                minP = Math.min(minP, b.low, b.ema20 || b.low);
+                maxP = Math.max(maxP, b.high, b.ema20 || b.high);
+                maxV = Math.max(maxV, b.volume || 0, b.vol_ma20 || 0);
+            });
+            const pPad = (maxP - minP) * 0.08 || 1;
+            minP -= pPad; maxP += pPad;
+
+            const padL = 10, padR = 54, padT = 12, padB = 18;
+            const priceH = (height - padT - padB) * 0.56;
+            const volTop = padT + priceH + 22;
+            const volH = height - padB - volTop;
+            const plotW = width - padL - padR;
+            const slot = plotW / vis.length;
+            const bw = Math.max(3, Math.min(18, slot * 0.68));
+            const pY = p => padT + priceH - ((p - minP) / Math.max(maxP - minP, 1e-6)) * priceH;
+            const vY = v => volTop + volH - (v / maxV) * volH;
+
+            function paint(activeIdx = -1) {
+                ctx.clearRect(0, 0, width, height);
+                ctx.strokeStyle = isDark ? 'rgba(255,255,255,0.06)' : 'rgba(15,23,42,0.06)';
+                ctx.fillStyle = isDark ? '#94a3b8' : '#64748b';
+                ctx.font = '9.5px monospace';
+                for (let g = 0; g <= 3; g++) {
+                    const p = minP + (maxP - minP) * (g / 3);
+                    const y = pY(p);
+                    ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(padL + plotW, y); ctx.stroke();
+                    ctx.fillText('₹' + p.toFixed(1), padL + plotW + 4, y + 3);
+                }
+
+                for (let i = 0; i < vis.length; i++) {
+                    const b = vis[i];
+                    const x = padL + i * slot + slot / 2;
+                    const cCol = b.close >= b.open ? '#10b981' : '#ef4444';
+                    ctx.strokeStyle = cCol;
+                    ctx.lineWidth = 1.2;
+                    ctx.beginPath(); ctx.moveTo(x, pY(b.high)); ctx.lineTo(x, pY(b.low)); ctx.stroke();
+                    ctx.fillStyle = cCol;
+                    ctx.fillRect(x - bw / 2, Math.min(pY(b.open), pY(b.close)), bw, Math.max(1.5, Math.abs(pY(b.close) - pY(b.open))));
+
+                    const totH = Math.max(2, (b.volume / maxV) * volH);
+                    const bFrac = Math.max(0.05, Math.min(0.95, Number(b.buy_pct || 50) / 100));
+                    const buyH = totH * bFrac;
+                    const sellH = totH - buyH;
+                    const yBase = volTop + volH;
+                    ctx.fillStyle = i === activeIdx ? '#34d399' : 'rgba(16, 185, 129, 0.85)';
+                    ctx.fillRect(x - bw / 2, yBase - buyH, bw, buyH);
+                    ctx.fillStyle = i === activeIdx ? '#f87171' : 'rgba(239, 68, 68, 0.60)';
+                    ctx.fillRect(x - bw / 2, yBase - buyH - sellH, bw, sellH);
+                }
+
+                ctx.save();
+                ctx.strokeStyle = '#f59e0b';
+                ctx.lineWidth = 1.5;
+                ctx.beginPath();
+                vis.forEach((b, i) => {
+                    const x = padL + i * slot + slot / 2, y = pY(b.ema20 || b.close);
+                    if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                });
+                ctx.stroke();
+
+                ctx.setLineDash([4, 3]);
+                ctx.strokeStyle = '#38bdf8';
+                ctx.lineWidth = 1.2;
+                ctx.beginPath();
+                vis.forEach((b, i) => {
+                    const x = padL + i * slot + slot / 2, y = vY(b.vol_ma20 || 0);
+                    if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                });
+                ctx.stroke();
+                ctx.restore();
+
+                ctx.fillStyle = isDark ? '#94a3b8' : '#64748b';
+                ctx.font = '9.5px sans-serif';
+                ctx.fillText('Green: Buying Vol | Red: Selling Vol | Blue Dashed: 20D Avg Vol', padL + 2, volTop - 5);
+                const step = Math.max(1, Math.ceil(vis.length / 4));
+                for (let i = 0; i < vis.length; i += step) {
+                    const tx = padL + i * slot + slot / 2;
+                    ctx.fillText(String(vis[i].date || '').slice(5), tx - 14, height - 4);
+                }
+
+                const tipEl = document.getElementById('agChartTooltip');
+                if (activeIdx >= 0 && activeIdx < vis.length) {
+                    const ab = vis[activeIdx];
+                    const cx = padL + activeIdx * slot + slot / 2;
+                    ctx.save();
+                    ctx.setLineDash([2, 2]);
+                    ctx.strokeStyle = 'rgba(255,255,255,0.4)';
+                    ctx.beginPath(); ctx.moveTo(cx, padT); ctx.lineTo(cx, volTop + volH); ctx.stroke();
+                    ctx.restore();
+                    if (tipEl) {
+                        tipEl.innerHTML = `<b>${ab.date}</b> | C: <b>₹${ab.close}</b> | Buy Vol: <b style="color:#10b981;">${Number(ab.buy_vol).toLocaleString('en-IN')} (${ab.buy_pct}%)</b> | Sell Vol: <b style="color:#ef4444;">${Number(ab.sell_vol).toLocaleString('en-IN')}</b>`;
+                    }
+                } else if (tipEl) {
+                    tipEl.innerText = `Bars ${sIdx + 1}–${eIdx + 1}/${total} • Scroll wheel to zoom • Drag to pan`;
+                }
+            }
+
+            paint(-1);
+            let dragX = null, dragS = sIdx;
+            canvas.onwheel = e => { e.preventDefault(); zoomAgChart(e.deltaY < 0 ? 0.78 : 1.28); };
+            canvas.onmousedown = e => { dragX = e.clientX; dragS = Math.max(0, _agZoomStart || 0); };
+            canvas.onmousemove = e => {
+                const rect = canvas.getBoundingClientRect();
+                const sx = (e.clientX - rect.left) * (width / rect.width);
+                if (dragX !== null && e.buttons === 1) {
+                    const dx = (e.clientX - dragX) * (width / rect.width);
+                    const shift = Math.round(-dx / Math.max(slot, 2));
+                    const span = eIdx - sIdx + 1;
+                    const ns = Math.max(0, Math.min(total - span, dragS + shift));
+                    if (ns !== sIdx) { _agZoomStart = ns; _agZoomEnd = ns + span - 1; drawAgVolumePriceChart(item); return; }
+                }
+                const idx = Math.floor((sx - padL) / slot);
+                if (idx >= 0 && idx < vis.length) paint(idx);
+            };
+            canvas.onmouseup = () => { dragX = null; };
+            canvas.onmouseleave = () => { dragX = null; paint(-1); };
+            canvas.ondblclick = resetAgChartZoom;
         }
     
     

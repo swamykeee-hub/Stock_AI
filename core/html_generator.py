@@ -755,14 +755,52 @@ class HTMLReportGenerator:
             </tr>
             """
 
-        # Generate Advanced Growing Stocks & 3Q Earnings Accelerators Rows
+        # Generate Advanced Growing Stocks, Live Volume Surge & Price Action Future Growth Recommendations
         ag_total = len(advanced_growth_stocks)
         ag_accel = sum(1 for a in advanced_growth_stocks if a.get("archetype_key") == "accelerator")
         ag_inflect = sum(1 for a in advanced_growth_stocks if a.get("archetype_key") == "inflection")
         ag_ready = sum(1 for a in advanced_growth_stocks if a.get("status_key") in ("breakout", "pullback"))
+        ag_strong_buy = sum(1 for a in advanced_growth_stocks if a.get("verdict_key") in ("strong_buy", "accumulate"))
+        ag_vol_surge = sum(1 for a in advanced_growth_stocks if float(a.get("buying_vol_increase_pct") or 0.0) >= 15.0 or a.get("pocket_pivot"))
+        ag_pocket_cnt = sum(1 for a in advanced_growth_stocks if a.get("pocket_pivot"))
         ag_avg_pat = round(
             sum(float(a.get("qtr_pat_yoy_pct") or 0.0) for a in advanced_growth_stocks) / ag_total, 1
         ) if ag_total else 0.0
+
+        ag_js_payload = []
+        for a in advanced_growth_stocks[:40]:
+            ag_js_payload.append({
+                "symbol": a.get("symbol", ""),
+                "name": a.get("name", ""),
+                "sector": a.get("sector", "Equities"),
+                "cap_tier": a.get("cap_tier", ""),
+                "cmp": float(a.get("cmp") or 0.0),
+                "day_change_pct": float(a.get("day_change_pct") or 0.0),
+                "growth_score": float(a.get("growth_score") or 7.0),
+                "volume_price_score": float(a.get("volume_price_score") or 6.0),
+                "buying_vol_increase_pct": float(a.get("buying_vol_increase_pct") or 0.0),
+                "buy_share_5d_pct": float(a.get("buy_share_5d_pct") or 50.0),
+                "rvol_today": float(a.get("rvol_today") or a.get("volume_ratio") or 1.0),
+                "up_down_vol_ratio": float(a.get("up_down_vol_ratio") or 1.0),
+                "pocket_pivot": bool(a.get("pocket_pivot", False)),
+                "price_action_pattern": a.get("price_action_pattern", "📈 Stage-2 Uptrend"),
+                "accumulation_signal": a.get("accumulation_signal", "⚪ Neutral / Base"),
+                "future_growth_verdict": a.get("future_growth_verdict", "⏳ WATCHLIST · Base Forming"),
+                "verdict_key": a.get("verdict_key", "watch"),
+                "status_key": a.get("status_key", "pullback"),
+                "suggested_entry": a.get("suggested_entry", ""),
+                "target_1": float(a.get("target_1") or 0.0),
+                "target_2": float(a.get("target_2") or 0.0),
+                "stop_loss": float(a.get("stop_loss") or 0.0),
+                "risk_reward": a.get("risk_reward", ""),
+                "qtr_pat_yoy_pct": float(a.get("qtr_pat_yoy_pct") or 0.0),
+                "qtr_sales_yoy_pct": float(a.get("qtr_sales_yoy_pct") or 0.0),
+                "roce": float(a.get("roce") or 0.0),
+                "ob_poc_price": a.get("ob_poc_price"),
+                "ob_zone_level": a.get("ob_zone_level"),
+                "vpa_bars": a.get("vpa_bars") or [],
+            })
+        advanced_growth_json = json.dumps(ag_js_payload)
 
         advanced_growth_rows = ""
         for a in advanced_growth_stocks:
@@ -771,11 +809,15 @@ class HTMLReportGenerator:
             cap_key = "small_mid" if cap_tier in ("Small Cap", "Mid Cap") else "large"
             mcap_cr = float(a.get("mcap_cr") or 0.0)
             ag_score = float(a.get("growth_score") or 7.5)
-            ag_col = "#10b981" if ag_score >= 8.5 else ("#38bdf8" if ag_score >= 7.5 else "#a78bfa")
+            vpa_score = float(a.get("volume_price_score") or 6.0)
+            ag_col = "#10b981" if ag_score >= 8.0 else ("#38bdf8" if ag_score >= 7.0 else "#a78bfa")
             arch_label = html.escape(str(a.get("growth_archetype") or "📈 Compounder"))
             arch_key = a.get("archetype_key", "compounder")
             s_key = a.get("status_key", "pullback")
             s_col = a.get("status_color", "#38bdf8")
+            verdict_lbl = html.escape(str(a.get("future_growth_verdict") or "⏳ WATCHLIST"))
+            verdict_key = a.get("verdict_key", "watch")
+            v_col = "#10b981" if verdict_key == "strong_buy" else ("#38bdf8" if verdict_key == "accumulate" else "#f59e0b")
             day_pct = float(a.get("day_change_pct") or 0.0)
             day_col = "#10b981" if day_pct >= 0 else "#ef4444"
             day_sign = "+" if day_pct >= 0 else ""
@@ -788,6 +830,13 @@ class HTMLReportGenerator:
             peg_lbl = f"PEG {peg_v:.2f}" if isinstance(peg_v, (int, float)) else "Growth"
             inst_d = float(a.get("inst_4q_delta_pct") or 0.0)
             ud_vol = float(a.get("up_down_vol_ratio") or 1.0)
+            buy_inc = float(a.get("buying_vol_increase_pct") or 0.0)
+            buy_share_5d = float(a.get("buy_share_5d_pct") or 50.0)
+            rvol_t = float(a.get("rvol_today") or a.get("volume_ratio") or 1.0)
+            pocket_p = bool(a.get("pocket_pivot", False))
+            pattern_lbl = html.escape(str(a.get("price_action_pattern") or a.get("setup_status") or ""))
+            buy_inc_col = "#10b981" if buy_inc >= 15.0 else ("#38bdf8" if buy_inc > 0 else "#f87171")
+            pocket_tag = " <span style='background:#f59e0b22;color:#fbbf24;border:1px solid #f59e0b66;padding:1px 5px;border-radius:4px;font-size:10px;font-weight:800;'>⚡ Pocket Pivot</span>" if pocket_p else ""
             rs_rank = float(a.get("rs_rank_pct") or 50.0)
             cat_str = html.escape(str(a.get("latest_catalyst") or ""))
             cat_html = f"<div class='sub-text' style='color:#fbbf24;'>📰 {cat_str[:72]}</div>" if cat_str else ""
@@ -795,7 +844,8 @@ class HTMLReportGenerator:
             advanced_growth_rows += f"""
             <tr class="stock-row growth-row"
                 data-symbol="{sym}" data-name="{html.escape(str(a.get('name', sym)))}" data-sector="{html.escape(str(a.get('sector', 'Equities')))}"
-                data-archetype="{arch_key}" data-status="{s_key}" data-cap="{cap_key}">
+                data-archetype="{arch_key}" data-status="{s_key}" data-cap="{cap_key}"
+                data-verdict="{verdict_key}" data-volinc="{buy_inc:.1f}" data-pocket="{1 if pocket_p else 0}">
                 <td>
                     <div class="sym-name">{sym} <span style="font-size:10px; padding:1px 6px; border-radius:10px; background:#0ea5e922; color:#38bdf8; border:1px solid #0ea5e966; font-weight:700;">{cap_tier}</span></div>
                     <div class="sub-text">{html.escape(str(a.get('name', sym)))}</div>
@@ -804,32 +854,37 @@ class HTMLReportGenerator:
                 </td>
                 <td><span class="sector-pill">{html.escape(str(a.get('sector', 'Equities')))}</span></td>
                 <td>
-                    <span style="display:inline-flex; align-items:center; gap:4px; background:{ag_col}22; color:{ag_col}; border:1px solid {ag_col}; padding:3px 8px; border-radius:6px; font-weight:800; font-size:12px;">
-                        🚀 {ag_score:.1f}/10
+                    <span style="display:inline-flex; align-items:center; gap:4px; background:{v_col}22; color:{v_col}; border:1px solid {v_col}; padding:2px 8px; border-radius:6px; font-weight:800; font-size:11px;">
+                        {verdict_lbl}
                     </span>
-                    <div class="sub-text" style="color:#38bdf8; font-weight:700; margin-top:3px;">{arch_label}</div>
-                    <div class="sub-text" style="color:{s_col}; font-weight:700;">{a.get('setup_status', '')}</div>
+                    <div class="sub-text" style="color:{ag_col}; font-weight:800; margin-top:4px;">Growth {ag_score:.1f}/10 &bull; Vol/Price {vpa_score:.1f}/10</div>
+                    <div class="sub-text" style="color:#38bdf8; font-weight:600;">{arch_label}</div>
                 </td>
                 <td>
                     <b>₹{float(a.get('cmp') or 0):,.2f}</b>
-                    <div class="sub-text" style="color:{day_col}; font-weight:700;">{day_sign}{day_pct:.2f}% Today</div>
-                    <div class="sub-text" style="color:#94a3b8;">-{a.get('dist_52w', 0)}% off 52W • RS P{rs_rank:.0f}</div>
+                    <div class="sub-text" style="color:{day_col}; font-weight:700;">{day_sign}{day_pct:.2f}% Today &bull; RS P{rs_rank:.0f}</div>
+                    <div class="sub-text" style="color:{s_col}; font-weight:700;">{pattern_lbl}</div>
+                </td>
+                <td style="font-size:12px;">
+                    <div>Buy Vol &uarr;: <b style="color:{buy_inc_col};">{buy_inc:+.1f}%</b>{pocket_tag}</div>
+                    <div>5D Buy Share: <b>{buy_share_5d:.1f}%</b> &bull; RVOL: <b style="color:#fbbf24;">{rvol_t:.2f}x</b></div>
+                    <div class="sub-text">U/D Vol: <b>{ud_vol:.2f}x</b> &bull; Inst 4Q: <b style="color:{'#34d399' if inst_d >= 0 else '#f87171'};">{inst_d:+.2f}%</b></div>
                 </td>
                 <td style="font-size:12px;">
                     <div>PAT YoY: <b style="color:#10b981;">{pat_yoy:+.1f}%</b>{seq_tag}</div>
-                    <div>Sales YoY: <b style="color:#38bdf8;">{sales_yoy:+.1f}%</b></div>
+                    <div>Sales YoY: <b style="color:#38bdf8;">{sales_yoy:+.1f}%</b> &bull; ROCE: <b>{a.get('roce', 0)}%</b></div>
                     <div class="sub-text">OPM Delta: <b style="color:{'#34d399' if opm_bps >= 0 else '#f87171'};">{opm_bps:+d} bps</b></div>
                 </td>
                 <td style="font-size:12px;">
-                    <div>ROCE: <b style="color:#34d399;">{a.get('roce', 0)}%</b> • ROE: <b>{a.get('roe', 0)}%</b></div>
-                    <div class="sub-text">Inst 4Q: <b style="color:{'#34d399' if inst_d >= 0 else '#f87171'};">{inst_d:+.2f}%</b> • U/D Vol: <b>{ud_vol:.2f}x</b></div>
-                    <div class="sub-text">1Y Ret: <b>{float(a.get('ret_1y') or 0):+.1f}%</b> • RSI: <b>{a.get('rsi', 50)}</b></div>
-                </td>
-                <td style="font-size:12px;">
                     <div style="color:#38bdf8; font-weight:700;">Entry: {a.get('suggested_entry', '')}</div>
-                    <div class="sub-text"><span style="color:#10b981;">T1: ₹{a.get('target_1', 0):,.1f}</span> • <span style="color:#ef4444;">SL: ₹{a.get('stop_loss', 0):,.1f}</span></div>
+                    <div class="sub-text"><span style="color:#10b981;">T1: ₹{a.get('target_1', 0):,.1f}</span> &bull; <span style="color:#ef4444;">SL: ₹{a.get('stop_loss', 0):,.1f}</span></div>
                 </td>
-                <td><button class="chart-btn" onclick="toggleCandleChart('{sym}', this)">📈 Chart</button></td>
+                <td>
+                    <div style="display:flex; gap:5px; flex-wrap:wrap;">
+                        <button class="chart-btn" onclick="selectAgGrowthChart('{sym}')" title="Plot Price Action + Increasing Buying Volume">📊 Vol/Price</button>
+                        <button class="chart-btn" onclick="toggleCandleChart('{sym}', this)">📈 1Y</button>
+                    </div>
+                </td>
             </tr>
             """
 
@@ -1250,7 +1305,7 @@ class HTMLReportGenerator:
             <button class="tab-btn active" onclick="switchView('momentum', this)">🏆 Super-Trend Leaders (3M/1Y/3Y)</button>
             <button id="tabBtnOrderBlock" class="tab-btn" onclick="switchView('order_block', this)" style="border-color: #14b8a6; color: #2dd4bf; font-weight: 800;"><span class="ob-tab-dot"></span>🧱 Order Blocks &amp; Volume Flow</button>
             <button id="tabBtnHiddenGems" class="tab-btn" onclick="switchView('hidden_gems', this)" style="border-color: #a855f7; color: #c084fc; font-weight: 700;">💎 Hidden Gems (Small &amp; Mid Cap)</button>
-            <button id="tabBtnAdvancedGrowth" class="tab-btn" onclick="switchView('advanced_growth', this)" style="border-color: #0ea5e9; color: #38bdf8; font-weight: 700;">🚀 Advanced Growth Picks</button>
+            <button id="tabBtnAdvancedGrowth" class="tab-btn" onclick="switchView('advanced_growth', this)" style="border-color: #0ea5e9; color: #38bdf8; font-weight: 700;">🚀 Future Growth (Vol + Price Action)</button>
             <button class="tab-btn" onclick="switchView('factor_screener', this)" style="border-color: #10b981; color: #34d399; font-weight: 700;">💎 Factor &amp; Value Finder</button>
             <button id="tabBtnMovers" class="tab-btn" onclick="switchView('movers', this)" style="border-color: #f59e0b; color: #f59e0b; font-weight: 700;">⚡ Top Movers (Gainers &amp; Losers)</button>
             <button class="tab-btn" onclick="switchView('fifty_two_week', this)">🚀 52-Week High Leaders</button>
@@ -1710,32 +1765,62 @@ class HTMLReportGenerator:
         <div style="background: linear-gradient(135deg, #0c4a6e, #0f172a); border: 1px solid #0ea5e9; border-radius: 12px; padding: 18px 22px; margin-bottom: 18px;">
             <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
                 <div>
-                    <h3 style="color: #fff; font-size: 18px; margin: 0 0 6px 0; display: flex; align-items: center; gap: 8px;">
-                        <span>🚀 Advanced Growing Stocks &amp; Earnings Accelerators</span>
-                        <span style="background: #0369a1; color: #e0f2fe; font-size: 11px; padding: 2px 8px; border-radius: 12px;">Dynamic RS + 3Q Inflection</span>
+                    <h3 style="color: #fff; font-size: 18px; margin: 0 0 6px 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                        <span>🚀 Live Future Growth Stocks (Volume Surge + Buying Increase + Price Action)</span>
+                        <span style="background: #0369a1; color: #e0f2fe; font-size: 11px; padding: 2px 8px; border-radius: 12px;">Live Vol + 3Q Inflection</span>
                     </h3>
                     <p style="color: #cbd5e1; font-size: 13px; margin: 0;">
-                        Scalable NSE compounders showing YoY/Sequential PAT acceleration, OPM &amp; Capex (CWIP) inflection, institutional buying &amp; RS strength. Prices, multiples, setups &amp; targets update dynamically on market moves.
+                        Combines <b>increasing buying volume (5D vs 20D)</b>, <b>Pocket Pivots &amp; RVOL spikes</b>, <b>price-action breakouts/VCP coiling</b>, and <b>quarterly PAT/Sales acceleration</b> to suggest top future growth picks dynamically in the live market.
                     </p>
                 </div>
                 <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <div style="background: #111827; border: 1px solid #10b98155; padding: 8px 12px; border-radius: 8px; text-align: center;">
+                        <span style="font-size: 10px; color: #94a3b8; display: block;">Strong Buy / Accumulate</span>
+                        <b style="font-size: 15px; color: #10b981;">{ag_strong_buy} Stocks</b>
+                    </div>
                     <div style="background: #111827; border: 1px solid #0ea5e955; padding: 8px 12px; border-radius: 8px; text-align: center;">
-                        <span style="font-size: 10px; color: #94a3b8; display: block;">3Q Accelerators</span>
-                        <b style="font-size: 15px; color: #38bdf8;">{ag_accel} Stocks</b>
+                        <span style="font-size: 10px; color: #94a3b8; display: block;">Buying Vol Surge (&ge;15%)</span>
+                        <b style="font-size: 15px; color: #38bdf8;">{ag_vol_surge} Stocks</b>
                     </div>
-                    <div style="background: #111827; border: 1px solid #10b98155; padding: 8px 12px; border-radius: 8px; text-align: center;">
-                        <span style="font-size: 10px; color: #94a3b8; display: block;">OPM / Capex Inflection</span>
-                        <b style="font-size: 15px; color: #34d399;">{ag_inflect} Stocks</b>
-                    </div>
-                    <div style="background: #111827; border: 1px solid #10b98155; padding: 8px 12px; border-radius: 8px; text-align: center;">
-                        <span style="font-size: 10px; color: #94a3b8; display: block;">Breakout / Buy Ready</span>
-                        <b style="font-size: 15px; color: #10b981;">{ag_ready}</b>
+                    <div style="background: #111827; border: 1px solid #f59e0b55; padding: 8px 12px; border-radius: 8px; text-align: center;">
+                        <span style="font-size: 10px; color: #94a3b8; display: block;">Pocket Pivots</span>
+                        <b style="font-size: 15px; color: #fbbf24;">{ag_pocket_cnt} Surges</b>
                     </div>
                     <div style="background: #111827; border: 1px solid #374151; padding: 8px 12px; border-radius: 8px; text-align: center;">
                         <span style="font-size: 10px; color: #94a3b8; display: block;">Avg PAT YoY Growth</span>
-                        <b style="font-size: 15px; color: #fbbf24;">+{ag_avg_pat}%</b>
+                        <b style="font-size: 15px; color: #34d399;">+{ag_avg_pat}%</b>
                     </div>
                 </div>
+            </div>
+        </div>
+
+        <!-- Top Live Future Growth Suggestions + Interactive Zoomable Vol/Price Action Chart -->
+        <div class="ag-stage-grid" style="margin-bottom: 18px;">
+            <div class="ob-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px;">
+                    <h4 style="margin: 0; font-size: 14.5px; color: var(--text-heading);">🌟 Top Live Market Future Growth Suggestions (Buy Vol &uarr; + Price Action)</h4>
+                    <span style="font-size: 11px; color: #2dd4bf; font-weight: 700;">Click any suggestion to inspect Buying Volume &amp; Price Action</span>
+                </div>
+                <div id="agSpotlightCards" class="ag-spotlight-grid"></div>
+            </div>
+
+            <div class="ob-card ag-chart-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 6px;">
+                    <div>
+                        <b id="agChartTitle" style="font-size: 14.5px; color: var(--text-heading);">📊 Price Action &amp; Buying Volume Tracker</b>
+                        <div id="agChartSub" style="font-size: 11px; color: #38bdf8; font-weight: 700;">Click a card or table row</div>
+                    </div>
+                    <div class="ob-zoom-bar">
+                        <button class="ob-zoom-btn" onclick="zoomAgChart(0.7)" title="Zoom In">🔍+</button>
+                        <button class="ob-zoom-btn" onclick="zoomAgChart(1.4)" title="Zoom Out">🔎−</button>
+                        <button class="ob-zoom-btn" onclick="setAgZoomLast(15)">Last 15D</button>
+                        <button class="ob-zoom-btn" onclick="resetAgChartZoom()">↺ All</button>
+                    </div>
+                </div>
+                <div id="agChartTooltip" style="font-size: 11px; font-weight: 700; color: var(--text-muted); min-height: 16px; margin-bottom: 6px;">
+                    Upper: Daily Candles &amp; 20 EMA &bull; Lower: Green Buying Vol vs Red Selling Vol &amp; 20D Avg
+                </div>
+                <canvas id="agVpaChartCanvas" width="600" height="310" style="width: 100%; height: 310px; display: block; border-radius: 8px; cursor: crosshair;"></canvas>
             </div>
         </div>
 
@@ -1743,11 +1828,12 @@ class HTMLReportGenerator:
             <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
                 <span style="font-size: 12px; font-weight: 800; color: var(--text-heading);">🎯 Quick Filters:</span>
                 <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('all')" style="font-weight:700; color:#38bdf8;">All Growth Picks ({ag_total})</button>
-                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('accelerator')" style="font-weight:700; color:#34d399;">🚀 3Q Accelerators</button>
-                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('inflection')" style="font-weight:700; color:#fbbf24;">⚡ OPM + Capex Inflection</button>
-                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('institutional')" style="font-weight:700; color:#c084fc;">🏛️ Institutional Growth</button>
-                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('breakout')" style="font-weight:700; color:#10b981;">🔥 Stage-2 Breakouts</button>
-                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('small_mid')" style="font-weight:700; color:#38bdf8;">🌱 Small &amp; Mid Cap</button>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('strong_buy')" style="font-weight:700; color:#10b981;">🚀 Strong Buy &amp; Accumulate</button>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('vol_surge')" style="font-weight:700; color:#fbbf24;">🔥 Buying Vol &uarr; (&ge;15%)</button>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('pocket_pivot')" style="font-weight:700; color:#2dd4bf;">⚡ Pocket Pivots</button>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('breakout')" style="font-weight:700; color:#34d399;">📈 Stage-2 Breakouts</button>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('pullback')" style="font-weight:700; color:#38bdf8;">🎯 Pullback Accumulation</button>
+                <button class="sip-preset-btn" onclick="applyAdvancedGrowthFilter('small_mid')" style="font-weight:700; color:#c084fc;">🌱 Small &amp; Mid Cap</button>
             </div>
             <span id="advancedGrowthCountBadge" class="badge" style="background: #0284c7;">Showing {ag_total} Growth Picks</span>
         </div>
@@ -1758,12 +1844,12 @@ class HTMLReportGenerator:
                     <tr>
                         <th class="sortable" onclick="sortTable(this, 0)">Stock / Valuation</th>
                         <th class="sortable" onclick="sortTable(this, 1)">Sector</th>
-                        <th class="sortable" onclick="sortTable(this, 2)">Growth Score &amp; Setup</th>
-                        <th class="sortable" onclick="sortTable(this, 3)">Live CMP &amp; RS</th>
-                        <th>Sales / PAT &amp; OPM</th>
-                        <th>ROCE / Inst &amp; Flow</th>
+                        <th class="sortable" onclick="sortTable(this, 2)">Future Verdict &amp; Score</th>
+                        <th class="sortable" onclick="sortTable(this, 3)">Live CMP &amp; Price Action</th>
+                        <th>Buying Vol &uarr; / RVOL / Flow</th>
+                        <th>Sales / PAT &amp; ROCE</th>
                         <th>Buy Zone / Target / SL</th>
-                        <th>Chart</th>
+                        <th>Charts</th>
                     </tr>
                 </thead>
                 <tbody id="advancedGrowthTbody">
@@ -2509,6 +2595,7 @@ STOCK_AI_TELEGRAM_CHAT_ID=your_chat_id_here</pre>
             f"const SYNCED_PORTFOLIO = {synced_portfolio_json};\n"
             f"const SYNCED_PORTFOLIO_UPDATED = {synced_portfolio_ts_json};\n"
             f"const ORDER_BLOCK_DATA = {order_block_payload_json};\n"
+            f"const ADVANCED_GROWTH_DATA = {advanced_growth_json};\n"
         )
         repo_root = config.BASE_DIR.resolve()
         has_repo_output = any(p.resolve().parent == repo_root for p in output_paths)

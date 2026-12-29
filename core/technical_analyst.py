@@ -29,6 +29,17 @@ class TechnicalAnalyst:
         return round(float(val), 1)
 
     @staticmethod
+    def compute_buy_sell_share(open_p: float, high_p: float, low_p: float, close_p: float) -> float:
+        """
+        Estimates per-candle buying volume share (0.05..0.95) blending close-in-range
+        location (65%) with candle open-to-close direction (35%).
+        """
+        rng = max(float(high_p) - float(low_p), 1e-6)
+        close_pos = max(0.0, min(1.0, (float(close_p) - float(low_p)) / rng))
+        body_dir = 1.0 if close_p > open_p else (0.0 if close_p < open_p else 0.5)
+        return max(0.05, min(0.95, 0.65 * close_pos + 0.35 * body_dir))
+
+    @staticmethod
     def compute_up_down_volume_ratio(df: pd.DataFrame, window: int = 20) -> float:
         """Computes Up-Day Volume / Down-Day Volume ratio (Accumulation >= 1.25x)."""
         if df is None or len(df) < 5 or 'Close' not in df.columns or 'Volume' not in df.columns:
@@ -40,6 +51,182 @@ class TechnicalAnalyst:
         if down_vol <= 0:
             return 2.5 if up_vol > 0 else 1.0
         return round(min(up_vol / down_vol, 5.0), 2)
+
+    @staticmethod
+    def compute_volume_price_action(df: pd.DataFrame) -> Dict[str, Any]:
+        """
+        Analyzes daily OHLCV to detect increasing buying volume (5D vs 20D),
+        Pocket Pivots, VCP volatility contraction, closing strength, and price-action
+        accumulation patterns, plus compact 30-bar buy/sell volume history.
+        """
+        default_res = {
+            "avg_vol_20d": 0,
+            "rvol_today": 1.0,
+            "vol_surge_5d": 1.0,
+            "buy_share_5d_pct": 50.0,
+            "buy_share_20d_pct": 50.0,
+            "buy_share_delta_pct": 0.0,
+            "buying_vol_increase_pct": 0.0,
+            "up_down_vol_ratio": 1.0,
+            "pocket_pivot": False,
+            "closing_strength_pct": 50.0,
+            "vcp_tight_ratio": 1.0,
+            "price_action_pattern": "⏳ Base Building",
+            "volume_price_score": 5.0,
+            "accumulation_signal": "⚪ Neutral / Base",
+            "vpa_bars": [],
+        }
+        if df is None or len(df) < 12:
+            return default_res
+
+        work = df.tail(90).copy().reset_index(drop=True)
+        opens = work["Open"].astype(float).tolist()
+        highs = work["High"].astype(float).tolist()
+        lows = work["Low"].astype(float).tolist()
+        closes = work["Close"].astype(float).tolist()
+        vols = work["Volume"].fillna(0).astype(float).tolist()
+        ema20_s = work["Close"].astype(float).ewm(span=20, adjust=False).mean()
+        ema50_s = work["Close"].astype(float).ewm(span=50, adjust=False).mean()
+        vol_ma20_s = work["Volume"].fillna(0).astype(float).rolling(20, min_periods=5).mean().bfill()
+
+        buy_vols: list = []
+        sell_vols: list = []
+        buy_shares: list = []
+        for o, h, l, c, v in zip(opens, highs, lows, closes, vols):
+            bs = TechnicalAnalyst.compute_buy_sell_share(o, h, l, c)
+            buy_shares.append(bs)
+            buy_vols.append(v * bs)
+            sell_vols.append(v * (1.0 - bs))
+
+        n = len(work)
+        w20 = min(20, n)
+        w5 = min(5, n)
+        avg_vol_20 = max(float(np.mean(vols[-w20:])), 1.0)
+        avg_buy_5 = float(np.mean(buy_vols[-w5:]))
+        avg_buy_20 = max(float(np.mean(buy_vols[-w20:])), 1.0)
+        buying_vol_inc_pct = round(max(-90.0, min(400.0, ((avg_buy_5 / avg_buy_20) - 1.0) * 100.0)), 1)
+
+        tot_5 = max(sum(vols[-w5:]), 1.0)
+        tot_20 = max(sum(vols[-w20:]), 1.0)
+        buy_share_5_pct = round((sum(buy_vols[-w5:]) / tot_5) * 100.0, 1)
+        buy_share_20_pct = round((sum(buy_vols[-w20:]) / tot_20) * 100.0, 1)
+        buy_share_delta = round(buy_share_5_pct - buy_share_20_pct, 1)
+
+        rvol_today = round(float(vols[-1] / avg_vol_20), 2)
+        vol_surge_5d = round(float(max(vols[-w5:]) / avg_vol_20), 2)
+        up_down_vol = TechnicalAnalyst.compute_up_down_volume_ratio(work, window=min(20, n - 1))
+
+        last_rng = max(highs[-1] - lows[-1], 1e-6)
+        close_strength = round(max(0.0, min(100.0, ((closes[-1] - lows[-1]) / last_rng) * 100.0)), 1)
+
+        # Pocket Pivot check across recent 3 bars against prior 10 sessions' max down volume
+        pocket_pivot = False
+        for k in range(max(1, n - 3), n):
+            if closes[k] > closes[k - 1] and vols[k] > avg_vol_20:
+                down_vols_10 = [
+                    vols[j] for j in range(max(1, k - 10), k)
+                    if closes[j] < closes[j - 1]
+                ]
+                max_down_v = max(down_vols_10) if down_vols_10 else 0.0
+                if vols[k] > max_down_v and vols[k] > 0:
+                    pocket_pivot = True
+                    break
+
+        cmp = closes[-1]
+        ema20 = float(ema20_s.iloc[-1])
+        ema50 = float(ema50_s.iloc[-1])
+        high_20_prev = max(highs[max(0, n - 21):max(1, n - 1)])
+        r10 = (max(highs[-min(10, n):]) - min(lows[-min(10, n):])) / max(cmp, 1e-6)
+        r30 = (max(highs[-min(30, n):]) - min(lows[-min(30, n):])) / max(cmp, 1e-6)
+        vcp_ratio = round(r10 / max(r30, 1e-6), 2)
+
+        if cmp >= high_20_prev * 0.985 and max(rvol_today, vol_surge_5d) >= 1.3 and buying_vol_inc_pct >= 12.0 and close_strength >= 52.0:
+            pattern = "🔥 High-Vol Breakout"
+        elif pocket_pivot and buying_vol_inc_pct >= 5.0:
+            pattern = "⚡ Pocket Pivot Surge"
+        elif vcp_ratio <= 0.72 and cmp >= ema20 * 0.97 and up_down_vol >= 1.15:
+            pattern = "🧲 VCP Tight Coiling"
+        elif ema20 >= ema50 * 0.99 and abs(cmp - ema20) / max(cmp, 1e-6) <= 0.04 and buy_share_5_pct >= 52.0:
+            pattern = "🎯 Pullback Accumulation"
+        elif cmp >= ema20 >= ema50:
+            pattern = "📈 Stage-2 Uptrend"
+        else:
+            pattern = "⏳ Base Building"
+
+        score = 3.2
+        if buying_vol_inc_pct >= 40.0:
+            score += 2.2
+        elif buying_vol_inc_pct >= 15.0:
+            score += 1.6
+        elif buying_vol_inc_pct > 0.0:
+            score += 0.8
+
+        if up_down_vol >= 1.5:
+            score += 1.4
+        elif up_down_vol >= 1.2:
+            score += 0.9
+        elif up_down_vol <= 0.75:
+            score -= 0.9
+
+        if pocket_pivot:
+            score += 1.0
+        if max(rvol_today, vol_surge_5d) >= 1.4:
+            score += 0.8
+        if buy_share_5_pct >= 60.0 and buy_share_delta >= 2.0:
+            score += 0.7
+        if cmp >= ema20 >= ema50:
+            score += 0.8
+        elif cmp >= ema50:
+            score += 0.4
+        if close_strength >= 65.0:
+            score += 0.4
+        vpa_score = round(max(1.0, min(10.0, score)), 1)
+
+        if vpa_score >= 7.2 and buying_vol_inc_pct >= 15.0:
+            accum_sig = "🟢 Strong Buying Surge"
+        elif buying_vol_inc_pct >= 5.0 or up_down_vol >= 1.2:
+            accum_sig = "🟡 Rising Buy Volume"
+        elif up_down_vol <= 0.75 and buying_vol_inc_pct < -5.0:
+            accum_sig = "🔴 Distribution Pressure"
+        else:
+            accum_sig = "⚪ Neutral / Base"
+
+        bars = []
+        dates = work["Date"].tolist() if "Date" in work.columns else [str(i) for i in range(n)]
+        start_b = max(0, n - 30)
+        for idx in range(start_b, n):
+            d_str = str(dates[idx])[:10]
+            bars.append({
+                "date": d_str,
+                "open": round(opens[idx], 2),
+                "high": round(highs[idx], 2),
+                "low": round(lows[idx], 2),
+                "close": round(closes[idx], 2),
+                "volume": int(vols[idx]),
+                "buy_vol": int(buy_vols[idx]),
+                "sell_vol": int(sell_vols[idx]),
+                "buy_pct": round(buy_shares[idx] * 100.0, 1),
+                "vol_ma20": int(vol_ma20_s.iloc[idx]),
+                "ema20": round(float(ema20_s.iloc[idx]), 2),
+            })
+
+        return {
+            "avg_vol_20d": int(avg_vol_20),
+            "rvol_today": rvol_today,
+            "vol_surge_5d": vol_surge_5d,
+            "buy_share_5d_pct": buy_share_5_pct,
+            "buy_share_20d_pct": buy_share_20_pct,
+            "buy_share_delta_pct": buy_share_delta,
+            "buying_vol_increase_pct": buying_vol_inc_pct,
+            "up_down_vol_ratio": up_down_vol,
+            "pocket_pivot": pocket_pivot,
+            "closing_strength_pct": close_strength,
+            "vcp_tight_ratio": vcp_ratio,
+            "price_action_pattern": pattern,
+            "volume_price_score": vpa_score,
+            "accumulation_signal": accum_sig,
+            "vpa_bars": bars,
+        }
 
     @staticmethod
     def calculate_atr(df: pd.DataFrame, period: int = 14) -> pd.Series:

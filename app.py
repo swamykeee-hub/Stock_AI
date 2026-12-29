@@ -240,7 +240,7 @@ tab_momentum, tab_order_block, tab_hidden_gems, tab_advanced_growth, tab_factors
     "🏆 Super-Trend & Momentum Scanner (3M/6M/1Y/2Y/3Y)",
     "🧱 Order Blocks & Volume Flow",
     "💎 Hidden Gems (Small & Mid Cap)",
-    "🚀 Advanced Growth Picks",
+    "🚀 Future Growth (Vol + Price Action)",
     "💎 Factor & Value Finder (Vol/Promoter/PAT/ROCE/Val)",
     "🚀 52-Week High Leaders (Dynamic Live Radar)",
     "🎯 AI Fund Manager Radar (Monitored Stocks)",
@@ -678,23 +678,23 @@ with tab_advanced_growth:
         )
 
     if growth_data:
-        accel_cnt = sum(1 for a in growth_data if a.get("archetype_key") == "accelerator")
-        inflect_cnt = sum(1 for a in growth_data if a.get("archetype_key") == "inflection")
+        strong_cnt = sum(1 for a in growth_data if a.get("verdict_key") in ("strong_buy", "accumulate"))
+        pocket_cnt = sum(1 for a in growth_data if a.get("pocket_pivot"))
+        vol_inc_cnt = sum(1 for a in growth_data if float(a.get("buying_vol_increase_pct") or 0.0) >= 15.0)
         ready_cnt = sum(1 for a in growth_data if a.get("status_key") in ("breakout", "pullback"))
-        avg_pat = round(sum(float(a.get("qtr_pat_yoy_pct") or 0.0) for a in growth_data) / len(growth_data), 1)
 
         ak1, ak2, ak3, ak4 = st.columns(4)
-        ak1.metric("Growth picks tracked", len(growth_data))
-        ak2.metric("3Q accelerators", accel_cnt)
-        ak3.metric("Breakout / pullback ready", ready_cnt)
-        ak4.metric("Avg quarterly PAT YoY", f"{avg_pat:+.1f}%")
+        ak1.metric("Strong buy / accumulate", strong_cnt)
+        ak2.metric("Buying vol surge (>=15%)", vol_inc_cnt)
+        ak3.metric("Pocket pivots detected", pocket_cnt)
+        ak4.metric("Breakout / pullback ready", ready_cnt)
 
         st.markdown("---")
         ag_f1, ag_f2 = st.columns([1.8, 1.2], vertical_alignment="bottom")
         with ag_f1:
-            arch_sel = st.segmented_control(
-                "Growth archetype filter",
-                ["All", "accelerator", "inflection", "institutional", "compounder"],
+            verdict_sel = st.segmented_control(
+                "Future growth verdict filter",
+                ["All", "strong_buy", "accumulate", "vol_surge", "pocket_pivot"],
                 default="All",
                 key="ag_arch_seg",
             )
@@ -704,36 +704,67 @@ with tab_advanced_growth:
 
         filtered_growth = [
             a for a in growth_data
-            if (arch_sel in (None, "All") or a.get("archetype_key") == arch_sel)
+            if (
+                verdict_sel in (None, "All")
+                or (verdict_sel == "vol_surge" and float(a.get("buying_vol_increase_pct") or 0.0) >= 15.0)
+                or (verdict_sel == "pocket_pivot" and bool(a.get("pocket_pivot")))
+                or a.get("verdict_key") == verdict_sel
+            )
             and (ag_sec_sel == "All sectors" or a.get("sector") == ag_sec_sel)
         ]
 
-        st.success(f"Showing {len(filtered_growth)} live-ranked advanced growth stocks ({inflect_cnt} OPM/capex inflections).")
+        st.success(f"Showing {len(filtered_growth)} live-ranked future growth candidates based on buying volume expansion, price action & earnings velocity.")
         if filtered_growth:
             ag_rows = []
             for a in filtered_growth:
                 ag_rows.append({
                     "Symbol": a["symbol"],
-                    "Company": a["name"],
-                    "Tier": a.get("cap_tier", ""),
+                    "Future Verdict": a.get("future_growth_verdict", ""),
                     "Score": f"{a.get('growth_score', 0)}/10",
-                    "Archetype": a.get("growth_archetype", ""),
+                    "Vol/Price Score": f"{a.get('volume_price_score', 0)}/10",
+                    "Buy Vol Inc %": f"{float(a.get('buying_vol_increase_pct') or 0):+.1f}%",
+                    "5D Buy Share": f"{float(a.get('buy_share_5d_pct') or 50):.1f}%",
+                    "Live RVOL": f"{float(a.get('rvol_today') or a.get('volume_ratio') or 1.0):.2f}x",
+                    "Price Action": a.get("price_action_pattern", ""),
+                    "Pocket Pivot": "Yes" if a.get("pocket_pivot") else "No",
                     "Live CMP (INR)": float(a.get("cmp") or 0.0),
                     "Today %": f"{float(a.get('day_change_pct') or 0):+.2f}%",
                     "PAT YoY %": f"{float(a.get('qtr_pat_yoy_pct') or 0):+.1f}%",
-                    "Sales YoY %": f"{float(a.get('qtr_sales_yoy_pct') or 0):+.1f}%",
-                    "OPM Delta (bps)": int(a.get("opm_expansion_bps") or 0),
                     "ROCE %": float(a.get("roce") or 0.0),
-                    "RS Rank": f"P{float(a.get('rs_rank_pct') or 50):.0f}",
-                    "Setup": a.get("setup_status", ""),
                     "Target 1 (INR)": float(a.get("target_1") or 0.0),
                     "Stop Loss (INR)": float(a.get("stop_loss") or 0.0),
                 })
             st.dataframe(
                 pd.DataFrame(ag_rows),
                 hide_index=True,
-                alt="Advanced growth accelerating NSE stocks ranked by conviction and live setups",
+                alt="Future growth NSE stocks ranked by buying volume increase, price action, and earnings velocity",
             )
+
+            ag_sym_choices = [a["symbol"] for a in filtered_growth[:30] if a.get("vpa_bars")]
+            if ag_sym_choices:
+                ag_sel_sym = st.selectbox("Inspect Price Action & Increasing Buying Volume", ag_sym_choices, key="ag_vpa_sym_sel")
+                sel_item = next((x for x in filtered_growth if x["symbol"] == ag_sel_sym), None)
+                if sel_item and sel_item.get("vpa_bars"):
+                    import altair as alt
+                    vdf = pd.DataFrame(sel_item["vpa_bars"])
+                    vdf["bar_idx"] = range(len(vdf))
+                    p_chart = (
+                        alt.Chart(vdf)
+                        .mark_line(color="#38bdf8", strokeWidth=2)
+                        .encode(
+                            x=alt.X("bar_idx:Q", title="Daily Bar Index (Zoom / Pan Enabled)"),
+                            y=alt.Y("close:Q", scale=alt.Scale(zero=False), title="Close (INR)"),
+                            tooltip=["date:N", "close:Q", "ema20:Q", "buy_vol:Q", "sell_vol:Q", "buy_pct:Q"],
+                        )
+                        .properties(height=220)
+                        .interactive()
+                    )
+                    st.altair_chart(p_chart, alt=f"Interactive daily price trend for {ag_sel_sym}")
+                    v_long = pd.DataFrame([
+                        {"Date": b["date"], "Buying Volume": b["buy_vol"], "Selling Volume": b["sell_vol"]}
+                        for b in sel_item["vpa_bars"]
+                    ])
+                    st.bar_chart(v_long, x="Date", y=["Buying Volume", "Selling Volume"], alt=f"Daily buying vs selling volume for {ag_sel_sym}")
     else:
         st.info("Run daily scan or click Rescan advanced growth picks to populate accelerating compounders.")
 
