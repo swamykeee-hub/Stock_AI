@@ -62,6 +62,7 @@ SCHEDULE_CONFIG = {
     "DAILY_SCAN_FILE": REPORTS_DIR / "latest_daily_scan.json",
     "DAILY_HIDDEN_GEMS_FILE": CACHE_DIR / "hidden_gems_cache.json",
     "DAILY_ADVANCED_GROWTH_FILE": CACHE_DIR / "advanced_growth_cache.json",
+    "ORDER_BLOCK_CACHE_FILE": CACHE_DIR / "order_block_cache.json",
     "DAILY_IPO_FILE": REPORTS_DIR / "latest_ipos.json",
     "DAILY_INST_FLOW_FILE": CACHE_DIR / "institutional_flow.json",
     "DAILY_CORP_ACTIONS_FILE": CACHE_DIR / "corporate_actions.json",

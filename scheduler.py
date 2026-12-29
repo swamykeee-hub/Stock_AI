@@ -111,6 +111,25 @@ class DailyAutomator:
         except Exception as e:
             print(f"  -> Advanced Growth notice: {e}")
 
+        # 4e. Institutional Order Block, Liquidity Sweep & Volume Profile Terminal
+        print("  -> Scanning Order Blocks, Liquidity Traps, Volume Profile & Institutional Deltas...")
+        order_block_board = {}
+        try:
+            from core.order_block_analyst import OrderBlockAnalyst
+            ob_full = OrderBlockAnalyst().build_market_board(force_refresh=True)
+            order_block_board = {
+                k: ob_full[k]
+                for k in ("timestamp", "market_breadth", "sector_baskets", "market_xray_dots", "bullish_board", "bearish_board", "volume_surges_board")
+                if k in ob_full
+            }
+            print(
+                f"  -> OrderBlock Board: {len(order_block_board.get('bullish_board', []))} Bullish | "
+                f"{len(order_block_board.get('bearish_board', []))} Bearish | "
+                f"{len(order_block_board.get('volume_surges_board', []))} Volume Surges."
+            )
+        except Exception as e:
+            print(f"  -> OrderBlock notice: {e}")
+
         # 5. AI Fund Manager Radar (Recalibrate CIO Conviction & Auto-Promote Top Discoveries)
         print("  -> Auto-Syncing AI Fund Manager Monitored Radar with Live Scanner Results...")
         try:
@@ -205,6 +224,7 @@ class DailyAutomator:
             "factor_screener_stocks": factor_stocks,
             "hidden_gems": hidden_gems,
             "advanced_growth_stocks": advanced_growth_stocks,
+            "order_block_board": order_block_board,
             "monitored_radar": monitored_radar,
             "mutual_funds": mutual_funds,
             "institutional_flow": inst_flow,

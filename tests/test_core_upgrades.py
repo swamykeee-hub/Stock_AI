@@ -327,6 +327,8 @@ class TestCandleRangeNormalization(unittest.TestCase):
             return resp
 
         with patch("core.market_data.requests.get", side_effect=_fake_get):
+            import core.market_data as md_mod
+            md_mod._CANDLE_CACHE.clear()
             for p in ["1m", "3m", "6m", "1y"]:
                 df = md.get_historical_candles("RUBICON", period=p, interval="1d")
                 self.assertEqual(len(df), 2)
@@ -957,31 +959,163 @@ class TestAdvancedGrowthAndDynamicRefresh(unittest.TestCase):
 
             # HTML UI contains #view-advanced_growth & #advancedGrowthTable
             html_out = Path(tmp) / "dash.html"
-            HTMLReportGenerator.generate(
-                {
-                    "timestamp": "2026-12-18 11:00:00",
-                    "indices": {},
-                    "macro_snapshot": {"macro": {}},
-                    "market_regime": {},
-                    "institutional_flow": {},
-                    "top_momentum_stocks": [],
-                    "fifty_two_week_high_stocks": w52_upd,
-                    "factor_screener_stocks": fac_upd,
-                    "hidden_gems": [],
-                    "advanced_growth_stocks": refreshed,
-                    "monitored_radar": [],
-                    "mutual_funds": [],
-                    "top_bullish_stocks": bs_upd,
-                    "performance_scorecard": split_res,
-                },
-                [],
-                [html_out],
-            )
+            with patch("core.hidden_gems_screener.HiddenGemsScreener.scan_hidden_gems", return_value=[]):
+                HTMLReportGenerator.generate(
+                    {
+                        "timestamp": "2026-12-18 11:00:00",
+                        "indices": {},
+                        "macro_snapshot": {"macro": {}},
+                        "market_regime": {},
+                        "institutional_flow": {},
+                        "top_momentum_stocks": [],
+                        "fifty_two_week_high_stocks": w52_upd,
+                        "factor_screener_stocks": fac_upd,
+                        "hidden_gems": [],
+                        "advanced_growth_stocks": refreshed,
+                        "monitored_radar": [],
+                        "mutual_funds": [],
+                        "top_bullish_stocks": bs_upd,
+                        "performance_scorecard": split_res,
+                    },
+                    [],
+                    [html_out],
+                )
             soup = BeautifulSoup(html_out.read_text(encoding="utf-8"), "html.parser")
             self.assertIsNotNone(soup.select_one("#tabBtnAdvancedGrowth"))
             self.assertIsNotNone(soup.select_one("#view-advanced_growth"))
             self.assertIsNotNone(soup.select_one("#advancedGrowthTable"))
             self.assertIn("Record Q3 Profit", html_out.read_text(encoding="utf-8"))
+
+
+class TestOrderBlockAnalyst(unittest.TestCase):
+    def test_volume_profile_order_blocks_board_ranking_live_refresh_and_html_tab(self):
+        from core.order_block_analyst import OrderBlockAnalyst
+
+        # Synthetic 30-bar series: base -> red OB candle -> strong FVG breakout past swing high -> pullback
+        rows = []
+        base_dt = datetime(2026, 12, 29, 9, 15)
+        prices = [
+            (102, 103, 100, 101, 10000),
+            (101, 102.5, 99.5, 100, 12000),
+            (100, 104, 99.8, 103.5, 15000),  # early swing high 104
+            (103.5, 103.8, 101, 101.5, 11000),
+            (101.5, 102, 99, 99.8, 14000),
+            (99.8, 100.2, 98.0, 98.5, 45000),  # Last RED candle before strong rise (Bullish OB)
+            (98.6, 103.0, 98.5, 102.8, 120000),  # Big-player surge candle
+            (103.2, 107.5, 103.1, 107.0, 150000),  # BOS > 104 + FVG gap (103.1 > 100.2) + High RVOL!
+            (107.0, 108.5, 106.5, 108.0, 50000),
+            (108.0, 108.2, 105.0, 105.5, 30000),
+            (105.5, 106.0, 101.0, 101.5, 40000),
+            (101.5, 102.2, 99.2, 101.8, 85000),  # Retest into OB + strong bounce
+        ]
+        # Pad initial smooth candles so rolling window >= 15 bars
+        pad_bars = [
+            {"Date": base_dt + timedelta(minutes=5 * k), "Open": 100.0, "High": 101.2, "Low": 99.4, "Close": 100.5, "Volume": 10000}
+            for k in range(10)
+        ]
+        for idx, (o, h, l, c, v) in enumerate(prices):
+            pad_bars.append({
+                "Date": base_dt + timedelta(minutes=5 * (10 + idx)),
+                "Open": float(o),
+                "High": float(h),
+                "Low": float(l),
+                "Close": float(c),
+                "Volume": int(v),
+            })
+        df_5m = pd.DataFrame(pad_bars)
+        df_daily = pd.DataFrame([
+            {"Date": base_dt - timedelta(days=30 - d), "Open": 100.0, "High": 102.5, "Low": 99.5, "Close": 101.0, "Volume": 100000}
+            for d in range(25)
+        ])
+
+        ob = OrderBlockAnalyst()
+        vp = ob.compute_volume_profile(df_5m, bins=12)
+        self.assertGreater(vp["poc_price"], 0.0)
+        self.assertGreaterEqual(vp["vah"], vp["val"])
+        self.assertTrue(len(vp["hvn_levels"]) >= 1)
+
+        times = [r["Date"].strftime("%Y-%m-%d %H:%M") for r in pad_bars]
+        det_ob = ob.detect_order_blocks_and_liquidity(df_5m, times, is_intraday=True)
+        self.assertTrue(len(det_ob["bullish_obs"]) >= 1)
+        self.assertTrue(any(ev["rvol"] >= 1.8 for ev in det_ob["big_player_events"]))
+
+        with tempfile.TemporaryDirectory() as tmp:
+            ob.CACHE_FILE = Path(tmp) / "ob_cache.json"
+            ob.market_data = MagicMock()
+            ob.market_data.get_historical_candles.side_effect = lambda sym, period="5d", interval="5m": df_5m if interval == "5m" else df_daily
+
+            res = ob.analyze_stock_order_block(
+                "TESTBIN",
+                timeframe="5m",
+                quote={"currentPrice": 105.5, "change": 5.5, "changePercent": 5.5},
+                name="Test Binary Ltd.",
+                sector="Financial Services",
+            )
+            self.assertIsNotNone(res)
+            self.assertEqual(res["side"], "BULLISH")
+            self.assertGreater(res["strength_score"], 1.0)
+            self.assertGreater(res["peak_rvol"], 1.8)
+            self.assertGreater(res["poc_price"], 0.0)
+
+            # Ranking enforces max 2 picks per sector & computes live updates cleanly
+            rows = [
+                {**ob._strip_heavy_chart(res), "symbol": "SEC_A1", "sector": "Banking", "day_change_pct": 4.2, "strength_score": 2.4},
+                {**ob._strip_heavy_chart(res), "symbol": "SEC_A2", "sector": "Banking", "day_change_pct": 3.8, "strength_score": 2.2},
+                {**ob._strip_heavy_chart(res), "symbol": "SEC_A3", "sector": "Banking", "day_change_pct": 3.5, "strength_score": 2.0},
+                {**ob._strip_heavy_chart(res), "symbol": "SEC_B1", "sector": "IT", "day_change_pct": 2.9, "strength_score": 1.8},
+                {**ob._strip_heavy_chart(res), "symbol": "BEAR1", "sector": "Metals", "side": "BEARISH", "day_change_pct": -3.6, "strength_score": 2.1},
+            ]
+            board = ob._rank_and_pick_boards(rows)
+            self.assertEqual(board["bullish_board"][2]["rule_badge"], "NOT PICKED · sector cap")
+            self.assertEqual(board["bullish_board"][3]["rule_badge"], "PICK · BULLISH #3")
+            self.assertEqual(len(board["market_xray_dots"]), 5)
+
+            full_board = {**board, "timestamp": "2026-12-29 11:45:00", "all_compact_rows": rows, "precomputed_charts": {"SEC_B1": res}}
+            updated_board = ob.refresh_live_market_movements(
+                full_board,
+                quotes_map={
+                    "SEC_A1": {"currentPrice": 103.0, "changePercent": 1.0},
+                    "SEC_B1": {"currentPrice": 115.0, "changePercent": 6.5},
+                },
+            )
+            self.assertEqual(updated_board["bullish_board"][0]["symbol"], "SEC_B1")
+
+            # HTML Dashboard renders dedicated #view-order_block tab & canvas visual containers
+            html_out = Path(tmp) / "ob_dash.html"
+            with patch("core.fifty_two_week_high_tracker.FiftyTwoWeekHighTracker.scan_52_week_highs", return_value=[]), \
+                 patch("core.factor_screener.SmartFactorScreener.scan_factors", return_value=[]), \
+                 patch("core.hidden_gems_screener.HiddenGemsScreener.scan_hidden_gems", return_value=[]), \
+                 patch("core.advanced_growth_screener.AdvancedGrowthScreener.scan_advanced_growth", return_value=[]):
+                HTMLReportGenerator.generate(
+                    {
+                        "timestamp": "2026-12-29 11:45:00",
+                        "indices": {},
+                        "macro_snapshot": {"macro": {}},
+                        "market_regime": {},
+                        "institutional_flow": {},
+                        "top_momentum_stocks": [],
+                        "fifty_two_week_high_stocks": [],
+                        "factor_screener_stocks": [],
+                        "hidden_gems": [],
+                        "advanced_growth_stocks": [],
+                        "order_block_board": updated_board,
+                        "monitored_radar": [],
+                        "mutual_funds": [],
+                        "top_bullish_stocks": [],
+                    },
+                    [],
+                    [html_out],
+                )
+            txt = html_out.read_text(encoding="utf-8")
+            soup = BeautifulSoup(txt, "html.parser")
+            self.assertIsNotNone(soup.select_one("#tabBtnOrderBlock"))
+            self.assertIsNotNone(soup.select_one("#view-order_block"))
+            self.assertIsNotNone(soup.select_one("#obXrayCanvas"))
+            self.assertIsNotNone(soup.select_one("#obChartCanvas"))
+            self.assertIsNotNone(soup.select_one("#obBullishBoardTbody"))
+            self.assertIsNotNone(soup.select_one("#obBearishBoardTbody"))
+            self.assertIsNotNone(soup.select_one("#obVolumeSurgesTbody"))
+            self.assertIn("ORDER_BLOCK_DATA", txt)
 
 
 if __name__ == "__main__":

@@ -299,6 +299,16 @@ def _refresh_all_live_data_locked(mode: str = "quick", auto_push: bool = False) 
     except Exception:
         pass
 
+    # Ensure institutional order_block_board is loaded (full rescan on mode=='full', else live update)
+    ob_mgr = None
+    ob_board = None
+    try:
+        from core.order_block_analyst import OrderBlockAnalyst
+        ob_mgr = OrderBlockAnalyst()
+        ob_board = ob_mgr.build_market_board(force_refresh=(mode == "full"))
+    except Exception:
+        pass
+
     # Collect all unique stock symbols across all dynamic tables to refresh their live quotes
     symbols_to_update = set()
     for cat in [
@@ -313,6 +323,10 @@ def _refresh_all_live_data_locked(mode: str = "quick", auto_push: bool = False) 
         for item in scan_payload.get(cat, []):
             if isinstance(item, dict) and "symbol" in item:
                 symbols_to_update.add(str(item["symbol"]).upper())
+    if ob_board:
+        for row in (ob_board.get("all_compact_rows") or []):
+            if isinstance(row, dict) and row.get("symbol"):
+                symbols_to_update.add(str(row["symbol"]).upper())
 
     # Concurrently fetch live quotes for all symbols cleanly via shared batch fetcher
     fresh_quotes = m.batch_fetch_quotes(list(symbols_to_update), max_workers=14) if symbols_to_update else {}
@@ -392,6 +406,20 @@ def _refresh_all_live_data_locked(mode: str = "quick", auto_push: bool = False) 
                 )
             except Exception:
                 pass
+
+        # 8. Dynamically update OrderBlock & Volume Board (Bullish/Bearish rank, Market X-Ray & Sectors)
+        if ob_mgr is not None and ob_board:
+            try:
+                ob_board = ob_mgr.refresh_live_market_movements(ob_board, quotes_map=fresh_quotes)
+            except Exception:
+                pass
+
+    if ob_board:
+        scan_payload["order_block_board"] = {
+            k: ob_board[k]
+            for k in ("timestamp", "market_breadth", "sector_baskets", "market_xray_dots", "bullish_board", "bearish_board", "volume_surges_board")
+            if k in ob_board
+        }
 
     # Full mode rescan for 52-week highs
     if mode == "full":
@@ -692,6 +720,45 @@ class SyncRequestHandler(BaseHTTPRequestHandler):
                         })
                 self._set_cors_headers(200)
                 self.wfile.write(json.dumps({"symbol": sym, "period": raw_period, "candles": candles}).encode("utf-8"))
+            except Exception as e:
+                self._set_cors_headers(500)
+                self.wfile.write(json.dumps({"error": str(e)}).encode("utf-8"))
+            return
+
+        if path == "/api/order_block_board":
+            force = params.get("refresh", ["0"])[0] in ("1", "true", "yes")
+            try:
+                from core.order_block_analyst import OrderBlockAnalyst
+                ob = OrderBlockAnalyst()
+                board = ob.build_market_board(force_refresh=force)
+                if not force:
+                    board = ob.refresh_live_market_movements(board)
+                compact = {
+                    k: board[k]
+                    for k in ("timestamp", "market_breadth", "sector_baskets", "market_xray_dots", "bullish_board", "bearish_board", "volume_surges_board")
+                    if k in board
+                }
+                self._set_cors_headers(200)
+                self.wfile.write(json.dumps(compact).encode("utf-8"))
+            except Exception as e:
+                self._set_cors_headers(500)
+                self.wfile.write(json.dumps({"error": str(e)}).encode("utf-8"))
+            return
+
+        if path == "/api/order_block":
+            sym = params.get("symbol", ["SBIN"])[0].strip().upper()
+            tf = params.get("tf", ["5m"])[0].strip().lower()
+            try:
+                from core.order_block_analyst import OrderBlockAnalyst
+                ob = OrderBlockAnalyst()
+                q = MarketDataManager().get_quote_and_overview(sym)
+                res = ob.analyze_stock_order_block(sym, timeframe=tf, quote=q)
+                if res is None:
+                    self._set_cors_headers(404)
+                    self.wfile.write(json.dumps({"error": f"No Order Block data available for {sym}"}).encode("utf-8"))
+                else:
+                    self._set_cors_headers(200)
+                    self.wfile.write(json.dumps(res).encode("utf-8"))
             except Exception as e:
                 self._set_cors_headers(500)
                 self.wfile.write(json.dumps({"error": str(e)}).encode("utf-8"))

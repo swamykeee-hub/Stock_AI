@@ -94,6 +94,7 @@ from core.fifty_two_week_high_tracker import FiftyTwoWeekHighTracker
 from core.factor_screener import SmartFactorScreener
 from core.hidden_gems_screener import HiddenGemsScreener
 from core.advanced_growth_screener import AdvancedGrowthScreener
+from core.order_block_analyst import OrderBlockAnalyst
 from scheduler import DailyAutomator
 
 # Initialize core agents
@@ -112,6 +113,7 @@ def get_agents():
     factor_screener = SmartFactorScreener()
     hidden_gems_screener = HiddenGemsScreener()
     advanced_growth_screener = AdvancedGrowthScreener()
+    order_block_analyst = OrderBlockAnalyst()
     return (
         market_data,
         synthesizer,
@@ -126,6 +128,7 @@ def get_agents():
         factor_screener,
         hidden_gems_screener,
         advanced_growth_screener,
+        order_block_analyst,
     )
 
 (
@@ -142,6 +145,7 @@ def get_agents():
     factor_screener,
     hidden_gems_screener,
     advanced_growth_screener,
+    order_block_analyst,
 ) = get_agents()
 
 # Load 501+ NSE Universe from Backend Server Data for Autocomplete & Tracking
@@ -232,8 +236,9 @@ except Exception as e:
 st.markdown("---")
 
 # Navigation Tabs
-tab_momentum, tab_hidden_gems, tab_advanced_growth, tab_factors, tab_52w, tab_radar, tab_deep_dive, tab_macro_news, tab_mutual_funds, tab_scanner, tab_ipo, tab_automation = st.tabs([
+tab_momentum, tab_order_block, tab_hidden_gems, tab_advanced_growth, tab_factors, tab_52w, tab_radar, tab_deep_dive, tab_macro_news, tab_mutual_funds, tab_scanner, tab_ipo, tab_automation = st.tabs([
     "🏆 Super-Trend & Momentum Scanner (3M/6M/1Y/2Y/3Y)",
+    "🧱 Order Blocks & Volume Flow",
     "💎 Hidden Gems (Small & Mid Cap)",
     "🚀 Advanced Growth Picks",
     "💎 Factor & Value Finder (Vol/Promoter/PAT/ROCE/Val)",
@@ -373,6 +378,138 @@ with tab_momentum:
                 st.info(f"ℹ️ **Status for {sym_clean}:** 1-Year return is {res_tf.get('ret_1y')}% (trading {res_tf.get('dist_52w')}% below 52W high). It is currently in sideways consolidation/base-building and is omitted from top momentum breakout lists until Stage-2 momentum resumes.")
             else:
                 st.success(f"✅ **Status for {sym_clean}:** In positive multi-horizon momentum (+{res_tf.get('ret_1y')}% 1Y). Trading {res_tf.get('dist_52w')}% from 52-week high.")
+
+# ==============================================================================
+# TAB 1-OB: INSTITUTIONAL ORDER BLOCKS, LIQUIDITY & BUYING VOLUME PROFILE
+# ==============================================================================
+with tab_order_block:
+    st.subheader(":material/candlestick_chart: Live Order blocks, liquidity traps & buying volume flow")
+    st.caption(
+        "Scans NSE F&O and growth stocks for finished 5m/15m/1D Order Blocks, Fair Value Gaps, "
+        "one-directional strength vs 50-day ATR, equal-high/low Liquidity levels, "
+        "Buying Volume %, RVOL spikes (>=1.8x), and horizontal Volume Profile Point of Control (POC)."
+    )
+
+    ob_c1, ob_c2 = st.columns([3, 1.2], vertical_alignment="bottom")
+    with ob_c2:
+        ob_force = st.button(
+            "Sync live order block board",
+            key="btn_sync_ob_board",
+            type="primary",
+            width="stretch",
+        )
+
+    with st.spinner("Scanning Order Blocks, Liquidity Levels & Volume Profiles..."):
+        ob_board_data = order_block_analyst.build_market_board(force_refresh=ob_force)
+
+    ob_breadth = (ob_board_data or {}).get("market_breadth", {})
+    if ob_board_data and (ob_board_data.get("bullish_board") or ob_board_data.get("bearish_board")):
+        ok1, ok2, ok3, ok4 = st.columns(4)
+        ok1.metric("Market bias", ob_breadth.get("bias_label", "Neutral"))
+        ok2.metric("Bullish stocks", ob_breadth.get("bullish_count", 0))
+        ok3.metric("Bearish stocks", ob_breadth.get("bearish_count", 0))
+        ok4.metric("Stocks scanned", ob_breadth.get("total_scanned", 0))
+
+        dots = ob_board_data.get("market_xray_dots") or []
+        if dots:
+            xray_df = pd.DataFrame([
+                {
+                    "Move %": float(d.get("pct") or 0.0),
+                    "Strength": float(d.get("strength") or 0.0),
+                    "Side": "Event Risk" if d.get("event_risk") else ("Bullish" if (d.get("pct") or 0) >= 0 else "Bearish"),
+                    "RVOL": max(1.0, float(d.get("rvol") or 1.0)),
+                    "Symbol": d.get("symbol", ""),
+                }
+                for d in dots
+            ])
+            st.scatter_chart(
+                xray_df,
+                x="Move %",
+                y="Strength",
+                color="Side",
+                size="RVOL",
+                alt="Market X-Ray scatter plot showing intraday percentage move versus strength score",
+            )
+
+        b_col1, b_col2 = st.columns(2)
+        with b_col1:
+            st.markdown("#### Strongest bullish order-block setups")
+            bull_rows = [
+                {
+                    "Rank": r.get("rule_badge", r.get("rank_str", "")),
+                    "Symbol": r["symbol"],
+                    "CMP": float(r.get("cmp") or 0.0),
+                    "Move %": f"{float(r.get('day_change_pct') or 0):+.2f}%",
+                    "Strength": float(r.get("strength_score") or 0.0),
+                    "OB Zone": float(r.get("zone_level") or 0.0),
+                    "Buy Vol %": f"{r.get('buy_vol_pct', 50)}%",
+                    "Peak RVOL": f"{r.get('peak_rvol', 1)}x",
+                }
+                for r in (ob_board_data.get("bullish_board") or [])[:15]
+            ]
+            st.dataframe(
+                pd.DataFrame(bull_rows),
+                hide_index=True,
+                alt="Top bullish Order Block stocks ranked by strength and buying volume",
+            )
+        with b_col2:
+            st.markdown("#### Strongest bearish order-block setups")
+            bear_rows = [
+                {
+                    "Rank": r.get("rule_badge", r.get("rank_str", "")),
+                    "Symbol": r["symbol"],
+                    "CMP": float(r.get("cmp") or 0.0),
+                    "Move %": f"{float(r.get('day_change_pct') or 0):+.2f}%",
+                    "Strength": float(r.get("strength_score") or 0.0),
+                    "OB Zone": float(r.get("zone_level") or 0.0),
+                    "Buy Vol %": f"{r.get('buy_vol_pct', 50)}%",
+                    "Peak RVOL": f"{r.get('peak_rvol', 1)}x",
+                }
+                for r in (ob_board_data.get("bearish_board") or [])[:15]
+            ]
+            st.dataframe(
+                pd.DataFrame(bear_rows),
+                hide_index=True,
+                alt="Top bearish Order Block stocks ranked by strength and selling pressure",
+            )
+
+        st.markdown("---")
+        insp_c1, insp_c2 = st.columns([2, 1], vertical_alignment="bottom")
+        ob_choices = sorted({
+            r["symbol"]
+            for r in ((ob_board_data.get("bullish_board") or []) + (ob_board_data.get("bearish_board") or []))
+            if r.get("symbol")
+        }) or ["SBIN", "RELIANCE", "LAURUSLABS"]
+        with insp_c1:
+            ob_sym_sel = st.selectbox("Inspect Order Block & Volume Profile", ob_choices, key="ob_sym_sel")
+        with insp_c2:
+            ob_tf_sel = st.segmented_control("Timeframe", ["5m", "15m", "1d"], default="5m", key="ob_tf_seg")
+
+        if ob_sym_sel:
+            det = order_block_analyst.analyze_stock_order_block(ob_sym_sel, timeframe=(ob_tf_sel or "5m"))
+            if det:
+                dc1, dc2, dc3, dc4 = st.columns(4)
+                dc1.metric("Zone Z / Status", f"₹{det['zone_level']}", det["ob_status"])
+                dc2.metric("Invalidation / T2", f"₹{det['invalidation']}", f"T2: ₹{det['target_2']} ({det['rr_ratio']})")
+                dc3.metric("Buy Vol / Peak RVOL", f"{det['buy_vol_pct']}%", f"Peak {det['peak_rvol']}x Vol")
+                dc4.metric("Huge-Vol POC Shelf", f"₹{det['poc_price']}", f"VWAP ₹{det['latest_vwap']}")
+
+                buckets = (det.get("volume_profile") or {}).get("buckets") or []
+                if buckets:
+                    vp_df = pd.DataFrame([
+                        {
+                            "Price (INR)": float(b["mid"]),
+                            "Buy Volume": b.get("buy_vol", 0),
+                            "Sell Volume": b.get("sell_vol", 0),
+                        }
+                        for b in buckets
+                    ])
+                    st.bar_chart(
+                        vp_df,
+                        x="Price (INR)",
+                        y=["Buy Volume", "Sell Volume"],
+                        alt="Horizontal volume distribution showing where buying and selling volume occurred",
+                    )
 
 # ==============================================================================
 # TAB 1A: SMALL & MID-CAP HIDDEN GEMS (AUTO-UPDATED WITH MARKET MOVEMENTS)

@@ -57,6 +57,32 @@ class HTMLReportGenerator:
             except Exception:
                 advanced_growth_stocks = []
 
+        # Order Block, Liquidity Sweep & Institutional Volume Profile Board
+        order_block_board = scan_data.get("order_block_board", {}) or {}
+        order_block_charts = {}
+        try:
+            from config import CACHE_DIR
+            ob_cache_path = CACHE_DIR / "order_block_cache.json"
+            if ob_cache_path.exists():
+                with open(ob_cache_path, "r", encoding="utf-8") as f:
+                    ob_cached = json.load(f)
+                if isinstance(ob_cached, dict):
+                    if not order_block_board:
+                        order_block_board = {
+                            k: ob_cached[k]
+                            for k in ("timestamp", "market_breadth", "sector_baskets", "market_xray_dots", "bullish_board", "bearish_board", "volume_surges_board")
+                            if k in ob_cached
+                        }
+                    raw_charts = ob_cached.get("precomputed_charts") or {}
+                    for k, v in list(raw_charts.items())[:16]:
+                        order_block_charts[k] = v
+        except Exception:
+            pass
+        order_block_payload_json = json.dumps({
+            "board": order_block_board,
+            "charts": order_block_charts,
+        })
+
         # Load backend NSE 500 catalog for universal lookup fallback
         nse_catalog = []
         try:
@@ -1222,6 +1248,7 @@ class HTMLReportGenerator:
     <div class="controls-bar">
         <div class="tabs">
             <button class="tab-btn active" onclick="switchView('momentum', this)">🏆 Super-Trend Leaders (3M/1Y/3Y)</button>
+            <button id="tabBtnOrderBlock" class="tab-btn" onclick="switchView('order_block', this)" style="border-color: #14b8a6; color: #2dd4bf; font-weight: 800;"><span class="ob-tab-dot"></span>🧱 Order Blocks &amp; Volume Flow</button>
             <button id="tabBtnHiddenGems" class="tab-btn" onclick="switchView('hidden_gems', this)" style="border-color: #a855f7; color: #c084fc; font-weight: 700;">💎 Hidden Gems (Small &amp; Mid Cap)</button>
             <button id="tabBtnAdvancedGrowth" class="tab-btn" onclick="switchView('advanced_growth', this)" style="border-color: #0ea5e9; color: #38bdf8; font-weight: 700;">🚀 Advanced Growth Picks</button>
             <button class="tab-btn" onclick="switchView('factor_screener', this)" style="border-color: #10b981; color: #34d399; font-weight: 700;">💎 Factor &amp; Value Finder</button>
@@ -1285,6 +1312,229 @@ class HTMLReportGenerator:
                     {momentum_rows}
                 </tbody>
             </table>
+        </div>
+    </div>
+
+    <!-- Tab: Institutional Order Block, Liquidity Sweep & Volume Profile Terminal -->
+    <div id="view-order_block" class="view-panel" style="display: none;">
+        <div class="ob-hero-strip ob-reveal">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px;">
+                <div>
+                    <h3 style="color: #fff; font-size: 19px; margin: 0 0 6px 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                        <span>🧱 Live</span>
+                        <span class="ob-title-highlight">Order Block &amp; Institutional Volume</span>
+                        <span style="background: rgba(16, 185, 129, 0.2); border: 1px solid #10b981; color: #34d399; font-size: 11px; padding: 2px 9px; border-radius: 99px; font-weight: 800;">● 1-Dir Strength + POC + Buy Delta</span>
+                    </h3>
+                    <p style="color: #cbd5e1; font-size: 13px; margin: 0;">
+                        Detects big-player footprints across NSE F&amp;O &amp; growth stocks: <b>5m/15m/1D Order Blocks + FVG Proof</b>, <b>Equal-High/Low Liquidity Sweeps</b>, <b>Buying Volume %</b>, <b>RVOL Spikes (&ge;1.8x)</b> &amp; <b>Volume Profile Point of Control (POC)</b>.
+                    </p>
+                </div>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
+                    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid #14b8a655; padding: 8px 13px; border-radius: 8px; text-align: center;">
+                        <span style="font-size: 10px; color: #94a3b8; display: block;">Market Bias</span>
+                        <b id="obKpiBias" style="font-size: 14px; color: #2dd4bf;">{html.escape(str((order_block_board.get("market_breadth") or {}).get("bias_label") or "Syncing"))}</b>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid #10b98155; padding: 8px 13px; border-radius: 8px; text-align: center;">
+                        <span style="font-size: 10px; color: #94a3b8; display: block;">Bullish / Bearish</span>
+                        <b id="obKpiCounts" style="font-size: 14px; color: #34d399;">{(order_block_board.get("market_breadth") or {}).get("bullish_count", 0)} ▲ / {(order_block_board.get("market_breadth") or {}).get("bearish_count", 0)} ▼</b>
+                    </div>
+                    <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid #f59e0b55; padding: 8px 13px; border-radius: 8px; text-align: center;">
+                        <span style="font-size: 10px; color: #94a3b8; display: block;">Board Timestamp</span>
+                        <b id="obKpiClock" style="font-size: 13px; color: #fbbf24; font-family: monospace;">{html.escape(str(order_block_board.get("timestamp") or timestamp))}</b>
+                    </div>
+                </div>
+            </div>
+            <div class="ob-min-track" title="60-second live Order Block board auto-sync bar">
+                <div id="obCountdownFill" class="ob-min-fill"></div>
+            </div>
+        </div>
+
+        <div class="ob-toolbar">
+            <div class="ob-tf-group">
+                <span style="font-size: 12px; font-weight: 800; color: var(--text-heading);">⏱️ Chart Timeframe:</span>
+                <button class="ob-tf-btn active" onclick="setOrderBlockTimeframe('5m', this)">5m Intraday OB</button>
+                <button class="ob-tf-btn" onclick="setOrderBlockTimeframe('15m', this)">15m Structure OB</button>
+                <button class="ob-tf-btn" onclick="setOrderBlockTimeframe('1d', this)">1D Positional Swing</button>
+                <span style="width: 1px; height: 20px; background: var(--border); margin: 0 4px;"></span>
+                <button class="sip-preset-btn" onclick="setOrderBlockFilter('all')" style="font-weight:700; color:#2dd4bf;">All</button>
+                <button class="sip-preset-btn" onclick="setOrderBlockFilter('picks')" style="font-weight:700; color:#fbbf24;">⭐ Top 6 Picks</button>
+                <button class="sip-preset-btn" onclick="setOrderBlockFilter('retest')" style="font-weight:700; color:#10b981;">🎯 First Retest</button>
+                <button class="sip-preset-btn" onclick="setOrderBlockFilter('vol_surge')" style="font-weight:700; color:#38bdf8;">⚡ RVOL &ge;1.5x Confirmed</button>
+                <span id="obActiveSectorBadge" class="badge" style="display:none; background:#0f766e; cursor:pointer;" onclick="clearObSectorFilter()" title="Click to clear sector filter"></span>
+            </div>
+            <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+                <input id="obSymbolSearchInput" type="text" list="obStockDatalist" placeholder="Inspect NSE Symbol OB (e.g. SBIN, CUPID)..." style="background: var(--rich-card-bg); border: 1px solid var(--border); color: var(--text-heading); padding: 7px 11px; border-radius: 8px; font-size: 12px; min-width: 220px;" onkeydown="if(event.key==='Enter') inspectTypedObSymbol();">
+                <datalist id="obStockDatalist"></datalist>
+                <button class="action-btn" onclick="inspectTypedObSymbol()" style="padding: 7px 12px; font-size: 12px; background: rgba(20, 184, 166, 0.16); border-color: #14b8a6; color: #2dd4bf;">🔍 Plot OB</button>
+                <button id="obLiveSyncBtn" class="action-btn" onclick="refreshOrderBlockLiveBoard(true)" style="padding: 7px 12px; font-size: 12px;">🔄 Live Sync Board</button>
+            </div>
+        </div>
+
+        <!-- Market X-Ray Scatter & Sector Baskets -->
+        <div class="ob-xray-grid ob-reveal">
+            <div class="ob-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px;">
+                    <h4 style="margin: 0; font-size: 14.5px; color: var(--text-heading);">🩻 Market X-Ray: All Stocks Move vs. Institutional Strength</h4>
+                    <div id="obXrayMeta" style="font-size: 11.5px; color: var(--text-muted); font-weight: 700;">Hover dot for volume telemetry &bull; Click dot to load OB Chart</div>
+                </div>
+                <div style="display: flex; justify-content: space-between; font-size: 11.5px; font-weight: 700;">
+                    <span id="obBreadthBullLabel" style="color: #10b981;">▲ Bullish</span>
+                    <span id="obBreadthBiasPill" style="color: #38bdf8;">Balanced</span>
+                    <span id="obBreadthBearLabel" style="color: #ef4444;">▼ Bearish</span>
+                </div>
+                <div class="ob-breadth-track"><div id="obBreadthFill" class="ob-breadth-fill" style="width: 50%;"></div></div>
+                <div style="position: relative;">
+                    <canvas id="obXrayCanvas" width="760" height="200" style="width: 100%; height: 200px; display: block; cursor: crosshair;"></canvas>
+                    <div id="obXrayTooltip" style="display: none; position: fixed; z-index: 1200; pointer-events: none; background: var(--toast-bg); border: 1px solid #14b8a6; border-radius: 8px; padding: 8px 10px; font-size: 11.5px; box-shadow: 0 10px 25px rgba(0,0,0,0.45);"></div>
+                </div>
+            </div>
+            <div class="ob-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                    <h4 style="margin: 0; font-size: 14.5px; color: var(--text-heading);">🏭 Sector Basket Participation</h4>
+                    <span style="font-size: 11px; color: var(--text-muted);">Click sector to filter</span>
+                </div>
+                <div id="obSectorSummaryLine" style="font-size: 12px; margin-bottom: 10px; color: var(--text-muted);"></div>
+                <div id="obSectorBaskets" class="ob-sector-strip"></div>
+            </div>
+        </div>
+
+        <!-- Live Interactive Order Block + Volume Profile + Buying Delta Stage -->
+        <div class="ob-stage-grid ob-reveal">
+            <div class="ob-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 8px;">
+                    <div>
+                        <span id="obChartTitle" style="font-size: 16px; font-weight: 800; color: var(--text-heading);">🧱 Loading Order Block Chart...</span>
+                        <span id="obChartSubtitle" style="margin-left: 8px; font-size: 12px; color: #2dd4bf; font-weight: 700;"></span>
+                    </div>
+                    <div style="display: flex; flex-wrap: wrap; gap: 10px; font-size: 11px; font-weight: 700;">
+                        <span style="color:#10b981;">▬ Bull OB</span>
+                        <span style="color:#ef4444;">▬ Bear OB</span>
+                        <span style="color:#f59e0b;">┈ Liquidity (R1/R2/S2)</span>
+                        <span style="color:#c084fc;">┈ VWAP</span>
+                        <span style="color:#38bdf8;">█ Vol Profile POC</span>
+                        <span style="color:#fbbf24;">★ Big Player RVOL&ge;1.8x</span>
+                    </div>
+                </div>
+                <div id="obChartTooltip" style="font-size: 11.5px; font-weight: 700; color: var(--text); min-height: 18px; margin-bottom: 6px;">
+                    Hover candles to inspect O/H/L/C, VWAP, Buying Vol %, Delta &amp; Volume Profile POC
+                </div>
+                <canvas id="obChartCanvas" width="900" height="440" style="width: 100%; height: 440px; display: block; border-radius: 8px; cursor: crosshair;"></canvas>
+            </div>
+
+            <!-- 10-Second Institutional Setup & Volume Footprint Inspector -->
+            <div class="ob-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+                <div id="obInspectorBody">
+                    <div style="color: var(--text-muted); font-size: 13px;">Select a stock from Market X-Ray or Dual Boards below to inspect its 10-Second Institutional Setup.</div>
+                </div>
+                <div style="margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border);">
+                    <div style="font-size: 11.5px; font-weight: 800; color: var(--primary); margin-bottom: 6px;">🧮 Quick 1% Risk Position Sizer (Z &rarr; Stop Loss)</div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 8px; align-items: center;">
+                        <div>
+                            <label style="font-size: 10px; color: var(--text-muted); display: block;">Capital (₹)</label>
+                            <input id="obRiskCapital" type="number" value="100000" min="5000" step="5000" oninput="calcObPositionSize()" style="width: 100%; background: var(--rich-card-bg); border: 1px solid var(--border); color: var(--text-heading); padding: 5px 7px; border-radius: 6px; font-size: 12px;">
+                        </div>
+                        <div>
+                            <label style="font-size: 10px; color: var(--text-muted); display: block;">Risk % / Trade</label>
+                            <input id="obRiskPct" type="number" value="1.0" min="0.25" max="5" step="0.25" oninput="calcObPositionSize()" style="width: 100%; background: var(--rich-card-bg); border: 1px solid var(--border); color: var(--text-heading); padding: 5px 7px; border-radius: 6px; font-size: 12px;">
+                        </div>
+                        <div id="obRiskOutput" style="font-size: 11.5px; font-weight: 700; color: #34d399; line-height: 1.35;">—</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Side-by-Side Bullish & Bearish Dual Leaderboards -->
+        <div class="ob-boards-grid ob-reveal">
+            <div class="ob-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                    <h4 style="margin: 0; font-size: 15px; color: #10b981;">🟢 Strongest Bullish Order-Block Board</h4>
+                    <span id="obBullCountBadge" class="badge" style="background: #065f46;">0 Setups</span>
+                </div>
+                <div class="ob-scroll-table">
+                    <table id="obBullishTable" style="font-size: 12px;">
+                        <thead>
+                            <tr>
+                                <th>Rank / Pick</th>
+                                <th>Stock</th>
+                                <th>Strength</th>
+                                <th>CMP &amp; %</th>
+                                <th>OB Zone &amp; State</th>
+                                <th>Buy Vol / RVOL</th>
+                            </tr>
+                        </thead>
+                        <tbody id="obBullishBoardTbody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="ob-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                    <h4 style="margin: 0; font-size: 15px; color: #ef4444;">🔴 Strongest Bearish Order-Block Board</h4>
+                    <span id="obBearCountBadge" class="badge" style="background: #7f1d1d;">0 Setups</span>
+                </div>
+                <div class="ob-scroll-table">
+                    <table id="obBearishTable" style="font-size: 12px;">
+                        <thead>
+                            <tr>
+                                <th>Rank / Pick</th>
+                                <th>Stock</th>
+                                <th>Strength</th>
+                                <th>CMP &amp; %</th>
+                                <th>OB Zone &amp; State</th>
+                                <th>Buy Vol / RVOL</th>
+                            </tr>
+                        </thead>
+                        <tbody id="obBearishBoardTbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Big-Player Buying Volume Spikes & Huge-Volume POC Radar + Quick Setup Log -->
+        <div class="ob-boards-grid ob-reveal">
+            <div class="ob-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                    <h4 style="margin: 0; font-size: 14.5px; color: #fbbf24;">⚡ Big-Player Volume Spikes &amp; Huge-Trade POC Shelves</h4>
+                    <span style="font-size: 11px; color: var(--text-muted);">Sorted by Peak RVOL &amp; Buying %</span>
+                </div>
+                <div class="ob-scroll-table" style="max-height: 300px;">
+                    <table style="font-size: 12px;">
+                        <thead>
+                            <tr>
+                                <th>Stock</th>
+                                <th>CMP &amp; Move</th>
+                                <th>Buy Vol %</th>
+                                <th>Peak RVOL</th>
+                                <th>Huge-Vol POC Shelf</th>
+                                <th>Latest Big-Player Event</th>
+                            </tr>
+                        </thead>
+                        <tbody id="obVolumeSurgesTbody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="ob-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                    <h4 style="margin: 0; font-size: 14.5px; color: #38bdf8;">📓 Order-Block R:R Trade Setup Log</h4>
+                    <button class="sip-preset-btn" onclick="clearObJournalLog()" style="font-size: 11px; color: #f87171;">Clear Log</button>
+                </div>
+                <div class="ob-scroll-table" style="max-height: 300px;">
+                    <table style="font-size: 12px;">
+                        <thead>
+                            <tr>
+                                <th>Time &amp; Stock</th>
+                                <th>TF / Side</th>
+                                <th>Zone Z &amp; Stop</th>
+                                <th>Target &amp; R:R</th>
+                                <th>Buy Vol / RVOL</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="obJournalTbody"></tbody>
+                    </table>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -2246,6 +2496,7 @@ STOCK_AI_TELEGRAM_CHAT_ID=your_chat_id_here</pre>
             f"const ALL_STOCK_CMPS = {all_stock_cmps_json};\n"
             f"const SYNCED_PORTFOLIO = {synced_portfolio_json};\n"
             f"const SYNCED_PORTFOLIO_UPDATED = {synced_portfolio_ts_json};\n"
+            f"const ORDER_BLOCK_DATA = {order_block_payload_json};\n"
         )
         try:
             stock_data_file.write_text(stock_data_js, encoding="utf-8")

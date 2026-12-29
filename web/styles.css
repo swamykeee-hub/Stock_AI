@@ -2080,3 +2080,335 @@
             color: var(--text-muted);
             line-height: 1.45;
         }
+
+        /* =========================================================
+           INSTITUTIONAL ORDER BLOCK, LIQUIDITY & VOLUME TERMINAL
+           ========================================================= */
+        @keyframes obBeaconPing {
+            0% { transform: scale(0.7); opacity: 0.95; }
+            75%, 100% { transform: scale(2.1); opacity: 0; }
+        }
+
+        @keyframes obSweepGlint {
+            0% { transform: translateX(-120%); }
+            55%, 100% { transform: translateX(180%); }
+        }
+
+        @keyframes obCountdownBar {
+            from { transform: scaleX(0); }
+            to { transform: scaleX(1); }
+        }
+
+        @keyframes obFlashUp {
+            0% { background: rgba(16, 185, 129, 0.28); }
+            100% { background: transparent; }
+        }
+
+        @keyframes obFlashDown {
+            0% { background: rgba(239, 68, 68, 0.25); }
+            100% { background: transparent; }
+        }
+
+        .ob-tab-dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #14b8a6;
+            margin-right: 6px;
+            position: relative;
+        }
+
+        .ob-tab-dot::after {
+            content: "";
+            position: absolute;
+            inset: -2px;
+            border-radius: 50%;
+            border: 1.5px solid #2dd4bf;
+            animation: obBeaconPing 2.2s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+        }
+
+        .ob-paused *, .ob-paused *::before, .ob-paused *::after {
+            animation-play-state: paused !important;
+        }
+
+        .ob-hero-strip {
+            background: linear-gradient(135deg, #042f2e 0%, #0f172a 55%, #172554 100%);
+            border: 1px solid #14b8a6;
+            border-radius: 14px;
+            padding: 18px 22px;
+            margin-bottom: 18px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ob-title-highlight {
+            position: relative;
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 6px;
+            background: rgba(20, 184, 166, 0.18);
+            border: 1px solid rgba(45, 212, 191, 0.45);
+            color: #5eead4;
+            overflow: hidden;
+        }
+
+        .ob-title-highlight::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            width: 45%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+            animation: obSweepGlint 4.2s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        .ob-min-track {
+            height: 4px;
+            width: 100%;
+            background: rgba(148, 163, 184, 0.18);
+            border-radius: 99px;
+            overflow: hidden;
+            margin-top: 10px;
+        }
+
+        .ob-min-fill {
+            height: 100%;
+            width: 100%;
+            transform-origin: left;
+            background: linear-gradient(90deg, #10b981, #14b8a6 55%, #38bdf8);
+            animation: obCountdownBar 60s linear infinite;
+        }
+
+        .ob-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            justify-content: space-between;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 12px 16px;
+            margin-bottom: 16px;
+        }
+
+        .ob-tf-group {
+            display: inline-flex;
+            gap: 6px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .ob-tf-btn {
+            background: var(--rich-card-bg);
+            border: 1px solid var(--border);
+            color: var(--text-muted);
+            padding: 6px 12px;
+            border-radius: 7px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+
+        .ob-tf-btn.active, .ob-tf-btn:hover {
+            border-color: #14b8a6;
+            color: #2dd4bf;
+            background: rgba(20, 184, 166, 0.12);
+        }
+
+        .ob-xray-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(300px, 1fr);
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+
+        @media (max-width: 1024px) {
+            .ob-xray-grid { grid-template-columns: 1fr; }
+        }
+
+        .ob-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px;
+        }
+
+        .ob-breadth-track {
+            height: 10px;
+            border-radius: 99px;
+            background: rgba(239, 68, 68, 0.72);
+            overflow: hidden;
+            margin: 8px 0 12px;
+            border: 1px solid var(--border);
+        }
+
+        .ob-breadth-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #059669, #10b981);
+            transition: width 0.7s ease;
+        }
+
+        .ob-sector-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            max-height: 225px;
+            overflow-y: auto;
+        }
+
+        .ob-sector-pill {
+            background: var(--card-sub-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 7px 10px;
+            cursor: pointer;
+            flex: 1 1 155px;
+            transition: border-color 0.18s ease, transform 0.18s ease;
+        }
+
+        .ob-sector-pill:hover, .ob-sector-pill.active {
+            border-color: #14b8a6;
+            transform: translateY(-1px);
+        }
+
+        .ob-mini-cells {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3px;
+            margin-top: 5px;
+        }
+
+        .ob-mini-cells i {
+            display: inline-block;
+            width: 7px;
+            height: 7px;
+            border-radius: 2px;
+        }
+
+        .ob-stage-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.55fr) minmax(320px, 0.95fr);
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+
+        @media (max-width: 1120px) {
+            .ob-stage-grid { grid-template-columns: 1fr; }
+        }
+
+        .ob-inspector-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 7px 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 12.5px;
+        }
+
+        .ob-inspector-row:last-child {
+            border-bottom: none;
+        }
+
+        .ob-align-strip {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 6px;
+            margin: 10px 0;
+        }
+
+        .ob-align-chip {
+            text-align: center;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 5px 4px;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+        }
+
+        .ob-align-chip.ok {
+            background: rgba(16, 185, 129, 0.14);
+            border-color: rgba(16, 185, 129, 0.55);
+            color: #10b981;
+        }
+
+        .ob-align-chip.no {
+            background: rgba(148, 163, 184, 0.08);
+            color: var(--text-muted);
+        }
+
+        .ob-boards-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 18px;
+        }
+
+        @media (max-width: 1050px) {
+            .ob-boards-grid { grid-template-columns: 1fr; }
+        }
+
+        .ob-scroll-table {
+            max-height: 460px;
+            overflow-y: auto;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+        }
+
+        .ob-scroll-table th {
+            position: sticky;
+            top: 0;
+            z-index: 2;
+            background: var(--th-bg);
+        }
+
+        .ob-strength-bar {
+            height: 6px;
+            width: 84px;
+            border-radius: 99px;
+            background: rgba(148, 163, 184, 0.18);
+            overflow: hidden;
+            margin-top: 4px;
+        }
+
+        .ob-strength-bar i {
+            display: block;
+            height: 100%;
+            border-radius: 99px;
+            transition: width 0.5s ease;
+        }
+
+        tr.ob-row {
+            cursor: pointer;
+            transition: background 0.15s ease;
+        }
+
+        tr.ob-row.ob-selected {
+            background: rgba(20, 184, 166, 0.14) !important;
+            outline: 1px solid rgba(45, 212, 191, 0.55);
+        }
+
+        tr.ob-tick-up { animation: obFlashUp 0.9s ease-out; }
+        tr.ob-tick-down { animation: obFlashDown 0.9s ease-out; }
+
+        .ob-reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.55s ease, transform 0.65s ease;
+        }
+
+        .ob-reveal.ob-in {
+            opacity: 1;
+            transform: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .ob-tab-dot::after, .ob-title-highlight::after, .ob-min-fill, tr.ob-tick-up, tr.ob-tick-down {
+                animation: none !important;
+            }
+            .ob-reveal { opacity: 1; transform: none; transition: none; }
+        }
