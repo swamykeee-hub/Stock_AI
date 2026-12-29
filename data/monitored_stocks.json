@@ -13,7 +13,7 @@
     "cio_conviction": 9.5,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +20.0%, ROCE 22.6%, OPM +1300 bps, Qtr PAT +51.3% YoY, and FII+DII 4Q accumulation +0.5%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +21.1%, ROCE 22.6%, OPM +1300 bps, Qtr PAT +51.3% YoY, and FII+DII 4Q accumulation +0.5%.",
     "catalysts": [
       "Strong Capital Return (ROCE: 22.6%)",
       "Fortress Balance Sheet (D/E: 0.09x)",
@@ -21,6 +21,29 @@
     ],
     "cmp": 344.8,
     "day_change_pct": 1.44
+  },
+  {
+    "symbol": "IGIL",
+    "name": "International Gemological Institute Ltd.",
+    "sector": "Services",
+    "setup_type": "Auto-Promoted Laurus-Type Inflection",
+    "monitoring_status": "Auto-Discovered Entry (\u20b9449.77 \u2014 \u20b9461.24)",
+    "entry_trigger": 458.95,
+    "target_3m": 514.02,
+    "target_1y": 605.81,
+    "stop_loss": 424.14,
+    "risk_reward": "1:1.58",
+    "cio_conviction": 9.4,
+    "conviction_source": "Auto-Promoted Discovery",
+    "auto_promoted": true,
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +45.6%, ROCE 69.2%, OPM +300 bps, Qtr PAT +43.1% YoY, and FII+DII 4Q accumulation -1.4%.",
+    "catalysts": [
+      "Elite Capital Efficiency (ROCE: 69.2%)",
+      "Superior ROE: 55.8%",
+      "Fortress Balance Sheet (D/E: 0.09x)"
+    ],
+    "cmp": 458.95,
+    "day_change_pct": -1.31
   },
   {
     "symbol": "ACUTAAS",
@@ -36,7 +59,7 @@
     "cio_conviction": 9.4,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +166.4%, ROCE 31.6%, OPM +900 bps, Qtr PAT +70.8% YoY, and FII+DII 4Q accumulation +2.6%.",
+    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +164.2%, ROCE 31.6%, OPM +900 bps, Qtr PAT +70.8% YoY, and FII+DII 4Q accumulation +2.6%.",
     "catalysts": [
       "Elite Capital Efficiency (ROCE: 31.6%)",
       "Superior ROE: 24.0%",
@@ -50,12 +73,12 @@
     "name": "Rubicon Research Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b92001.65 \u2014 \u20b92052.71)",
+    "monitoring_status": "Auto-Discovered Entry (\u20b92001.53 \u2014 \u20b92052.71)",
     "entry_trigger": 2042.5,
     "target_3m": 2287.6,
     "target_1y": 2696.1,
-    "stop_loss": 1840.94,
-    "risk_reward": "1:1.22",
+    "stop_loss": 1833.96,
+    "risk_reward": "1:1.18",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -66,30 +89,7 @@
       "Cash Generative Profits (CFO/EBITDA: 78%)"
     ],
     "cmp": 2042.5,
-    "day_change_pct": -2.68
-  },
-  {
-    "symbol": "ANTHEM",
-    "name": "Anthem Biosciences Ltd.",
-    "sector": "Healthcare",
-    "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b91024.19 \u2014 \u20b91073.24)",
-    "entry_trigger": 1067.9,
-    "target_3m": 1196.05,
-    "target_1y": 1409.63,
-    "stop_loss": 961.95,
-    "risk_reward": "1:1.21",
-    "cio_conviction": 9.3,
-    "conviction_source": "Auto-Promoted Discovery",
-    "auto_promoted": true,
-    "institutional_thesis": "Auto-promoted from 509-stock whole-market scan (Mid/Small-Cap Alpha). Trading with 1Y return +69.6%, ROCE 30.4%, OPM +600 bps, Qtr PAT +22.0% YoY, and FII+DII 4Q accumulation +7.0%.",
-    "catalysts": [
-      "Elite Capital Efficiency (ROCE: 30.4%)",
-      "Superior ROE: 22.3%",
-      "Fortress Balance Sheet (D/E: 0.01x)"
-    ],
-    "cmp": 1067.9,
-    "day_change_pct": -0.03
+    "day_change_pct": -2.26
   },
   {
     "symbol": "BSE",
@@ -128,7 +128,7 @@
     "target_1y": 3200.0,
     "stop_loss": 2180.0,
     "risk_reward": "1:3.2",
-    "cio_conviction": 9.1,
+    "cio_conviction": 9.2,
     "institutional_thesis": "Turnaround leader in CDMO & Active Pharmaceutical Ingredients (API). Operating leverage kicking in post-capex with strong recovery in commercial batches. US FDA clearance at Visakhapatnam formulations unit provides multi-year revenue visibility. High relative strength (+139% 1Y return) with sustained institutional accumulation.",
     "catalysts": [
       "Biotech CDMO commercial ramp-up",
@@ -287,7 +287,7 @@
       "Rapid store addition pace accelerating market share"
     ],
     "cmp": 3211.0,
-    "day_change_pct": 0.0,
+    "day_change_pct": 0.23,
     "fifty_two_week_high": 4417.8,
     "fifty_two_week_low": 2183.667,
     "dist_from_52w_high": 28.1,
@@ -411,7 +411,7 @@
       "High margin software IP solutions ramp-up"
     ],
     "cmp": 6108.0,
-    "day_change_pct": 1.21,
+    "day_change_pct": -3.13,
     "baseline_conviction": 8.0,
     "conviction_source": "Live Auto-Synced"
   },
@@ -457,7 +457,7 @@
       "Alternative Investment Fund (AIF) administration fees growth"
     ],
     "cmp": 974.0,
-    "day_change_pct": 1.0,
+    "day_change_pct": -2.89,
     "baseline_conviction": 7.2,
     "conviction_source": "Live Auto-Synced"
   },

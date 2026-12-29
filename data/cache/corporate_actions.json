@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28 18:06:21",
+  "timestamp": "2026-12-29 08:51:49",
   "dividends": [
     {
       "stock_name": "Can Fin Homes",
@@ -64,31 +64,15 @@
   ],
   "earnings": [
     {
-      "date": "28 Dec",
-      "stock_name": "A J Packaging",
-      "symbol": "PL12",
+      "date": "29 Dec",
+      "stock_name": "Vishwas Refoils & Consumer",
+      "symbol": "VRC",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9206.35",
-      "market_cap": "\u20b9216.78 Cr"
-    },
-    {
-      "date": "28 Dec",
-      "stock_name": "Vivimed Labs",
-      "symbol": "VL07",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b96.37",
-      "market_cap": "\u20b952.82 Cr"
+      "ltp": "\u20b9130.00",
+      "market_cap": "\u20b9124.14 Cr"
     }
   ],
   "splits_and_actions": [
-    {
-      "stock_name": "SC Agrotech",
-      "symbol": "SI17",
-      "action_type": "Stock Split",
-      "ex_date": "29/12/2026",
-      "ratio": "10:1",
-      "announcement_date": "13/11/2026"
-    },
     {
       "stock_name": "Hypersoft Techn",
       "symbol": "HT02",
@@ -122,5 +106,5 @@
       "announcement_date": "23/10/2026"
     }
   ],
-  "total_events": 13
+  "total_events": 11
 }

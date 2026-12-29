@@ -7,25 +7,25 @@
   "inflection_score": 7.8,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "129841",
-    "current_price": "598",
-    "stock_pe": "63.4",
+    "market_cap_cr": "128179",
+    "current_price": "590",
+    "stock_pe": "62.6",
     "book_value": "89.6",
-    "dividend_yield_pct": "0.35",
+    "dividend_yield_pct": "0.36",
     "roce_pct": "10.3",
     "roe_pct": "11.3",
     "debt_to_equity": "0.16",
     "face_value": "10",
-    "pb_ratio": "6.67",
-    "market_cap_num": 129841.0,
-    "current_price_num": 598.0,
-    "pe_num": 63.4,
+    "pb_ratio": "6.58",
+    "market_cap_num": 128179.0,
+    "current_price_num": 590.0,
+    "pe_num": 62.6,
     "book_value_num": 89.6,
     "roce_num": 10.3,
     "roe_num": 11.3,
-    "pb_num": 6.67,
-    "peg_ratio": "5.28",
-    "peg_num": 5.28
+    "pb_num": 6.58,
+    "peg_ratio": "5.22",
+    "peg_num": 5.22
   },
   "ranges": {
     "sales_cagr_3y": 12.0,
@@ -91,8 +91,8 @@
     "Expanding ROCE Efficiency (+3.0% YoY)"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 5.28x)",
-    "Stock is trading at 6.74 times its book value",
+    "Expensive Valuation vs Growth (PEG: 5.22x)",
+    "Stock is trading at 6.58 times its book value",
     "The company has delivered a poor sales growth of 6.81% over past five years.",
     "Tax rate seems low"
   ]
