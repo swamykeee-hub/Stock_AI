@@ -1,4 +1,20 @@
 {
+  "JAIPURKURT": [
+    {
+      "title": "[NSE Filing: Press Release] Nandani Creation Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \"Nandani Creation Ltd. Accelera",
+      "source": "NSE Exchange Filing (Capex / Expansion / M&A)",
+      "pubDate": "29-Dec-2026 08:45:17",
+      "link": "https://nsearchives.nseindia.in/corporate/JAIPURKURT_29122026084404_JAIPURKURT_PRESS_RELEASE_29122026.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 2.5,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Capex / Expansion / M&A",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
   "SPMLINFRA": [
     {
       "title": "[NSE Filing: Press Release] SPML Infra Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \"SPML Infra Limited secures Rs. 532 C",
@@ -289,22 +305,6 @@
       "source": "NSE Exchange Filing (Governance / Regulatory)",
       "pubDate": "28-Dec-2026 21:38:57",
       "link": "https://nsearchives.nseindia.in/corporate/MCDOWELL_28122026213802_TWC_intimation_Q3FY27_sd.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "KARURVYSYA": [
-    {
-      "title": "[NSE Filing: Outcome of Board Meeting] Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015   Re-appointment of Senior Management Personnel",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "28-Dec-2026 21:33:57",
-      "link": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_28122026213241_NSE_BSE_Change_in_SMP_DSC.pdf",
       "sentiment": "Critical Bearish",
       "weight": -4.0,
       "recency_mult": 1.0,
