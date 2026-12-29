@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29 12:15:33",
+  "timestamp": "2026-12-29 12:21:14",
   "fii_dii_latest": {
     "date": "2026-12-28",
     "formatted_date": "Mon 28 Dec, 2026",
@@ -179,13 +179,13 @@
     }
   ],
   "derivatives": {
-    "pcr": 0.67,
-    "total_call_oi": 5945243,
-    "total_put_oi": 3981875,
-    "max_pain_strike": 25300.0,
+    "pcr": 0.63,
+    "total_call_oi": 6010981,
+    "total_put_oi": 3801045,
+    "max_pain_strike": 25250.0,
     "status": "LIVE"
   },
   "smart_money_sentiment": "OVERSOLD_BOUNCE",
   "sentiment_badge": "\ud83d\udfe1 OVERSOLD / REVERSAL WATCH",
-  "sentiment_rationale": "Nifty PCR is deeply oversold at 0.67. Call heavy positioning historically leads to sharp short-covering rallies once support holds."
+  "sentiment_rationale": "Nifty PCR is deeply oversold at 0.63. Call heavy positioning historically leads to sharp short-covering rallies once support holds."
 }
