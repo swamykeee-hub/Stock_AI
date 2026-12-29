@@ -494,6 +494,43 @@ with tab_order_block:
                 dc3.metric("Buy Vol / Peak RVOL", f"{det['buy_vol_pct']}%", f"Peak {det['peak_rvol']}x Vol")
                 dc4.metric("Huge-Vol POC Shelf", f"₹{det['poc_price']}", f"VWAP ₹{det['latest_vwap']}")
 
+                ob_candles = det.get("candles") or []
+                if ob_candles:
+                    import altair as alt
+
+                    cdf = pd.DataFrame(ob_candles)
+                    cdf["bar_idx"] = range(len(cdf))
+                    cdf["dir_color"] = cdf.apply(lambda r: "#10b981" if r["close"] >= r["open"] else "#ef4444", axis=1)
+                    base = alt.Chart(cdf).encode(
+                        x=alt.X("bar_idx:Q", title="Bar Index (Scroll wheel to zoom, drag to pan)"),
+                        tooltip=[
+                            alt.Tooltip("time:N", title="Time"),
+                            alt.Tooltip("open:Q", title="Open", format=".2f"),
+                            alt.Tooltip("high:Q", title="High", format=".2f"),
+                            alt.Tooltip("low:Q", title="Low", format=".2f"),
+                            alt.Tooltip("close:Q", title="Close", format=".2f"),
+                            alt.Tooltip("vwap:Q", title="VWAP", format=".2f"),
+                            alt.Tooltip("buy_pct:Q", title="Buy Vol %", format=".1f"),
+                            alt.Tooltip("rvol:Q", title="RVOL", format=".2f"),
+                        ],
+                    )
+                    wicks = base.mark_rule().encode(
+                        y=alt.Y("low:Q", scale=alt.Scale(zero=False), title="Price (INR)"),
+                        y2="high:Q",
+                        color=alt.Color("dir_color:N", scale=None),
+                    )
+                    bodies = base.mark_bar(size=6).encode(
+                        y="open:Q",
+                        y2="close:Q",
+                        color=alt.Color("dir_color:N", scale=None),
+                    )
+                    vwap_line = base.mark_line(strokeDash=[4, 3], color="#c084fc", strokeWidth=2).encode(y="vwap:Q")
+                    poc_rule = alt.Chart(pd.DataFrame([{"poc": float(det["poc_price"])}])).mark_rule(strokeDash=[3, 3], color="#38bdf8").encode(y="poc:Q")
+                    st.altair_chart(
+                        (wicks + bodies + vwap_line + poc_rule).properties(height=360).interactive(),
+                        alt=f"Zoomable candlestick, VWAP, and POC price chart for {ob_sym_sel}",
+                    )
+
                 buckets = (det.get("volume_profile") or {}).get("buckets") or []
                 if buckets:
                     vp_df = pd.DataFrame([

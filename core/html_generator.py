@@ -1415,10 +1415,22 @@ class HTMLReportGenerator:
                         <span style="color:#fbbf24;">★ Big Player RVOL&ge;1.8x</span>
                     </div>
                 </div>
-                <div id="obChartTooltip" style="font-size: 11.5px; font-weight: 700; color: var(--text); min-height: 18px; margin-bottom: 6px;">
-                    Hover candles to inspect O/H/L/C, VWAP, Buying Vol %, Delta &amp; Volume Profile POC
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px;">
+                    <div id="obChartTooltip" style="font-size: 11.5px; font-weight: 700; color: var(--text); min-height: 18px;">
+                        Hover candles for OHLCV &amp; Delta &bull; Scroll wheel to zoom &bull; Drag to pan
+                    </div>
+                    <div class="ob-zoom-bar">
+                        <button class="ob-zoom-btn" onclick="zoomObChart(0.72)" title="Zoom In">🔍+</button>
+                        <button class="ob-zoom-btn" onclick="zoomObChart(1.38)" title="Zoom Out">🔎−</button>
+                        <button class="ob-zoom-btn" onclick="panObChart(-10)" title="Pan Older Bars">◀</button>
+                        <button class="ob-zoom-btn" onclick="panObChart(10)" title="Pan Newer Bars">▶</button>
+                        <button class="ob-zoom-btn" onclick="setObZoomLast(25)">Last 25</button>
+                        <button class="ob-zoom-btn" onclick="setObZoomLast(50)">Last 50</button>
+                        <button class="ob-zoom-btn" onclick="resetObChartZoom()">↺ Reset</button>
+                        <span id="obZoomBadge" style="font-size: 10.5px; color: var(--text-muted); font-weight: 700; margin-left: 2px;">All Bars</span>
+                    </div>
                 </div>
-                <canvas id="obChartCanvas" width="900" height="440" style="width: 100%; height: 440px; display: block; border-radius: 8px; cursor: crosshair;"></canvas>
+                <canvas id="obChartCanvas" width="900" height="480" style="width: 100%; height: 480px; display: block; border-radius: 8px; cursor: crosshair;"></canvas>
             </div>
 
             <!-- 10-Second Institutional Setup & Volume Footprint Inspector -->

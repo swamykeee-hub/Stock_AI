@@ -1033,6 +1033,9 @@ class TestOrderBlockAnalyst(unittest.TestCase):
         ])
 
         ob = OrderBlockAnalyst()
+        # Green surge candle with small upper wick retains bullish buying majority via _candle_buy_share
+        self.assertGreater(ob._candle_buy_share(100.0, 105.0, 99.8, 103.5), 0.75)
+        self.assertEqual(ob._pick_spaced_levels([100.0, 100.1, 102.0, 102.2, 105.0], min_gap=0.8, max_count=2), [100.0, 102.0])
         vp = ob.compute_volume_profile(df_5m, bins=12)
         self.assertGreater(vp["poc_price"], 0.0)
         self.assertGreaterEqual(vp["vah"], vp["val"])
@@ -1119,6 +1122,8 @@ class TestOrderBlockAnalyst(unittest.TestCase):
             self.assertIsNotNone(soup.select_one("#obBullishBoardTbody"))
             self.assertIsNotNone(soup.select_one("#obBearishBoardTbody"))
             self.assertIsNotNone(soup.select_one("#obVolumeSurgesTbody"))
+            self.assertIsNotNone(soup.select_one("#obZoomBadge"))
+            self.assertIn("zoomObChart", txt)
             self.assertIn("ORDER_BLOCK_DATA", txt)
             prod_js = config.BASE_DIR / "web" / "stock_data.js"
             if prod_js.exists():

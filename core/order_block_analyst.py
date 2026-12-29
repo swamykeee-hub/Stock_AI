@@ -127,6 +127,28 @@ class OrderBlockAnalyst:
         return out
 
     @staticmethod
+    def _candle_buy_share(open_p: float, high_p: float, low_p: float, close_p: float) -> float:
+        """
+        Blends close-position-in-range (65%) with candle body direction (35%) so
+        gap/surge green candles aren't misread as heavy selling on small upper wicks.
+        """
+        rng = max(float(high_p) - float(low_p), 1e-6)
+        close_pos = max(0.0, min(1.0, (float(close_p) - float(low_p)) / rng))
+        body_dir = 1.0 if close_p > open_p else (0.0 if close_p < open_p else 0.5)
+        return max(0.05, min(0.95, 0.65 * close_pos + 0.35 * body_dir))
+
+    @staticmethod
+    def _pick_spaced_levels(levels: List[float], min_gap: float, max_count: int = 2) -> List[float]:
+        """Selects distinct price levels separated by at least min_gap so chart lines never overlap."""
+        picked: List[float] = []
+        for lvl in levels:
+            if not picked or all(abs(lvl - prev) >= min_gap for prev in picked):
+                picked.append(lvl)
+                if len(picked) >= max_count:
+                    break
+        return picked
+
+    @staticmethod
     def compute_volume_profile(df: pd.DataFrame, bins: int = 24) -> Dict[str, Any]:
         """
         Computes horizontal Volume-at-Price Profile across OHLCV candles to pinpoint
@@ -145,16 +167,16 @@ class OrderBlockAnalyst:
         buy_hist = np.zeros(bins, dtype=float)
         sell_hist = np.zeros(bins, dtype=float)
 
+        opens_vp = df["Open"].to_numpy(dtype=float)
         highs = df["High"].to_numpy(dtype=float)
         lows = df["Low"].to_numpy(dtype=float)
         closes = df["Close"].to_numpy(dtype=float)
         vols = df["Volume"].fillna(0).to_numpy(dtype=float)
 
-        for lo, hi, cl, v in zip(lows, highs, closes, vols):
+        for op, lo, hi, cl, v in zip(opens_vp, lows, highs, closes, vols):
             if v <= 0:
                 continue
-            rng = max(hi - lo, 1e-6)
-            buy_share = max(0.05, min(0.95, (cl - lo) / rng))
+            buy_share = OrderBlockAnalyst._candle_buy_share(op, hi, lo, cl)
             b_idx = np.where((edges[1:] >= lo) & (edges[:-1] <= hi))[0]
             if len(b_idx) == 0:
                 idx = int(np.clip(np.searchsorted(edges, cl, side="right") - 1, 0, bins - 1))
@@ -390,17 +412,20 @@ class OrderBlockAnalyst:
         primary_bull = active_bull[-1] if active_bull else (bullish_obs[-1] if bullish_obs else None)
         primary_bear = active_bear[-1] if active_bear else (bearish_obs[-1] if bearish_obs else None)
 
-        # 4. Liquidity Lines (unmitigated swing highs/lows & equal highs/lows) + Stop Sweeps
+        # 4. Liquidity Lines (well-spaced swing highs/lows) + Stop Sweeps
         curr_cmp = float(closes[-1])
-        res_levels = sorted({round(h, 2) for _, h in swing_highs if h > curr_cmp * 1.0005})
-        sup_levels = sorted({round(l, 2) for _, l in swing_lows if l < curr_cmp * 0.9995}, reverse=True)
+        min_liq_gap = max(curr_cmp * 0.004, avg_body * 0.8)
+        raw_res = sorted({round(h, 2) for _, h in swing_highs if h > curr_cmp * 1.001})
+        raw_sup = sorted({round(l, 2) for _, l in swing_lows if l < curr_cmp * 0.999}, reverse=True)
+        res_levels = OrderBlockAnalyst._pick_spaced_levels(raw_res, min_liq_gap, max_count=2)
+        sup_levels = OrderBlockAnalyst._pick_spaced_levels(raw_sup, min_liq_gap, max_count=2)
 
         liquidity_lines: List[Dict[str, Any]] = []
-        for idx_r, lvl in enumerate(res_levels[:2], 1):
+        for idx_r, lvl in enumerate(res_levels, 1):
             liquidity_lines.append({"label": f"R{idx_r} Liquidity", "price": lvl, "kind": "resistance"})
-        for idx_s, lvl in enumerate(sup_levels[:4], 1):
+        for idx_s, lvl in enumerate(sup_levels, 1):
             liquidity_lines.append({
-                "label": f"S{idx_s} {'Support' if idx_s == 1 else 'Historical Level'}",
+                "label": f"S{idx_s} {'Support' if idx_s == 1 else 'Liquidity Floor'}",
                 "price": lvl,
                 "kind": "support" if idx_s == 1 else "historical",
             })
@@ -417,9 +442,12 @@ class OrderBlockAnalyst:
                     sweeps.append({"type": "BEAR_SWEEP", "index": m, "time": times[m], "level": sw_hi, "price": round(float(highs[m]), 2)})
                     break
 
+        clean_bull_obs = active_bull[-3:] if active_bull else bullish_obs[-1:]
+        clean_bear_obs = active_bear[-3:] if active_bear else bearish_obs[-1:]
+
         return {
-            "bullish_obs": bullish_obs[-5:],
-            "bearish_obs": bearish_obs[-5:],
+            "bullish_obs": clean_bull_obs,
+            "bearish_obs": clean_bear_obs,
             "primary_bullish_ob": primary_bull,
             "primary_bearish_ob": primary_bear,
             "liquidity_lines": liquidity_lines,
@@ -543,8 +571,7 @@ class OrderBlockAnalyst:
             l = round(float(view_df["Low"].iloc[idx]), 2)
             c = round(float(view_df["Close"].iloc[idx]), 2)
             v = int(vols_s.iloc[idx])
-            rng = max(h - l, 1e-6)
-            b_share = max(0.05, min(0.95, (c - l) / rng))
+            b_share = self._candle_buy_share(o, h, l, c)
             b_vol = v * b_share
             s_vol = v * (1.0 - b_share)
             cvd_running += (b_vol - s_vol)
