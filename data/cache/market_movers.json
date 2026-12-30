@@ -1,148 +1,126 @@
 {
-  "timestamp": "2026-12-30 11:05:05",
+  "timestamp": "2026-12-30 11:09:09",
   "top_gainers": [
     {
       "symbol": "FLUOROCHEM",
       "name": "Gujarat Fluoro",
-      "price": "\u20b95,494.20",
-      "price_raw": "5494.20",
-      "change_pct": "+4.57%",
-      "change_val": "240.10",
+      "price": "\u20b95,491.80",
+      "price_raw": "5491.80",
+      "change_pct": "+4.52%",
+      "change_val": "237.70",
       "high": "5,533.90",
       "low": "5,232.50",
-      "volume": "347,967"
+      "volume": "356,956"
     },
     {
       "symbol": "ABSLAMC",
       "name": "ABSL AMC",
-      "price": "\u20b9932.60",
-      "price_raw": "932.60",
-      "change_pct": "+3.73%",
-      "change_val": "33.55",
+      "price": "\u20b9933.45",
+      "price_raw": "933.45",
+      "change_pct": "+3.83%",
+      "change_val": "34.40",
       "high": "958.85",
       "low": "894.10",
-      "volume": "2,751,812"
+      "volume": "2,764,121"
     },
     {
       "symbol": "PTCIL",
       "name": "PTC Industries",
-      "price": "\u20b925,545.00",
-      "price_raw": "25545.00",
-      "change_pct": "+3.53%",
-      "change_val": "870.00",
+      "price": "\u20b925,550.00",
+      "price_raw": "25550.00",
+      "change_pct": "+3.55%",
+      "change_val": "875.00",
       "high": "25,920.00",
       "low": "24,650.00",
-      "volume": "26,555"
-    },
-    {
-      "symbol": "ANANDRATHI",
-      "name": "Anand Rathi",
-      "price": "\u20b92,560.10",
-      "price_raw": "2560.10",
-      "change_pct": "+3.02%",
-      "change_val": "75.10",
-      "high": "2,590.00",
-      "low": "2,475.10",
-      "volume": "669,238"
-    },
-    {
-      "symbol": "RADICO",
-      "name": "Radico Khaitan",
-      "price": "\u20b94,306.60",
-      "price_raw": "4306.60",
-      "change_pct": "+2.90%",
-      "change_val": "121.40",
-      "high": "4,329.00",
-      "low": "4,190.10",
-      "volume": "231,822"
+      "volume": "26,649"
     },
     {
       "symbol": "CHENNPETRO",
       "name": "Chennai Petro",
-      "price": "\u20b91,156.00",
-      "price_raw": "1156.00",
-      "change_pct": "+2.78%",
-      "change_val": "31.30",
+      "price": "\u20b91,157.00",
+      "price_raw": "1157.00",
+      "change_pct": "+2.87%",
+      "change_val": "32.30",
       "high": "1,188.00",
       "low": "1,129.60",
-      "volume": "1,243,243"
+      "volume": "1,248,670"
+    },
+    {
+      "symbol": "RADICO",
+      "name": "Radico Khaitan",
+      "price": "\u20b94,303.10",
+      "price_raw": "4303.10",
+      "change_pct": "+2.82%",
+      "change_val": "117.90",
+      "high": "4,329.00",
+      "low": "4,190.10",
+      "volume": "235,457"
     },
     {
       "symbol": "CRAFTSMAN",
       "name": "Craftsman",
-      "price": "\u20b913,991.00",
-      "price_raw": "13991.00",
-      "change_pct": "+2.57%",
-      "change_val": "350.00",
+      "price": "\u20b914,006.00",
+      "price_raw": "14006.00",
+      "change_pct": "+2.68%",
+      "change_val": "365.00",
       "high": "14,150.00",
       "low": "13,441.00",
-      "volume": "40,802"
+      "volume": "41,174"
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "name": "Anand Rathi",
+      "price": "\u20b92,550.80",
+      "price_raw": "2550.80",
+      "change_pct": "+2.65%",
+      "change_val": "65.80",
+      "high": "2,590.00",
+      "low": "2,475.10",
+      "volume": "685,441"
     },
     {
       "symbol": "SHYAMMETL",
       "name": "Shyam Metalics",
-      "price": "\u20b91,272.90",
-      "price_raw": "1272.90",
-      "change_pct": "+2.53%",
-      "change_val": "31.40",
+      "price": "\u20b91,274.20",
+      "price_raw": "1274.20",
+      "change_pct": "+2.63%",
+      "change_val": "32.70",
       "high": "1,287.90",
       "low": "1,235.30",
-      "volume": "113,848"
-    },
-    {
-      "symbol": "PRESTIGE",
-      "name": "Prestige Estate",
-      "price": "\u20b91,688.60",
-      "price_raw": "1688.60",
-      "change_pct": "+2.46%",
-      "change_val": "40.60",
-      "high": "1,696.10",
-      "low": "1,648.30",
-      "volume": "429,214"
-    },
-    {
-      "symbol": "MFSL",
-      "name": "Max Financial",
-      "price": "\u20b91,440.50",
-      "price_raw": "1440.50",
-      "change_pct": "+2.45%",
-      "change_val": "34.50",
-      "high": "1,453.00",
-      "low": "1,409.00",
-      "volume": "309,752"
+      "volume": "116,625"
     },
     {
       "symbol": "WELSPUNLIV",
       "name": "Welspun Living",
-      "price": "\u20b9273.50",
-      "price_raw": "273.50",
-      "change_pct": "+2.26%",
-      "change_val": "6.05",
+      "price": "\u20b9273.90",
+      "price_raw": "273.90",
+      "change_pct": "+2.41%",
+      "change_val": "6.45",
       "high": "280.35",
       "low": "264.35",
-      "volume": "3,958,766"
+      "volume": "4,034,694"
     },
     {
-      "symbol": "TRENT",
-      "name": "Trent",
-      "price": "\u20b93,336.20",
-      "price_raw": "3336.20",
-      "change_pct": "+2.21%",
-      "change_val": "72.20",
-      "high": "3,362.00",
-      "low": "3,275.00",
-      "volume": "790,756"
+      "symbol": "MFSL",
+      "name": "Max Financial",
+      "price": "\u20b91,439.10",
+      "price_raw": "1439.10",
+      "change_pct": "+2.35%",
+      "change_val": "33.10",
+      "high": "1,453.00",
+      "low": "1,409.00",
+      "volume": "319,404"
     },
     {
-      "symbol": "GAIL",
-      "name": "GAIL",
-      "price": "\u20b9182.82",
-      "price_raw": "182.82",
-      "change_pct": "+2.13%",
-      "change_val": "3.82",
-      "high": "183.75",
-      "low": "179.15",
-      "volume": "3,334,400"
+      "symbol": "PRESTIGE",
+      "name": "Prestige Estate",
+      "price": "\u20b91,686.30",
+      "price_raw": "1686.30",
+      "change_pct": "+2.32%",
+      "change_val": "38.30",
+      "high": "1,696.10",
+      "low": "1,648.30",
+      "volume": "436,396"
     },
     {
       "symbol": "DMART",
@@ -153,53 +131,86 @@
       "change_val": "71.50",
       "high": "3,512.50",
       "low": "3,396.00",
-      "volume": "230,272"
+      "volume": "234,665"
     },
     {
       "symbol": "BANDHANBNK",
       "name": "Bandhan Bank",
-      "price": "\u20b9148.15",
-      "price_raw": "148.15",
-      "change_pct": "+2.09%",
-      "change_val": "3.03",
+      "price": "\u20b9148.17",
+      "price_raw": "148.17",
+      "change_pct": "+2.10%",
+      "change_val": "3.05",
       "high": "152.74",
       "low": "146.38",
-      "volume": "14,939,206"
+      "volume": "15,062,279"
+    },
+    {
+      "symbol": "GAIL",
+      "name": "GAIL",
+      "price": "\u20b9182.65",
+      "price_raw": "182.65",
+      "change_pct": "+2.04%",
+      "change_val": "3.65",
+      "high": "183.75",
+      "low": "179.15",
+      "volume": "3,388,171"
+    },
+    {
+      "symbol": "PVRINOX",
+      "name": "PVR INOX",
+      "price": "\u20b91,609.60",
+      "price_raw": "1609.60",
+      "change_pct": "+2.03%",
+      "change_val": "32.10",
+      "high": "1,635.00",
+      "low": "1,575.10",
+      "volume": "292,536"
     }
   ],
   "top_losers": [
     {
-      "symbol": "LAURUSLABS",
-      "name": "Laurus Labs",
-      "price": "\u20b92,642.00",
-      "price_raw": "2642.00",
-      "change_pct": "-8.00%",
-      "change_val": "-229.70",
-      "high": "2,839.50",
-      "low": "2,624.90",
-      "volume": "2,154,618"
-    },
-    {
       "symbol": "KAYNES",
       "name": "Kaynes Tech",
-      "price": "\u20b92,395.20",
-      "price_raw": "2395.20",
-      "change_pct": "-7.34%",
-      "change_val": "-189.70",
+      "price": "\u20b92,393.70",
+      "price_raw": "2393.70",
+      "change_pct": "-7.40%",
+      "change_val": "-191.20",
       "high": "2,580.00",
       "low": "2,386.00",
-      "volume": "2,453,401"
+      "volume": "2,507,414"
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "name": "Laurus Labs",
+      "price": "\u20b92,666.00",
+      "price_raw": "2666.00",
+      "change_pct": "-7.16%",
+      "change_val": "-205.70",
+      "high": "2,839.50",
+      "low": "2,624.90",
+      "volume": "2,252,130"
     },
     {
       "symbol": "KIRLOSENG",
       "name": "Kirloskar Oil",
-      "price": "\u20b91,558.10",
-      "price_raw": "1558.10",
-      "change_pct": "-5.67%",
-      "change_val": "-93.70",
+      "price": "\u20b91,559.00",
+      "price_raw": "1559.00",
+      "change_pct": "-5.62%",
+      "change_val": "-92.80",
       "high": "1,646.00",
       "low": "1,553.20",
-      "volume": "456,471"
+      "volume": "461,891"
+    },
+    {
+      "symbol": "DIXON",
+      "name": "Dixon Technolog",
+      "price": "\u20b911,510.00",
+      "price_raw": "11510.00",
+      "change_pct": "-5.03%",
+      "change_val": "-610.00",
+      "high": "11,777.00",
+      "low": "10,457.00",
+      "volume": "3,147,911"
     },
     {
       "symbol": "HFCL",
@@ -210,128 +221,117 @@
       "change_val": "-8.78",
       "high": "175.40",
       "low": "166.99",
-      "volume": "4,176,320"
+      "volume": "4,186,764"
     },
     {
       "symbol": "CEMPRO",
       "name": "Cemindia Proj",
-      "price": "\u20b91,280.70",
-      "price_raw": "1280.70",
-      "change_pct": "-4.46%",
-      "change_val": "-59.80",
+      "price": "\u20b91,281.00",
+      "price_raw": "1281.00",
+      "change_pct": "-4.44%",
+      "change_val": "-59.50",
       "high": "1,339.80",
       "low": "1,277.80",
-      "volume": "171,248"
-    },
-    {
-      "symbol": "DIXON",
-      "name": "Dixon Technolog",
-      "price": "\u20b911,590.00",
-      "price_raw": "11590.00",
-      "change_pct": "-4.37%",
-      "change_val": "-530.00",
-      "high": "11,777.00",
-      "low": "10,457.00",
-      "volume": "3,060,990"
+      "volume": "177,740"
     },
     {
       "symbol": "THERMAX",
       "name": "Thermax",
-      "price": "\u20b92,540.70",
-      "price_raw": "2540.70",
+      "price": "\u20b92,540.60",
+      "price_raw": "2540.60",
       "change_pct": "-4.36%",
-      "change_val": "-115.80",
+      "change_val": "-115.90",
       "high": "2,656.50",
       "low": "2,535.60",
-      "volume": "156,580"
+      "volume": "159,416"
     },
     {
       "symbol": "FINCABLES",
       "name": "Finolex Cables",
-      "price": "\u20b9955.30",
-      "price_raw": "955.30",
-      "change_pct": "-4.31%",
-      "change_val": "-43.00",
+      "price": "\u20b9955.90",
+      "price_raw": "955.90",
+      "change_pct": "-4.25%",
+      "change_val": "-42.40",
       "high": "1,008.20",
       "low": "951.00",
-      "volume": "280,724"
+      "volume": "283,920"
     },
     {
       "symbol": "HUDCO",
       "name": "HUDCO",
-      "price": "\u20b9147.72",
-      "price_raw": "147.72",
-      "change_pct": "-4.05%",
-      "change_val": "-6.24",
+      "price": "\u20b9147.50",
+      "price_raw": "147.50",
+      "change_pct": "-4.20%",
+      "change_val": "-6.46",
       "high": "155.10",
-      "low": "147.63",
-      "volume": "2,201,821"
-    },
-    {
-      "symbol": "TRITURBINE",
-      "name": "Triveni Turbine",
-      "price": "\u20b9471.80",
-      "price_raw": "471.80",
-      "change_pct": "-3.97%",
-      "change_val": "-19.50",
-      "high": "491.25",
-      "low": "470.90",
-      "volume": "225,777"
-    },
-    {
-      "symbol": "SAILIFE",
-      "name": "Sai Life Sci",
-      "price": "\u20b92,151.20",
-      "price_raw": "2151.20",
-      "change_pct": "-3.96%",
-      "change_val": "-88.80",
-      "high": "2,317.70",
-      "low": "2,138.00",
-      "volume": "711,950"
+      "low": "147.45",
+      "volume": "2,276,592"
     },
     {
       "symbol": "ZEEL",
       "name": "Zee Entertain",
-      "price": "\u20b955.52",
-      "price_raw": "55.52",
-      "change_pct": "-3.76%",
-      "change_val": "-2.17",
+      "price": "\u20b955.30",
+      "price_raw": "55.30",
+      "change_pct": "-4.14%",
+      "change_val": "-2.39",
       "high": "58.29",
       "low": "55.22",
-      "volume": "5,552,851"
+      "volume": "5,719,957"
+    },
+    {
+      "symbol": "TRITURBINE",
+      "name": "Triveni Turbine",
+      "price": "\u20b9471.65",
+      "price_raw": "471.65",
+      "change_pct": "-4.00%",
+      "change_val": "-19.65",
+      "high": "491.25",
+      "low": "470.90",
+      "volume": "230,380"
     },
     {
       "symbol": "ZFCVINDIA",
       "name": "ZFCVINDIA",
-      "price": "\u20b91,918.50",
-      "price_raw": "1918.50",
-      "change_pct": "-3.73%",
-      "change_val": "-74.40",
+      "price": "\u20b91,918.10",
+      "price_raw": "1918.10",
+      "change_pct": "-3.75%",
+      "change_val": "-74.80",
       "high": "1,986.60",
       "low": "1,918.10",
-      "volume": "24,852"
+      "volume": "25,275"
     },
     {
       "symbol": "RRKABEL",
       "name": "R R Kabel",
-      "price": "\u20b91,517.50",
-      "price_raw": "1517.50",
-      "change_pct": "-3.65%",
-      "change_val": "-57.50",
+      "price": "\u20b91,517.40",
+      "price_raw": "1517.40",
+      "change_pct": "-3.66%",
+      "change_val": "-57.60",
       "high": "1,583.90",
       "low": "1,515.50",
-      "volume": "118,017"
+      "volume": "120,541"
     },
     {
-      "symbol": "GRANULES",
-      "name": "Granules India",
-      "price": "\u20b9825.30",
-      "price_raw": "825.30",
-      "change_pct": "-3.62%",
-      "change_val": "-31.00",
-      "high": "859.85",
-      "low": "825.00",
-      "volume": "332,287"
+      "symbol": "SAILIFE",
+      "name": "Sai Life Sci",
+      "price": "\u20b92,158.00",
+      "price_raw": "2158.00",
+      "change_pct": "-3.66%",
+      "change_val": "-82.00",
+      "high": "2,317.70",
+      "low": "2,138.00",
+      "volume": "722,242"
+    },
+    {
+      "symbol": "SAIL",
+      "name": "SAIL",
+      "price": "\u20b9145.27",
+      "price_raw": "145.27",
+      "change_pct": "-3.54%",
+      "change_val": "-5.33",
+      "high": "150.49",
+      "low": "145.17",
+      "volume": "8,970,158"
     }
   ]
 }
