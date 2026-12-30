@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "142521",
-    "current_price": "336",
-    "stock_pe": "23.8",
+    "market_cap_cr": "145599",
+    "current_price": "343",
+    "stock_pe": "24.3",
     "book_value": "115",
     "dividend_yield_pct": "0.17",
     "roce_pct": "8.58",
     "roe_pct": "12.4",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "2.92",
-    "market_cap_num": 142521.0,
-    "current_price_num": 336.0,
-    "pe_num": 23.8,
+    "pb_ratio": "2.98",
+    "market_cap_num": 145599.0,
+    "current_price_num": 343.0,
+    "pe_num": 24.3,
     "book_value_num": 115.0,
     "roce_num": 8.58,
     "roe_num": 12.4,
-    "pb_num": 2.92,
+    "pb_num": 2.98,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -88,7 +88,7 @@
     "Accelerating Multi-Quarter YoY Earnings Growth"
   ],
   "red_flags": [
-    "Stock is trading at 2.91 times its book value",
+    "Stock is trading at 2.97 times its book value",
     "Company has low interest coverage ratio.",
     "Company has a low return on equity of 13.2% over last 3 years.",
     "Company might be capitalizing the interest cost"

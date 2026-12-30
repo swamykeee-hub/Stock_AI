@@ -7,25 +7,25 @@
   "inflection_score": 8.1,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "348399",
-    "current_price": "11823",
-    "stock_pe": "39.2",
+    "market_cap_cr": "345217",
+    "current_price": "11715",
+    "stock_pe": "38.8",
     "book_value": "2497",
-    "dividend_yield_pct": "2.03",
+    "dividend_yield_pct": "2.05",
     "roce_pct": "12.7",
     "roe_pct": "11.1",
     "debt_to_equity": "0.40",
     "face_value": "10",
-    "pb_ratio": "4.73",
-    "market_cap_num": 348399.0,
-    "current_price_num": 11823.0,
-    "pe_num": 39.2,
+    "pb_ratio": "4.69",
+    "market_cap_num": 345217.0,
+    "current_price_num": 11715.0,
+    "pe_num": 38.8,
     "book_value_num": 2497.0,
     "roce_num": 12.7,
     "roe_num": 11.1,
-    "pb_num": 4.73,
-    "peg_ratio": "1.87",
-    "peg_num": 1.87
+    "pb_num": 4.69,
+    "peg_ratio": "1.85",
+    "peg_num": 1.85
   },
   "ranges": {
     "sales_cagr_3y": 12.0,
@@ -37,7 +37,7 @@
     "roe_3y": 11.0,
     "roe_5y": 11.0,
     "price_cagr_3y": 4.0,
-    "price_cagr_5y": 10.0
+    "price_cagr_5y": 9.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 19.0,
@@ -90,7 +90,7 @@
     "Company has been maintaining a healthy dividend payout of 51.1%"
   ],
   "red_flags": [
-    "Stock is trading at 4.73 times its book value",
+    "Stock is trading at 4.69 times its book value",
     "Promoter holding has decreased over last quarter: -0.85%",
     "Company has a low return on equity of 10.7% over last 3 years."
   ]

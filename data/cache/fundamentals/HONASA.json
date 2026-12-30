@@ -2,30 +2,30 @@
   "schema_version": 4,
   "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 8.7,
+  "score": 8.9,
   "quality_score": 8.5,
   "inflection_score": 10.0,
-  "valuation_score": 6.8,
+  "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "18813",
-    "current_price": "577",
-    "stock_pe": "65.7",
+    "market_cap_cr": "18451",
+    "current_price": "566",
+    "stock_pe": "64.4",
     "book_value": "45.6",
-    "dividend_yield_pct": "0.52",
+    "dividend_yield_pct": "0.53",
     "roce_pct": "19.2",
     "roe_pct": "15.7",
     "debt_to_equity": "0.09",
     "face_value": "10",
-    "pb_ratio": "12.65",
-    "market_cap_num": 18813.0,
-    "current_price_num": 577.0,
-    "pe_num": 65.7,
+    "pb_ratio": "12.41",
+    "market_cap_num": 18451.0,
+    "current_price_num": 566.0,
+    "pe_num": 64.4,
     "book_value_num": 45.6,
     "roce_num": 19.2,
     "roe_num": 15.7,
-    "pb_num": 12.65,
-    "peg_ratio": "1.01",
-    "peg_num": 1.01
+    "pb_num": 12.41,
+    "peg_ratio": "0.99",
+    "peg_num": 0.99
   },
   "ranges": {
     "sales_cagr_3y": 17.0,
@@ -65,9 +65,9 @@
     "roce_latest_tbl_pct": 19.0,
     "roce_prev_pct": 8.0,
     "roce_delta_pct": 11.0,
-    "cwip_cr": 0.0,
+    "cwip_cr": -0.0,
     "cwip_growth_pct": 0.0,
-    "cwip_to_fixed_assets_pct": 0.0,
+    "cwip_to_fixed_assets_pct": -0.0,
     "cfo_latest_cr": 141.0,
     "cfo_positive_3y_cnt": 3,
     "fcf_latest_cr": 134.0,
@@ -92,6 +92,6 @@
   ],
   "red_flags": [
     "High Non-Core Other Income (40% of PAT)",
-    "Stock is trading at 12.6 times its book value"
+    "Stock is trading at 12.4 times its book value"
   ]
 }

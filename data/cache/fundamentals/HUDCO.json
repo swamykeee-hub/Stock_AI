@@ -7,23 +7,23 @@
   "inflection_score": 8.8,
   "valuation_score": 7.6,
   "metrics": {
-    "market_cap_cr": "29158",
-    "current_price": "146",
-    "stock_pe": "6.53",
+    "market_cap_cr": "30821",
+    "current_price": "154",
+    "stock_pe": "6.92",
     "book_value": "115",
-    "dividend_yield_pct": "4.12",
+    "dividend_yield_pct": "3.93",
     "roce_pct": "8.41",
     "roe_pct": "20",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "1.27",
-    "market_cap_num": 29158.0,
-    "current_price_num": 146.0,
-    "pe_num": 6.53,
+    "pb_ratio": "1.34",
+    "market_cap_num": 30821.0,
+    "current_price_num": 154.0,
+    "pe_num": 6.92,
     "book_value_num": 115.0,
     "roce_num": 8.41,
     "roe_num": 20.0,
-    "pb_num": 1.27,
+    "pb_num": 1.34,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 59.0,
     "roe_3y": 17.0,
     "roe_5y": 15.0,
-    "price_cagr_3y": 5.0,
-    "price_cagr_5y": 30.0
+    "price_cagr_3y": 7.0,
+    "price_cagr_5y": 32.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 25.5,
@@ -86,8 +86,8 @@
     "Superior Banking/NBFC ROE (20.0%)",
     "Multi-Year Profit Compounding (3Y CAGR: +33%)",
     "Capex Capacity Runway Active (CWIP: \u20b928 Cr)",
-    "Attractive Financial P/B (1.27x on 20.0% ROE)",
-    "Stock is providing a good dividend yield of 4.10%."
+    "Attractive Financial P/B (1.34x on 20.0% ROE)",
+    "Stock is providing a good dividend yield of 3.93%."
   ],
   "red_flags": [
     "Company has low interest coverage ratio.",

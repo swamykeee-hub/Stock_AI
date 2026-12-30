@@ -7,19 +7,19 @@
   "inflection_score": 7.8,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "37921",
-    "current_price": "1146",
-    "stock_pe": "78.1",
+    "market_cap_cr": "37943",
+    "current_price": "1147",
+    "stock_pe": "78.2",
     "book_value": "204",
-    "dividend_yield_pct": "0.36",
+    "dividend_yield_pct": "0.35",
     "roce_pct": "9.04",
     "roe_pct": "6.1",
     "debt_to_equity": "0.23",
     "face_value": "1",
     "pb_ratio": "5.62",
-    "market_cap_num": 37921.0,
-    "current_price_num": 1146.0,
-    "pe_num": 78.1,
+    "market_cap_num": 37943.0,
+    "current_price_num": 1147.0,
+    "pe_num": 78.2,
     "book_value_num": 204.0,
     "roce_num": 9.04,
     "roe_num": 6.1,
@@ -93,7 +93,7 @@
   "red_flags": [
     "High Non-Core Other Income (57% of PAT)",
     "Working Capital Stretch (Debtor Days +25d)",
-    "Stock is trading at 5.59 times its book value",
+    "Stock is trading at 5.62 times its book value",
     "Company has a low return on equity of 8.09% over last 3 years."
   ]
 }

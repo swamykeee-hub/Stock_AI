@@ -7,25 +7,25 @@
   "inflection_score": 5.4,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "27271",
-    "current_price": "413",
-    "stock_pe": "70.6",
+    "market_cap_cr": "26750",
+    "current_price": "405",
+    "stock_pe": "69.3",
     "book_value": "37.7",
-    "dividend_yield_pct": "0.29",
+    "dividend_yield_pct": "0.3",
     "roce_pct": "14.8",
     "roe_pct": "21",
     "debt_to_equity": "1.95",
     "face_value": "2",
-    "pb_ratio": "10.95",
-    "market_cap_num": 27271.0,
-    "current_price_num": 413.0,
-    "pe_num": 70.6,
+    "pb_ratio": "10.74",
+    "market_cap_num": 26750.0,
+    "current_price_num": 405.0,
+    "pe_num": 69.3,
     "book_value_num": 37.7,
     "roce_num": 14.8,
     "roe_num": 21.0,
-    "pb_num": 10.95,
-    "peg_ratio": "2.72",
-    "peg_num": 2.72
+    "pb_num": 10.74,
+    "peg_ratio": "2.67",
+    "peg_num": 2.67
   },
   "ranges": {
     "sales_cagr_3y": 23.0,
@@ -92,6 +92,6 @@
   "red_flags": [
     "Elevated Leverage (D/E: 1.95x)",
     "Quarterly Earnings Contraction (-42.6% YoY)",
-    "Stock is trading at 10.9 times its book value"
+    "Stock is trading at 10.8 times its book value"
   ]
 }

@@ -7,23 +7,23 @@
   "inflection_score": 5.6,
   "valuation_score": 3.8,
   "metrics": {
-    "market_cap_cr": "19669",
-    "current_price": "2362",
-    "stock_pe": "120",
+    "market_cap_cr": "20174",
+    "current_price": "2422",
+    "stock_pe": "124",
     "book_value": "345",
     "dividend_yield_pct": "0.71",
     "roce_pct": "7.66",
     "roe_pct": "4.85",
     "debt_to_equity": "0.22",
     "face_value": "5",
-    "pb_ratio": "6.85",
-    "market_cap_num": 19669.0,
-    "current_price_num": 2362.0,
-    "pe_num": 120.0,
+    "pb_ratio": "7.02",
+    "market_cap_num": 20174.0,
+    "current_price_num": 2422.0,
+    "pe_num": 124.0,
     "book_value_num": 345.0,
     "roce_num": 7.66,
     "roe_num": 4.85,
-    "pb_num": 6.85,
+    "pb_num": 7.02,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,8 +35,8 @@
     "profit_growth_ttm": -45.0,
     "roe_3y": 9.0,
     "roe_5y": 8.0,
-    "price_cagr_3y": 19.0,
-    "price_cagr_5y": 29.0
+    "price_cagr_3y": 20.0,
+    "price_cagr_5y": 30.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 42.0,
@@ -93,6 +93,6 @@
     "Sub-par ROCE (7.7%)",
     "Working Capital Stretch (Debtor Days +37d)",
     "Quarterly Earnings Contraction (-31.2% YoY)",
-    "High Multiple Without Acceleration (P/E: 120.0x)"
+    "High Multiple Without Acceleration (P/E: 124.0x)"
   ]
 }

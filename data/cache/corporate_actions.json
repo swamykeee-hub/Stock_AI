@@ -1,23 +1,13 @@
 {
-  "timestamp": "2026-12-29 09:18:56",
+  "timestamp": "2026-12-30 08:50:40",
   "dividends": [
-    {
-      "stock_name": "Can Fin Homes",
-      "symbol": "CANFINHOME",
-      "event_type": "Dividend - Interim",
-      "ex_date": "29/12/2026",
-      "dividend_amount": "\u20b98.50",
-      "cmp": "\u20b9776.55",
-      "estimated_yield": "1.09%",
-      "announcement_date": "22/12/2026"
-    },
     {
       "stock_name": "IOC",
       "symbol": "IOC",
       "event_type": "Dividend - Interim",
       "ex_date": "30/12/2026",
       "dividend_amount": "\u20b93.00",
-      "cmp": "\u20b9146.98",
+      "cmp": "\u20b9147.00",
       "estimated_yield": "2.04%",
       "announcement_date": "23/12/2026"
     },
@@ -27,8 +17,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "31/12/2026",
       "dividend_amount": "\u20b91.00",
-      "cmp": "\u20b9182.75",
-      "estimated_yield": "0.55%",
+      "cmp": "\u20b9179.80",
+      "estimated_yield": "0.56%",
       "announcement_date": "24/12/2026"
     },
     {
@@ -37,9 +27,19 @@
       "event_type": "Dividend - Interim",
       "ex_date": "31/12/2026",
       "dividend_amount": "\u20b92.00",
-      "cmp": "\u20b9105.19",
-      "estimated_yield": "1.9%",
+      "cmp": "\u20b9105.96",
+      "estimated_yield": "1.89%",
       "announcement_date": "24/12/2026"
+    },
+    {
+      "stock_name": "IRCTC",
+      "symbol": "IRCTC",
+      "event_type": "Dividend - Interim",
+      "ex_date": "01/01/2027",
+      "dividend_amount": "\u20b96.00",
+      "cmp": "\u20b9426.65",
+      "estimated_yield": "1.41%",
+      "announcement_date": "21/12/2026"
     },
     {
       "stock_name": "SHUKRA MEDTECH",
@@ -47,7 +47,7 @@
       "event_type": "Dividend - Interim",
       "ex_date": "11/01/2027",
       "dividend_amount": "\u20b90.50",
-      "cmp": "\u20b9102.57",
+      "cmp": "\u20b9102.64",
       "estimated_yield": "0.49%",
       "announcement_date": "23/12/2026"
     },
@@ -57,19 +57,51 @@
       "event_type": "Dividend - Interim",
       "ex_date": "15/01/2027",
       "dividend_amount": "\u20b9-",
-      "cmp": "\u20b92492.40",
+      "cmp": "\u20b92470.70",
       "estimated_yield": "\u2014",
       "announcement_date": "23/12/2026"
     }
   ],
   "earnings": [
     {
-      "date": "29 Dec",
-      "stock_name": "Vishwas Refoils & Consumer",
-      "symbol": "VRC",
+      "date": "30 Dec",
+      "stock_name": "Milestone Gears",
+      "symbol": "MGL01",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9130.00",
-      "market_cap": "\u20b9124.14 Cr"
+      "ltp": "\u20b9260.33",
+      "market_cap": "\u20b93281.1 Cr"
+    },
+    {
+      "date": "30 Dec",
+      "stock_name": "Ujin Pharma",
+      "symbol": "UPL01",
+      "result_type": "Q2 FY26-27",
+      "ltp": "\u20b9170.68",
+      "market_cap": "\u20b91306.98 Cr"
+    },
+    {
+      "date": "30 Dec",
+      "stock_name": "Monomark Engineering India",
+      "symbol": "MEI06",
+      "result_type": "Q2 FY26-27",
+      "ltp": "\u20b998.56",
+      "market_cap": "\u20b9946.58 Cr"
+    },
+    {
+      "date": "30 Dec",
+      "stock_name": "Pratik Panels",
+      "symbol": "PP17",
+      "result_type": "Q2 FY26-27",
+      "ltp": "\u20b92.39",
+      "market_cap": "\u20b915.27 Cr"
+    },
+    {
+      "date": "30 Dec",
+      "stock_name": "Sabar Flex India",
+      "symbol": "SFI06",
+      "result_type": "Q2 FY26-27",
+      "ltp": "\u20b97.40",
+      "market_cap": "\u20b914.22 Cr"
     }
   ],
   "splits_and_actions": [
@@ -106,5 +138,5 @@
       "announcement_date": "23/10/2026"
     }
   ],
-  "total_events": 11
+  "total_events": 15
 }

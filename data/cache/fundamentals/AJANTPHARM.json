@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "41236",
-    "current_price": "3300",
-    "stock_pe": "36.3",
+    "market_cap_cr": "41127",
+    "current_price": "3291",
+    "stock_pe": "36.2",
     "book_value": "362",
     "dividend_yield_pct": "0.97",
     "roce_pct": "31",
     "roe_pct": "24",
     "debt_to_equity": "0.01",
     "face_value": "2",
-    "pb_ratio": "9.12",
-    "market_cap_num": 41236.0,
-    "current_price_num": 3300.0,
-    "pe_num": 36.3,
+    "pb_ratio": "9.09",
+    "market_cap_num": 41127.0,
+    "current_price_num": 3291.0,
+    "pe_num": 36.2,
     "book_value_num": 362.0,
     "roce_num": 31.0,
     "roe_num": 24.0,
-    "pb_num": 9.12,
+    "pb_num": 9.09,
     "peg_ratio": "1.81",
     "peg_num": 1.81
   },
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 20.0,
     "roe_3y": 25.0,
     "roe_5y": 23.0,
-    "price_cagr_3y": 17.0,
+    "price_cagr_3y": 16.0,
     "price_cagr_5y": 17.0
   },
   "inflection": {
@@ -91,6 +91,6 @@
     "Sharp Margin Inflection (OPM +600 bps YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 9.11 times its book value"
+    "Stock is trading at 9.09 times its book value"
   ]
 }

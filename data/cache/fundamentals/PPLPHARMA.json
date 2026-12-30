@@ -7,7 +7,7 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "35950",
+    "market_cap_cr": "35928",
     "current_price": "270",
     "stock_pe": "",
     "book_value": "61.2",
@@ -17,7 +17,7 @@
     "debt_to_equity": "0.72",
     "face_value": "10",
     "pb_ratio": "4.41",
-    "market_cap_num": 35950.0,
+    "market_cap_num": 35928.0,
     "current_price_num": 270.0,
     "pe_num": null,
     "book_value_num": 61.2,
@@ -91,7 +91,7 @@
   "red_flags": [
     "Sub-par ROCE (2.5%)",
     "Institutional Distribution (FII+DII -17.1% over 4Q)",
-    "Stock is trading at 4.42 times its book value",
+    "Stock is trading at 4.41 times its book value",
     "Company has low interest coverage ratio."
   ]
 }

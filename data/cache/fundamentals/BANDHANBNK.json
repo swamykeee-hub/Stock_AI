@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "24088",
-    "current_price": "150",
-    "stock_pe": "12.9",
+    "market_cap_cr": "23381",
+    "current_price": "145",
+    "stock_pe": "12.6",
     "book_value": "162",
-    "dividend_yield_pct": "1",
+    "dividend_yield_pct": "1.03",
     "roce_pct": "6.41",
     "roe_pct": "4.88",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "0.93",
-    "market_cap_num": 24088.0,
-    "current_price_num": 150.0,
-    "pe_num": 12.9,
+    "pb_ratio": "0.90",
+    "market_cap_num": 23381.0,
+    "current_price_num": 145.0,
+    "pe_num": 12.6,
     "book_value_num": 162.0,
     "roce_num": 6.41,
     "roe_num": 4.88,
-    "pb_num": 0.93,
+    "pb_num": 0.9,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 52.0,
     "roe_3y": 9.0,
     "roe_5y": 8.0,
-    "price_cagr_3y": -14.0,
+    "price_cagr_3y": -16.0,
     "price_cagr_5y": -10.0
   },
   "inflection": {
@@ -86,7 +86,7 @@
     "Sharp Margin Inflection (OPM +900 bps YoY)",
     "Explosive Quarterly PAT Surge (+455.4% YoY)",
     "Smart Money Accumulation (FII+DII +5.2% over 4Q)",
-    "Stock is trading at 0.92 times its book value",
+    "Stock is trading at 0.89 times its book value",
     "Company's working capital requirements have reduced from 71.8 days to 38.5 days"
   ],
   "red_flags": [

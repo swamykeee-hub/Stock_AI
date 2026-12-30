@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "75757",
-    "current_price": "869",
-    "stock_pe": "145",
+    "market_cap_cr": "75574",
+    "current_price": "867",
+    "stock_pe": "144",
     "book_value": "89.4",
     "dividend_yield_pct": "0.35",
     "roce_pct": "11.6",
     "roe_pct": "11.3",
     "debt_to_equity": "0.76",
     "face_value": "10",
-    "pb_ratio": "9.72",
-    "market_cap_num": 75757.0,
-    "current_price_num": 869.0,
-    "pe_num": 145.0,
+    "pb_ratio": "9.70",
+    "market_cap_num": 75574.0,
+    "current_price_num": 867.0,
+    "pe_num": 144.0,
     "book_value_num": 89.4,
     "roce_num": 11.6,
     "roe_num": 11.3,
-    "pb_num": 9.72,
-    "peg_ratio": "2.23",
-    "peg_num": 2.23
+    "pb_num": 9.7,
+    "peg_ratio": "2.22",
+    "peg_num": 2.22
   },
   "ranges": {
     "sales_cagr_3y": 16.0,
@@ -94,6 +94,6 @@
     "Elevated Leverage (D/E: 0.76x)",
     "High Promoter Pledge Risk (67.0%)",
     "Institutional Distribution (FII+DII -11.1% over 4Q)",
-    "Stock is trading at 9.72 times its book value"
+    "Stock is trading at 9.70 times its book value"
   ]
 }

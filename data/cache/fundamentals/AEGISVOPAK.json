@@ -2,30 +2,30 @@
   "schema_version": 4,
   "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 5.6,
+  "score": 6.0,
   "quality_score": 2.8,
   "inflection_score": 9.6,
-  "valuation_score": 5.0,
+  "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "35921",
-    "current_price": "324",
-    "stock_pe": "118",
+    "market_cap_cr": "35195",
+    "current_price": "318",
+    "stock_pe": "116",
     "book_value": "40.2",
     "dividend_yield_pct": "0.06",
     "roce_pct": "7.56",
     "roe_pct": "11",
     "debt_to_equity": "0.93",
     "face_value": "10",
-    "pb_ratio": "8.06",
-    "market_cap_num": 35921.0,
-    "current_price_num": 324.0,
-    "pe_num": 118.0,
+    "pb_ratio": "7.91",
+    "market_cap_num": 35195.0,
+    "current_price_num": 318.0,
+    "pe_num": 116.0,
     "book_value_num": 40.2,
     "roce_num": 7.56,
     "roe_num": 11.0,
-    "pb_num": 8.06,
-    "peg_ratio": "1.82",
-    "peg_num": 1.82
+    "pb_num": 7.91,
+    "peg_ratio": "1.78",
+    "peg_num": 1.78
   },
   "ranges": {
     "sales_cagr_3y": 38.0,
@@ -87,12 +87,13 @@
     "Cash Generative Profits (CFO/EBITDA: 106%)",
     "Sharp Margin Inflection (OPM +300 bps YoY)",
     "Multi-Year Profit Compounding (3Y CAGR: +1472%)",
-    "Capex Capacity Runway Active (CWIP: \u20b9319 Cr)"
+    "Capex Capacity Runway Active (CWIP: \u20b9319 Cr)",
+    "Reasonable GARP Multiple (PEG: 1.78x)"
   ],
   "red_flags": [
     "Sub-par ROCE (7.6%)",
     "Elevated Leverage (D/E: 0.93x)",
-    "Stock is trading at 8.07 times its book value",
+    "Stock is trading at 7.91 times its book value",
     "Company has a low return on equity of 12.0% over last 3 years."
   ]
 }

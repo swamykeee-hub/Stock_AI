@@ -7,9 +7,9 @@
   "inflection_score": 8.4,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "290702",
-    "current_price": "1815",
-    "stock_pe": "27",
+    "market_cap_cr": "290598",
+    "current_price": "1814",
+    "stock_pe": "26.9",
     "book_value": "524",
     "dividend_yield_pct": "0.08",
     "roce_pct": "10.6",
@@ -17,15 +17,15 @@
     "debt_to_equity": "5.91",
     "face_value": "1",
     "pb_ratio": "3.46",
-    "market_cap_num": 290702.0,
-    "current_price_num": 1815.0,
-    "pe_num": 27.0,
+    "market_cap_num": 290598.0,
+    "current_price_num": 1814.0,
+    "pe_num": 26.9,
     "book_value_num": 524.0,
     "roce_num": 10.6,
     "roe_num": 13.2,
     "pb_num": 3.46,
-    "peg_ratio": "1.69",
-    "peg_num": 1.69
+    "peg_ratio": "1.68",
+    "peg_num": 1.68
   },
   "ranges": {
     "sales_cagr_3y": 22.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 11.0,
     "roe_3y": 14.0,
     "roe_5y": 14.0,
-    "price_cagr_3y": 3.0,
+    "price_cagr_3y": 2.0,
     "price_cagr_5y": 2.0
   },
   "inflection": {
@@ -86,13 +86,13 @@
   "strengths": [
     "Expanding Operating Margins (+200 bps)",
     "Accelerating Multi-Quarter YoY Earnings Growth",
-    "Reasonable GARP Multiple (PEG: 1.69x)",
+    "Reasonable GARP Multiple (PEG: 1.68x)",
     "Company's median sales growth is 20.2% of last 10 years"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 5.91x)",
     "Tight Interest Coverage (2.0x)",
     "Weak Operating Cash Conversion (3Y CFO/PAT: -3.46x)",
-    "Stock is trading at 3.47 times its book value"
+    "Stock is trading at 3.46 times its book value"
   ]
 }

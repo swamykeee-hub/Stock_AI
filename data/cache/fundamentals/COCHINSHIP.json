@@ -7,25 +7,25 @@
   "inflection_score": 6.6,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "28018",
-    "current_price": "1065",
-    "stock_pe": "44.7",
+    "market_cap_cr": "27663",
+    "current_price": "1052",
+    "stock_pe": "44.2",
     "book_value": "231",
-    "dividend_yield_pct": "0.85",
+    "dividend_yield_pct": "0.86",
     "roce_pct": "16.2",
     "roe_pct": "12.5",
     "debt_to_equity": "0.39",
     "face_value": "5",
-    "pb_ratio": "4.61",
-    "market_cap_num": 28018.0,
-    "current_price_num": 1065.0,
-    "pe_num": 44.7,
+    "pb_ratio": "4.55",
+    "market_cap_num": 27663.0,
+    "current_price_num": 1052.0,
+    "pe_num": 44.2,
     "book_value_num": 231.0,
     "roce_num": 16.2,
     "roe_num": 12.5,
-    "pb_num": 4.61,
-    "peg_ratio": "1.12",
-    "peg_num": 1.12
+    "pb_num": 4.55,
+    "peg_ratio": "1.10",
+    "peg_num": 1.1
   },
   "ranges": {
     "sales_cagr_3y": 29.0,
@@ -37,7 +37,7 @@
     "roe_3y": 15.0,
     "roe_5y": 13.0,
     "price_cagr_3y": 16.0,
-    "price_cagr_5y": 44.0
+    "price_cagr_5y": 43.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 12.0,
@@ -88,7 +88,7 @@
     "Multi-Year Profit Compounding (3Y CAGR: +40%)",
     "Smart Money Accumulation (FII+DII +4.6% over 4Q)",
     "Capex Capacity Runway Active (CWIP: \u20b9621 Cr)",
-    "Reasonable GARP Multiple (PEG: 1.12x)"
+    "Reasonable GARP Multiple (PEG: 1.10x)"
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -0.73x)",

@@ -7,25 +7,25 @@
   "inflection_score": 7.5,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "6812",
-    "current_price": "1041",
-    "stock_pe": "59.2",
+    "market_cap_cr": "6970",
+    "current_price": "1065",
+    "stock_pe": "60.6",
     "book_value": "150",
     "dividend_yield_pct": "0",
     "roce_pct": "16",
     "roe_pct": "14.1",
     "debt_to_equity": "0.16",
     "face_value": "10",
-    "pb_ratio": "6.94",
-    "market_cap_num": 6812.0,
-    "current_price_num": 1041.0,
-    "pe_num": 59.2,
+    "pb_ratio": "7.10",
+    "market_cap_num": 6970.0,
+    "current_price_num": 1065.0,
+    "pe_num": 60.6,
     "book_value_num": 150.0,
     "roce_num": 16.0,
     "roe_num": 14.1,
-    "pb_num": 6.94,
-    "peg_ratio": "0.91",
-    "peg_num": 0.91
+    "pb_num": 7.1,
+    "peg_ratio": "0.93",
+    "peg_num": 0.93
   },
   "ranges": {
     "sales_cagr_3y": null,
@@ -88,12 +88,12 @@
     "Fortress Balance Sheet (D/E: 0.16x)",
     "Explosive Quarterly PAT Surge (+100.0% YoY)",
     "Smart Money Accumulation (FII+DII +5.3% over 4Q)",
-    "Deep GARP Value (PEG: 0.91x)"
+    "Deep GARP Value (PEG: 0.93x)"
   ],
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -0.45x)",
     "Working Capital Stretch (Debtor Days +27d)",
     "Operating Margin Compression (-500 bps YoY)",
-    "Though the company is reporting repeated profits, it is not paying out dividend"
+    "Stock is trading at 7.08 times its book value"
   ]
 }

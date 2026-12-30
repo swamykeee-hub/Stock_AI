@@ -7,23 +7,23 @@
   "inflection_score": 6.0,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "134870",
-    "current_price": "3787",
+    "market_cap_cr": "135005",
+    "current_price": "3791",
     "stock_pe": "88.4",
     "book_value": "444",
-    "dividend_yield_pct": "0.48",
+    "dividend_yield_pct": "0.47",
     "roce_pct": "21.4",
     "roe_pct": "19.2",
     "debt_to_equity": "0.02",
     "face_value": "2",
-    "pb_ratio": "8.53",
-    "market_cap_num": 134870.0,
-    "current_price_num": 3787.0,
+    "pb_ratio": "8.54",
+    "market_cap_num": 135005.0,
+    "current_price_num": 3791.0,
     "pe_num": 88.4,
     "book_value_num": 444.0,
     "roce_num": 21.4,
     "roe_num": 19.2,
-    "pb_num": 8.53,
+    "pb_num": 8.54,
     "peg_ratio": "12.63",
     "peg_num": 12.63
   },
@@ -36,8 +36,8 @@
     "profit_growth_ttm": -8.0,
     "roe_3y": 17.0,
     "roe_5y": 16.0,
-    "price_cagr_3y": 17.0,
-    "price_cagr_5y": 22.0
+    "price_cagr_3y": 18.0,
+    "price_cagr_5y": 23.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 17.0,
@@ -94,6 +94,6 @@
     "Weak Operating Cash Conversion (3Y CFO/PAT: 0.33x)",
     "High Non-Core Other Income (42% of PAT)",
     "Expensive Valuation vs Growth (PEG: 12.63x)",
-    "Stock is trading at 8.44 times its book value"
+    "Stock is trading at 8.54 times its book value"
   ]
 }
