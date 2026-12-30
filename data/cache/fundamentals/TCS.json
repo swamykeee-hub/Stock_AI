@@ -2,30 +2,30 @@
   "schema_version": 4,
   "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 7.1,
+  "score": 7.4,
   "quality_score": 10.0,
   "inflection_score": 4.5,
-  "valuation_score": 5.0,
+  "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "896544",
-    "current_price": "2478",
-    "stock_pe": "16.4",
+    "market_cap_cr": "880064",
+    "current_price": "2432",
+    "stock_pe": "16.1",
     "book_value": "329",
-    "dividend_yield_pct": "2.59",
+    "dividend_yield_pct": "2.63",
     "roce_pct": "63",
     "roe_pct": "51.8",
     "debt_to_equity": "0.10",
     "face_value": "1",
-    "pb_ratio": "7.53",
-    "market_cap_num": 896544.0,
-    "current_price_num": 2478.0,
-    "pe_num": 16.4,
+    "pb_ratio": "7.39",
+    "market_cap_num": 880064.0,
+    "current_price_num": 2432.0,
+    "pe_num": 16.1,
     "book_value_num": 329.0,
     "roce_num": 63.0,
     "roe_num": 51.8,
-    "pb_num": 7.53,
-    "peg_ratio": "1.82",
-    "peg_num": 1.82
+    "pb_num": 7.39,
+    "peg_ratio": "1.79",
+    "peg_num": 1.79
   },
   "ranges": {
     "sales_cagr_3y": 6.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 9.0,
     "roe_3y": 52.0,
     "roe_5y": 49.0,
-    "price_cagr_3y": -13.0,
+    "price_cagr_3y": -14.0,
     "price_cagr_5y": -8.0
   },
   "inflection": {
@@ -88,10 +88,10 @@
     "Superior ROE: 51.8%",
     "Fortress Balance Sheet (D/E: 0.10x)",
     "Cash Generative Profits (CFO/EBITDA: 92%)",
-    "Company has a good return on equity (ROE) track record: 3 Years ROE 51.9%"
+    "Reasonable GARP Multiple (PEG: 1.79x)"
   ],
   "red_flags": [
-    "Stock is trading at 7.58 times its book value",
+    "Stock is trading at 7.40 times its book value",
     "The company has delivered a poor sales growth of 10.2% over past five years."
   ]
 }

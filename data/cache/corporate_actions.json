@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30 09:20:17",
+  "timestamp": "2026-12-30 18:05:18",
   "dividends": [
     {
       "stock_name": "IOC",
@@ -7,8 +7,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "30/12/2026",
       "dividend_amount": "\u20b93.00",
-      "cmp": "\u20b9147.00",
-      "estimated_yield": "2.04%",
+      "cmp": "\u20b9146.57",
+      "estimated_yield": "2.05%",
       "announcement_date": "23/12/2026"
     },
     {
@@ -17,8 +17,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "31/12/2026",
       "dividend_amount": "\u20b91.00",
-      "cmp": "\u20b9179.80",
-      "estimated_yield": "0.56%",
+      "cmp": "\u20b9172.75",
+      "estimated_yield": "0.58%",
       "announcement_date": "24/12/2026"
     },
     {
@@ -27,8 +27,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "31/12/2026",
       "dividend_amount": "\u20b92.00",
-      "cmp": "\u20b9105.96",
-      "estimated_yield": "1.89%",
+      "cmp": "\u20b9101.54",
+      "estimated_yield": "1.97%",
       "announcement_date": "24/12/2026"
     },
     {
@@ -37,8 +37,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "01/01/2027",
       "dividend_amount": "\u20b96.00",
-      "cmp": "\u20b9426.65",
-      "estimated_yield": "1.41%",
+      "cmp": "\u20b9428.80",
+      "estimated_yield": "1.4%",
       "announcement_date": "21/12/2026"
     },
     {
@@ -47,8 +47,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "11/01/2027",
       "dividend_amount": "\u20b90.50",
-      "cmp": "\u20b9102.64",
-      "estimated_yield": "0.49%",
+      "cmp": "\u20b992.83",
+      "estimated_yield": "0.54%",
       "announcement_date": "23/12/2026"
     },
     {
@@ -57,7 +57,7 @@
       "event_type": "Dividend - Interim",
       "ex_date": "15/01/2027",
       "dividend_amount": "\u20b9-",
-      "cmp": "\u20b92470.70",
+      "cmp": "\u20b92432.40",
       "estimated_yield": "\u2014",
       "announcement_date": "23/12/2026"
     }
@@ -68,40 +68,40 @@
       "stock_name": "Milestone Gears",
       "symbol": "MGL01",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9262.90",
-      "market_cap": "\u20b93313.49 Cr"
+      "ltp": "\u20b9248.76",
+      "market_cap": "\u20b93135.27 Cr"
     },
     {
       "date": "30 Dec",
       "stock_name": "Ujin Pharma",
       "symbol": "UPL01",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9172.08",
-      "market_cap": "\u20b91317.7 Cr"
+      "ltp": "\u20b9203.66",
+      "market_cap": "\u20b91559.53 Cr"
     },
     {
       "date": "30 Dec",
       "stock_name": "Monomark Engineering India",
       "symbol": "MEI06",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b999.15",
-      "market_cap": "\u20b9952.25 Cr"
+      "ltp": "\u20b999.50",
+      "market_cap": "\u20b9955.61 Cr"
     },
     {
       "date": "30 Dec",
       "stock_name": "Pratik Panels",
       "symbol": "PP17",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b92.35",
-      "market_cap": "\u20b915.02 Cr"
+      "ltp": "\u20b92.86",
+      "market_cap": "\u20b918.27 Cr"
     },
     {
       "date": "30 Dec",
       "stock_name": "Sabar Flex India",
       "symbol": "SFI06",
       "result_type": "Q2 FY26-27",
-      "ltp": "\u20b97.85",
-      "market_cap": "\u20b915.09 Cr"
+      "ltp": "\u20b97.55",
+      "market_cap": "\u20b914.51 Cr"
     }
   ],
   "splits_and_actions": [
