@@ -1,4 +1,130 @@
 {
+  "AGIIL": [
+    {
+      "title": "[NSE Filing: Trading Window] Agi Infra Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulatio",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "30-Dec-2026 14:08:12",
+      "link": "https://nsearchives.nseindia.in/corporate/AGIINFRA_30122026140650_IntimationofClosureofTradingWindow.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "BILVYAPAR": [
+    {
+      "title": "[NSE Filing: Trading Window] BIL VYAPAR LIMITED has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulati",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "30-Dec-2026 14:07:10",
+      "link": "https://nsearchives.nseindia.in/corporate/BINANIIND_30122026140644_Closure_of_Trading_Window_Dec_26.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "ANGELONE": [
+    {
+      "title": "[NSE Filing: ESOP/ESOS/ESPS] Angel One Limited has informed the Exchange regarding Allotment of 95950  Shares.",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "30-Dec-2026 13:58:42",
+      "link": "https://nsearchives.nseindia.in/corporate/ANGEL8896_30122026135808_Intimation.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "WAAREERTL": [
+    {
+      "title": "[NSE Filing: ESOP/ESOS/ESPS] Waaree Renewable Technologies Limited has informed the Exchange regarding Allotment of 66400  Shares.",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "30-Dec-2026 13:56:55",
+      "link": "https://nsearchives.nseindia.in/corporate/WAAREERTL_30122026135648_Outcome-s.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    },
+    {
+      "title": "[NSE Filing: Outcome of Board Meeting] Waaree Renewable Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 30, 2026.",
+      "source": "NSE Exchange Filing (Results / Corporate Action)",
+      "pubDate": "30-Dec-2026 13:55:39",
+      "link": "https://nsearchives.nseindia.in/corporate/WAAREERTL_30122026135531_Outcome-s.pdf",
+      "sentiment": "Bullish",
+      "weight": 1.2,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Results / Corporate Action",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "CARLINDIA": [
+    {
+      "title": "[NSE Filing: Updates] Carlsberg India Limited has informed the Exchange regarding Appointment of Registrar to an Issue & Share Transfer Agent of the Company",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "30-Dec-2026 13:49:49",
+      "link": "https://nsearchives.nseindia.in/corporate/CARLSBERG_30122026134842_20261230_Reg7_AppointmentofRTA_signed.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "PARAS": [
+    {
+      "title": "[NSE Filing: General Updates] Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015   Signing of Memorandum of Unders",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "30-Dec-2026 13:41:24",
+      "link": "https://nsearchives.nseindia.in/corporate/PARAS_30122026134016_Reg30IntimationParasDefenceandTBIS.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "SAMBHV": [
+    {
+      "title": "[NSE Filing: Analysts/Institutional Investor Meet/Con. Call Updates] Sambhv Steel Tubes Limited has informed the Exchange about Schedule of meet",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "30-Dec-2026 13:40:45",
+      "link": "https://nsearchives.nseindia.in/corporate/SAMBHAV2024_30122026134031_Jan04.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
   "PAISALO": [
     {
       "title": "[NSE Filing: General Updates] Paisalo Digital Limited has informed the Exchange about General Updates",
@@ -184,132 +310,6 @@
       "recency_mult": 1.0,
       "age_days": 0,
       "catalyst_type": "Order Win / Contract",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "RANASUG": [
-    {
-      "title": "[NSE Filing: General Updates] Rana Sugars Limited has informed the Exchange about General Updates - Administrative Warning Issued by SEBI",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "30-Dec-2026 13:13:40",
-      "link": "https://nsearchives.nseindia.in/corporate/RANASUG_30122026131329_Intimation_SEBI.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "AKSHOPTFBR": [
-    {
-      "title": "[NSE Filing: Reasons for Delayed/Non-submission of Financial Results] Aksh Optifibre Limited has informed the Exchange about reasons for Delayed/Non-submission of Financial Results  for the quarter and half yea",
-      "source": "NSE Exchange Filing (Results / Corporate Action)",
-      "pubDate": "30-Dec-2026 13:13:08",
-      "link": "https://nsearchives.nseindia.in/corporate/AKSHOPTFBR_30122026131139_IntimationSE123.pdf",
-      "sentiment": "Bullish",
-      "weight": 1.2,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Results / Corporate Action",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "INFOBEAN": [
-    {
-      "title": "[NSE Filing: Trading Window] InfoBeans Techno. Ltd. has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regu",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "30-Dec-2026 13:12:46",
-      "link": "https://nsearchives.nseindia.in/corporate/INFOBEAN_30122026131219_Closure_of_Trading_Window.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "BFINVEST": [
-    {
-      "title": "[NSE Filing: Updates] BF Investment Limited has informed the Exchange regarding 'Outcome of Board Meeting held on December 30, 2026'.",
-      "source": "NSE Exchange Filing (Results / Corporate Action)",
-      "pubDate": "30-Dec-2026 13:10:46",
-      "link": "https://nsearchives.nseindia.in/corporate/BFINVEST_30122026131035_Outcome_Reg_30_BM_30122026.pdf",
-      "sentiment": "Bullish",
-      "weight": 1.2,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Results / Corporate Action",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    },
-    {
-      "title": "[NSE Filing: Agreements] BF Investment Limited has informed the Exchange about Share Purchase Agreements to be executed today.",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "30-Dec-2026 13:07:20",
-      "link": "https://nsearchives.nseindia.in/corporate/BFINVEST_30122026130712_Outcome_Reg_30_BM_30122026.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "RUDRA": [
-    {
-      "title": "[NSE Filing: Trading Window] Rudra Global Infra Products Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "30-Dec-2026 13:06:30",
-      "link": "https://nsearchives.nseindia.in/corporate/RUDRA_30122026130552_Closure_of_Trading_Window-30-12-2026-S.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "CMRGREEN": [
-    {
-      "title": "[NSE Filing: Trading Window] CMR Green Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tradi",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "30-Dec-2026 13:04:28",
-      "link": "https://nsearchives.nseindia.in/corporate/CMRGREEN_30122026130414_CMRG-Trading_Window_Closure_Notice_Stock_Exchanges.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "DICIND": [
-    {
-      "title": "[NSE Filing: Copy of Newspaper Publication] DIC India Limited has informed the Exchange about Copy of Newspaper Publication of Postal Ballot",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "30-Dec-2026 13:03:33",
-      "link": "https://nsearchives.nseindia.in/corporate/DICIND_30122026130316_Sd_30122026_Newspaper_Advert_Postal_Ballot.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
       "is_strict_governance": false,
       "is_critical": false,
       "is_exchange_filing": true
