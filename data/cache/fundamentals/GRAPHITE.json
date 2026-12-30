@@ -7,25 +7,25 @@
   "inflection_score": 9.6,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "15197",
-    "current_price": "778",
-    "stock_pe": "60.1",
+    "market_cap_cr": "15039",
+    "current_price": "770",
+    "stock_pe": "59.4",
     "book_value": "307",
-    "dividend_yield_pct": "0.9",
+    "dividend_yield_pct": "0.91",
     "roce_pct": "4.58",
     "roe_pct": "3.11",
     "debt_to_equity": "0.05",
     "face_value": "2",
-    "pb_ratio": "2.53",
-    "market_cap_num": 15197.0,
-    "current_price_num": 778.0,
-    "pe_num": 60.1,
+    "pb_ratio": "2.51",
+    "market_cap_num": 15039.0,
+    "current_price_num": 770.0,
+    "pe_num": 59.4,
     "book_value_num": 307.0,
     "roce_num": 4.58,
     "roe_num": 3.11,
-    "pb_num": 2.53,
-    "peg_ratio": "2.54",
-    "peg_num": 2.54
+    "pb_num": 2.51,
+    "peg_ratio": "2.51",
+    "peg_num": 2.51
   },
   "ranges": {
     "sales_cagr_3y": -4.0,
@@ -37,7 +37,7 @@
     "roe_3y": 4.0,
     "roe_5y": 5.0,
     "price_cagr_3y": 12.0,
-    "price_cagr_5y": 8.0
+    "price_cagr_5y": 9.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 13.0,
@@ -93,7 +93,7 @@
   "red_flags": [
     "Sub-par ROCE (4.6%)",
     "High Non-Core Other Income (95% of PAT)",
-    "Stock is trading at 2.54 times its book value",
+    "Stock is trading at 2.51 times its book value",
     "The company has delivered a poor sales growth of 7.81% over past five years."
   ]
 }

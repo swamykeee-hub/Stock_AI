@@ -7,19 +7,19 @@
   "inflection_score": 5.2,
   "valuation_score": 7.6,
   "metrics": {
-    "market_cap_cr": "101907",
-    "current_price": "309",
-    "stock_pe": "3.87",
+    "market_cap_cr": "101478",
+    "current_price": "308",
+    "stock_pe": "3.85",
     "book_value": "445",
-    "dividend_yield_pct": "6.01",
+    "dividend_yield_pct": "6.03",
     "roce_pct": "9.71",
     "roe_pct": "20.7",
     "debt_to_equity": "N/A",
     "face_value": "10",
     "pb_ratio": "0.69",
-    "market_cap_num": 101907.0,
-    "current_price_num": 309.0,
-    "pe_num": 3.87,
+    "market_cap_num": 101478.0,
+    "current_price_num": 308.0,
+    "pe_num": 3.85,
     "book_value_num": 445.0,
     "roce_num": 9.71,
     "roe_num": 20.7,
@@ -36,7 +36,7 @@
     "roe_3y": 21.0,
     "roe_5y": 21.0,
     "price_cagr_3y": -7.0,
-    "price_cagr_5y": 27.0
+    "price_cagr_5y": 26.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 0.5,
@@ -87,7 +87,7 @@
     "Capex Capacity Runway Active (CWIP: \u20b9147 Cr)",
     "Attractive Financial P/B (0.69x on 20.7% ROE)",
     "Stock is trading at 0.69 times its book value",
-    "Stock is providing a good dividend yield of 6.01%."
+    "Stock is providing a good dividend yield of 6.03%."
   ],
   "red_flags": [
     "Company has low interest coverage ratio.",
