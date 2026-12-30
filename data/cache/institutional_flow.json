@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30 13:23:52",
+  "timestamp": "2026-12-30 13:28:29",
   "fii_dii_latest": {
     "date": "2026-12-29",
     "formatted_date": "Tue 29 Dec, 2026",
@@ -180,9 +180,9 @@
   ],
   "derivatives": {
     "pcr": 0.55,
-    "total_call_oi": 2922118,
-    "total_put_oi": 1619353,
-    "max_pain_strike": 25300.0,
+    "total_call_oi": 2946402,
+    "total_put_oi": 1608144,
+    "max_pain_strike": 25250.0,
     "status": "LIVE"
   },
   "smart_money_sentiment": "OVERSOLD_BOUNCE",
