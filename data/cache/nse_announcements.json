@@ -1,5 +1,67 @@
 {
+  "TATAPOWER": [
+    {
+      "title": "[NSE Filing: Press Release] Tata Power Company Limited has informed the Exchange regarding a press release dated December 30, 2026, titled \"Tata Power Poised to Enter 2",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "30-Dec-2026 10:00:51",
+      "link": "https://nsearchives.nseindia.in/corporate/VPTPCL_30122026095900_PR30122026.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "SUNDRMFAST": [
+    {
+      "title": "[NSE Filing: Trading Window] Sundram Fasteners Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) R",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "30-Dec-2026 09:58:06",
+      "link": "https://nsearchives.nseindia.in/corporate/SUNDRMFAST_30122026095742_SFLSELetterTWCNotice30122026.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "CARTRADE": [
+    {
+      "title": "[NSE Filing: Investor Presentation] Cartrade Tech Limited has informed the Exchange about Investor Presentation",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "30-Dec-2026 09:50:22",
+      "link": "https://nsearchives.nseindia.in/corporate/CARTRADE_30122026095012_Investor_Presentation-_updated.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
   "DIXON": [
+    {
+      "title": "[NSE Filing: Analysts/Institutional Investor Meet/Con. Call Updates] Dixon Technologies (India) Limited has informed the Exchange about Schedule of meet",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "30-Dec-2026 09:17:48",
+      "link": "https://nsearchives.nseindia.in/corporate/DIXON_30122026091655_InvestorMeetIntimation301202026.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    },
     {
       "title": "[NSE Filing: Analysts/Institutional Investor Meet/Con. Call Updates] Dixon Technologies (India) Limited has informed the Exchange about Schedule of meet",
       "source": "NSE Exchange Filing (Exchange Filing)",
@@ -189,20 +251,6 @@
       "is_strict_governance": false,
       "is_critical": false,
       "is_exchange_filing": true
-    },
-    {
-      "title": "[NSE Filing: General Updates] NDL Ventures Limited has informed the Exchange about General Updates",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "29-Dec-2026 23:01:10",
-      "link": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_29122026230051_NDLINTIMATIONCTCOFORDERSIGNEDocr.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
     }
   ],
   "AARTISURF": [
@@ -250,52 +298,6 @@
       "catalyst_type": "Governance / Regulatory",
       "is_strict_governance": true,
       "is_critical": true,
-      "is_exchange_filing": true
-    },
-    {
-      "title": "[NSE Filing: Trading Window] TruAlt Bioenergy Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Re",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "29-Dec-2026 23:07:29",
-      "link": "https://nsearchives.nseindia.in/corporate/TRUALTNSE123_29122026230659_INTIMATION_OF_CLOSING_OF_TRADING_WINDOW-Sd.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "AZAD": [
-    {
-      "title": "[NSE Filing: Trading Window] Azad Engineering Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Re",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "29-Dec-2026 23:11:42",
-      "link": "https://nsearchives.nseindia.in/corporate/AZAD2356_29122026231009_Covering_Letter.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "IIFL": [
-    {
-      "title": "[NSE Filing: General Updates] IIFL Finance Limited has informed the Exchange about the details of Show Cause Notice issued by the Income Tax Department.",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "29-Dec-2026 23:03:09",
-      "link": "https://nsearchives.nseindia.in/corporate/IIFL_29122026230034_SEIntimation_Receipt_of_SCN.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
       "is_exchange_filing": true
     }
   ]
