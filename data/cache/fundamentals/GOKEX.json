@@ -7,25 +7,25 @@
   "inflection_score": 8.4,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "7145",
-    "current_price": "917",
-    "stock_pe": "52.5",
+    "market_cap_cr": "7326",
+    "current_price": "940",
+    "stock_pe": "53.8",
     "book_value": "313",
     "dividend_yield_pct": "0",
     "roce_pct": "7.65",
     "roe_pct": "4.14",
     "debt_to_equity": "0.48",
     "face_value": "5",
-    "pb_ratio": "2.93",
-    "market_cap_num": 7145.0,
-    "current_price_num": 917.0,
-    "pe_num": 52.5,
+    "pb_ratio": "3.00",
+    "market_cap_num": 7326.0,
+    "current_price_num": 940.0,
+    "pe_num": 53.8,
     "book_value_num": 313.0,
     "roce_num": 7.65,
     "roe_num": 4.14,
-    "pb_num": 2.93,
-    "peg_ratio": "0.81",
-    "peg_num": 0.81
+    "pb_num": 3.0,
+    "peg_ratio": "0.83",
+    "peg_num": 0.83
   },
   "ranges": {
     "sales_cagr_3y": 22.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": -11.0,
     "roe_3y": 7.0,
     "roe_5y": 10.0,
-    "price_cagr_3y": 4.0,
-    "price_cagr_5y": 23.0
+    "price_cagr_3y": 5.0,
+    "price_cagr_5y": 24.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 13.0,
@@ -87,7 +87,7 @@
     "Expanding Operating Margins (+200 bps)",
     "Explosive Quarterly PAT Surge (+412.5% YoY)",
     "Accelerating Multi-Quarter YoY Earnings Growth",
-    "Deep GARP Value (PEG: 0.81x)"
+    "Deep GARP Value (PEG: 0.83x)"
   ],
   "red_flags": [
     "Sub-par ROCE (7.7%)",

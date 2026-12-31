@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "19218",
-    "current_price": "445",
-    "stock_pe": "28.9",
+    "market_cap_cr": "19786",
+    "current_price": "458",
+    "stock_pe": "29.7",
     "book_value": "40.5",
-    "dividend_yield_pct": "0.57",
+    "dividend_yield_pct": "0.56",
     "roce_pct": "69.2",
     "roe_pct": "55.8",
     "debt_to_equity": "0.09",
     "face_value": "2",
-    "pb_ratio": "10.99",
-    "market_cap_num": 19218.0,
-    "current_price_num": 445.0,
-    "pe_num": 28.9,
+    "pb_ratio": "11.31",
+    "market_cap_num": 19786.0,
+    "current_price_num": 458.0,
+    "pe_num": 29.7,
     "book_value_num": 40.5,
     "roce_num": 69.2,
     "roe_num": 55.8,
-    "pb_num": 10.99,
-    "peg_ratio": "0.88",
-    "peg_num": 0.88
+    "pb_num": 11.31,
+    "peg_ratio": "0.90",
+    "peg_num": 0.9
   },
   "ranges": {
     "sales_cagr_3y": 38.0,
@@ -91,7 +91,7 @@
     "Sharp Margin Inflection (OPM +300 bps YoY)"
   ],
   "red_flags": [
-    "Stock is trading at 11.0 times its book value",
+    "Stock is trading at 11.3 times its book value",
     "Working capital days have increased from -103 days to 113 days"
   ]
 }
