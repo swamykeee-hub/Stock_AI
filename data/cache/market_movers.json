@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31 15:36:42",
+  "timestamp": "2026-12-31 15:40:51",
   "top_gainers": [
     {
       "symbol": "CGCL",
@@ -15,24 +15,35 @@
     {
       "symbol": "PATANJALI",
       "name": "Patanjali Foods",
-      "price": "\u20b9254.50",
-      "price_raw": "254.50",
-      "change_pct": "+11.40%",
-      "change_val": "26.05",
+      "price": "\u20b9254.00",
+      "price_raw": "254.00",
+      "change_pct": "+11.18%",
+      "change_val": "25.55",
       "high": "258.00",
       "low": "224.60",
-      "volume": "23,785"
+      "volume": "44,307,210"
     },
     {
       "symbol": "POLYCAB",
       "name": "Polycab",
-      "price": "\u20b97,295.00",
-      "price_raw": "7295.00",
-      "change_pct": "+8.08%",
-      "change_val": "545.50",
+      "price": "\u20b97,300.00",
+      "price_raw": "7300.00",
+      "change_pct": "+8.16%",
+      "change_val": "550.50",
       "high": "7,487.00",
       "low": "7,140.50",
-      "volume": "9,425"
+      "volume": "3,194,245"
+    },
+    {
+      "symbol": "KEI",
+      "name": "KEI Industries",
+      "price": "\u20b93,718.00",
+      "price_raw": "3718.00",
+      "change_pct": "+7.63%",
+      "change_val": "263.70",
+      "high": "3,760.20",
+      "low": "3,576.10",
+      "volume": "2,089,665"
     },
     {
       "symbol": "HINDCOPPER",
@@ -44,17 +55,6 @@
       "high": "387.75",
       "low": "368.15",
       "volume": "63,949,967"
-    },
-    {
-      "symbol": "KEI",
-      "name": "KEI Industries",
-      "price": "\u20b93,690.00",
-      "price_raw": "3690.00",
-      "change_pct": "+6.82%",
-      "change_val": "235.70",
-      "high": "3,760.20",
-      "low": "3,576.10",
-      "volume": "8,341"
     },
     {
       "symbol": "HSCL",
@@ -90,6 +90,17 @@
       "volume": "433,945"
     },
     {
+      "symbol": "VEDL",
+      "name": "Vedanta",
+      "price": "\u20b9229.00",
+      "price_raw": "229.00",
+      "change_pct": "+5.34%",
+      "change_val": "11.61",
+      "high": "231.30",
+      "low": "221.50",
+      "volume": "27,371,694"
+    },
+    {
       "symbol": "RRKABEL",
       "name": "R R Kabel",
       "price": "\u20b91,571.00",
@@ -110,6 +121,17 @@
       "high": "1,689.00",
       "low": "1,491.20",
       "volume": "369,517"
+    },
+    {
+      "symbol": "POWERINDIA",
+      "name": "Hitachi Energy",
+      "price": "\u20b930,400.00",
+      "price_raw": "30400.00",
+      "change_pct": "+5.15%",
+      "change_val": "1,490.00",
+      "high": "30,500.00",
+      "low": "29,105.00",
+      "volume": "133,235"
     },
     {
       "symbol": "GMDCLTD",
@@ -134,17 +156,6 @@
       "volume": "5,166,133"
     },
     {
-      "symbol": "POWERINDIA",
-      "name": "Hitachi Energy",
-      "price": "\u20b930,310.00",
-      "price_raw": "30310.00",
-      "change_pct": "+4.84%",
-      "change_val": "1,400.00",
-      "high": "30,500.00",
-      "low": "29,105.00",
-      "volume": "2,638"
-    },
-    {
       "symbol": "TITAGARH",
       "name": "TITAGARH",
       "price": "\u20b9724.00",
@@ -154,17 +165,6 @@
       "high": "729.00",
       "low": "687.70",
       "volume": "507,943"
-    },
-    {
-      "symbol": "VEDL",
-      "name": "Vedanta",
-      "price": "\u20b9227.63",
-      "price_raw": "227.63",
-      "change_pct": "+4.71%",
-      "change_val": "10.24",
-      "high": "231.30",
-      "low": "221.50",
-      "volume": "441,017"
     }
   ],
   "top_losers": [
@@ -188,7 +188,7 @@
       "change_val": "-565.00",
       "high": "11,640.00",
       "low": "10,901.00",
-      "volume": "5,791"
+      "volume": "6,682"
     },
     {
       "symbol": "SYRMA",
@@ -199,7 +199,7 @@
       "change_val": "-77.50",
       "high": "1,666.30",
       "low": "1,612.30",
-      "volume": "28,209"
+      "volume": "28,221"
     },
     {
       "symbol": "SUMICHEM",
@@ -221,7 +221,7 @@
       "change_val": "-0.94",
       "high": "22.05",
       "low": "20.21",
-      "volume": "3,799,906"
+      "volume": "3,882,013"
     },
     {
       "symbol": "BIOCON",
@@ -232,7 +232,7 @@
       "change_val": "-18.40",
       "high": "444.10",
       "low": "424.40",
-      "volume": "76,556"
+      "volume": "96,415"
     },
     {
       "symbol": "WOCKPHARMA",
@@ -243,7 +243,7 @@
       "change_val": "-84.40",
       "high": "2,287.80",
       "low": "2,187.50",
-      "volume": "20,008"
+      "volume": "20,028"
     },
     {
       "symbol": "KALYANKJIL",
@@ -254,7 +254,7 @@
       "change_val": "-25.50",
       "high": "726.00",
       "low": "658.35",
-      "volume": "57,392"
+      "volume": "57,900"
     },
     {
       "symbol": "PCBL",
@@ -276,7 +276,7 @@
       "change_val": "-403.00",
       "high": "11,821.00",
       "low": "11,411.00",
-      "volume": "14,766"
+      "volume": "16,899"
     },
     {
       "symbol": "VOLTAS",
@@ -287,7 +287,7 @@
       "change_val": "-33.80",
       "high": "1,097.70",
       "low": "1,043.10",
-      "volume": "9,010"
+      "volume": "9,048"
     },
     {
       "symbol": "SUNPHARMA",
@@ -298,7 +298,7 @@
       "change_val": "-66.90",
       "high": "2,174.70",
       "low": "2,109.00",
-      "volume": "136,030"
+      "volume": "138,189"
     },
     {
       "symbol": "HBLENGINE",
@@ -309,7 +309,7 @@
       "change_val": "-23.00",
       "high": "752.00",
       "low": "735.15",
-      "volume": "1,258"
+      "volume": "2,008"
     },
     {
       "symbol": "LENSKART",
@@ -320,7 +320,7 @@
       "change_val": "-22.10",
       "high": "744.95",
       "low": "716.25",
-      "volume": "180,860"
+      "volume": "180,910"
     },
     {
       "symbol": "CPPLUS",
