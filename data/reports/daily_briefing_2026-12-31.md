@@ -1,88 +1,88 @@
 # Daily Indian Market AI Intelligence Briefing
-**Generated:** 2026-12-31 08:45:02 | **Powered by Stock AI Agent (CIO Intelligence)**
+**Generated:** 2026-12-31 09:15:02 | **Powered by Stock AI Agent (CIO Intelligence)**
 
 ---
 ## 1. Domestic & Global Market Overview
 ### Domestic Indices
 | Index | Value | Change (%) |
 | :--- | :--- | :--- |
-| **NIFTY 50** | 25078.65 | -0.78% |
+| **NIFTY 50** | 25110.5 | +0.13% |
 | **SENSEX** | 81642.69 | -0.66% |
-| **BANK NIFTY** | 62653.45 | -0.31% |
-| **INDIA VIX** | 13.39 | +2.21% |
-| **NIFTY 100** | 25900.35 | -0.81% |
-| **NIFTY 200** | 14177.75 | -0.82% |
-| **NIFTY IT** | 31749.55 | -0.01% |
-| **NIFTY PHARMA** | 31622.25 | -0.25% |
-| **NIFTY FMCG** | 46683.0 | -1.81% |
-| **NIFTY AUTO** | 27725.3 | -0.82% |
-| **NIFTY METAL** | 11060.25 | -2.24% |
-| **NIFTY PRIVATE BANK** | 31015.15 | -0.87% |
-| **NIFTY FIN-SERVICES** | 29531.9 | -1.68% |
-| **NIFTY AI CATALYSTS** | 993.23 | -1.28% |
+| **BANK NIFTY** | 62587.75 | -0.42% |
+| **INDIA VIX** | 13.56 | +1.31% |
+| **NIFTY 100** | 25918.05 | +0.07% |
+| **NIFTY 200** | 14184.45 | +0.05% |
+| **NIFTY IT** | 31777.2 | +0.09% |
+| **NIFTY PHARMA** | 31365.7 | -0.81% |
+| **NIFTY FMCG** | 47095.15 | +0.88% |
+| **NIFTY AUTO** | 27586.75 | -0.50% |
+| **NIFTY METAL** | 11231.35 | +1.55% |
+| **NIFTY PRIVATE BANK** | 31025.5 | +0.03% |
+| **NIFTY FIN-SERVICES** | 29595.6 | +0.22% |
+| **NIFTY AI CATALYSTS** | 1017.79 | +1.16% |
 
 ### Global Macro & Commodities
 | Commodity / Index | Price | Change (%) |
 | :--- | :--- | :--- |
-| **Brent Crude ($/bbl)** | 86.5 | -3.21% |
+| **Brent Crude ($/bbl)** | 86.97 | -2.69% |
 | **US 10-Yr Yield (%)** | 5.06 | -0.16% |
-| **US Dollar Index (DXY)** | 106.98 | -0.02% |
+| **US Dollar Index (DXY)** | 106.95 | -0.04% |
 | **Gold 24K (₹/10g)** | 125280.0 | -0.01% |
 | **Gold 22K (₹/10g)** | 114840.0 | -0.01% |
 | **Silver (₹/kg)** | 159900.0 | -0.06% |
-| **Gold ($/oz)** | 3541.7 | -0.63% |
-| **Silver ($/oz)** | 40.66 | -1.15% |
-| **USD / INR** | 93.67 | +0.11% |
+| **Gold ($/oz)** | 3580.3 | +0.45% |
+| **Silver ($/oz)** | 41.81 | +1.66% |
+| **USD / INR** | 93.84 | +0.18% |
 
 ## 2. Multi-Timeframe Super-Trend & Momentum Leaders (3M / 1Y / 3Y)
 | Symbol | CMP (₹) | 3M Return | 6M Return | 1Y Return | 3Y Return | Trend Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **LAURUSLABS** | ₹2631.3 | +27.7% | +72.0% | +144.4% | +538.4% | 🚀 Multibagger Compounder |
-| **SYRMA** | ₹1709.0 | +6.5% | +25.7% | +141.3% | +179.7% | 🚀 Multibagger Compounder |
-| **SONACOMS** | ₹1034.0 | +29.2% | +46.7% | +124.7% | +76.8% | 🔥 52W High Super-Breakout |
-| **PARAS** | ₹1470.0 | +13.2% | +25.0% | +122.0% | +97.4% | 🚀 Multibagger Compounder |
-| **DIVISLAB** | ₹13290.0 | +45.3% | +83.4% | +113.1% | +259.8% | 🔥 52W High Super-Breakout |
-| **DATAPATTNS** | ₹5043.4 | +23.9% | +23.4% | +98.4% | +162.3% | 🚀 Multibagger Compounder |
-| **APARINDS** | ₹13947.0 | +-13.0% | +0.8% | +88.2% | +158.0% | ⏸️ Base Building |
-| **CYIENTDLM** | ₹640.4 | +-28.6% | +10.7% | +63.1% | +-4.3% | ⏸️ Base Building |
-| **BHEL** | ₹426.0 | +-2.0% | +0.9% | +60.5% | +91.7% | 📈 Positive Trend |
-| **SOLARINDS** | ₹20400.0 | +1.9% | +10.5% | +58.9% | +194.0% | 🏛️ Multi-Year Structural Bull |
+| **LAURUSLABS** | ₹2671.7 | +29.7% | +74.6% | +148.1% | +548.2% | 🚀 Multibagger Compounder |
+| **SYRMA** | ₹1655.1 | +3.1% | +21.8% | +133.7% | +170.9% | 🚀 Multibagger Compounder |
+| **PARAS** | ₹1476.0 | +13.6% | +25.5% | +122.9% | +98.2% | 🚀 Multibagger Compounder |
+| **SONACOMS** | ₹1016.05 | +27.0% | +44.2% | +120.8% | +73.7% | 🔥 52W High Super-Breakout |
+| **DIVISLAB** | ₹13100.0 | +43.3% | +80.8% | +110.1% | +254.6% | 🔥 52W High Super-Breakout |
+| **DATAPATTNS** | ₹4962.1 | +21.9% | +21.4% | +95.2% | +158.1% | 🚀 Multibagger Compounder |
+| **APARINDS** | ₹14000.0 | +-12.7% | +1.2% | +88.9% | +159.0% | ⏸️ Base Building |
+| **BHEL** | ₹437.6 | +0.7% | +3.7% | +64.9% | +96.9% | 🎯 Near Breakout Zone |
+| **CYIENTDLM** | ₹626.05 | +-30.2% | +8.2% | +59.5% | +-6.4% | ⏸️ Base Building |
+| **MCX** | ₹3865.0 | +22.2% | +40.7% | +58.0% | +503.7% | ⚡ Weekly VCP Stage-2 Base |
 
 ## 3. Agentic AI Monitored Radar (Future Setups)
 | Symbol | Setup Type | Status | CMP (₹) | Target (3M) | Target (1Y) | Stop Loss |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **PETRONET** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹328.4 — ₹336.78) | ₹335.1 | ₹375.31 | ₹442.33 | ₹318.99 |
-| **ACUTAAS** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹4116.0 — ₹4221.0) | ₹4200.0 | ₹4704.0 | ₹5544.0 | ₹3965.42 |
-| **RUBICON** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹2010.8 — ₹2156.53) | ₹2145.8 | ₹2403.3 | ₹2832.46 | ₹1849.14 |
-| **ANTHEM** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹1027.84 — ₹1080.48) | ₹1075.1 | ₹1204.11 | ₹1419.13 | ₹965.48 |
-| **BSE** | Market Share Re-Rating & Derivative Boom | Pullback Buy Zone near 20-EMA | ₹3966.0 | ₹4400.0 | ₹5200.0 | ₹3520.0 |
-| **LAURUSLABS** | Turnaround Growth & 52W Breakout | Active Breakout / Buy on Dip (₹2,280 - ₹2,320) | ₹2631.3 | ₹2650.0 | ₹3200.0 | ₹2180.0 |
-| **KAYNES** | High-Alpha High-Tech Breakout | Active Accumulation Zone (₹2,258.2 - ₹2,339.6) | ₹2328.0 | ₹2677.2 | ₹3212.6 | ₹2118.5 |
-| **MCX** | Monopoly Commodity Growth & Tech Migration | Active Pullback near 20-Day EMA (₹3,500 - ₹3,560) | ₹3809.8 | ₹3880.0 | ₹4400.0 | ₹3350.0 |
-| **TRENT** | Structural Trend Compounder | Accumulate on 20/50 EMA Pullbacks | ₹3309.5 | ₹3652.7 | ₹4383.3 | ₹2954.0 |
-| **DIVISLAB** | Big Pharma Outsourcing Breakout | Active Accumulation Zone (₹12,891.3 - ₹13,356.4) | ₹13290.0 | ₹15283.5 | ₹18340.2 | ₹12093.9 |
-| **SUZLON** | Debt-Free Turnaround & Capacity Expansion | Active Accumulation Zone (₹29.6 - ₹30.6) | ₹30.48 | ₹35.1 | ₹42.1 | ₹27.7 |
-| **TITAN** | Dual EMA Support & Consumption Monopoly | Converging on 20/50 EMA (₹4,650 - ₹4,700) | ₹4795.2 | ₹5000.0 | ₹5400.0 | ₹4490.0 |
-| **BEL** | Defense Modernization Sovereign Compounder | Sitting right on 20/50 EMA (₹390 - ₹396) | ₹401.2 | ₹425.0 | ₹480.0 | ₹375.0 |
-| **HAL** | Multi-Year Indigenization Super-Cycle | Consolidation Accumulation (₹4,850 - ₹5,000) | ₹5247.5 | ₹5700.0 | ₹6800.0 | ₹4620.0 |
-| **COFORGE** | High-Growth Cloud & AI Transformation Breakout | Active Accumulation Zone (₹2,222.3 - ₹2,302.5) | ₹2291.0 | ₹2634.6 | ₹3161.6 | ₹2084.8 |
-| **DIXON** | PLI-Led High Growth Momentum | Active Accumulation Zone (₹11,058.0 - ₹11,457.0) | ₹11400.0 | ₹13110.0 | ₹15732.0 | ₹10374.0 |
-| **PERSISTENT** | AI Engineering Outperformance & Margin Expansion | Stage-2 Bull Mark-Up Breakout Watch | ₹6139.0 | ₹6600.0 | ₹7400.0 | ₹5950.0 |
-| **CDSL** | Demat Account Monopoly & Annuity Cash Machine | Active Accumulation Zone (₹1,265.4 - ₹1,311.0) | ₹1304.5 | ₹1500.2 | ₹1800.2 | ₹1187.1 |
-| **KFINTECH** | Digital Mutual Fund & Global Asset Servicing Tollgate | Active Accumulation Zone (₹970.2 - ₹1,005.2) | ₹1000.2 | ₹1150.2 | ₹1380.3 | ₹910.2 |
-| **SONACOMS** | Global EV Traction Motor & Drivetrain Scale | Active Accumulation Zone (₹1,003.0 - ₹1,039.2) | ₹1034.0 | ₹1189.1 | ₹1426.9 | ₹940.9 |
+| **PETRONET** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹328.4 — ₹336.78) | ₹335.8 | ₹375.31 | ₹442.33 | ₹319.98 |
+| **ACUTAAS** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹4116.0 — ₹4221.0) | ₹4228.9 | ₹4704.0 | ₹5544.0 | ₹3948.97 |
+| **RUBICON** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹2014.17 — ₹2156.53) | ₹2086.4 | ₹2403.3 | ₹2832.46 | ₹1856.07 |
+| **ANTHEM** | Auto-Promoted Laurus-Type Inflection | Auto-Discovered Entry (₹1033.15 — ₹1080.48) | ₹1079.4 | ₹1204.11 | ₹1419.13 | ₹969.67 |
+| **BSE** | Market Share Re-Rating & Derivative Boom | Pullback Buy Zone near 20-EMA | ₹4072.7 | ₹4400.0 | ₹5200.0 | ₹3520.0 |
+| **LAURUSLABS** | Turnaround Growth & 52W Breakout | Active Accumulation Zone (₹2,592.9 - ₹2,686.5) | ₹2673.1 | ₹3074.1 | ₹3688.9 | ₹2432.5 |
+| **KAYNES** | High-Alpha High-Tech Breakout | Active Accumulation Zone (₹2,286.1 - ₹2,368.6) | ₹2356.8 | ₹2710.3 | ₹3252.4 | ₹2144.7 |
+| **MCX** | Monopoly Commodity Growth & Tech Migration | Active Accumulation Zone (₹3,798.1 - ₹3,935.2) | ₹3915.6 | ₹4502.9 | ₹5403.5 | ₹3563.2 |
+| **TRENT** | Structural Trend Compounder | Accumulate on 20/50 EMA Pullbacks | ₹3297.0 | ₹3652.7 | ₹4383.3 | ₹2954.0 |
+| **DIVISLAB** | Big Pharma Outsourcing Breakout | Active Accumulation Zone (₹12,765.2 - ₹13,225.8) | ₹13160.0 | ₹15134.0 | ₹18160.8 | ₹11975.6 |
+| **SUZLON** | Debt-Free Turnaround & Capacity Expansion | Active Accumulation Zone (₹29.3 - ₹30.4) | ₹30.24 | ₹34.8 | ₹41.7 | ₹27.5 |
+| **TITAN** | Dual EMA Support & Consumption Monopoly | Converging on 20/50 EMA (₹4,650 - ₹4,700) | ₹4748.0 | ₹5000.0 | ₹5400.0 | ₹4490.0 |
+| **BEL** | Defense Modernization Sovereign Compounder | Sitting right on 20/50 EMA (₹390 - ₹396) | ₹396.9 | ₹425.0 | ₹480.0 | ₹375.0 |
+| **HAL** | Multi-Year Indigenization Super-Cycle | Consolidation Accumulation (₹4,850 - ₹5,000) | ₹5344.5 | ₹5700.0 | ₹6800.0 | ₹4620.0 |
+| **COFORGE** | High-Growth Cloud & AI Transformation Breakout | Pullback Entry near 20-EMA (₹2,050 - ₹2,120) | ₹2260.8 | ₹2280.0 | ₹2600.0 | ₹2040.0 |
+| **DIXON** | PLI-Led High Growth Momentum | Active Accumulation Zone (₹11,026.0 - ₹11,423.8) | ₹11367.0 | ₹13072.0 | ₹15686.5 | ₹10344.0 |
+| **PERSISTENT** | AI Engineering Outperformance & Margin Expansion | Stage-2 Bull Mark-Up Breakout Watch | ₹6129.5 | ₹6600.0 | ₹7400.0 | ₹5950.0 |
+| **CDSL** | Demat Account Monopoly & Annuity Cash Machine | Active Accumulation Zone (₹1,272.8 - ₹1,318.8) | ₹1312.2 | ₹1509.0 | ₹1810.8 | ₹1194.1 |
+| **KFINTECH** | Digital Mutual Fund & Global Asset Servicing Tollgate | Accumulate at 20/50 EMA Confluence (₹910 - ₹930) | ₹986.55 | ₹995.0 | ₹1150.0 | ₹880.0 |
+| **SONACOMS** | Global EV Traction Motor & Drivetrain Scale | Active Accumulation Zone (₹985.0 - ₹1,020.6) | ₹1015.5 | ₹1167.8 | ₹1401.4 | ₹924.1 |
 
 ## 4. Top Bullish Stock Picks (360° Verified)
 | Symbol | CMP (₹) | Conviction | RSI | Target 1 (₹) | Stop Loss (₹) | R:R |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **MCX** | ₹3809.8 | 9.5/10 | 47.93 | ₹4266.98 | ₹3583.27 | 1:2.02 |
-| **ACE** | ₹1318.1 | 9.5/10 | 54.91 | ₹1476.27 | ₹1237.86 | 1:1.97 |
-| **EMCURE** | ₹2211.4 | 9.5/10 | 49.16 | ₹2476.77 | ₹2075.12 | 1:1.95 |
-| **PETRONET** | ₹335.1 | 9.5/10 | 50.82 | ₹375.31 | ₹318.99 | 1:2.5 |
-| **ACUTAAS** | ₹4200.0 | 9.4/10 | 67.04 | ₹4704.0 | ₹3965.42 | 1:2.15 |
-| **RUBICON** | ₹2145.8 | 9.3/10 | 59.45 | ₹2403.3 | ₹1849.14 | 1:0.87 |
-| **ANTHEM** | ₹1075.1 | 9.3/10 | 62.01 | ₹1204.11 | ₹965.48 | 1:1.18 |
-| **GLAND** | ₹3370.9 | 9.3/10 | 53.86 | ₹3775.41 | ₹3201.54 | 1:2.39 |
+| **MCX** | ₹3809.8 | 9.5/10 | 47.53 | ₹4266.98 | ₹3593.13 | 1:2.11 |
+| **ACE** | ₹1318.1 | 9.5/10 | 51.1 | ₹1476.27 | ₹1239.55 | 1:2.01 |
+| **EMCURE** | ₹2211.4 | 9.5/10 | 49.68 | ₹2476.77 | ₹2076.65 | 1:1.97 |
+| **PETRONET** | ₹335.1 | 9.5/10 | 50.94 | ₹375.31 | ₹319.98 | 1:2.66 |
+| **ACUTAAS** | ₹4200.0 | 9.4/10 | 48.86 | ₹4704.0 | ₹3948.97 | 1:2.01 |
+| **RUBICON** | ₹2145.8 | 9.3/10 | 56.83 | ₹2403.3 | ₹1856.07 | 1:0.89 |
+| **ANTHEM** | ₹1075.1 | 9.3/10 | 65.58 | ₹1204.11 | ₹969.67 | 1:1.22 |
+| **GLAND** | ₹3370.9 | 9.3/10 | 49.41 | ₹3775.41 | ₹3213.0 | 1:2.56 |
 
 ## 5. Curated Mutual Fund Recommendations & Rationale
 | Fund Name | Category | 1Y Return | 3Y CAGR | 5Y CAGR | Sharpe | Key Rationale |
