@@ -1,16 +1,38 @@
 {
-  "timestamp": "2026-12-31 12:42:53",
+  "timestamp": "2026-12-31 12:46:56",
   "top_gainers": [
     {
       "symbol": "POLYCAB",
       "name": "Polycab",
-      "price": "\u20b97,328.50",
-      "price_raw": "7328.50",
-      "change_pct": "+8.58%",
-      "change_val": "579.00",
+      "price": "\u20b97,329.00",
+      "price_raw": "7329.00",
+      "change_pct": "+8.59%",
+      "change_val": "579.50",
       "high": "7,487.00",
       "low": "7,140.50",
-      "volume": "2,519,521"
+      "volume": "2,544,886"
+    },
+    {
+      "symbol": "HINDCOPPER",
+      "name": "Hind Copper",
+      "price": "\u20b9372.80",
+      "price_raw": "372.80",
+      "change_pct": "+7.11%",
+      "change_val": "24.75",
+      "high": "387.75",
+      "low": "368.15",
+      "volume": "53,633,447"
+    },
+    {
+      "symbol": "GMDCLTD",
+      "name": "GMDC",
+      "price": "\u20b9435.95",
+      "price_raw": "435.95",
+      "change_pct": "+6.55%",
+      "change_val": "26.80",
+      "high": "436.60",
+      "low": "407.50",
+      "volume": "2,078,042"
     },
     {
       "symbol": "PATANJALI",
@@ -21,284 +43,240 @@
       "change_val": "14.95",
       "high": "245.35",
       "low": "224.60",
-      "volume": "26,632,008"
+      "volume": "26,753,076"
     },
     {
       "symbol": "KEI",
       "name": "KEI Industries",
-      "price": "\u20b93,674.00",
-      "price_raw": "3674.00",
-      "change_pct": "+6.36%",
-      "change_val": "219.70",
+      "price": "\u20b93,679.80",
+      "price_raw": "3679.80",
+      "change_pct": "+6.53%",
+      "change_val": "225.50",
       "high": "3,760.20",
       "low": "3,576.10",
-      "volume": "1,752,339"
-    },
-    {
-      "symbol": "HINDCOPPER",
-      "name": "Hind Copper",
-      "price": "\u20b9369.40",
-      "price_raw": "369.40",
-      "change_pct": "+6.13%",
-      "change_val": "21.35",
-      "high": "387.75",
-      "low": "368.15",
-      "volume": "52,692,488"
-    },
-    {
-      "symbol": "GMDCLTD",
-      "name": "GMDC",
-      "price": "\u20b9432.95",
-      "price_raw": "432.95",
-      "change_pct": "+5.82%",
-      "change_val": "23.80",
-      "high": "434.80",
-      "low": "407.50",
-      "volume": "1,733,944"
+      "volume": "1,755,377"
     },
     {
       "symbol": "NATIONALUM",
       "name": "NALCO",
-      "price": "\u20b9285.25",
-      "price_raw": "285.25",
-      "change_pct": "+5.08%",
-      "change_val": "13.80",
+      "price": "\u20b9285.45",
+      "price_raw": "285.45",
+      "change_pct": "+5.16%",
+      "change_val": "14.00",
       "high": "290.95",
       "low": "278.40",
-      "volume": "10,692,805"
+      "volume": "10,736,650"
     },
     {
       "symbol": "VEDL",
       "name": "Vedanta",
-      "price": "\u20b9227.07",
-      "price_raw": "227.07",
-      "change_pct": "+4.45%",
-      "change_val": "9.68",
+      "price": "\u20b9227.45",
+      "price_raw": "227.45",
+      "change_pct": "+4.63%",
+      "change_val": "10.06",
       "high": "231.30",
       "low": "221.50",
-      "volume": "22,317,988"
-    },
-    {
-      "symbol": "NH",
-      "name": "Narayana Hruda",
-      "price": "\u20b91,993.80",
-      "price_raw": "1993.80",
-      "change_pct": "+4.16%",
-      "change_val": "79.60",
-      "high": "1,993.90",
-      "low": "1,927.60",
-      "volume": "114,532"
+      "volume": "22,382,486"
     },
     {
       "symbol": "SCHNEIDER",
       "name": "Schneider Infra",
-      "price": "\u20b91,042.00",
-      "price_raw": "1042.00",
-      "change_pct": "+4.13%",
-      "change_val": "41.30",
+      "price": "\u20b91,041.90",
+      "price_raw": "1041.90",
+      "change_pct": "+4.12%",
+      "change_val": "41.20",
       "high": "1,057.00",
       "low": "1,010.10",
-      "volume": "123,259"
+      "volume": "123,624"
+    },
+    {
+      "symbol": "NH",
+      "name": "Narayana Hruda",
+      "price": "\u20b91,992.70",
+      "price_raw": "1992.70",
+      "change_pct": "+4.10%",
+      "change_val": "78.50",
+      "high": "1,995.00",
+      "low": "1,927.60",
+      "volume": "117,245"
     },
     {
       "symbol": "HINDALCO",
       "name": "Hindalco",
-      "price": "\u20b9910.00",
-      "price_raw": "910.00",
-      "change_pct": "+3.99%",
-      "change_val": "34.95",
+      "price": "\u20b9910.50",
+      "price_raw": "910.50",
+      "change_pct": "+4.05%",
+      "change_val": "35.45",
       "high": "920.90",
       "low": "890.00",
-      "volume": "5,606,406"
+      "volume": "5,646,090"
     },
     {
       "symbol": "RRKABEL",
       "name": "R R Kabel",
-      "price": "\u20b91,551.00",
-      "price_raw": "1551.00",
-      "change_pct": "+3.98%",
-      "change_val": "59.40",
+      "price": "\u20b91,550.80",
+      "price_raw": "1550.80",
+      "change_pct": "+3.97%",
+      "change_val": "59.20",
       "high": "1,606.00",
       "low": "1,519.50",
-      "volume": "1,802,583"
+      "volume": "1,819,898"
     },
     {
       "symbol": "BSE",
       "name": "BSE Limited",
-      "price": "\u20b94,117.10",
-      "price_raw": "4117.10",
-      "change_pct": "+3.81%",
-      "change_val": "151.10",
+      "price": "\u20b94,116.40",
+      "price_raw": "4116.40",
+      "change_pct": "+3.79%",
+      "change_val": "150.40",
       "high": "4,128.30",
       "low": "3,986.40",
-      "volume": "2,046,952"
+      "volume": "2,054,583"
+    },
+    {
+      "symbol": "LATENTVIEW",
+      "name": "Latent View",
+      "price": "\u20b9170.07",
+      "price_raw": "170.07",
+      "change_pct": "+3.69%",
+      "change_val": "6.06",
+      "high": "170.07",
+      "low": "164.01",
+      "volume": "279,064"
     },
     {
       "symbol": "RKFORGE",
       "name": "RamkrishnaForge",
-      "price": "\u20b9913.20",
-      "price_raw": "913.20",
-      "change_pct": "+3.52%",
-      "change_val": "31.05",
+      "price": "\u20b9914.30",
+      "price_raw": "914.30",
+      "change_pct": "+3.64%",
+      "change_val": "32.15",
       "high": "919.00",
       "low": "888.85",
-      "volume": "369,796"
+      "volume": "370,794"
     },
     {
       "symbol": "DOMS",
       "name": "DOMS Industries",
-      "price": "\u20b92,116.70",
-      "price_raw": "2116.70",
-      "change_pct": "+3.51%",
-      "change_val": "71.80",
+      "price": "\u20b92,115.90",
+      "price_raw": "2115.90",
+      "change_pct": "+3.47%",
+      "change_val": "71.00",
       "high": "2,118.90",
       "low": "2,029.30",
-      "volume": "32,454"
-    },
-    {
-      "symbol": "SAIL",
-      "name": "SAIL",
-      "price": "\u20b9145.24",
-      "price_raw": "145.24",
-      "change_pct": "+3.37%",
-      "change_val": "4.74",
-      "high": "147.20",
-      "low": "141.40",
-      "volume": "12,578,414"
+      "volume": "32,683"
     }
   ],
   "top_losers": [
     {
       "symbol": "MSUMI",
       "name": "Motherson SWI",
-      "price": "\u20b937.90",
-      "price_raw": "37.90",
-      "change_pct": "-7.27%",
-      "change_val": "-2.97",
+      "price": "\u20b937.94",
+      "price_raw": "37.94",
+      "change_pct": "-7.17%",
+      "change_val": "-2.93",
       "high": "40.70",
       "low": "36.75",
-      "volume": "49,427,728"
-    },
-    {
-      "symbol": "BIOCON",
-      "name": "Biocon",
-      "price": "\u20b9427.00",
-      "price_raw": "427.00",
-      "change_pct": "-4.77%",
-      "change_val": "-21.40",
-      "high": "444.10",
-      "low": "424.40",
-      "volume": "3,470,516"
-    },
-    {
-      "symbol": "YESBANK",
-      "name": "Yes Bank",
-      "price": "\u20b920.97",
-      "price_raw": "20.97",
-      "change_pct": "-4.77%",
-      "change_val": "-1.05",
-      "high": "22.05",
-      "low": "20.21",
-      "volume": "415,123,595"
-    },
-    {
-      "symbol": "CPPLUS",
-      "name": "Aditya Infotech",
-      "price": "\u20b94,499.90",
-      "price_raw": "4499.90",
-      "change_pct": "-4.67%",
-      "change_val": "-220.60",
-      "high": "4,696.70",
-      "low": "4,457.00",
-      "volume": "185,190"
-    },
-    {
-      "symbol": "SYRMA",
-      "name": "Syrma SGS",
-      "price": "\u20b91,630.10",
-      "price_raw": "1630.10",
-      "change_pct": "-4.62%",
-      "change_val": "-78.90",
-      "high": "1,666.30",
-      "low": "1,612.30",
-      "volume": "1,060,715"
+      "volume": "49,772,148"
     },
     {
       "symbol": "WOCKPHARMA",
       "name": "Wockhardt",
-      "price": "\u20b92,209.00",
-      "price_raw": "2209.00",
-      "change_pct": "-4.50%",
-      "change_val": "-104.10",
+      "price": "\u20b92,200.00",
+      "price_raw": "2200.00",
+      "change_pct": "-4.89%",
+      "change_val": "-113.10",
       "high": "2,287.80",
       "low": "2,187.50",
-      "volume": "753,265"
+      "volume": "780,422"
+    },
+    {
+      "symbol": "BIOCON",
+      "name": "Biocon",
+      "price": "\u20b9427.80",
+      "price_raw": "427.80",
+      "change_pct": "-4.59%",
+      "change_val": "-20.60",
+      "high": "444.10",
+      "low": "424.40",
+      "volume": "3,518,816"
+    },
+    {
+      "symbol": "YESBANK",
+      "name": "Yes Bank",
+      "price": "\u20b921.02",
+      "price_raw": "21.02",
+      "change_pct": "-4.54%",
+      "change_val": "-1.00",
+      "high": "22.05",
+      "low": "20.21",
+      "volume": "417,532,123"
+    },
+    {
+      "symbol": "SYRMA",
+      "name": "Syrma SGS",
+      "price": "\u20b91,632.50",
+      "price_raw": "1632.50",
+      "change_pct": "-4.48%",
+      "change_val": "-76.50",
+      "high": "1,666.30",
+      "low": "1,612.30",
+      "volume": "1,078,737"
     },
     {
       "symbol": "SUMICHEM",
       "name": "SUMITOMO",
-      "price": "\u20b9339.00",
-      "price_raw": "339.00",
-      "change_pct": "-4.43%",
-      "change_val": "-15.70",
+      "price": "\u20b9339.30",
+      "price_raw": "339.30",
+      "change_pct": "-4.34%",
+      "change_val": "-15.40",
       "high": "346.15",
       "low": "336.10",
-      "volume": "542,510"
+      "volume": "543,117"
     },
     {
       "symbol": "ULTRACEMCO",
       "name": "UltraTechCement",
-      "price": "\u20b911,481.00",
-      "price_raw": "11481.00",
-      "change_pct": "-4.29%",
-      "change_val": "-514.00",
+      "price": "\u20b911,497.00",
+      "price_raw": "11497.00",
+      "change_pct": "-4.15%",
+      "change_val": "-498.00",
       "high": "11,821.00",
       "low": "11,411.00",
-      "volume": "190,677"
+      "volume": "192,273"
     },
     {
       "symbol": "NAVINFLUOR",
       "name": "Navin Fluorine",
-      "price": "\u20b911,175.00",
-      "price_raw": "11175.00",
-      "change_pct": "-4.20%",
-      "change_val": "-490.00",
+      "price": "\u20b911,200.00",
+      "price_raw": "11200.00",
+      "change_pct": "-3.99%",
+      "change_val": "-465.00",
       "high": "11,640.00",
       "low": "10,901.00",
-      "volume": "206,385"
+      "volume": "209,697"
     },
     {
       "symbol": "VOLTAS",
       "name": "Voltas",
-      "price": "\u20b91,064.30",
-      "price_raw": "1064.30",
-      "change_pct": "-4.10%",
-      "change_val": "-45.50",
+      "price": "\u20b91,066.10",
+      "price_raw": "1066.10",
+      "change_pct": "-3.94%",
+      "change_val": "-43.70",
       "high": "1,097.70",
       "low": "1,043.10",
-      "volume": "856,210"
+      "volume": "863,646"
     },
     {
       "symbol": "SUNPHARMA",
       "name": "Sun Pharma",
-      "price": "\u20b92,118.90",
-      "price_raw": "2118.90",
-      "change_pct": "-3.96%",
-      "change_val": "-87.30",
+      "price": "\u20b92,125.20",
+      "price_raw": "2125.20",
+      "change_pct": "-3.67%",
+      "change_val": "-81.00",
       "high": "2,174.70",
       "low": "2,109.00",
-      "volume": "1,268,336"
-    },
-    {
-      "symbol": "LENSKART",
-      "name": "Lenskart Solu",
-      "price": "\u20b9717.50",
-      "price_raw": "717.50",
-      "change_pct": "-3.69%",
-      "change_val": "-27.50",
-      "high": "744.95",
-      "low": "716.25",
-      "volume": "2,369,020"
+      "volume": "1,321,339"
     },
     {
       "symbol": "PCBL",
@@ -309,29 +287,51 @@
       "change_val": "-8.30",
       "high": "232.80",
       "low": "219.80",
-      "volume": "1,047,574"
+      "volume": "1,050,697"
+    },
+    {
+      "symbol": "LENSKART",
+      "name": "Lenskart Solu",
+      "price": "\u20b9719.30",
+      "price_raw": "719.30",
+      "change_pct": "-3.45%",
+      "change_val": "-25.70",
+      "high": "744.95",
+      "low": "716.25",
+      "volume": "2,421,442"
     },
     {
       "symbol": "KALYANKJIL",
       "name": "Kalyan Jeweller",
-      "price": "\u20b9689.45",
-      "price_raw": "689.45",
-      "change_pct": "-3.57%",
-      "change_val": "-25.55",
+      "price": "\u20b9691.05",
+      "price_raw": "691.05",
+      "change_pct": "-3.35%",
+      "change_val": "-23.95",
       "high": "726.00",
       "low": "658.35",
-      "volume": "11,542,427"
+      "volume": "11,594,426"
     },
     {
-      "symbol": "GLENMARK",
-      "name": "Glenmark",
-      "price": "\u20b93,292.10",
-      "price_raw": "3292.10",
-      "change_pct": "-3.53%",
-      "change_val": "-120.40",
-      "high": "3,380.30",
-      "low": "3,275.00",
-      "volume": "316,593"
+      "symbol": "ABDL",
+      "name": "Allied Blenders",
+      "price": "\u20b9823.95",
+      "price_raw": "823.95",
+      "change_pct": "-3.34%",
+      "change_val": "-28.45",
+      "high": "860.10",
+      "low": "822.60",
+      "volume": "109,993"
+    },
+    {
+      "symbol": "SAILIFE",
+      "name": "Sai Life Sci",
+      "price": "\u20b92,157.10",
+      "price_raw": "2157.10",
+      "change_pct": "-3.27%",
+      "change_val": "-72.90",
+      "high": "2,245.00",
+      "low": "2,146.00",
+      "volume": "279,565"
     }
   ]
 }
