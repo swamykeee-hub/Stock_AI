@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "12512",
-    "current_price": "47.7",
-    "stock_pe": "7.89",
+    "market_cap_cr": "12206",
+    "current_price": "46.6",
+    "stock_pe": "7.7",
     "book_value": "46.1",
-    "dividend_yield_pct": "0.94",
+    "dividend_yield_pct": "0.97",
     "roce_pct": "6.42",
     "roe_pct": "13.5",
     "debt_to_equity": "N/A",
     "face_value": "1",
-    "pb_ratio": "1.03",
-    "market_cap_num": 12512.0,
-    "current_price_num": 47.7,
-    "pe_num": 7.89,
+    "pb_ratio": "1.01",
+    "market_cap_num": 12206.0,
+    "current_price_num": 46.6,
+    "pe_num": 7.7,
     "book_value_num": 46.1,
     "roce_num": 6.42,
     "roe_num": 13.5,
-    "pb_num": 1.03,
+    "pb_num": 1.01,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,8 +35,8 @@
     "profit_growth_ttm": 17.0,
     "roe_3y": 14.0,
     "roe_5y": 12.0,
-    "price_cagr_3y": 25.0,
-    "price_cagr_5y": 43.0
+    "price_cagr_3y": 24.0,
+    "price_cagr_5y": 42.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 16.2,
@@ -87,7 +87,7 @@
     "Accelerating Multi-Quarter YoY Earnings Growth",
     "Multi-Year Profit Compounding (3Y CAGR: +23%)",
     "Smart Money Accumulation (FII+DII +12.5% over 4Q)",
-    "Stock is trading at 1.04 times its book value"
+    "Stock is trading at 1.01 times its book value"
   ],
   "red_flags": [
     "High Non-Core Other Income (138% of PAT)",

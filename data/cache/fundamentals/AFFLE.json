@@ -7,25 +7,25 @@
   "inflection_score": 8.5,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "22901",
-    "current_price": "1591",
-    "stock_pe": "46.1",
+    "market_cap_cr": "21875",
+    "current_price": "1520",
+    "stock_pe": "44",
     "book_value": "300",
     "dividend_yield_pct": "0",
     "roce_pct": "16.8",
     "roe_pct": "13.8",
     "debt_to_equity": "0.00",
     "face_value": "2",
-    "pb_ratio": "5.30",
-    "market_cap_num": 22901.0,
-    "current_price_num": 1591.0,
-    "pe_num": 46.1,
+    "pb_ratio": "5.07",
+    "market_cap_num": 21875.0,
+    "current_price_num": 1520.0,
+    "pe_num": 44.0,
     "book_value_num": 300.0,
     "roce_num": 16.8,
     "roe_num": 13.8,
-    "pb_num": 5.3,
-    "peg_ratio": "2.43",
-    "peg_num": 2.43
+    "pb_num": 5.07,
+    "peg_ratio": "2.32",
+    "peg_num": 2.32
   },
   "ranges": {
     "sales_cagr_3y": 24.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 19.0,
     "roe_3y": 14.0,
     "roe_5y": 16.0,
-    "price_cagr_3y": 7.0,
-    "price_cagr_5y": 7.0
+    "price_cagr_3y": 5.0,
+    "price_cagr_5y": 6.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 21.0,
@@ -92,7 +92,6 @@
   ],
   "red_flags": [
     "Though the company is reporting repeated profits, it is not paying out dividend",
-    "Promoter holding has decreased over last 3 years: -4.07%",
     "Working capital days have increased from 42.1 days to 82.3 days"
   ]
 }

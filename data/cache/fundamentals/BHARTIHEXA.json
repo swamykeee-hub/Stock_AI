@@ -7,14 +7,14 @@
   "inflection_score": 5.7,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "75420",
-    "market_cap_num": 75420.0,
-    "current_price": "1508.4",
-    "current_price_num": 1508.4,
-    "stock_pe": "38.3",
-    "pe_num": 38.31,
+    "market_cap_cr": "71890",
+    "market_cap_num": 71890.0,
+    "current_price": "1437.8",
+    "current_price_num": 1437.8,
+    "stock_pe": "36.5",
+    "pe_num": 36.52,
     "book_value": "N/A",
-    "dividend_yield_pct": "120.0",
+    "dividend_yield_pct": "123.0",
     "roce_pct": "29",
     "roce_num": 29.0,
     "roe_pct": "29",
@@ -22,10 +22,10 @@
     "debt_to_equity": "0.82",
     "debt_to_equity_num": 0.82,
     "face_value": "N/A",
-    "pb_ratio": "10.31",
-    "pb_num": 10.31,
-    "peg_ratio": "1.11",
-    "peg_num": 1.11
+    "pb_ratio": "9.83",
+    "pb_num": 9.83,
+    "peg_ratio": "1.06",
+    "peg_num": 1.06
   },
   "ranges": {},
   "inflection": {
@@ -38,14 +38,14 @@
     "is_financial_sector": false,
     "debt_to_equity": 0.82,
     "promoter_pct": 85.0,
-    "inst_total_pct": 11.3,
+    "inst_total_pct": 11.29,
     "inst_4q_delta_pct": 0.0,
     "promoter_pledge_pct": 0.0
   },
   "strengths": [
     "Elite Capital Efficiency (ROCE: 29.0%)",
     "Superior ROE: 29.0%",
-    "Reasonable GARP Multiple (PEG: 1.11x)"
+    "Reasonable GARP Multiple (PEG: 1.06x)"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 0.82x)"

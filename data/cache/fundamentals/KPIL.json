@@ -7,25 +7,25 @@
   "inflection_score": 9.6,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "22031",
-    "current_price": "1290",
-    "stock_pe": "19.4",
+    "market_cap_cr": "21630",
+    "current_price": "1267",
+    "stock_pe": "19",
     "book_value": "499",
-    "dividend_yield_pct": "0.85",
+    "dividend_yield_pct": "0.87",
     "roce_pct": "18.5",
     "roe_pct": "13.8",
     "debt_to_equity": "0.28",
     "face_value": "2",
-    "pb_ratio": "2.59",
-    "market_cap_num": 22031.0,
-    "current_price_num": 1290.0,
-    "pe_num": 19.4,
+    "pb_ratio": "2.54",
+    "market_cap_num": 21630.0,
+    "current_price_num": 1267.0,
+    "pe_num": 19.0,
     "book_value_num": 499.0,
     "roce_num": 18.5,
     "roe_num": 13.8,
-    "pb_num": 2.59,
-    "peg_ratio": "0.56",
-    "peg_num": 0.56
+    "pb_num": 2.54,
+    "peg_ratio": "0.55",
+    "peg_num": 0.55
   },
   "ranges": {
     "sales_cagr_3y": 17.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 38.0,
     "roe_3y": 12.0,
     "roe_5y": 11.0,
-    "price_cagr_3y": 22.0,
+    "price_cagr_3y": 21.0,
     "price_cagr_5y": 28.0
   },
   "inflection": {
@@ -92,6 +92,6 @@
   ],
   "red_flags": [
     "Company has a low return on equity of 11.6% over last 3 years.",
-    "Promoter holding has decreased over last 3 years: -7.48%"
+    "Promoter holding has decreased over last 3 years: -7.01%"
   ]
 }

@@ -7,25 +7,25 @@
   "inflection_score": 5.8,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "24049",
-    "current_price": "1652",
-    "stock_pe": "44.6",
+    "market_cap_cr": "23022",
+    "current_price": "1581",
+    "stock_pe": "42.7",
     "book_value": "260",
-    "dividend_yield_pct": "0.42",
+    "dividend_yield_pct": "0.44",
     "roce_pct": "14.6",
     "roe_pct": "17.5",
     "debt_to_equity": "1.50",
     "face_value": "2",
-    "pb_ratio": "6.35",
-    "market_cap_num": 24049.0,
-    "current_price_num": 1652.0,
-    "pe_num": 44.6,
+    "pb_ratio": "6.08",
+    "market_cap_num": 23022.0,
+    "current_price_num": 1581.0,
+    "pe_num": 42.7,
     "book_value_num": 260.0,
     "roce_num": 14.6,
     "roe_num": 17.5,
-    "pb_num": 6.35,
-    "peg_ratio": "2.03",
-    "peg_num": 2.03
+    "pb_num": 6.08,
+    "peg_ratio": "1.94",
+    "peg_num": 1.94
   },
   "ranges": {
     "sales_cagr_3y": 15.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 11.0,
     "roe_3y": 17.0,
     "roe_5y": 15.0,
-    "price_cagr_3y": 36.0,
-    "price_cagr_5y": 56.0
+    "price_cagr_3y": 34.0,
+    "price_cagr_5y": 54.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 17.0,
@@ -94,6 +94,6 @@
     "Elevated Leverage (D/E: 1.50x)",
     "Operating Margin Compression (-500 bps YoY)",
     "Quarterly Earnings Contraction (-18.2% YoY)",
-    "Stock is trading at 6.36 times its book value"
+    "Stock is trading at 6.09 times its book value"
   ]
 }

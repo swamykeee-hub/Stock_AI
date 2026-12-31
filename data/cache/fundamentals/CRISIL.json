@@ -7,25 +7,25 @@
   "inflection_score": 5.3,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "28277",
-    "current_price": "3867",
-    "stock_pe": "31.6",
+    "market_cap_cr": "27730",
+    "current_price": "3792",
+    "stock_pe": "31",
     "book_value": "447",
-    "dividend_yield_pct": "0.93",
+    "dividend_yield_pct": "0.95",
     "roce_pct": "32.6",
     "roe_pct": "25.8",
     "debt_to_equity": "0.10",
     "face_value": "1",
-    "pb_ratio": "8.65",
-    "market_cap_num": 28277.0,
-    "current_price_num": 3867.0,
-    "pe_num": 31.6,
+    "pb_ratio": "8.48",
+    "market_cap_num": 27730.0,
+    "current_price_num": 3792.0,
+    "pe_num": 31.0,
     "book_value_num": 447.0,
     "roce_num": 32.6,
     "roe_num": 25.8,
-    "pb_num": 8.65,
-    "peg_ratio": "3.51",
-    "peg_num": 3.51
+    "pb_num": 8.48,
+    "peg_ratio": "3.44",
+    "peg_num": 3.44
   },
   "ranges": {
     "sales_cagr_3y": 10.0,
@@ -91,7 +91,7 @@
     "Company has a good return on equity (ROE) track record: 3 Years ROE 27.9%"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 3.51x)",
-    "Stock is trading at 8.64 times its book value"
+    "Expensive Valuation vs Growth (PEG: 3.44x)",
+    "Stock is trading at 8.48 times its book value"
   ]
 }

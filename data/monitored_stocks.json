@@ -31,8 +31,8 @@
     "entry_trigger": 4200.0,
     "target_3m": 4704.0,
     "target_1y": 5544.0,
-    "stop_loss": 3934.97,
-    "risk_reward": "1:1.9",
+    "stop_loss": 3965.42,
+    "risk_reward": "1:2.15",
     "cio_conviction": 9.4,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -43,19 +43,19 @@
       "Fortress Balance Sheet (D/E: 0.01x)"
     ],
     "cmp": 4200.0,
-    "day_change_pct": -6.0
+    "day_change_pct": -0.49
   },
   {
     "symbol": "RUBICON",
     "name": "Rubicon Research Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b92022.64 \u2014 \u20b92156.53)",
+    "monitoring_status": "Auto-Discovered Entry (\u20b92010.8 \u2014 \u20b92156.53)",
     "entry_trigger": 2145.8,
     "target_3m": 2403.3,
     "target_1y": 2832.46,
-    "stop_loss": 1859.51,
-    "risk_reward": "1:0.9",
+    "stop_loss": 1849.14,
+    "risk_reward": "1:0.87",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -66,19 +66,19 @@
       "Cash Generative Profits (CFO/EBITDA: 78%)"
     ],
     "cmp": 2145.8,
-    "day_change_pct": 3.09
+    "day_change_pct": 1.9
   },
   {
     "symbol": "ANTHEM",
     "name": "Anthem Biosciences Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b91031.83 \u2014 \u20b91080.48)",
+    "monitoring_status": "Auto-Discovered Entry (\u20b91027.84 \u2014 \u20b91080.48)",
     "entry_trigger": 1075.1,
     "target_3m": 1204.11,
     "target_1y": 1419.13,
-    "stop_loss": 969.14,
-    "risk_reward": "1:1.22",
+    "stop_loss": 965.48,
+    "risk_reward": "1:1.18",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -89,7 +89,7 @@
       "Fortress Balance Sheet (D/E: 0.01x)"
     ],
     "cmp": 1075.1,
-    "day_change_pct": 0.68
+    "day_change_pct": -0.01
   },
   {
     "symbol": "BSE",
@@ -189,7 +189,7 @@
       "New electricity and base metal index derivative launches"
     ],
     "cmp": 3809.8,
-    "day_change_pct": -1.53,
+    "day_change_pct": 1.08,
     "baseline_conviction": 8.4,
     "conviction_source": "Live Auto-Synced"
   },
@@ -336,7 +336,7 @@
       "Fifth-generation AMCA fighter jet development milestone"
     ],
     "cmp": 5247.5,
-    "day_change_pct": -3.75,
+    "day_change_pct": -3.42,
     "fifty_two_week_high": 5149.9,
     "fifty_two_week_low": 3479.1,
     "dist_from_52w_high": 8.2,

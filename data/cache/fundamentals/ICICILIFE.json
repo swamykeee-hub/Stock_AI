@@ -7,25 +7,25 @@
   "inflection_score": 9.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "64466",
-    "current_price": "444",
-    "stock_pe": "40.1",
+    "market_cap_cr": "63276",
+    "current_price": "436",
+    "stock_pe": "39.4",
     "book_value": "94",
-    "dividend_yield_pct": "0.37",
+    "dividend_yield_pct": "0.38",
     "roce_pct": "10.1",
     "roe_pct": "12.6",
     "debt_to_equity": "0.19",
     "face_value": "10",
-    "pb_ratio": "4.72",
-    "market_cap_num": 64466.0,
-    "current_price_num": 444.0,
-    "pe_num": 40.1,
+    "pb_ratio": "4.64",
+    "market_cap_num": 63276.0,
+    "current_price_num": 436.0,
+    "pe_num": 39.4,
     "book_value_num": 94.0,
     "roce_num": 10.1,
     "roe_num": 12.6,
-    "pb_num": 4.72,
-    "peg_ratio": "1.11",
-    "peg_num": 1.11
+    "pb_num": 4.64,
+    "peg_ratio": "1.09",
+    "peg_num": 1.09
   },
   "ranges": {
     "sales_cagr_3y": 8.0,
@@ -37,7 +37,7 @@
     "roe_3y": 9.0,
     "roe_5y": 9.0,
     "price_cagr_3y": -6.0,
-    "price_cagr_5y": -4.0
+    "price_cagr_5y": -5.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": -80.0,
@@ -93,7 +93,7 @@
   "red_flags": [
     "Weak Operating Cash Conversion (3Y CFO/PAT: -6.06x)",
     "Operating Margin Compression (-2660 bps YoY)",
-    "Stock is trading at 4.72 times its book value",
+    "Stock is trading at 4.64 times its book value",
     "The company has delivered a poor sales growth of -5.30% over past five years."
   ]
 }

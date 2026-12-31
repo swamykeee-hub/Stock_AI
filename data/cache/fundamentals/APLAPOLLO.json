@@ -7,23 +7,23 @@
   "inflection_score": 9.9,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "43845",
-    "current_price": "1579",
-    "stock_pe": "33.5",
+    "market_cap_cr": "43731",
+    "current_price": "1575",
+    "stock_pe": "33.4",
     "book_value": "207",
     "dividend_yield_pct": "0.54",
     "roce_pct": "31.8",
     "roe_pct": "25.4",
     "debt_to_equity": "0.17",
     "face_value": "2",
-    "pb_ratio": "7.63",
-    "market_cap_num": 43845.0,
-    "current_price_num": 1579.0,
-    "pe_num": 33.5,
+    "pb_ratio": "7.61",
+    "market_cap_num": 43731.0,
+    "current_price_num": 1575.0,
+    "pe_num": 33.4,
     "book_value_num": 207.0,
     "roce_num": 31.8,
     "roe_num": 25.4,
-    "pb_num": 7.63,
+    "pb_num": 7.61,
     "peg_ratio": "1.34",
     "peg_num": 1.34
   },
@@ -91,6 +91,6 @@
     "Multi-Year Profit Compounding (3Y CAGR: +23%)"
   ],
   "red_flags": [
-    "Stock is trading at 7.64 times its book value"
+    "Stock is trading at 7.62 times its book value"
   ]
 }

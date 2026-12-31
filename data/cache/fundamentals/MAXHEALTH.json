@@ -7,25 +7,25 @@
   "inflection_score": 6.0,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "107975",
-    "current_price": "1109",
-    "stock_pe": "76",
+    "market_cap_cr": "107313",
+    "current_price": "1102",
+    "stock_pe": "75.6",
     "book_value": "116",
     "dividend_yield_pct": "0.18",
     "roce_pct": "14.7",
     "roe_pct": "14.7",
     "debt_to_equity": "0.33",
     "face_value": "10",
-    "pb_ratio": "9.56",
-    "market_cap_num": 107975.0,
-    "current_price_num": 1109.0,
-    "pe_num": 76.0,
+    "pb_ratio": "9.50",
+    "market_cap_num": 107313.0,
+    "current_price_num": 1102.0,
+    "pe_num": 75.6,
     "book_value_num": 116.0,
     "roce_num": 14.7,
     "roe_num": 14.7,
-    "pb_num": 9.56,
-    "peg_ratio": "7.60",
-    "peg_num": 7.6
+    "pb_num": 9.5,
+    "peg_ratio": "7.56",
+    "peg_num": 7.56
   },
   "ranges": {
     "sales_cagr_3y": 22.0,
@@ -89,8 +89,8 @@
   ],
   "red_flags": [
     "Quarterly Earnings Contraction (-15.7% YoY)",
-    "Expensive Valuation vs Growth (PEG: 7.60x)",
-    "Stock is trading at 9.52 times its book value",
+    "Expensive Valuation vs Growth (PEG: 7.56x)",
+    "Stock is trading at 9.47 times its book value",
     "Company has a low return on equity of 13.7% over last 3 years."
   ]
 }

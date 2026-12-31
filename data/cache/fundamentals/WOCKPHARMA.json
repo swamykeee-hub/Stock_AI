@@ -7,25 +7,25 @@
   "inflection_score": 6.5,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "36354",
-    "current_price": "2237",
-    "stock_pe": "91",
+    "market_cap_cr": "37591",
+    "current_price": "2313",
+    "stock_pe": "94",
     "book_value": "317",
     "dividend_yield_pct": "0",
     "roce_pct": "7.55",
     "roe_pct": "6.11",
     "debt_to_equity": "0.43",
     "face_value": "5",
-    "pb_ratio": "7.06",
-    "market_cap_num": 36354.0,
-    "current_price_num": 2237.0,
-    "pe_num": 91.0,
+    "pb_ratio": "7.30",
+    "market_cap_num": 37591.0,
+    "current_price_num": 2313.0,
+    "pe_num": 94.0,
     "book_value_num": 317.0,
     "roce_num": 7.55,
     "roe_num": 6.11,
-    "pb_num": 7.06,
-    "peg_ratio": "1.40",
-    "peg_num": 1.4
+    "pb_num": 7.3,
+    "peg_ratio": "1.45",
+    "peg_num": 1.45
   },
   "ranges": {
     "sales_cagr_3y": 8.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 629.0,
     "roe_3y": -1.0,
     "roe_5y": -3.0,
-    "price_cagr_3y": 74.0,
+    "price_cagr_3y": 70.0,
     "price_cagr_5y": 43.0
   },
   "inflection": {
@@ -87,12 +87,12 @@
     "Multi-Year Profit Compounding (3Y CAGR: +43%)",
     "Promoter Stake Increased (+0.24%)",
     "Expanding ROCE Efficiency (+4.0% YoY)",
-    "Reasonable GARP Multiple (PEG: 1.40x)"
+    "Reasonable GARP Multiple (PEG: 1.45x)"
   ],
   "red_flags": [
     "Sub-par ROCE (7.5%)",
     "Operating Margin Compression (-500 bps YoY)",
-    "Stock is trading at 7.05 times its book value",
+    "Stock is trading at 7.29 times its book value",
     "The company has delivered a poor sales growth of 4.49% over past five years."
   ]
 }
