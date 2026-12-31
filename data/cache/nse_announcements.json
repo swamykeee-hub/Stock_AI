@@ -1,4 +1,36 @@
 {
+  "RAYMOND": [
+    {
+      "title": "[NSE Filing: Acquisition] Raymond Limited has informed the Exchange about Acquisition",
+      "source": "NSE Exchange Filing (Capex / Expansion / M&A)",
+      "pubDate": "31-Dec-2026 09:04:04",
+      "link": "https://nsearchives.nseindia.in/corporate/RAYMOND_31122026090259_RLSEintimationacqsigned.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 2.5,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Capex / Expansion / M&A",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "DIVISLAB": [
+    {
+      "title": "[NSE Filing: Trading Window] Divi's Laboratories Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading)",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "31-Dec-2026 08:46:29",
+      "link": "https://nsearchives.nseindia.in/corporate/DIVISLAB_31122026084600_Intimation_TradingWindowClosure_Q3.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
   "GMRP&UI": [
     {
       "title": "[NSE Filing: General Updates] Voluntary winding up of a step down wholly owned subsidiary",
@@ -241,20 +273,6 @@
       "is_strict_governance": false,
       "is_critical": false,
       "is_exchange_filing": true
-    },
-    {
-      "title": "[NSE Filing: Trading Window] Sagar Defence Engineering Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tr",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "30-Dec-2026 22:43:48",
-      "link": "https://nsearchives.nseindia.in/corporate/SAGAR_30122026224219_Intimation_of_Closure_of_Trading_Window.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
     }
   ],
   "KITEX": [
@@ -286,22 +304,6 @@
       "catalyst_type": "Governance / Regulatory",
       "is_strict_governance": true,
       "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "CGPOWER": [
-    {
-      "title": "[NSE Filing: ESOP/ESOS/ESPS] CG Power and Industrial Solutions Limited has informed the Exchange regarding Allotment of 100000  Shares.",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "30-Dec-2026 22:52:20",
-      "link": "https://nsearchives.nseindia.in/corporate/CGPOWER_30122026225136_Disclosure_-_ESOP_Allotment-301226_signed.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
       "is_exchange_filing": true
     }
   ]

@@ -7,25 +7,25 @@
   "inflection_score": 9.0,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "47619",
-    "current_price": "2240",
-    "stock_pe": "125",
+    "market_cap_cr": "47406",
+    "current_price": "2230",
+    "stock_pe": "124",
     "book_value": "127",
     "dividend_yield_pct": "0",
     "roce_pct": "19.6",
     "roe_pct": "15.4",
     "debt_to_equity": "0.23",
     "face_value": "1",
-    "pb_ratio": "17.64",
-    "market_cap_num": 47619.0,
-    "current_price_num": 2240.0,
-    "pe_num": 125.0,
+    "pb_ratio": "17.56",
+    "market_cap_num": 47406.0,
+    "current_price_num": 2230.0,
+    "pe_num": 124.0,
     "book_value_num": 127.0,
     "roce_num": 19.6,
     "roe_num": 15.4,
-    "pb_num": 17.64,
-    "peg_ratio": "3.79",
-    "peg_num": 3.79
+    "pb_num": 17.56,
+    "peg_ratio": "3.76",
+    "peg_num": 3.76
   },
   "ranges": {
     "sales_cagr_3y": 22.0,
@@ -91,8 +91,8 @@
     "Expanding ROCE Efficiency (+6.0% YoY)"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 3.79x)",
-    "Stock is trading at 17.7 times its book value",
+    "Expensive Valuation vs Growth (PEG: 3.76x)",
+    "Stock is trading at 17.6 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Company has a low return on equity of 12.7% over last 3 years."
   ]
