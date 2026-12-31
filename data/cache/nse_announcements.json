@@ -1,10 +1,10 @@
 {
-  "VIKRAN": [
+  "SAKUMA": [
     {
-      "title": "[NSE Filing: General Updates] Disclosure of Information under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+      "title": "[NSE Filing: Trading Window] Sakuma Exports Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regu",
       "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "31-Dec-2026 14:10:54",
-      "link": "https://nsearchives.nseindia.in/corporate/VIKRAN123_31122026141043_Intimation_of_Order_-_GST_-_Telangana.pdf",
+      "pubDate": "31-Dec-2026 14:41:49",
+      "link": "https://nsearchives.nseindia.in/corporate/SAKUMA_31122026144102_CL_TW_SAK.pdf",
       "sentiment": "Critical Bearish",
       "weight": -4.0,
       "recency_mult": 1.0,
@@ -15,12 +15,60 @@
       "is_exchange_filing": true
     }
   ],
-  "CROMPTON": [
+  "PALREDTEC": [
     {
-      "title": "[NSE Filing: Action(s) taken or orders passed] Crompton Greaves Consumer Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
+      "title": "[NSE Filing: Trading Window] Palred Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading)",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "31-Dec-2026 14:41:14",
+      "link": "https://nsearchives.nseindia.in/corporate/PALREDTEC_31122026144106_Trading_window_closure.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "PRISMOYO": [
+    {
+      "title": "[NSE Filing: Credit Rating- Revision] Oravel Stays Limited has informed the Exchange about Credit Rating- Revision",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "31-Dec-2026 14:41:12",
+      "link": "https://nsearchives.nseindia.in/corporate/OYO_31122026144006_Fitch_Rating_Upgrade_Intimation.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "MITTAL": [
+    {
+      "title": "[NSE Filing: Trading Window] Mittal Life Style Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) R",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "31-Dec-2026 14:38:41",
+      "link": "https://nsearchives.nseindia.in/corporate/MITTAL_31122026143752_Closure_of_trading_window.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "ULTRACEMCO": [
+    {
+      "title": "[NSE Filing: Action(s) taken or orders passed] UltraTech Cement Limited has informed the Exchange about order passed by Joint Commissioner CGST & Central Excise, Ujjain Commissionerate, M",
       "source": "NSE Exchange Filing (Order Win / Contract)",
-      "pubDate": "31-Dec-2026 14:09:44",
-      "link": "https://nsearchives.nseindia.in/corporate/Crompton123_31122026140927_IntimationforOrderspassed.pdf",
+      "pubDate": "31-Dec-2026 14:38:35",
+      "link": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_31122026143813_GST_order.pdf",
       "sentiment": "Strong Bullish",
       "weight": 3.0,
       "recency_mult": 1.0,
@@ -29,74 +77,30 @@
       "is_strict_governance": false,
       "is_critical": false,
       "is_exchange_filing": true
-    },
+    }
+  ],
+  "MILEGEARS": [
     {
-      "title": "[NSE Filing: Action(s) taken or orders passed] Crompton Greaves Consumer Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
-      "source": "NSE Exchange Filing (Order Win / Contract)",
-      "pubDate": "31-Dec-2026 13:55:27",
-      "link": "https://nsearchives.nseindia.in/corporate/Crompton123_31122026135443_LODR-GST-Order.pdf",
-      "sentiment": "Strong Bullish",
-      "weight": 3.0,
+      "title": "[NSE Filing: Copy of Newspaper Publication] Milestone Gears Limited has informed the Exchange about Copy of newspaper publication of un-audited financial results for the quarter and ha",
+      "source": "NSE Exchange Filing (Results / Corporate Action)",
+      "pubDate": "31-Dec-2026 14:38:08",
+      "link": "https://nsearchives.nseindia.in/corporate/MILESTONE_31122026143750_Intimation_of_newspaper_Clipping.pdf",
+      "sentiment": "Bullish",
+      "weight": 1.2,
       "recency_mult": 1.0,
       "age_days": 0,
-      "catalyst_type": "Order Win / Contract",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    },
-    {
-      "title": "[NSE Filing: Action(s) taken or orders passed] Crompton Greaves Consumer Electricals Limited has informed the Exchange about Action(s) taken or orders passed",
-      "source": "NSE Exchange Filing (Order Win / Contract)",
-      "pubDate": "31-Dec-2026 13:53:16",
-      "link": "https://nsearchives.nseindia.in/corporate/Crompton123_31122026135248_LODR-GST-Order.pdf",
-      "sentiment": "Strong Bullish",
-      "weight": 3.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Order Win / Contract",
+      "catalyst_type": "Results / Corporate Action",
       "is_strict_governance": false,
       "is_critical": false,
       "is_exchange_filing": true
     }
   ],
-  "EIMCOELECO": [
+  "SHARDAMOTR": [
     {
-      "title": "[NSE Filing: Trading Window] Eimco Elecon (India) Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "31-Dec-2026 14:09:37",
-      "link": "https://nsearchives.nseindia.in/corporate/EIMCOELECO_31122026140842_CTW31122026.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "RKFORGE": [
-    {
-      "title": "[NSE Filing: Trading Window] Ramkrishna Forgings Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading)",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "31-Dec-2026 14:09:32",
-      "link": "https://nsearchives.nseindia.in/corporate/RKFORGE_31122026140904_TradindWindClosureIntma31Dec26.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "SUVEN": [
-    {
-      "title": "[NSE Filing: Copy of Newspaper Publication] Suven Life Sciences Limited has informed the Exchange about Copy of Newspaper Publication",
+      "title": "[NSE Filing: Cessation] Sharda Motor Industries Limited has informed the Exchange regarding Cessation of Mr Udayan Banerjee as Non- Executive Independent Director o",
       "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "31-Dec-2026 14:08:32",
-      "link": "https://nsearchives.nseindia.in/corporate/SUVEN_31122026140808_SUVEN_eLetterHead3112.pdf",
+      "pubDate": "31-Dec-2026 14:37:30",
+      "link": "https://nsearchives.nseindia.in/corporate/SHARDACHIRAG_31122026143709_Cessation.pdf",
       "sentiment": "Neutral",
       "weight": 0.0,
       "recency_mult": 1.0,
@@ -107,12 +111,44 @@
       "is_exchange_filing": true
     }
   ],
-  "EMIL": [
+  "WINDMACHIN": [
     {
-      "title": "[NSE Filing: Trading Window] Electronics Mart India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tradi",
+      "title": "[NSE Filing: Change in Management] Windsor Machines Limited has informed the Exchange about change in Management.",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "31-Dec-2026 14:36:50",
+      "link": "https://nsearchives.nseindia.in/corporate/WINDMACHIN_31122026143636_Covering_Letter_for_intimation_related_to_change_in_SMP.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "PETRONET": [
+    {
+      "title": "[NSE Filing: General Updates] Petronet LNG Limited has informed the Exchange about General Updates",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "31-Dec-2026 14:34:22",
+      "link": "https://nsearchives.nseindia.in/corporate/PETRONET_31122026143344_CorpDisclGST31122026sign.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "VINEETLAB": [
+    {
+      "title": "[NSE Filing: Trading Window] Vineet Laboratories Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading)",
       "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "31-Dec-2026 14:07:18",
-      "link": "https://nsearchives.nseindia.in/corporate/EMILTD_31122026135625_Trading_Window_Closure_Q3_2026-27.pdf",
+      "pubDate": "31-Dec-2026 14:34:20",
+      "link": "https://nsearchives.nseindia.in/corporate/VINEETLAB_31122026143411_Trading_window_closure.pdf",
       "sentiment": "Critical Bearish",
       "weight": -4.0,
       "recency_mult": 1.0,
@@ -123,12 +159,12 @@
       "is_exchange_filing": true
     }
   ],
-  "CHEMBOND": [
+  "NH": [
     {
-      "title": "[NSE Filing: Copy of Newspaper Publication] Chembond Material Technologies Limited has informed the Exchange about Copy of Newspaper Publication",
+      "title": "[NSE Filing: Copy of Newspaper Publication] Narayana Hrudayalaya Ltd. has informed the Exchange about Copy of Newspaper Advertisement of Notice of Postal Ballot",
       "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "31-Dec-2026 14:02:36",
-      "link": "https://nsearchives.nseindia.in/corporate/CHEMBOND_31122026140223_NoticeinNewspapersfortransferofsharestoIEPFon31Dec2026_Signed.pdf",
+      "pubDate": "31-Dec-2026 14:32:16",
+      "link": "https://nsearchives.nseindia.in/corporate/Narayana_31122026143137_SE_Newspaper_advertisment_Postal_ballot.pdf",
       "sentiment": "Neutral",
       "weight": 0.0,
       "recency_mult": 1.0,
@@ -139,26 +175,12 @@
       "is_exchange_filing": true
     }
   ],
-  "TECHM": [
+  "SAGARDEEP": [
     {
-      "title": "[NSE Filing: General Updates] Tech Mahindra Limited has informed the Exchange about newspaper advertisements published today i.e., on 31 December, 2026.",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "31-Dec-2026 14:02:29",
-      "link": "https://nsearchives.nseindia.in/corporate/TECHM_31122026140152_SEIntimation.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    },
-    {
-      "title": "[NSE Filing: Trading Window] Tech Mahindra Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regul",
+      "title": "[NSE Filing: Trading Window] Sagardeep Alloys Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Re",
       "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "31-Dec-2026 13:58:18",
-      "link": "https://nsearchives.nseindia.in/corporate/Apekshakhemka_31122026135808_SignedTMLBMPriorIntimationTWCQ3FY27.pdf",
+      "pubDate": "31-Dec-2026 14:31:47",
+      "link": "https://nsearchives.nseindia.in/corporate/SAGARDEEP_31122026143139_Closure_of_Trading_Window.pdf",
       "sentiment": "Critical Bearish",
       "weight": -4.0,
       "recency_mult": 1.0,
@@ -169,12 +191,12 @@
       "is_exchange_filing": true
     }
   ],
-  "THEINVEST": [
+  "ALMONDZ": [
     {
-      "title": "[NSE Filing: Copy of Newspaper Publication] The Investment Trust Of India Limited has informed the Exchange about Copy of Newspaper Publication regarding the special window for the re-",
+      "title": "[NSE Filing: Press Release] Almondz Global Securities Limited has informed the Exchange regarding a press release dated December 31, 2026, titled \"Intimation regarding",
       "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "31-Dec-2026 14:02:01",
-      "link": "https://nsearchives.nseindia.in/corporate/THEINVEST_31122026135948_TITL_-_Covering_special_window_newspaper_publication.pdf",
+      "pubDate": "31-Dec-2026 14:30:08",
+      "link": "https://nsearchives.nseindia.in/corporate/ALMONDZ_31122026142948_Press_Release.pdf",
       "sentiment": "Neutral",
       "weight": 0.0,
       "recency_mult": 1.0,
@@ -185,58 +207,12 @@
       "is_exchange_filing": true
     }
   ],
-  "MATANGI": [
+  "SOUTHBANK": [
     {
-      "title": "[NSE Filing: Analysts/Institutional Investor Meet/Con. Call Updates] Matangi Rubber Limited has informed the Exchange about Transcript",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "31-Dec-2026 14:01:36",
-      "link": "https://nsearchives.nseindia.in/corporate/MATANGI_31122026140105_Transcript_.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "SHUKRAMED": [
-    {
-      "title": "[NSE Filing: Shareholders meeting] Shukra Medtech Limited has informed the Exchange regarding Proceedings of Extraordinary General Meeting held on December 31, 2026",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "31-Dec-2026 14:00:55",
-      "link": "https://nsearchives.nseindia.in/corporate/SHUKRA_31122026140023_EGM_Proceedings.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "DBSTOCKBRO": [
-    {
-      "title": "[NSE Filing: Disclosure under SEBI Takeover Regulations] Shiv Narayan Daga has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acqu",
+      "title": "[NSE Filing: Commencement of commercial production/operations] The South Indian Bank Limited has informed the Exchange about Opening of New Branch - Intimation under Regulation 30 of SEBI (Listing Obliga",
       "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "31-Dec-2026 14:00:45",
-      "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_31122026135616_DBSTOCKBRO10.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    },
-    {
-      "title": "[NSE Filing: Disclosure under SEBI Takeover Regulations] Sheetal Periwal has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquis",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "31-Dec-2026 13:59:15",
-      "link": "https://nsearchives.nseindia.in/corporate/team_bbodade_31122026135221_DBSTOCKBRO.pdf",
+      "pubDate": "31-Dec-2026 14:26:10",
+      "link": "https://nsearchives.nseindia.in/corporate/SOUTHBANK_31122026142555_SD_STT_BRANCHOPENING_31DEC2026.pdf",
       "sentiment": "Critical Bearish",
       "weight": -4.0,
       "recency_mult": 1.0,
@@ -247,44 +223,12 @@
       "is_exchange_filing": true
     }
   ],
-  "SEAMECLTD": [
+  "DATAMATICS": [
     {
-      "title": "[NSE Filing: Updates] Seamec Limited has informed the Exchange regarding 'Intimation of Deployment Status of Vessel \"SEAMEC SWORDFISH\"- offhire'.",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "31-Dec-2026 13:58:30",
-      "link": "https://nsearchives.nseindia.in/corporate/SEAMECLTD_31122026135747_BSENSESwordfishOffhire31122026.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "CANTABIL": [
-    {
-      "title": "[NSE Filing: Monthly Business Updates] Cantabil Retail India Limited has informed the Exchange regarding Monthly Business Updates for the month of December 2026",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "31-Dec-2026 13:54:25",
-      "link": "https://nsearchives.nseindia.in/corporate/CANTABIL_31122026135317_BusinessExpansionDec2026.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "JYOTIRES": [
-    {
-      "title": "[NSE Filing: Trading Window] Jyoti Resins & Adhesives Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tra",
+      "title": "[NSE Filing: Trading Window] Datamatics Global Services Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider T",
       "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "31-Dec-2026 13:51:38",
-      "link": "https://nsearchives.nseindia.in/corporate/EURO7000_31122026135126_Closure_of_Trading_Window_jyoti.pdf",
+      "pubDate": "31-Dec-2026 14:26:05",
+      "link": "https://nsearchives.nseindia.in/corporate/DGSL_31122026142531_TradingWindowClosureIntimation31122026Uploaded.pdf",
       "sentiment": "Critical Bearish",
       "weight": -4.0,
       "recency_mult": 1.0,
@@ -295,12 +239,44 @@
       "is_exchange_filing": true
     }
   ],
-  "YESBANK": [
+  "NIBE": [
     {
-      "title": "[NSE Filing: Updates] Yes Bank Limited has informed the Exchange regarding 'Intimation under Regulation 30 of the SEBI (Listing Obligations and Disclosure Require",
+      "title": "[NSE Filing: Allotment of Securities] NIBE Limited has informed the Exchange regarding allotment of 243770 securities pursuant to Preferential Issue at its meeting held on Decemb",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "31-Dec-2026 14:21:25",
+      "link": "https://nsearchives.nseindia.in/corporate/9028072464_31122026142114_upload.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "SANDESH": [
+    {
+      "title": "[NSE Filing: Copy of Newspaper Publication] The Sandesh Limited has informed the Exchange about Copy of Newspaper Publication of notice with respect to transfer of Equity Shares to Inv",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "31-Dec-2026 14:18:45",
+      "link": "https://nsearchives.nseindia.in/corporate/SANDESH_1_31122026141833_Letter_to_SE_31122026Signed.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "EVERESTIND": [
+    {
+      "title": "[NSE Filing: Copy of Newspaper Publication] Pursuant to SEBI circular no. HO/38/13/11(2)2026-MIRSD-POD/ I/3750/2026 datedJanuary 30, 2026, please find enclosed the copies of the advert",
       "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "31-Dec-2026 13:51:28",
-      "link": "https://nsearchives.nseindia.in/corporate/YESBANK_31122026135111_YBL_SE_Intimation_GST_-_Intimation_for_Penalty__UP-30_Dec_2026_signed.pdf",
+      "pubDate": "31-Dec-2026 14:17:21",
+      "link": "https://nsearchives.nseindia.in/corporate/EVERESTINDUSTRIES_31122026141648_IntimationofSpecialWindowNewspaper.pdf",
       "sentiment": "Critical Bearish",
       "weight": -4.0,
       "recency_mult": 1.0,
@@ -308,6 +284,38 @@
       "catalyst_type": "Governance / Regulatory",
       "is_strict_governance": true,
       "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "KCP": [
+    {
+      "title": "[NSE Filing: Agreements] KCP Limited has informed the Exchange about Agreement between Promoter Group and Promoter (SPA) .",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "31-Dec-2026 14:17:08",
+      "link": "https://nsearchives.nseindia.in/corporate/radhika_31122026141251_SE_VRKDisc311226.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "ENGINERSIN": [
+    {
+      "title": "[NSE Filing: Change in Management] Engineers India Limited has informed the Exchange about change in Senior Management",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "31-Dec-2026 14:15:19",
+      "link": "https://nsearchives.nseindia.in/corporate/ENGINERSIN_31122026141440_changeinsm31122026.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
       "is_exchange_filing": true
     }
   ]
