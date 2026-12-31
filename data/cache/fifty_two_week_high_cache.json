@@ -1,54 +1,7 @@
 {
-  "timestamp": "2026-12-31 08:52:18",
+  "timestamp": "2026-12-31 09:03:52",
   "total_found": 41,
   "stocks": [
-    {
-      "symbol": "SUNPHARMA",
-      "name": "Sun Pharmaceutical Industries Ltd.",
-      "sector": "Healthcare",
-      "cmp": 2206.2,
-      "h52": 2206.2,
-      "l52": 1583.7,
-      "dist_52w": 0.0,
-      "day_change": 38.7,
-      "day_change_pct": 1.78,
-      "base_screener_cmp": 2206.0,
-      "base_mcap_cr": 529341.0,
-      "base_pe": 43.0,
-      "base_peg": 3.31,
-      "rsi": 75.65,
-      "ema20": 2066.39,
-      "ema50": 1967.93,
-      "ema200": 1866.8,
-      "vol_surge": 1.53,
-      "up_down_vol_ratio": 2.72,
-      "ret_1m": 16.4,
-      "ret_3m": 22.5,
-      "ret_6m": 16.8,
-      "ret_1y": 28.3,
-      "pe": 43.0,
-      "peg": 3.31,
-      "roce": 20.5,
-      "roe": 16.0,
-      "mcap_cr": 529389.0,
-      "debt_to_equity": 0.04,
-      "opm_expansion_bps": -200.0,
-      "qtr_pat_yoy_pct": -36.2,
-      "fii_dii_delta_pct": -0.04,
-      "fund_score": 6.4,
-      "inflection_score": 4.1,
-      "latest_catalyst": "",
-      "filings_count": 0,
-      "quality": "\ud83d\udd25 Fresh 52W / All-Time High Breakout",
-      "quality_badge": "#059669",
-      "conviction": "High (Stage-2 Mark-up Expansion)",
-      "suggested_entry": "\u20b92,140.01 \u2014 \u20b92,217.23",
-      "target_1": 2426.82,
-      "target_2": 2735.69,
-      "stop_loss": 1967.93,
-      "risk_reward": "1 : 0.9",
-      "buy_strategy": "<b>SUNPHARMA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.0% of its 52-week peak (\u20b92,206.20)</b> with a 1-year return of <b>+28.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b92,066.39) and 50-Day EMA (\u20b91,967.93) supported by an RSI of <b>75.65</b> and volume surge factor of <b>1.53x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b92,140.01 \u2014 \u20b92,217.23</b> pocket. Ride the Stage-2 markup targeting <b>\u20b92,426.82</b> (Target 1) and <b>\u20b92,735.69</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,967.93</b>."
-    },
     {
       "symbol": "BIOCON",
       "name": "Biocon Ltd.",
@@ -94,54 +47,8 @@
       "target_2": 556.02,
       "stop_loss": 394.0,
       "risk_reward": "1 : 0.8",
-      "buy_strategy": "<b>BIOCON</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.0% of its 52-week peak (\u20b9448.40)</b> with a 1-year return of <b>+14.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9414.48) and 50-Day EMA (\u20b9394.00) supported by an RSI of <b>76.25</b> and volume surge factor of <b>1.7x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9434.95 \u2014 \u20b9450.64</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9493.24</b> (Target 1) and <b>\u20b9556.02</b> (Target 2), maintaining a protective stop loss at <b>\u20b9394.00</b>."
-    },
-    {
-      "symbol": "GLENMARK",
-      "name": "Glenmark Pharmaceuticals Ltd.",
-      "sector": "Healthcare",
-      "cmp": 3412.5,
-      "h52": 3412.5,
-      "l52": 1842.0,
-      "dist_52w": 0.0,
-      "day_change": 99.6,
-      "day_change_pct": 3.01,
-      "base_screener_cmp": 3412.0,
-      "base_mcap_cr": 96309.0,
-      "base_pe": 47.5,
-      "base_peg": 0.78,
-      "rsi": 75.49,
-      "ema20": 3144.48,
-      "ema50": 2874.13,
-      "ema200": 2465.11,
-      "vol_surge": 1.86,
-      "up_down_vol_ratio": 2.16,
-      "ret_1m": 17.2,
-      "ret_3m": 46.4,
-      "ret_6m": 53.5,
-      "ret_1y": 68.1,
-      "pe": 47.5,
-      "peg": 0.78,
-      "roce": 39.8,
-      "roe": 23.6,
-      "mcap_cr": 96323.0,
-      "debt_to_equity": 0.13,
-      "opm_expansion_bps": -1900.0,
-      "qtr_pat_yoy_pct": -56.7,
-      "fii_dii_delta_pct": -0.2,
-      "fund_score": 7.4,
-      "inflection_score": 3.6,
-      "latest_catalyst": "",
-      "filings_count": 0,
-      "quality": "\ud83d\udd25 Fresh 52W / All-Time High Breakout",
-      "quality_badge": "#059669",
-      "conviction": "High (Stage-2 Mark-up Expansion)",
-      "suggested_entry": "\u20b93,310.12 \u2014 \u20b93,429.56",
-      "target_1": 3753.75,
-      "target_2": 4231.5,
-      "stop_loss": 2874.13,
-      "risk_reward": "1 : 0.6",
-      "buy_strategy": "<b>GLENMARK</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.0% of its 52-week peak (\u20b93,412.50)</b> with a 1-year return of <b>+68.1%</b>. Price action is trending decisively above the 20-Day EMA (\u20b93,144.48) and 50-Day EMA (\u20b92,874.13) supported by an RSI of <b>75.49</b> and volume surge factor of <b>1.86x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b93,310.12 \u2014 \u20b93,429.56</b> pocket. Ride the Stage-2 markup targeting <b>\u20b93,753.75</b> (Target 1) and <b>\u20b94,231.50</b> (Target 2), maintaining a protective stop loss at <b>\u20b92,874.13</b>."
+      "buy_strategy": "<b>BIOCON</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.0% of its 52-week peak (\u20b9448.40)</b> with a 1-year return of <b>+14.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9414.48) and 50-Day EMA (\u20b9394.00) supported by an RSI of <b>76.25</b> and volume surge factor of <b>1.7x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9434.95 \u2014 \u20b9450.64</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9493.24</b> (Target 1) and <b>\u20b9556.02</b> (Target 2), maintaining a protective stop loss at <b>\u20b9394.00</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "GROWW",
@@ -188,7 +95,56 @@
       "target_2": 314.81,
       "stop_loss": 224.87,
       "risk_reward": "1 : 0.9",
-      "buy_strategy": "<b>GROWW</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.0% of its 52-week peak (\u20b9253.88)</b> with a 1-year return of <b>+58.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9237.40) and 50-Day EMA (\u20b9224.87) supported by an RSI of <b>69.26</b> and volume surge factor of <b>1.46x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9246.26 \u2014 \u20b9255.15</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9279.27</b> (Target 1) and <b>\u20b9314.81</b> (Target 2), maintaining a protective stop loss at <b>\u20b9224.87</b>."
+      "buy_strategy": "<b>GROWW</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.0% of its 52-week peak (\u20b9253.88)</b> with a 1-year return of <b>+58.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9237.40) and 50-Day EMA (\u20b9224.87) supported by an RSI of <b>69.26</b> and volume surge factor of <b>1.46x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9246.26 \u2014 \u20b9255.15</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9279.27</b> (Target 1) and <b>\u20b9314.81</b> (Target 2), maintaining a protective stop loss at <b>\u20b9224.87</b>.",
+      "cap_tier": "Large Cap"
+    },
+    {
+      "symbol": "GLENMARK",
+      "name": "Glenmark Pharmaceuticals Ltd.",
+      "sector": "Healthcare",
+      "cmp": 3412.5,
+      "h52": 3412.5,
+      "l52": 1842.0,
+      "dist_52w": 0.0,
+      "day_change": 99.6,
+      "day_change_pct": 3.01,
+      "base_screener_cmp": 3412.0,
+      "base_mcap_cr": 96309.0,
+      "base_pe": 47.5,
+      "base_peg": 0.78,
+      "rsi": 75.49,
+      "ema20": 3144.48,
+      "ema50": 2874.13,
+      "ema200": 2465.11,
+      "vol_surge": 1.86,
+      "up_down_vol_ratio": 2.16,
+      "ret_1m": 17.2,
+      "ret_3m": 46.4,
+      "ret_6m": 53.5,
+      "ret_1y": 68.1,
+      "pe": 47.5,
+      "peg": 0.78,
+      "roce": 39.8,
+      "roe": 23.6,
+      "mcap_cr": 96323.0,
+      "debt_to_equity": 0.13,
+      "opm_expansion_bps": -1900.0,
+      "qtr_pat_yoy_pct": -56.7,
+      "fii_dii_delta_pct": -0.2,
+      "fund_score": 7.4,
+      "inflection_score": 3.6,
+      "latest_catalyst": "",
+      "filings_count": 0,
+      "quality": "\ud83d\udd25 Fresh 52W / All-Time High Breakout",
+      "quality_badge": "#059669",
+      "conviction": "High (Stage-2 Mark-up Expansion)",
+      "suggested_entry": "\u20b93,310.12 \u2014 \u20b93,429.56",
+      "target_1": 3753.75,
+      "target_2": 4231.5,
+      "stop_loss": 2874.13,
+      "risk_reward": "1 : 0.6",
+      "buy_strategy": "<b>GLENMARK</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.0% of its 52-week peak (\u20b93,412.50)</b> with a 1-year return of <b>+68.1%</b>. Price action is trending decisively above the 20-Day EMA (\u20b93,144.48) and 50-Day EMA (\u20b92,874.13) supported by an RSI of <b>75.49</b> and volume surge factor of <b>1.86x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b93,310.12 \u2014 \u20b93,429.56</b> pocket. Ride the Stage-2 markup targeting <b>\u20b93,753.75</b> (Target 1) and <b>\u20b94,231.50</b> (Target 2), maintaining a protective stop loss at <b>\u20b92,874.13</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "SONACOMS",
@@ -235,7 +191,56 @@
       "target_2": 1282.16,
       "stop_loss": 927.71,
       "risk_reward": "1 : 1.0",
-      "buy_strategy": "<b>SONACOMS</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.0% of its 52-week peak (\u20b91,034.00)</b> with a 1-year return of <b>+116.0%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9977.50) and 50-Day EMA (\u20b9927.71) supported by an RSI of <b>68.87</b> and volume surge factor of <b>2.85x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,002.98 \u2014 \u20b91,039.17</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,137.40</b> (Target 1) and <b>\u20b91,282.16</b> (Target 2), maintaining a protective stop loss at <b>\u20b9927.71</b>."
+      "buy_strategy": "<b>SONACOMS</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.0% of its 52-week peak (\u20b91,034.00)</b> with a 1-year return of <b>+116.0%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9977.50) and 50-Day EMA (\u20b9927.71) supported by an RSI of <b>68.87</b> and volume surge factor of <b>2.85x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,002.98 \u2014 \u20b91,039.17</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,137.40</b> (Target 1) and <b>\u20b91,282.16</b> (Target 2), maintaining a protective stop loss at <b>\u20b9927.71</b>.",
+      "cap_tier": "Large Cap"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharmaceutical Industries Ltd.",
+      "sector": "Healthcare",
+      "cmp": 2206.2,
+      "h52": 2206.2,
+      "l52": 1583.7,
+      "dist_52w": 0.0,
+      "day_change": 38.7,
+      "day_change_pct": 1.78,
+      "base_screener_cmp": 2206.0,
+      "base_mcap_cr": 529341.0,
+      "base_pe": 43.0,
+      "base_peg": 3.31,
+      "rsi": 75.65,
+      "ema20": 2066.39,
+      "ema50": 1967.93,
+      "ema200": 1866.8,
+      "vol_surge": 1.53,
+      "up_down_vol_ratio": 2.72,
+      "ret_1m": 16.4,
+      "ret_3m": 22.5,
+      "ret_6m": 16.8,
+      "ret_1y": 28.3,
+      "pe": 43.0,
+      "peg": 3.31,
+      "roce": 20.5,
+      "roe": 16.0,
+      "mcap_cr": 529389.0,
+      "debt_to_equity": 0.04,
+      "opm_expansion_bps": -200.0,
+      "qtr_pat_yoy_pct": -36.2,
+      "fii_dii_delta_pct": -0.04,
+      "fund_score": 6.4,
+      "inflection_score": 4.1,
+      "latest_catalyst": "",
+      "filings_count": 0,
+      "quality": "\ud83d\udd25 Fresh 52W / All-Time High Breakout",
+      "quality_badge": "#059669",
+      "conviction": "High (Stage-2 Mark-up Expansion)",
+      "suggested_entry": "\u20b92,140.01 \u2014 \u20b92,217.23",
+      "target_1": 2426.82,
+      "target_2": 2735.69,
+      "stop_loss": 1967.93,
+      "risk_reward": "1 : 0.9",
+      "buy_strategy": "<b>SUNPHARMA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.0% of its 52-week peak (\u20b92,206.20)</b> with a 1-year return of <b>+28.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b92,066.39) and 50-Day EMA (\u20b91,967.93) supported by an RSI of <b>75.65</b> and volume surge factor of <b>1.53x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b92,140.01 \u2014 \u20b92,217.23</b> pocket. Ride the Stage-2 markup targeting <b>\u20b92,426.82</b> (Target 1) and <b>\u20b92,735.69</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,967.93</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "DIVISLAB",
@@ -282,7 +287,8 @@
       "target_2": 16479.6,
       "stop_loss": 11688.49,
       "risk_reward": "1 : 0.8",
-      "buy_strategy": "<b>DIVISLAB</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.06% of its 52-week peak (\u20b913,298.00)</b> with a 1-year return of <b>+108.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b912,658.79) and 50-Day EMA (\u20b911,688.49) supported by an RSI of <b>74.06</b> and volume surge factor of <b>3.67x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b912,891.30 \u2014 \u20b913,356.45</b> pocket. Ride the Stage-2 markup targeting <b>\u20b914,619.00</b> (Target 1) and <b>\u20b916,479.60</b> (Target 2), maintaining a protective stop loss at <b>\u20b911,688.49</b>."
+      "buy_strategy": "<b>DIVISLAB</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.06% of its 52-week peak (\u20b913,298.00)</b> with a 1-year return of <b>+108.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b912,658.79) and 50-Day EMA (\u20b911,688.49) supported by an RSI of <b>74.06</b> and volume surge factor of <b>3.67x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b912,891.30 \u2014 \u20b913,356.45</b> pocket. Ride the Stage-2 markup targeting <b>\u20b914,619.00</b> (Target 1) and <b>\u20b916,479.60</b> (Target 2), maintaining a protective stop loss at <b>\u20b911,688.49</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "ETERNAL",
@@ -329,7 +335,8 @@
       "target_2": 512.74,
       "stop_loss": 376.61,
       "risk_reward": "1 : 1.1",
-      "buy_strategy": "<b>ETERNAL</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.48% of its 52-week peak (\u20b9415.50)</b> with a 1-year return of <b>+49.2%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9399.36) and 50-Day EMA (\u20b9376.61) supported by an RSI of <b>66.07</b> and volume surge factor of <b>1.34x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9401.09 \u2014 \u20b9415.57</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9454.85</b> (Target 1) and <b>\u20b9512.74</b> (Target 2), maintaining a protective stop loss at <b>\u20b9376.61</b>."
+      "buy_strategy": "<b>ETERNAL</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.48% of its 52-week peak (\u20b9415.50)</b> with a 1-year return of <b>+49.2%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9399.36) and 50-Day EMA (\u20b9376.61) supported by an RSI of <b>66.07</b> and volume surge factor of <b>1.34x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9401.09 \u2014 \u20b9415.57</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9454.85</b> (Target 1) and <b>\u20b9512.74</b> (Target 2), maintaining a protective stop loss at <b>\u20b9376.61</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "NYKAA",
@@ -376,7 +383,8 @@
       "target_2": 475.91,
       "stop_loss": 351.44,
       "risk_reward": "1 : 1.2",
-      "buy_strategy": "<b>NYKAA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.83% of its 52-week peak (\u20b9387.00)</b> with a 1-year return of <b>+45.6%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9373.87) and 50-Day EMA (\u20b9362.37) supported by an RSI of <b>60.22</b> and volume surge factor of <b>3.95x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9373.87 \u2014 \u20b9385.72</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9422.18</b> (Target 1) and <b>\u20b9475.91</b> (Target 2), maintaining a protective stop loss at <b>\u20b9351.44</b>."
+      "buy_strategy": "<b>NYKAA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.83% of its 52-week peak (\u20b9387.00)</b> with a 1-year return of <b>+45.6%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9373.87) and 50-Day EMA (\u20b9362.37) supported by an RSI of <b>60.22</b> and volume surge factor of <b>3.95x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9373.87 \u2014 \u20b9385.72</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9422.18</b> (Target 1) and <b>\u20b9475.91</b> (Target 2), maintaining a protective stop loss at <b>\u20b9351.44</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "DHOOTTRANS",
@@ -423,7 +431,8 @@
       "target_2": 2403.74,
       "stop_loss": 1684.65,
       "risk_reward": "1 : 0.8",
-      "buy_strategy": "<b>DHOOTTRANS</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.87% of its 52-week peak (\u20b91,955.50)</b> with a 1-year return of <b>+75.0%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,800.36) and 50-Day EMA (\u20b91,684.65) supported by an RSI of <b>65.29</b> and volume surge factor of <b>0.29x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,880.35 \u2014 \u20b91,948.19</b> pocket. Ride the Stage-2 markup targeting <b>\u20b92,132.35</b> (Target 1) and <b>\u20b92,403.74</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,684.65</b>."
+      "buy_strategy": "<b>DHOOTTRANS</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.87% of its 52-week peak (\u20b91,955.50)</b> with a 1-year return of <b>+75.0%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,800.36) and 50-Day EMA (\u20b91,684.65) supported by an RSI of <b>65.29</b> and volume surge factor of <b>0.29x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,880.35 \u2014 \u20b91,948.19</b> pocket. Ride the Stage-2 markup targeting <b>\u20b92,132.35</b> (Target 1) and <b>\u20b92,403.74</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,684.65</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "AEGISLOG",
@@ -470,7 +479,8 @@
       "target_2": 2007.06,
       "stop_loss": 1368.75,
       "risk_reward": "1 : 0.6",
-      "buy_strategy": "<b>AEGISLOG</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.88% of its 52-week peak (\u20b91,633.00)</b> with a 1-year return of <b>+130.0%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,452.93) and 50-Day EMA (\u20b91,368.75) supported by an RSI of <b>74.12</b> and volume surge factor of <b>1.89x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,570.04 \u2014 \u20b91,626.69</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,780.46</b> (Target 1) and <b>\u20b92,007.06</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,368.75</b>."
+      "buy_strategy": "<b>AEGISLOG</b> is exhibiting stellar institutional sponsorship, currently trading within <b>0.88% of its 52-week peak (\u20b91,633.00)</b> with a 1-year return of <b>+130.0%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,452.93) and 50-Day EMA (\u20b91,368.75) supported by an RSI of <b>74.12</b> and volume surge factor of <b>1.89x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,570.04 \u2014 \u20b91,626.69</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,780.46</b> (Target 1) and <b>\u20b92,007.06</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,368.75</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "SEDEMAC",
@@ -564,7 +574,8 @@
       "target_2": 1171.99,
       "stop_loss": 861.79,
       "risk_reward": "1 : 1.1",
-      "buy_strategy": "<b>CHALET</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.03% of its 52-week peak (\u20b9955.00)</b> with a 1-year return of <b>+9.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9906.36) and 50-Day EMA (\u20b9876.65) supported by an RSI of <b>70.83</b> and volume surge factor of <b>0.58x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9916.80 \u2014 \u20b9949.88</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,040.95</b> (Target 1) and <b>\u20b91,171.99</b> (Target 2), maintaining a protective stop loss at <b>\u20b9861.79</b>."
+      "buy_strategy": "<b>CHALET</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.03% of its 52-week peak (\u20b9955.00)</b> with a 1-year return of <b>+9.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9906.36) and 50-Day EMA (\u20b9876.65) supported by an RSI of <b>70.83</b> and volume surge factor of <b>0.58x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9916.80 \u2014 \u20b9949.88</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,040.95</b> (Target 1) and <b>\u20b91,171.99</b> (Target 2), maintaining a protective stop loss at <b>\u20b9861.79</b>.",
+      "cap_tier": "Mid Cap"
     },
     {
       "symbol": "CRAFTSMAN",
@@ -611,7 +622,8 @@
       "target_2": 17599.32,
       "stop_loss": 12115.35,
       "risk_reward": "1 : 0.7",
-      "buy_strategy": "<b>CRAFTSMAN</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.42% of its 52-week peak (\u20b914,397.00)</b> with a 1-year return of <b>+98.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b912,907.78) and 50-Day EMA (\u20b912,115.35) supported by an RSI of <b>68.46</b> and volume surge factor of <b>0.54x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b913,767.21 \u2014 \u20b914,263.96</b> pocket. Ride the Stage-2 markup targeting <b>\u20b915,692.73</b> (Target 1) and <b>\u20b917,599.32</b> (Target 2), maintaining a protective stop loss at <b>\u20b912,115.35</b>."
+      "buy_strategy": "<b>CRAFTSMAN</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.42% of its 52-week peak (\u20b914,397.00)</b> with a 1-year return of <b>+98.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b912,907.78) and 50-Day EMA (\u20b912,115.35) supported by an RSI of <b>68.46</b> and volume surge factor of <b>0.54x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b913,767.21 \u2014 \u20b914,263.96</b> pocket. Ride the Stage-2 markup targeting <b>\u20b915,692.73</b> (Target 1) and <b>\u20b917,599.32</b> (Target 2), maintaining a protective stop loss at <b>\u20b912,115.35</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "MEESHO",
@@ -658,54 +670,8 @@
       "target_2": 340.19,
       "stop_loss": 250.15,
       "risk_reward": "1 : 1.2",
-      "buy_strategy": "<b>MEESHO</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.47% of its 52-week peak (\u20b9278.45)</b> with a 1-year return of <b>+47.4%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9265.05) and 50-Day EMA (\u20b9252.90) supported by an RSI of <b>63.0</b> and volume surge factor of <b>1.01x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9266.12 \u2014 \u20b9275.72</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9303.51</b> (Target 1) and <b>\u20b9340.19</b> (Target 2), maintaining a protective stop loss at <b>\u20b9250.15</b>."
-    },
-    {
-      "symbol": "ENDURANCE",
-      "name": "Endurance Technologies Ltd.",
-      "sector": "Automobile and Auto Components",
-      "cmp": 3089.5,
-      "h52": 3136.7,
-      "l52": 2142.8,
-      "dist_52w": 1.5,
-      "day_change": 18.9,
-      "day_change_pct": 0.62,
-      "base_screener_cmp": 3090.0,
-      "base_mcap_cr": 43458.0,
-      "base_pe": 43.2,
-      "base_peg": 2.09,
-      "rsi": 69.31,
-      "ema20": 2827.33,
-      "ema50": 2698.88,
-      "ema200": 2627.69,
-      "vol_surge": 1.16,
-      "up_down_vol_ratio": 5.0,
-      "ret_1m": 18.5,
-      "ret_3m": 16.3,
-      "ret_6m": 15.8,
-      "ret_1y": 20.5,
-      "pe": 43.2,
-      "peg": 2.09,
-      "roce": 17.8,
-      "roe": 15.0,
-      "mcap_cr": 43451.0,
-      "debt_to_equity": 0.19,
-      "opm_expansion_bps": -100.0,
-      "qtr_pat_yoy_pct": 20.7,
-      "fii_dii_delta_pct": -0.34,
-      "fund_score": 8.7,
-      "inflection_score": 9.7,
-      "latest_catalyst": "",
-      "filings_count": 0,
-      "quality": "\u26a0\ufe0f Extended Momentum - Watch For Retest",
-      "quality_badge": "#d97706",
-      "conviction": "Moderate (Wait for 20-EMA Cushion)",
-      "suggested_entry": "\u20b92,996.82 \u2014 \u20b93,104.95",
-      "target_1": 3419.0,
-      "target_2": 3830.98,
-      "stop_loss": 2698.88,
-      "risk_reward": "1 : 0.8",
-      "buy_strategy": "<b>ENDURANCE</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.5% of its 52-week peak (\u20b93,136.70)</b> with a 1-year return of <b>+20.5%</b>. Price action is trending decisively above the 20-Day EMA (\u20b92,827.33) and 50-Day EMA (\u20b92,698.88) supported by an RSI of <b>69.31</b> and volume surge factor of <b>1.16x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b92,996.82 \u2014 \u20b93,104.95</b> pocket. Ride the Stage-2 markup targeting <b>\u20b93,419.00</b> (Target 1) and <b>\u20b93,830.98</b> (Target 2), maintaining a protective stop loss at <b>\u20b92,698.88</b>."
+      "buy_strategy": "<b>MEESHO</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.47% of its 52-week peak (\u20b9278.45)</b> with a 1-year return of <b>+47.4%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9265.05) and 50-Day EMA (\u20b9252.90) supported by an RSI of <b>63.0</b> and volume surge factor of <b>1.01x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9266.12 \u2014 \u20b9275.72</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9303.51</b> (Target 1) and <b>\u20b9340.19</b> (Target 2), maintaining a protective stop loss at <b>\u20b9250.15</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "JYOTICNC",
@@ -752,7 +718,56 @@
       "target_2": 1493.58,
       "stop_loss": 1098.27,
       "risk_reward": "1 : 1.2",
-      "buy_strategy": "<b>JYOTICNC</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.5% of its 52-week peak (\u20b91,222.90)</b> with a 1-year return of <b>+22.1%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,157.59) and 50-Day EMA (\u20b91,099.36) supported by an RSI of <b>62.51</b> and volume surge factor of <b>2.84x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,168.37 \u2014 \u20b91,210.52</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,332.96</b> (Target 1) and <b>\u20b91,493.58</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,098.27</b>."
+      "buy_strategy": "<b>JYOTICNC</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.5% of its 52-week peak (\u20b91,222.90)</b> with a 1-year return of <b>+22.1%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,157.59) and 50-Day EMA (\u20b91,099.36) supported by an RSI of <b>62.51</b> and volume surge factor of <b>2.84x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,168.37 \u2014 \u20b91,210.52</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,332.96</b> (Target 1) and <b>\u20b91,493.58</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,098.27</b>.",
+      "cap_tier": "Mid Cap"
+    },
+    {
+      "symbol": "ENDURANCE",
+      "name": "Endurance Technologies Ltd.",
+      "sector": "Automobile and Auto Components",
+      "cmp": 3089.5,
+      "h52": 3136.7,
+      "l52": 2142.8,
+      "dist_52w": 1.5,
+      "day_change": 18.9,
+      "day_change_pct": 0.62,
+      "base_screener_cmp": 3090.0,
+      "base_mcap_cr": 43458.0,
+      "base_pe": 43.2,
+      "base_peg": 2.09,
+      "rsi": 69.31,
+      "ema20": 2827.33,
+      "ema50": 2698.88,
+      "ema200": 2627.69,
+      "vol_surge": 1.16,
+      "up_down_vol_ratio": 5.0,
+      "ret_1m": 18.5,
+      "ret_3m": 16.3,
+      "ret_6m": 15.8,
+      "ret_1y": 20.5,
+      "pe": 43.2,
+      "peg": 2.09,
+      "roce": 17.8,
+      "roe": 15.0,
+      "mcap_cr": 43451.0,
+      "debt_to_equity": 0.19,
+      "opm_expansion_bps": -100.0,
+      "qtr_pat_yoy_pct": 20.7,
+      "fii_dii_delta_pct": -0.34,
+      "fund_score": 8.7,
+      "inflection_score": 9.7,
+      "latest_catalyst": "",
+      "filings_count": 0,
+      "quality": "\u26a0\ufe0f Extended Momentum - Watch For Retest",
+      "quality_badge": "#d97706",
+      "conviction": "Moderate (Wait for 20-EMA Cushion)",
+      "suggested_entry": "\u20b92,996.82 \u2014 \u20b93,104.95",
+      "target_1": 3419.0,
+      "target_2": 3830.98,
+      "stop_loss": 2698.88,
+      "risk_reward": "1 : 0.8",
+      "buy_strategy": "<b>ENDURANCE</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.5% of its 52-week peak (\u20b93,136.70)</b> with a 1-year return of <b>+20.5%</b>. Price action is trending decisively above the 20-Day EMA (\u20b92,827.33) and 50-Day EMA (\u20b92,698.88) supported by an RSI of <b>69.31</b> and volume surge factor of <b>1.16x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b92,996.82 \u2014 \u20b93,104.95</b> pocket. Ride the Stage-2 markup targeting <b>\u20b93,419.00</b> (Target 1) and <b>\u20b93,830.98</b> (Target 2), maintaining a protective stop loss at <b>\u20b92,698.88</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "AUROPHARMA",
@@ -799,7 +814,8 @@
       "target_2": 2415.52,
       "stop_loss": 1787.86,
       "risk_reward": "1 : 1.3",
-      "buy_strategy": "<b>AUROPHARMA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.52% of its 52-week peak (\u20b91,978.00)</b> with a 1-year return of <b>+64.2%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,901.98) and 50-Day EMA (\u20b91,829.32) supported by an RSI of <b>62.74</b> and volume surge factor of <b>0.84x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,901.98 \u2014 \u20b91,957.74</b> pocket. Ride the Stage-2 markup targeting <b>\u20b92,156.02</b> (Target 1) and <b>\u20b92,415.52</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,787.86</b>."
+      "buy_strategy": "<b>AUROPHARMA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.52% of its 52-week peak (\u20b91,978.00)</b> with a 1-year return of <b>+64.2%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,901.98) and 50-Day EMA (\u20b91,829.32) supported by an RSI of <b>62.74</b> and volume surge factor of <b>0.84x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,901.98 \u2014 \u20b91,957.74</b> pocket. Ride the Stage-2 markup targeting <b>\u20b92,156.02</b> (Target 1) and <b>\u20b92,415.52</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,787.86</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "SHADOWFAX",
@@ -846,7 +862,8 @@
       "target_2": 415.52,
       "stop_loss": 305.43,
       "risk_reward": "1 : 1.2",
-      "buy_strategy": "<b>SHADOWFAX</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.73% of its 52-week peak (\u20b9341.00)</b> with a 1-year return of <b>+204.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9319.07) and 50-Day EMA (\u20b9305.43) supported by an RSI of <b>62.33</b> and volume surge factor of <b>1.6x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9325.05 \u2014 \u20b9336.78</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9371.69</b> (Target 1) and <b>\u20b9415.52</b> (Target 2), maintaining a protective stop loss at <b>\u20b9305.43</b>."
+      "buy_strategy": "<b>SHADOWFAX</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.73% of its 52-week peak (\u20b9341.00)</b> with a 1-year return of <b>+204.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9319.07) and 50-Day EMA (\u20b9305.43) supported by an RSI of <b>62.33</b> and volume surge factor of <b>1.6x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9325.05 \u2014 \u20b9336.78</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9371.69</b> (Target 1) and <b>\u20b9415.52</b> (Target 2), maintaining a protective stop loss at <b>\u20b9305.43</b>.",
+      "cap_tier": "Mid Cap"
     },
     {
       "symbol": "SANSERA",
@@ -893,7 +910,8 @@
       "target_2": 6834.26,
       "stop_loss": 4885.23,
       "risk_reward": "1 : 1.0",
-      "buy_strategy": "<b>SANSERA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.77% of its 52-week peak (\u20b95,611.00)</b> with a 1-year return of <b>+230.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b95,223.81) and 50-Day EMA (\u20b94,885.23) supported by an RSI of <b>67.15</b> and volume surge factor of <b>5.08x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b95,346.15 \u2014 \u20b95,539.06</b> pocket. Ride the Stage-2 markup targeting <b>\u20b96,115.99</b> (Target 1) and <b>\u20b96,834.26</b> (Target 2), maintaining a protective stop loss at <b>\u20b94,885.23</b>."
+      "buy_strategy": "<b>SANSERA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.77% of its 52-week peak (\u20b95,611.00)</b> with a 1-year return of <b>+230.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b95,223.81) and 50-Day EMA (\u20b94,885.23) supported by an RSI of <b>67.15</b> and volume surge factor of <b>5.08x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b95,346.15 \u2014 \u20b95,539.06</b> pocket. Ride the Stage-2 markup targeting <b>\u20b96,115.99</b> (Target 1) and <b>\u20b96,834.26</b> (Target 2), maintaining a protective stop loss at <b>\u20b94,885.23</b>.",
+      "cap_tier": "Mid Cap"
     },
     {
       "symbol": "HONASA",
@@ -940,7 +958,8 @@
       "target_2": 710.46,
       "stop_loss": 522.41,
       "risk_reward": "1 : 1.3",
-      "buy_strategy": "<b>HONASA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.93% of its 52-week peak (\u20b9584.20)</b> with a 1-year return of <b>+96.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9552.57) and 50-Day EMA (\u20b9523.92) supported by an RSI of <b>62.27</b> and volume surge factor of <b>0.51x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9555.76 \u2014 \u20b9575.81</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9636.78</b> (Target 1) and <b>\u20b9710.46</b> (Target 2), maintaining a protective stop loss at <b>\u20b9522.41</b>."
+      "buy_strategy": "<b>HONASA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.93% of its 52-week peak (\u20b9584.20)</b> with a 1-year return of <b>+96.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9552.57) and 50-Day EMA (\u20b9523.92) supported by an RSI of <b>62.27</b> and volume surge factor of <b>0.51x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9555.76 \u2014 \u20b9575.81</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9636.78</b> (Target 1) and <b>\u20b9710.46</b> (Target 2), maintaining a protective stop loss at <b>\u20b9522.41</b>.",
+      "cap_tier": "Mid Cap"
     },
     {
       "symbol": "EICHERMOT",
@@ -987,7 +1006,8 @@
       "target_2": 10369.5,
       "stop_loss": 7777.42,
       "risk_reward": "1 : 1.6",
-      "buy_strategy": "<b>EICHERMOT</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.96% of its 52-week peak (\u20b98,530.00)</b> with a 1-year return of <b>+16.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b98,273.85) and 50-Day EMA (\u20b98,000.29) supported by an RSI of <b>61.61</b> and volume surge factor of <b>0.8x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b98,273.85 \u2014 \u20b98,404.31</b> pocket. Ride the Stage-2 markup targeting <b>\u20b99,297.70</b> (Target 1) and <b>\u20b910,369.50</b> (Target 2), maintaining a protective stop loss at <b>\u20b97,777.42</b>."
+      "buy_strategy": "<b>EICHERMOT</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.96% of its 52-week peak (\u20b98,530.00)</b> with a 1-year return of <b>+16.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b98,273.85) and 50-Day EMA (\u20b98,000.29) supported by an RSI of <b>61.61</b> and volume surge factor of <b>0.8x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b98,273.85 \u2014 \u20b98,404.31</b> pocket. Ride the Stage-2 markup targeting <b>\u20b99,297.70</b> (Target 1) and <b>\u20b910,369.50</b> (Target 2), maintaining a protective stop loss at <b>\u20b97,777.42</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "FORCEMOT",
@@ -1034,7 +1054,8 @@
       "target_2": 32946.8,
       "stop_loss": 22395.96,
       "risk_reward": "1 : 0.7",
-      "buy_strategy": "<b>FORCEMOT</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.96% of its 52-week peak (\u20b927,100.00)</b> with a 1-year return of <b>+33.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b924,954.87) and 50-Day EMA (\u20b922,395.96) supported by an RSI of <b>76.08</b> and volume surge factor of <b>0.42x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b925,772.90 \u2014 \u20b926,702.85</b> pocket. Ride the Stage-2 markup targeting <b>\u20b929,539.00</b> (Target 1) and <b>\u20b932,946.80</b> (Target 2), maintaining a protective stop loss at <b>\u20b922,395.96</b>."
+      "buy_strategy": "<b>FORCEMOT</b> is exhibiting stellar institutional sponsorship, currently trading within <b>1.96% of its 52-week peak (\u20b927,100.00)</b> with a 1-year return of <b>+33.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b924,954.87) and 50-Day EMA (\u20b922,395.96) supported by an RSI of <b>76.08</b> and volume surge factor of <b>0.42x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b925,772.90 \u2014 \u20b926,702.85</b> pocket. Ride the Stage-2 markup targeting <b>\u20b929,539.00</b> (Target 1) and <b>\u20b932,946.80</b> (Target 2), maintaining a protective stop loss at <b>\u20b922,395.96</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "AETHER",
@@ -1081,7 +1102,8 @@
       "target_2": 2666.0,
       "stop_loss": 1830.19,
       "risk_reward": "1 : 0.8",
-      "buy_strategy": "<b>AETHER</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.18% of its 52-week peak (\u20b92,198.00)</b> with a 1-year return of <b>+158.2%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,967.87) and 50-Day EMA (\u20b91,830.19) supported by an RSI of <b>71.06</b> and volume surge factor of <b>3.0x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b92,085.50 \u2014 \u20b92,160.75</b> pocket. Ride the Stage-2 markup targeting <b>\u20b92,395.82</b> (Target 1) and <b>\u20b92,666.00</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,830.19</b>."
+      "buy_strategy": "<b>AETHER</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.18% of its 52-week peak (\u20b92,198.00)</b> with a 1-year return of <b>+158.2%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,967.87) and 50-Day EMA (\u20b91,830.19) supported by an RSI of <b>71.06</b> and volume surge factor of <b>3.0x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b92,085.50 \u2014 \u20b92,160.75</b> pocket. Ride the Stage-2 markup targeting <b>\u20b92,395.82</b> (Target 1) and <b>\u20b92,666.00</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,830.19</b>.",
+      "cap_tier": "Mid Cap"
     },
     {
       "symbol": "LENSKART",
@@ -1128,7 +1150,8 @@
       "target_2": 923.8,
       "stop_loss": 679.29,
       "risk_reward": "1 : 1.3",
-      "buy_strategy": "<b>LENSKART</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.33% of its 52-week peak (\u20b9762.75)</b> with a 1-year return of <b>+61.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9720.04) and 50-Day EMA (\u20b9706.55) supported by an RSI of <b>63.37</b> and volume surge factor of <b>3.75x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9722.65 \u2014 \u20b9748.72</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9831.40</b> (Target 1) and <b>\u20b9923.80</b> (Target 2), maintaining a protective stop loss at <b>\u20b9679.29</b>."
+      "buy_strategy": "<b>LENSKART</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.33% of its 52-week peak (\u20b9762.75)</b> with a 1-year return of <b>+61.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9720.04) and 50-Day EMA (\u20b9706.55) supported by an RSI of <b>63.37</b> and volume surge factor of <b>3.75x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9722.65 \u2014 \u20b9748.72</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9831.40</b> (Target 1) and <b>\u20b9923.80</b> (Target 2), maintaining a protective stop loss at <b>\u20b9679.29</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "SHRIPISTON",
@@ -1175,7 +1198,8 @@
       "target_2": 5861.23,
       "stop_loss": 4309.9,
       "risk_reward": "1 : 1.3",
-      "buy_strategy": "<b>SHRIPISTON</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.4% of its 52-week peak (\u20b94,843.00)</b> with a 1-year return of <b>+49.6%</b>. Price action is trending decisively above the 20-Day EMA (\u20b94,466.30) and 50-Day EMA (\u20b94,399.19) supported by an RSI of <b>63.31</b> and volume surge factor of <b>0.74x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b94,585.00 \u2014 \u20b94,750.43</b> pocket. Ride the Stage-2 markup targeting <b>\u20b95,278.87</b> (Target 1) and <b>\u20b95,861.23</b> (Target 2), maintaining a protective stop loss at <b>\u20b94,309.90</b>."
+      "buy_strategy": "<b>SHRIPISTON</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.4% of its 52-week peak (\u20b94,843.00)</b> with a 1-year return of <b>+49.6%</b>. Price action is trending decisively above the 20-Day EMA (\u20b94,466.30) and 50-Day EMA (\u20b94,399.19) supported by an RSI of <b>63.31</b> and volume surge factor of <b>0.74x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b94,585.00 \u2014 \u20b94,750.43</b> pocket. Ride the Stage-2 markup targeting <b>\u20b95,278.87</b> (Target 1) and <b>\u20b95,861.23</b> (Target 2), maintaining a protective stop loss at <b>\u20b94,309.90</b>.",
+      "cap_tier": "Mid Cap"
     },
     {
       "symbol": "TORNTPHARM",
@@ -1222,7 +1246,8 @@
       "target_2": 6436.6,
       "stop_loss": 4779.82,
       "risk_reward": "1 : 1.5",
-      "buy_strategy": "<b>TORNTPHARM</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.48% of its 52-week peak (\u20b95,319.50)</b> with a 1-year return of <b>+35.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b95,084.91) and 50-Day EMA (\u20b94,958.62) supported by an RSI of <b>60.32</b> and volume surge factor of <b>1.52x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b95,084.91 \u2014 \u20b95,213.44</b> pocket. Ride the Stage-2 markup targeting <b>\u20b95,798.26</b> (Target 1) and <b>\u20b96,436.60</b> (Target 2), maintaining a protective stop loss at <b>\u20b94,779.82</b>."
+      "buy_strategy": "<b>TORNTPHARM</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.48% of its 52-week peak (\u20b95,319.50)</b> with a 1-year return of <b>+35.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b95,084.91) and 50-Day EMA (\u20b94,958.62) supported by an RSI of <b>60.32</b> and volume surge factor of <b>1.52x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b95,084.91 \u2014 \u20b95,213.44</b> pocket. Ride the Stage-2 markup targeting <b>\u20b95,798.26</b> (Target 1) and <b>\u20b96,436.60</b> (Target 2), maintaining a protective stop loss at <b>\u20b94,779.82</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "MOTILALOFS",
@@ -1269,7 +1294,8 @@
       "target_2": 1644.27,
       "stop_loss": 1202.18,
       "risk_reward": "1 : 1.3",
-      "buy_strategy": "<b>MOTILALOFS</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.49% of its 52-week peak (\u20b91,358.90)</b> with a 1-year return of <b>+57.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,278.95) and 50-Day EMA (\u20b91,202.18) supported by an RSI of <b>65.27</b> and volume surge factor of <b>1.84x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,285.25 \u2014 \u20b91,331.62</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,481.20</b> (Target 1) and <b>\u20b91,644.27</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,202.18</b>."
+      "buy_strategy": "<b>MOTILALOFS</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.49% of its 52-week peak (\u20b91,358.90)</b> with a 1-year return of <b>+57.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,278.95) and 50-Day EMA (\u20b91,202.18) supported by an RSI of <b>65.27</b> and volume surge factor of <b>1.84x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,285.25 \u2014 \u20b91,331.62</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,481.20</b> (Target 1) and <b>\u20b91,644.27</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,202.18</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "FLUOROCHEM",
@@ -1316,7 +1342,8 @@
       "target_2": 6957.5,
       "stop_loss": 5066.98,
       "risk_reward": "1 : 1.2",
-      "buy_strategy": "<b>FLUOROCHEM</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.51% of its 52-week peak (\u20b95,750.00)</b> with a 1-year return of <b>+52.4%</b>. Price action is trending decisively above the 20-Day EMA (\u20b95,370.77) and 50-Day EMA (\u20b95,066.98) supported by an RSI of <b>48.7</b> and volume surge factor of <b>0.86x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b95,437.34 \u2014 \u20b95,633.53</b> pocket. Ride the Stage-2 markup targeting <b>\u20b96,267.50</b> (Target 1) and <b>\u20b96,957.50</b> (Target 2), maintaining a protective stop loss at <b>\u20b95,066.98</b>."
+      "buy_strategy": "<b>FLUOROCHEM</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.51% of its 52-week peak (\u20b95,750.00)</b> with a 1-year return of <b>+52.4%</b>. Price action is trending decisively above the 20-Day EMA (\u20b95,370.77) and 50-Day EMA (\u20b95,066.98) supported by an RSI of <b>48.7</b> and volume surge factor of <b>0.86x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b95,437.34 \u2014 \u20b95,633.53</b> pocket. Ride the Stage-2 markup targeting <b>\u20b96,267.50</b> (Target 1) and <b>\u20b96,957.50</b> (Target 2), maintaining a protective stop loss at <b>\u20b95,066.98</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "KALYANKJIL",
@@ -1363,7 +1390,8 @@
       "target_2": 888.14,
       "stop_loss": 656.94,
       "risk_reward": "1 : 1.5",
-      "buy_strategy": "<b>KALYANKJIL</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.59% of its 52-week peak (\u20b9734.00)</b> with a 1-year return of <b>+48.4%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9698.87) and 50-Day EMA (\u20b9658.90) supported by an RSI of <b>57.54</b> and volume surge factor of <b>1.26x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9698.87 \u2014 \u20b9718.57</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9800.06</b> (Target 1) and <b>\u20b9888.14</b> (Target 2), maintaining a protective stop loss at <b>\u20b9656.94</b>."
+      "buy_strategy": "<b>KALYANKJIL</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.59% of its 52-week peak (\u20b9734.00)</b> with a 1-year return of <b>+48.4%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9698.87) and 50-Day EMA (\u20b9658.90) supported by an RSI of <b>57.54</b> and volume surge factor of <b>1.26x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9698.87 \u2014 \u20b9718.57</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9800.06</b> (Target 1) and <b>\u20b9888.14</b> (Target 2), maintaining a protective stop loss at <b>\u20b9656.94</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "COFORGE",
@@ -1410,7 +1438,8 @@
       "target_2": 2847.13,
       "stop_loss": 2094.41,
       "risk_reward": "1 : 1.4",
-      "buy_strategy": "<b>COFORGE</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.63% of its 52-week peak (\u20b92,353.00)</b> with a 1-year return of <b>+38.4%</b>. Price action is trending decisively above the 20-Day EMA (\u20b92,228.10) and 50-Day EMA (\u20b92,122.91) supported by an RSI of <b>59.66</b> and volume surge factor of <b>1.59x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b92,228.10 \u2014 \u20b92,302.45</b> pocket. Ride the Stage-2 markup targeting <b>\u20b92,564.77</b> (Target 1) and <b>\u20b92,847.13</b> (Target 2), maintaining a protective stop loss at <b>\u20b92,094.41</b>."
+      "buy_strategy": "<b>COFORGE</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.63% of its 52-week peak (\u20b92,353.00)</b> with a 1-year return of <b>+38.4%</b>. Price action is trending decisively above the 20-Day EMA (\u20b92,228.10) and 50-Day EMA (\u20b92,122.91) supported by an RSI of <b>59.66</b> and volume surge factor of <b>1.59x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b92,228.10 \u2014 \u20b92,302.45</b> pocket. Ride the Stage-2 markup targeting <b>\u20b92,564.77</b> (Target 1) and <b>\u20b92,847.13</b> (Target 2), maintaining a protective stop loss at <b>\u20b92,094.41</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "CPPLUS",
@@ -1457,7 +1486,8 @@
       "target_2": 5866.68,
       "stop_loss": 4212.87,
       "risk_reward": "1 : 1.1",
-      "buy_strategy": "<b>CPPLUS</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.64% of its 52-week peak (\u20b94,848.50)</b> with a 1-year return of <b>+217.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b94,375.57) and 50-Day EMA (\u20b94,212.87) supported by an RSI of <b>65.78</b> and volume surge factor of <b>6.21x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b94,578.89 \u2014 \u20b94,744.10</b> pocket. Ride the Stage-2 markup targeting <b>\u20b95,284.87</b> (Target 1) and <b>\u20b95,866.68</b> (Target 2), maintaining a protective stop loss at <b>\u20b94,212.87</b>."
+      "buy_strategy": "<b>CPPLUS</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.64% of its 52-week peak (\u20b94,848.50)</b> with a 1-year return of <b>+217.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b94,375.57) and 50-Day EMA (\u20b94,212.87) supported by an RSI of <b>65.78</b> and volume surge factor of <b>6.21x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b94,578.89 \u2014 \u20b94,744.10</b> pocket. Ride the Stage-2 markup targeting <b>\u20b95,284.87</b> (Target 1) and <b>\u20b95,866.68</b> (Target 2), maintaining a protective stop loss at <b>\u20b94,212.87</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "MINDACORP",
@@ -1504,7 +1534,8 @@
       "target_2": 1016.16,
       "stop_loss": 737.02,
       "risk_reward": "1 : 1.3",
-      "buy_strategy": "<b>MINDACORP</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.83% of its 52-week peak (\u20b9839.80)</b> with a 1-year return of <b>+43.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9778.81) and 50-Day EMA (\u20b9737.02) supported by an RSI of <b>69.17</b> and volume surge factor of <b>0.34x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9791.52 \u2014 \u20b9820.08</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9915.38</b> (Target 1) and <b>\u20b91,016.16</b> (Target 2), maintaining a protective stop loss at <b>\u20b9737.02</b>."
+      "buy_strategy": "<b>MINDACORP</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.83% of its 52-week peak (\u20b9839.80)</b> with a 1-year return of <b>+43.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9778.81) and 50-Day EMA (\u20b9737.02) supported by an RSI of <b>69.17</b> and volume surge factor of <b>0.34x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9791.52 \u2014 \u20b9820.08</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9915.38</b> (Target 1) and <b>\u20b91,016.16</b> (Target 2), maintaining a protective stop loss at <b>\u20b9737.02</b>.",
+      "cap_tier": "Mid Cap"
     },
     {
       "symbol": "INDHOTEL",
@@ -1551,7 +1582,8 @@
       "target_2": 1130.26,
       "stop_loss": 844.16,
       "risk_reward": "1 : 1.8",
-      "buy_strategy": "<b>INDHOTEL</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.9% of its 52-week peak (\u20b9934.10)</b> with a 1-year return of <b>+24.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9898.04) and 50-Day EMA (\u20b9867.34) supported by an RSI of <b>55.62</b> and volume surge factor of <b>4.47x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9898.04 \u2014 \u20b9911.53</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,018.17</b> (Target 1) and <b>\u20b91,130.26</b> (Target 2), maintaining a protective stop loss at <b>\u20b9844.16</b>."
+      "buy_strategy": "<b>INDHOTEL</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.9% of its 52-week peak (\u20b9934.10)</b> with a 1-year return of <b>+24.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9898.04) and 50-Day EMA (\u20b9867.34) supported by an RSI of <b>55.62</b> and volume surge factor of <b>4.47x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9898.04 \u2014 \u20b9911.53</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,018.17</b> (Target 1) and <b>\u20b91,130.26</b> (Target 2), maintaining a protective stop loss at <b>\u20b9844.16</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "MEDANTA",
@@ -1598,7 +1630,8 @@
       "target_2": 1990.93,
       "stop_loss": 1455.41,
       "risk_reward": "1 : 1.4",
-      "buy_strategy": "<b>MEDANTA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.99% of its 52-week peak (\u20b91,645.40)</b> with a 1-year return of <b>+38.6%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,538.66) and 50-Day EMA (\u20b91,476.11) supported by an RSI of <b>63.09</b> and volume surge factor of <b>2.21x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,548.31 \u2014 \u20b91,604.18</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,793.49</b> (Target 1) and <b>\u20b91,990.93</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,455.41</b>."
+      "buy_strategy": "<b>MEDANTA</b> is exhibiting stellar institutional sponsorship, currently trading within <b>2.99% of its 52-week peak (\u20b91,645.40)</b> with a 1-year return of <b>+38.6%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,538.66) and 50-Day EMA (\u20b91,476.11) supported by an RSI of <b>63.09</b> and volume surge factor of <b>2.21x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,548.31 \u2014 \u20b91,604.18</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,793.49</b> (Target 1) and <b>\u20b91,990.93</b> (Target 2), maintaining a protective stop loss at <b>\u20b91,455.41</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "ENGINERSIN",
@@ -1645,7 +1678,8 @@
       "target_2": 420.35,
       "stop_loss": 303.99,
       "risk_reward": "1 : 1.3",
-      "buy_strategy": "<b>ENGINERSIN</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.05% of its 52-week peak (\u20b9347.40)</b> with a 1-year return of <b>+68.8%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9318.56) and 50-Day EMA (\u20b9303.99) supported by an RSI of <b>64.32</b> and volume surge factor of <b>0.76x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9326.70 \u2014 \u20b9338.48</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9378.67</b> (Target 1) and <b>\u20b9420.35</b> (Target 2), maintaining a protective stop loss at <b>\u20b9303.99</b>."
+      "buy_strategy": "<b>ENGINERSIN</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.05% of its 52-week peak (\u20b9347.40)</b> with a 1-year return of <b>+68.8%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9318.56) and 50-Day EMA (\u20b9303.99) supported by an RSI of <b>64.32</b> and volume surge factor of <b>0.76x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9326.70 \u2014 \u20b9338.48</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9378.67</b> (Target 1) and <b>\u20b9420.35</b> (Target 2), maintaining a protective stop loss at <b>\u20b9303.99</b>.",
+      "cap_tier": "Mid Cap"
     },
     {
       "symbol": "ANTHEM",
@@ -1692,7 +1726,8 @@
       "target_2": 1341.89,
       "stop_loss": 980.18,
       "risk_reward": "1 : 1.4",
-      "buy_strategy": "<b>ANTHEM</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.06% of its 52-week peak (\u20b91,109.00)</b> with a 1-year return of <b>+68.1%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,033.01) and 50-Day EMA (\u20b9980.18) supported by an RSI of <b>62.01</b> and volume surge factor of <b>0.58x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,042.85 \u2014 \u20b91,080.48</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,208.81</b> (Target 1) and <b>\u20b91,341.89</b> (Target 2), maintaining a protective stop loss at <b>\u20b9980.18</b>."
+      "buy_strategy": "<b>ANTHEM</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.06% of its 52-week peak (\u20b91,109.00)</b> with a 1-year return of <b>+68.1%</b>. Price action is trending decisively above the 20-Day EMA (\u20b91,033.01) and 50-Day EMA (\u20b9980.18) supported by an RSI of <b>62.01</b> and volume surge factor of <b>0.58x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b91,042.85 \u2014 \u20b91,080.48</b> pocket. Ride the Stage-2 markup targeting <b>\u20b91,208.81</b> (Target 1) and <b>\u20b91,341.89</b> (Target 2), maintaining a protective stop loss at <b>\u20b9980.18</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "DYNAMATECH",
@@ -1739,7 +1774,8 @@
       "target_2": 18609.8,
       "stop_loss": 13585.82,
       "risk_reward": "1 : 1.4",
-      "buy_strategy": "<b>DYNAMATECH</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.12% of its 52-week peak (\u20b915,380.00)</b> with a 1-year return of <b>+58.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b914,449.31) and 50-Day EMA (\u20b913,833.40) supported by an RSI of <b>50.58</b> and volume surge factor of <b>0.81x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b914,453.00 \u2014 \u20b914,974.50</b> pocket. Ride the Stage-2 markup targeting <b>\u20b916,764.20</b> (Target 1) and <b>\u20b918,609.80</b> (Target 2), maintaining a protective stop loss at <b>\u20b913,585.82</b>."
+      "buy_strategy": "<b>DYNAMATECH</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.12% of its 52-week peak (\u20b915,380.00)</b> with a 1-year return of <b>+58.3%</b>. Price action is trending decisively above the 20-Day EMA (\u20b914,449.31) and 50-Day EMA (\u20b913,833.40) supported by an RSI of <b>50.58</b> and volume surge factor of <b>0.81x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b914,453.00 \u2014 \u20b914,974.50</b> pocket. Ride the Stage-2 markup targeting <b>\u20b916,764.20</b> (Target 1) and <b>\u20b918,609.80</b> (Target 2), maintaining a protective stop loss at <b>\u20b913,585.82</b>.",
+      "cap_tier": "Small Cap"
     },
     {
       "symbol": "MANKIND",
@@ -1786,7 +1822,8 @@
       "target_2": 3466.29,
       "stop_loss": 2609.65,
       "risk_reward": "1 : 2.1",
-      "buy_strategy": "<b>MANKIND</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.13% of its 52-week peak (\u20b92,864.70)</b> with a 1-year return of <b>+28.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b92,776.22) and 50-Day EMA (\u20b92,670.23) supported by an RSI of <b>62.32</b> and volume surge factor of <b>0.43x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b92,776.22 \u2014 \u20b92,788.87</b> pocket. Ride the Stage-2 markup targeting <b>\u20b93,122.52</b> (Target 1) and <b>\u20b93,466.29</b> (Target 2), maintaining a protective stop loss at <b>\u20b92,609.65</b>."
+      "buy_strategy": "<b>MANKIND</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.13% of its 52-week peak (\u20b92,864.70)</b> with a 1-year return of <b>+28.9%</b>. Price action is trending decisively above the 20-Day EMA (\u20b92,776.22) and 50-Day EMA (\u20b92,670.23) supported by an RSI of <b>62.32</b> and volume surge factor of <b>0.43x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b92,776.22 \u2014 \u20b92,788.87</b> pocket. Ride the Stage-2 markup targeting <b>\u20b93,122.52</b> (Target 1) and <b>\u20b93,466.29</b> (Target 2), maintaining a protective stop loss at <b>\u20b92,609.65</b>.",
+      "cap_tier": "Large Cap"
     },
     {
       "symbol": "INDGN",
@@ -1833,7 +1870,8 @@
       "target_2": 888.81,
       "stop_loss": 655.43,
       "risk_reward": "1 : 1.6",
-      "buy_strategy": "<b>INDGN</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.18% of its 52-week peak (\u20b9734.55)</b> with a 1-year return of <b>+36.6%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9697.27) and 50-Day EMA (\u20b9663.54) supported by an RSI of <b>63.7</b> and volume surge factor of <b>1.15x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9697.27 \u2014 \u20b9714.76</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9800.66</b> (Target 1) and <b>\u20b9888.81</b> (Target 2), maintaining a protective stop loss at <b>\u20b9655.43</b>."
+      "buy_strategy": "<b>INDGN</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.18% of its 52-week peak (\u20b9734.55)</b> with a 1-year return of <b>+36.6%</b>. Price action is trending decisively above the 20-Day EMA (\u20b9697.27) and 50-Day EMA (\u20b9663.54) supported by an RSI of <b>63.7</b> and volume surge factor of <b>1.15x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b9697.27 \u2014 \u20b9714.76</b> pocket. Ride the Stage-2 markup targeting <b>\u20b9800.66</b> (Target 1) and <b>\u20b9888.81</b> (Target 2), maintaining a protective stop loss at <b>\u20b9655.43</b>.",
+      "cap_tier": "Mid Cap"
     },
     {
       "symbol": "NEULANDLAB",
@@ -1880,7 +1918,8 @@
       "target_2": 29312.25,
       "stop_loss": 21327.0,
       "risk_reward": "1 : 1.5",
-      "buy_strategy": "<b>NEULANDLAB</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.45% of its 52-week peak (\u20b924,225.00)</b> with a 1-year return of <b>+56.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b922,680.94) and 50-Day EMA (\u20b921,877.11) supported by an RSI of <b>62.65</b> and volume surge factor of <b>1.41x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b922,688.30 \u2014 \u20b923,506.95</b> pocket. Ride the Stage-2 markup targeting <b>\u20b926,405.25</b> (Target 1) and <b>\u20b929,312.25</b> (Target 2), maintaining a protective stop loss at <b>\u20b921,327.00</b>."
+      "buy_strategy": "<b>NEULANDLAB</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.45% of its 52-week peak (\u20b924,225.00)</b> with a 1-year return of <b>+56.7%</b>. Price action is trending decisively above the 20-Day EMA (\u20b922,680.94) and 50-Day EMA (\u20b921,877.11) supported by an RSI of <b>62.65</b> and volume surge factor of <b>1.41x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b922,688.30 \u2014 \u20b923,506.95</b> pocket. Ride the Stage-2 markup targeting <b>\u20b926,405.25</b> (Target 1) and <b>\u20b929,312.25</b> (Target 2), maintaining a protective stop loss at <b>\u20b921,327.00</b>.",
+      "cap_tier": "Mid Cap"
     },
     {
       "symbol": "PRIVISCL",
@@ -1927,7 +1966,8 @@
       "target_2": 5100.88,
       "stop_loss": 3720.84,
       "risk_reward": "1 : 1.5",
-      "buy_strategy": "<b>PRIVISCL</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.5% of its 52-week peak (\u20b94,215.60)</b> with a 1-year return of <b>+27.5%</b>. Price action is trending decisively above the 20-Day EMA (\u20b93,958.34) and 50-Day EMA (\u20b93,748.46) supported by an RSI of <b>74.1</b> and volume surge factor of <b>0.59x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b93,958.34 \u2014 \u20b94,088.54</b> pocket. Ride the Stage-2 markup targeting <b>\u20b94,595.00</b> (Target 1) and <b>\u20b95,100.88</b> (Target 2), maintaining a protective stop loss at <b>\u20b93,720.84</b>."
+      "buy_strategy": "<b>PRIVISCL</b> is exhibiting stellar institutional sponsorship, currently trading within <b>3.5% of its 52-week peak (\u20b94,215.60)</b> with a 1-year return of <b>+27.5%</b>. Price action is trending decisively above the 20-Day EMA (\u20b93,958.34) and 50-Day EMA (\u20b93,748.46) supported by an RSI of <b>74.1</b> and volume surge factor of <b>0.59x</b>. <b>Fund Manager Action:</b> Accumulate within the <b>\u20b93,958.34 \u2014 \u20b94,088.54</b> pocket. Ride the Stage-2 markup targeting <b>\u20b94,595.00</b> (Target 1) and <b>\u20b95,100.88</b> (Target 2), maintaining a protective stop loss at <b>\u20b93,720.84</b>.",
+      "cap_tier": "Mid Cap"
     }
   ]
 }
