@@ -1,5 +1,51 @@
 {
+  "NIITLTD": [
+    {
+      "title": "[NSE Filing: Trading Window] NIIT Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "31-Dec-2026 10:01:50",
+      "link": "https://nsearchives.nseindia.in/corporate/NIITLTD_31122026100132_SETradingWindowClosure31122026.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "SOUTHWEST": [
+    {
+      "title": "[NSE Filing: Updates] South West Pinnacle Exploration Limited has informed the Exchange regarding 'Alara Resources LLC , our JV company in Oman wins a first ever",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "31-Dec-2026 09:25:17",
+      "link": "https://nsearchives.nseindia.in/corporate/SOUTHWEST_31122026092304_Announcement.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
   "RAYMOND": [
+    {
+      "title": "[NSE Filing: Press Release] Raymond Limited has informed the Exchange regarding a press release dated December 31, 2026, titled \"Raymond Limited (Now known as Raymond A",
+      "source": "NSE Exchange Filing (Capex / Expansion / M&A)",
+      "pubDate": "31-Dec-2026 09:17:49",
+      "link": "https://nsearchives.nseindia.in/corporate/RAYMOND_31122026091559_RLSEintimationPRsigned.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 2.5,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Capex / Expansion / M&A",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    },
     {
       "title": "[NSE Filing: Acquisition] Raymond Limited has informed the Exchange about Acquisition",
       "source": "NSE Exchange Filing (Capex / Expansion / M&A)",
@@ -251,52 +297,6 @@
       "source": "NSE Exchange Filing (Governance / Regulatory)",
       "pubDate": "30-Dec-2026 23:16:28",
       "link": "https://nsearchives.nseindia.in/corporate/SAGAR_30122026231513_Intimation_of_Authorised_KMPs_to_determine_material_events.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    },
-    {
-      "title": "[NSE Filing: Updates] Sagar Defence Engineering Limited has informed the Exchange regarding 'Intimation under Regulation 8(2) of the Securities and Exchange Board",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "30-Dec-2026 23:05:27",
-      "link": "https://nsearchives.nseindia.in/corporate/SAGAR_30122026230134_Intimation_of_Code_of_Fair_Disclosure_of_UPSI.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "KITEX": [
-    {
-      "title": "[NSE Filing: General Updates] Kitex Garments Limited has informed the Exchange about General Updates",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "30-Dec-2026 23:05:23",
-      "link": "https://nsearchives.nseindia.in/corporate/KITEX_30122026230504_KGL_Disclosure_relating_to_relocation_of_factory_units.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "NAZARA": [
-    {
-      "title": "[NSE Filing: Updates] Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update.",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "30-Dec-2026 23:01:33",
-      "link": "https://nsearchives.nseindia.in/corporate/NAZARA_30122026225944_SEIntimationAssignmentAgreement.pdf",
       "sentiment": "Critical Bearish",
       "weight": -4.0,
       "recency_mult": 1.0,
