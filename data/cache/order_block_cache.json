@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31 15:32:35",
+  "timestamp": "2026-12-31 15:36:37",
   "market_breadth": {
     "bullish_count": 56,
     "bearish_count": 23,
@@ -21,7 +21,7 @@
         },
         {
           "symbol": "HAL",
-          "pct": 3.28,
+          "pct": 3.29,
           "up": true
         },
         {
@@ -56,7 +56,7 @@
         },
         {
           "symbol": "CUMMINSIND",
-          "pct": 3.28,
+          "pct": 3.27,
           "up": true
         },
         {
@@ -146,7 +146,7 @@
         },
         {
           "symbol": "HAL",
-          "pct": 3.28,
+          "pct": 3.29,
           "up": true
         },
         {
@@ -181,7 +181,7 @@
         },
         {
           "symbol": "CUMMINSIND",
-          "pct": 3.28,
+          "pct": 3.27,
           "up": true
         },
         {
@@ -367,7 +367,7 @@
         },
         {
           "symbol": "ACI",
-          "pct": 4.47,
+          "pct": 4.48,
           "up": true
         }
       ]
@@ -427,7 +427,7 @@
     },
     {
       "sector": "Power",
-      "avg_move_pct": 0.52,
+      "avg_move_pct": 0.51,
       "green_count": 3,
       "total_count": 6,
       "avg_rvol": 1.0,
@@ -449,7 +449,7 @@
         },
         {
           "symbol": "ACMESOLAR",
-          "pct": -0.87,
+          "pct": -0.88,
           "up": false
         },
         {
@@ -583,7 +583,7 @@
         },
         {
           "symbol": "VBL",
-          "pct": 0.97,
+          "pct": 0.96,
           "up": true
         },
         {
@@ -991,8 +991,8 @@
       "symbol": "HAL",
       "name": "Hindustan Aeronautics Ltd.",
       "sector": "Capital Goods",
-      "pct": 3.28,
-      "strength": 1.47,
+      "pct": 3.29,
+      "strength": 1.48,
       "rvol": 0.0,
       "buy_vol_pct": 95.0,
       "is_pick": false,
@@ -1099,7 +1099,7 @@
       "symbol": "CUMMINSIND",
       "name": "Cummins India Ltd.",
       "sector": "Capital Goods",
-      "pct": 3.28,
+      "pct": 3.27,
       "strength": 1.36,
       "rvol": 0.0,
       "buy_vol_pct": 23.4,
@@ -1375,8 +1375,8 @@
       "symbol": "VBL",
       "name": "Varun Beverages Ltd.",
       "sector": "Fast Moving Consumer Goods",
-      "pct": 0.97,
-      "strength": 0.42,
+      "pct": 0.96,
+      "strength": 0.41,
       "rvol": 0.0,
       "buy_vol_pct": 62.1,
       "is_pick": false,
@@ -1591,8 +1591,8 @@
       "symbol": "ACI",
       "name": "Archean Chemical Industries Ltd.",
       "sector": "Chemicals",
-      "pct": 4.47,
-      "strength": 1.23,
+      "pct": 4.48,
+      "strength": 1.24,
       "rvol": 0.0,
       "buy_vol_pct": 63.5,
       "is_pick": false,
@@ -1603,7 +1603,7 @@
       "symbol": "ACMESOLAR",
       "name": "ACME Solar Holdings Ltd.",
       "sector": "Power",
-      "pct": -0.87,
+      "pct": -0.88,
       "strength": 0.28,
       "rvol": 0.0,
       "buy_vol_pct": 63.0,
@@ -2552,9 +2552,9 @@
       "timeframe": "5m",
       "cmp": 5420.0,
       "day_change": 172.5,
-      "day_change_pct": 3.28,
+      "day_change_pct": 3.29,
       "side": "BULLISH",
-      "strength_score": 1.47,
+      "strength_score": 1.48,
       "one_sided_ratio": 9.99,
       "is_one_sided": true,
       "is_choppy": false,
@@ -2996,7 +2996,7 @@
       "timeframe": "5m",
       "cmp": 4234.0,
       "day_change": 134.0,
-      "day_change_pct": 3.28,
+      "day_change_pct": 3.27,
       "side": "BULLISH",
       "strength_score": 1.36,
       "one_sided_ratio": 9.99,
@@ -3145,9 +3145,9 @@
       "timeframe": "5m",
       "cmp": 555.0,
       "day_change": 23.8,
-      "day_change_pct": 4.47,
+      "day_change_pct": 4.48,
       "side": "BULLISH",
-      "strength_score": 1.23,
+      "strength_score": 1.24,
       "one_sided_ratio": 9.99,
       "is_one_sided": true,
       "is_choppy": false,
@@ -6887,7 +6887,7 @@
       "timeframe": "5m",
       "cmp": 406.95,
       "day_change": -3.6,
-      "day_change_pct": -0.87,
+      "day_change_pct": -0.88,
       "side": "BEARISH",
       "strength_score": 0.28,
       "one_sided_ratio": 9.99,
@@ -10434,9 +10434,9 @@
       "timeframe": "5m",
       "cmp": 5420.0,
       "day_change": 172.5,
-      "day_change_pct": 3.28,
+      "day_change_pct": 3.29,
       "side": "BULLISH",
-      "strength_score": 1.47,
+      "strength_score": 1.48,
       "one_sided_ratio": 9.99,
       "is_one_sided": true,
       "is_choppy": false,
@@ -14539,9 +14539,9 @@
       "timeframe": "5m",
       "cmp": 5420.0,
       "day_change": 172.5,
-      "day_change_pct": 3.28,
+      "day_change_pct": 3.29,
       "side": "BULLISH",
-      "strength_score": 1.47,
+      "strength_score": 1.48,
       "one_sided_ratio": 9.99,
       "is_one_sided": true,
       "is_choppy": false,
@@ -15857,7 +15857,7 @@
       "timeframe": "5m",
       "cmp": 4234.0,
       "day_change": 134.0,
-      "day_change_pct": 3.28,
+      "day_change_pct": 3.27,
       "side": "BULLISH",
       "strength_score": 1.36,
       "one_sided_ratio": 9.99,
@@ -19207,9 +19207,9 @@
       "timeframe": "5m",
       "cmp": 414.0,
       "day_change": 3.95,
-      "day_change_pct": 0.97,
+      "day_change_pct": 0.96,
       "side": "BULLISH",
-      "strength_score": 0.42,
+      "strength_score": 0.41,
       "one_sided_ratio": 5.59,
       "is_one_sided": true,
       "is_choppy": false,
@@ -21835,9 +21835,9 @@
       "timeframe": "5m",
       "cmp": 555.0,
       "day_change": 23.8,
-      "day_change_pct": 4.47,
+      "day_change_pct": 4.48,
       "side": "BULLISH",
-      "strength_score": 1.23,
+      "strength_score": 1.24,
       "one_sided_ratio": 9.99,
       "is_one_sided": true,
       "is_choppy": false,
@@ -21982,7 +21982,7 @@
       "timeframe": "5m",
       "cmp": 406.95,
       "day_change": -3.6,
-      "day_change_pct": -0.87,
+      "day_change_pct": -0.88,
       "side": "BEARISH",
       "strength_score": 0.28,
       "one_sided_ratio": 9.99,
@@ -36032,7 +36032,7 @@
       "timeframe": "5m",
       "cmp": 5420.0,
       "day_change": 109.0,
-      "day_change_pct": 3.28,
+      "day_change_pct": 3.29,
       "side": "BULLISH",
       "strength_score": 0.93,
       "one_sided_ratio": 9.99,
