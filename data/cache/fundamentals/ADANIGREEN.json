@@ -7,12 +7,12 @@
   "inflection_score": 5.3,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "174831",
-    "market_cap_num": 174831.0,
-    "current_price": "1061.4",
-    "current_price_num": 1061.4,
-    "stock_pe": "96.5",
-    "pe_num": 96.49,
+    "market_cap_cr": "175095",
+    "market_cap_num": 175095.0,
+    "current_price": "1063",
+    "current_price_num": 1063.0,
+    "stock_pe": "96.6",
+    "pe_num": 96.64,
     "book_value": "N/A",
     "dividend_yield_pct": "N/A",
     "roce_pct": "7.3",
@@ -22,10 +22,10 @@
     "debt_to_equity": "3.75",
     "debt_to_equity_num": 3.75,
     "face_value": "N/A",
-    "pb_ratio": "8.54",
-    "pb_num": 8.54,
-    "peg_ratio": "5.92",
-    "peg_num": 5.92
+    "pb_ratio": "8.55",
+    "pb_num": 8.55,
+    "peg_ratio": "5.93",
+    "peg_num": 5.93
   },
   "ranges": {},
   "inflection": {
@@ -38,7 +38,7 @@
     "is_financial_sector": false,
     "debt_to_equity": 3.75,
     "promoter_pct": 82.27,
-    "inst_total_pct": 12.83,
+    "inst_total_pct": 12.84,
     "inst_4q_delta_pct": 0.0,
     "promoter_pledge_pct": 0.0
   },
@@ -48,6 +48,6 @@
   "red_flags": [
     "Sub-par ROCE (7.3%)",
     "Elevated Leverage (D/E: 3.75x)",
-    "Expensive Valuation vs Growth (PEG: 5.92x)"
+    "Expensive Valuation vs Growth (PEG: 5.93x)"
   ]
 }

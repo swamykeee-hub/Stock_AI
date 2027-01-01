@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01 09:20:21",
+  "timestamp": "2027-01-01 18:07:35",
   "dividends": [
     {
       "stock_name": "IRCTC",
@@ -7,8 +7,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "01/01/2027",
       "dividend_amount": "\u20b96.00",
-      "cmp": "\u20b9431.80",
-      "estimated_yield": "1.39%",
+      "cmp": "\u20b9426.95",
+      "estimated_yield": "1.41%",
       "announcement_date": "21/12/2026"
     },
     {
@@ -17,8 +17,8 @@
       "event_type": "Dividend - Interim",
       "ex_date": "11/01/2027",
       "dividend_amount": "\u20b90.50",
-      "cmp": "\u20b9100.98",
-      "estimated_yield": "0.5%",
+      "cmp": "\u20b995.21",
+      "estimated_yield": "0.53%",
       "announcement_date": "23/12/2026"
     },
     {
@@ -27,7 +27,7 @@
       "event_type": "Dividend - Interim",
       "ex_date": "15/01/2027",
       "dividend_amount": "\u20b9-",
-      "cmp": "\u20b92518.90",
+      "cmp": "\u20b92506.00",
       "estimated_yield": "\u2014",
       "announcement_date": "23/12/2026"
     }
@@ -38,16 +38,16 @@
       "stock_name": "HEG Advanced Materials",
       "symbol": "HEGAM",
       "result_type": "Q3 FY26-27",
-      "ltp": "\u20b9332.50",
-      "market_cap": "\u20b910965.81 Cr"
+      "ltp": "\u20b9309.90",
+      "market_cap": "\u20b910220.47 Cr"
     },
     {
       "date": "1 Jan",
       "stock_name": "Meta Tech Ventures",
       "symbol": "MTVL",
       "result_type": "Q3 FY26-27",
-      "ltp": "\u20b957.72",
-      "market_cap": "\u20b945.91 Cr"
+      "ltp": "\u20b959.00",
+      "market_cap": "\u20b946.93 Cr"
     }
   ],
   "splits_and_actions": [

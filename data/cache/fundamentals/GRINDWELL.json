@@ -7,25 +7,25 @@
   "inflection_score": 6.3,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "18705",
-    "current_price": "1689",
-    "stock_pe": "40.5",
+    "market_cap_cr": "18806",
+    "current_price": "1698",
+    "stock_pe": "40.7",
     "book_value": "235",
     "dividend_yield_pct": "1.12",
     "roce_pct": "21.2",
     "roe_pct": "16.2",
     "debt_to_equity": "0.02",
     "face_value": "5",
-    "pb_ratio": "7.19",
-    "market_cap_num": 18705.0,
-    "current_price_num": 1689.0,
-    "pe_num": 40.5,
+    "pb_ratio": "7.23",
+    "market_cap_num": 18806.0,
+    "current_price_num": 1698.0,
+    "pe_num": 40.7,
     "book_value_num": 235.0,
     "roce_num": 21.2,
     "roe_num": 16.2,
-    "pb_num": 7.19,
-    "peg_ratio": "1.93",
-    "peg_num": 1.93
+    "pb_num": 7.23,
+    "peg_ratio": "1.94",
+    "peg_num": 1.94
   },
   "ranges": {
     "sales_cagr_3y": 7.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 21.0,
     "roe_3y": 17.0,
     "roe_5y": 18.0,
-    "price_cagr_3y": -11.0,
-    "price_cagr_5y": -3.0
+    "price_cagr_3y": -10.0,
+    "price_cagr_5y": -2.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 14.0,
@@ -91,6 +91,6 @@
     "Company is almost debt free."
   ],
   "red_flags": [
-    "Stock is trading at 7.19 times its book value"
+    "Stock is trading at 7.23 times its book value"
   ]
 }

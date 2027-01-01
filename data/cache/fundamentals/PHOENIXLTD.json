@@ -7,25 +7,25 @@
   "inflection_score": 7.9,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "86063",
-    "current_price": "2406",
-    "stock_pe": "65.3",
+    "market_cap_cr": "85562",
+    "current_price": "2392",
+    "stock_pe": "64.9",
     "book_value": "254",
     "dividend_yield_pct": "0.1",
     "roce_pct": "12.4",
     "roe_pct": "11",
     "debt_to_equity": "0.67",
     "face_value": "2",
-    "pb_ratio": "9.47",
-    "market_cap_num": 86063.0,
-    "current_price_num": 2406.0,
-    "pe_num": 65.3,
+    "pb_ratio": "9.42",
+    "market_cap_num": 85562.0,
+    "current_price_num": 2392.0,
+    "pe_num": 64.9,
     "book_value_num": 254.0,
     "roce_num": 12.4,
     "roe_num": 11.0,
-    "pb_num": 9.47,
-    "peg_ratio": "5.44",
-    "peg_num": 5.44
+    "pb_num": 9.42,
+    "peg_ratio": "5.41",
+    "peg_num": 5.41
   },
   "ranges": {
     "sales_cagr_3y": 19.0,
@@ -90,8 +90,8 @@
     "Capex Capacity Runway Active (CWIP: \u20b93,468 Cr)"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 5.44x)",
-    "Stock is trading at 9.44 times its book value",
+    "Expensive Valuation vs Growth (PEG: 5.41x)",
+    "Stock is trading at 9.40 times its book value",
     "Company has a low return on equity of 10.7% over last 3 years.",
     "Dividend payout has been low at 8.17% of profits over last 3 years"
   ]

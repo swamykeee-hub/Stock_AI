@@ -7,23 +7,23 @@
   "inflection_score": 9.5,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "138292",
-    "current_price": "9618",
-    "stock_pe": "61.1",
+    "market_cap_cr": "138443",
+    "current_price": "9628",
+    "stock_pe": "61.2",
     "book_value": "738",
     "dividend_yield_pct": "0.21",
     "roce_pct": "17.4",
     "roe_pct": "21.5",
     "debt_to_equity": "0.77",
     "face_value": "5",
-    "pb_ratio": "13.03",
-    "market_cap_num": 138292.0,
-    "current_price_num": 9618.0,
-    "pe_num": 61.1,
+    "pb_ratio": "13.05",
+    "market_cap_num": 138443.0,
+    "current_price_num": 9628.0,
+    "pe_num": 61.2,
     "book_value_num": 738.0,
     "roce_num": 17.4,
     "roe_num": 21.5,
-    "pb_num": 13.03,
+    "pb_num": 13.05,
     "peg_ratio": "1.82",
     "peg_num": 1.82
   },
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 0.77x)",
-    "Stock is trading at 13.0 times its book value",
+    "Stock is trading at 13.1 times its book value",
     "Company might be capitalizing the interest cost"
   ]
 }

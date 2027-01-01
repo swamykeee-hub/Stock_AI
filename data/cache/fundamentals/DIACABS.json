@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "20879",
-    "current_price": "349",
-    "stock_pe": "75.5",
+    "market_cap_cr": "22398",
+    "current_price": "374",
+    "stock_pe": "81",
     "book_value": "12.8",
     "dividend_yield_pct": "0",
     "roce_pct": "11.8",
     "roe_pct": "%",
     "debt_to_equity": "2.59",
     "face_value": "1",
-    "pb_ratio": "27.27",
-    "market_cap_num": 20879.0,
-    "current_price_num": 349.0,
-    "pe_num": 75.5,
+    "pb_ratio": "29.22",
+    "market_cap_num": 22398.0,
+    "current_price_num": 374.0,
+    "pe_num": 81.0,
     "book_value_num": 12.8,
     "roce_num": 11.8,
     "roe_num": null,
-    "pb_num": 27.27,
-    "peg_ratio": "1.16",
-    "peg_num": 1.16
+    "pb_num": 29.22,
+    "peg_ratio": "1.25",
+    "peg_num": 1.25
   },
   "ranges": {
     "sales_cagr_3y": null,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 349.0,
     "roe_3y": null,
     "roe_5y": null,
-    "price_cagr_3y": 187.0,
-    "price_cagr_5y": 364.0
+    "price_cagr_3y": 182.0,
+    "price_cagr_5y": 361.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 135.0,
@@ -88,12 +88,12 @@
     "Smart Money Accumulation (FII+DII +13.8% over 4Q)",
     "Expanding ROCE Efficiency (+2.0% YoY)",
     "Capex Capacity Runway Active (CWIP: \u20b9198 Cr)",
-    "Reasonable GARP Multiple (PEG: 1.16x)"
+    "Reasonable GARP Multiple (PEG: 1.25x)"
   ],
   "red_flags": [
     "Elevated Leverage (D/E: 2.59x)",
     "Working Capital Stretch (Debtor Days +32d)",
-    "Stock is trading at 30.2 times its book value",
+    "Stock is trading at 29.3 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend"
   ]
 }

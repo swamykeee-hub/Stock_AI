@@ -7,25 +7,25 @@
   "inflection_score": 4.5,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "19066",
-    "current_price": "437",
-    "stock_pe": "25.3",
+    "market_cap_cr": "19636",
+    "current_price": "450",
+    "stock_pe": "26.1",
     "book_value": "67",
-    "dividend_yield_pct": "2.29",
+    "dividend_yield_pct": "2.22",
     "roce_pct": "28.1",
     "roe_pct": "26.2",
     "debt_to_equity": "0.08",
     "face_value": "1",
-    "pb_ratio": "6.52",
-    "market_cap_num": 19066.0,
-    "current_price_num": 437.0,
-    "pe_num": 25.3,
+    "pb_ratio": "6.72",
+    "market_cap_num": 19636.0,
+    "current_price_num": 450.0,
+    "pe_num": 26.1,
     "book_value_num": 67.0,
     "roce_num": 28.1,
     "roe_num": 26.2,
-    "pb_num": 6.52,
-    "peg_ratio": "5.06",
-    "peg_num": 5.06
+    "pb_num": 6.72,
+    "peg_ratio": "5.22",
+    "peg_num": 5.22
   },
   "ranges": {
     "sales_cagr_3y": 4.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": 0.0,
     "roe_3y": 28.0,
     "roe_5y": 31.0,
-    "price_cagr_3y": -9.0,
+    "price_cagr_3y": -7.0,
     "price_cagr_5y": -3.0
   },
   "inflection": {
@@ -92,7 +92,7 @@
   ],
   "red_flags": [
     "Institutional Distribution (FII+DII -3.3% over 4Q)",
-    "Expensive Valuation vs Growth (PEG: 5.06x)",
+    "Expensive Valuation vs Growth (PEG: 5.22x)",
     "The company has delivered a poor sales growth of 5.58% over past five years."
   ]
 }

@@ -1,40 +1,170 @@
 {
-  "timestamp": "2027-01-01 16:18:31",
+  "timestamp": "2027-01-01 18:07:52",
   "top_gainers": [
     {
-      "symbol": "FIRSTCRY",
-      "name": "Brainbees Solutions",
-      "price": "\u20b9178.97",
-      "change_pct": "+12.85%",
-      "change_val": "+20.38"
+      "symbol": "AFFLE",
+      "name": "Affle",
+      "price": "\u20b91,681.10",
+      "price_raw": "1681.10",
+      "change_pct": "+9.39%",
+      "change_val": "144.30",
+      "high": "1,700.00",
+      "low": "1,531.70",
+      "volume": "3,139,494"
     },
     {
-      "symbol": "SIGNATURE",
-      "name": "SignatureGlobal",
-      "price": "\u20b9835.60",
-      "change_pct": "+9.12%",
-      "change_val": "+69.80"
+      "symbol": "PATANJALI",
+      "name": "Patanjali Foods",
+      "price": "\u20b9271.00",
+      "price_raw": "271.00",
+      "change_pct": "+6.69%",
+      "change_val": "17.00",
+      "high": "276.60",
+      "low": "233.50",
+      "volume": "54,361,689"
     },
     {
-      "symbol": "WELSPUNLIV",
-      "name": "Welspun Living",
-      "price": "\u20b9265.62",
-      "change_pct": "+7.45%",
-      "change_val": "+18.40"
+      "symbol": "BEML",
+      "name": "BEML",
+      "price": "\u20b92,528.50",
+      "price_raw": "2528.50",
+      "change_pct": "+6.15%",
+      "change_val": "146.50",
+      "high": "2,558.80",
+      "low": "2,365.00",
+      "volume": "1,423,964"
     },
     {
-      "symbol": "DFP",
-      "name": "Deepak Fertilizers",
-      "price": "\u20b91,443.70",
-      "change_pct": "+6.80%",
-      "change_val": "+91.80"
+      "symbol": "JBMA",
+      "name": "JBM Auto",
+      "price": "\u20b9456.10",
+      "price_raw": "456.10",
+      "change_pct": "+5.48%",
+      "change_val": "23.70",
+      "high": "469.95",
+      "low": "427.70",
+      "volume": "10,341,671"
     },
     {
-      "symbol": "LAURUSLABS",
-      "name": "Laurus Labs",
-      "price": "\u20b92,338.00",
-      "change_pct": "+4.80%",
-      "change_val": "+107.00"
+      "symbol": "CONCORDBIO",
+      "name": "Concord Biotech",
+      "price": "\u20b9574.80",
+      "price_raw": "574.80",
+      "change_pct": "+5.18%",
+      "change_val": "28.30",
+      "high": "580.00",
+      "low": "541.00",
+      "volume": "310,230"
+    },
+    {
+      "symbol": "FIVESTAR",
+      "name": "Five-Star Busin",
+      "price": "\u20b9360.10",
+      "price_raw": "360.10",
+      "change_pct": "+4.44%",
+      "change_val": "15.30",
+      "high": "365.00",
+      "low": "340.00",
+      "volume": "624,085"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "name": "Eicher Motors",
+      "price": "\u20b98,846.00",
+      "price_raw": "8846.00",
+      "change_pct": "+4.25%",
+      "change_val": "360.50",
+      "high": "8,914.00",
+      "low": "8,450.00",
+      "volume": "1,198,388"
+    },
+    {
+      "symbol": "IFCI",
+      "name": "IFCI",
+      "price": "\u20b949.02",
+      "price_raw": "49.02",
+      "change_pct": "+4.10%",
+      "change_val": "1.93",
+      "high": "49.50",
+      "low": "46.40",
+      "volume": "19,507,414"
+    },
+    {
+      "symbol": "URBANCO",
+      "name": "Urban Company",
+      "price": "\u20b9212.62",
+      "price_raw": "212.62",
+      "change_pct": "+4.04%",
+      "change_val": "8.26",
+      "high": "215.78",
+      "low": "201.41",
+      "volume": "15,500,762"
+    },
+    {
+      "symbol": "MEESHO",
+      "name": "Meesho",
+      "price": "\u20b9289.15",
+      "price_raw": "289.15",
+      "change_pct": "+4.03%",
+      "change_val": "11.20",
+      "high": "296.50",
+      "low": "275.30",
+      "volume": "31,346,138"
+    },
+    {
+      "symbol": "ZYDUSWELL",
+      "name": "Zydus Wellness",
+      "price": "\u20b9439.50",
+      "price_raw": "439.50",
+      "change_pct": "+3.97%",
+      "change_val": "16.80",
+      "high": "449.80",
+      "low": "424.55",
+      "volume": "5,949,421"
+    },
+    {
+      "symbol": "TARIL",
+      "name": "Transformers",
+      "price": "\u20b9272.65",
+      "price_raw": "272.65",
+      "change_pct": "+3.93%",
+      "change_val": "10.30",
+      "high": "274.00",
+      "low": "259.40",
+      "volume": "1,243,790"
+    },
+    {
+      "symbol": "HONASA",
+      "name": "Honasa Consumer",
+      "price": "\u20b9604.80",
+      "price_raw": "604.80",
+      "change_pct": "+3.92%",
+      "change_val": "22.80",
+      "high": "609.00",
+      "low": "573.30",
+      "volume": "1,882,630"
+    },
+    {
+      "symbol": "SPLPETRO",
+      "name": "Supreme Petro",
+      "price": "\u20b9653.95",
+      "price_raw": "653.95",
+      "change_pct": "+3.65%",
+      "change_val": "23.00",
+      "high": "659.00",
+      "low": "627.35",
+      "volume": "51,749"
+    },
+    {
+      "symbol": "POLYMED",
+      "name": "Poly Medicure",
+      "price": "\u20b92,000.60",
+      "price_raw": "2000.60",
+      "change_pct": "+3.36%",
+      "change_val": "65.10",
+      "high": "2,009.90",
+      "low": "1,925.10",
+      "volume": "141,900"
     }
   ],
   "top_losers": [

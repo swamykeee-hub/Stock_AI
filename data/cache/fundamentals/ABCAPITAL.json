@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "111842",
-    "current_price": "408",
-    "stock_pe": "25.1",
+    "market_cap_cr": "112842",
+    "current_price": "412",
+    "stock_pe": "25.3",
     "book_value": "156",
     "dividend_yield_pct": "0",
     "roce_pct": "8.72",
     "roe_pct": "12",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "2.62",
-    "market_cap_num": 111842.0,
-    "current_price_num": 408.0,
-    "pe_num": 25.1,
+    "pb_ratio": "2.64",
+    "market_cap_num": 112842.0,
+    "current_price_num": 412.0,
+    "pe_num": 25.3,
     "book_value_num": 156.0,
     "roce_num": 8.72,
     "roe_num": 12.0,
-    "pb_num": 2.62,
+    "pb_num": 2.64,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -35,7 +35,7 @@
     "profit_growth_ttm": 33.0,
     "roe_3y": 12.0,
     "roe_5y": 15.0,
-    "price_cagr_3y": 35.0,
+    "price_cagr_3y": 34.0,
     "price_cagr_5y": 27.0
   },
   "inflection": {
@@ -90,7 +90,7 @@
     "Company's median sales growth is 17.5% of last 10 years"
   ],
   "red_flags": [
-    "Stock is trading at 2.62 times its book value",
+    "Stock is trading at 2.64 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Company has low interest coverage ratio.",
     "Company has a low return on equity of 12.5% over last 3 years."

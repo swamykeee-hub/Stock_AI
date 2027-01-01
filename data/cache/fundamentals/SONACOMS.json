@@ -7,25 +7,25 @@
   "inflection_score": 7.7,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "64714",
-    "current_price": "1034",
-    "stock_pe": "83.3",
+    "market_cap_cr": "64170",
+    "current_price": "1025",
+    "stock_pe": "82.6",
     "book_value": "103",
     "dividend_yield_pct": "0.33",
     "roce_pct": "14.2",
     "roe_pct": "11.3",
     "debt_to_equity": "0.10",
     "face_value": "10",
-    "pb_ratio": "10.04",
-    "market_cap_num": 64714.0,
-    "current_price_num": 1034.0,
-    "pe_num": 83.3,
+    "pb_ratio": "9.95",
+    "market_cap_num": 64170.0,
+    "current_price_num": 1025.0,
+    "pe_num": 82.6,
     "book_value_num": 103.0,
     "roce_num": 14.2,
     "roe_num": 11.3,
-    "pb_num": 10.04,
-    "peg_ratio": "3.47",
-    "peg_num": 3.47
+    "pb_num": 9.95,
+    "peg_ratio": "3.44",
+    "peg_num": 3.44
   },
   "ranges": {
     "sales_cagr_3y": 19.0,
@@ -91,6 +91,6 @@
     "Company has been maintaining a healthy dividend payout of 33.6%"
   ],
   "red_flags": [
-    "Stock is trading at 10.0 times its book value"
+    "Stock is trading at 9.97 times its book value"
   ]
 }

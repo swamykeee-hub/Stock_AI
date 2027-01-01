@@ -7,25 +7,25 @@
   "inflection_score": 6.9,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "6798",
-    "current_price": "212",
-    "stock_pe": "36.2",
+    "market_cap_cr": "6847",
+    "current_price": "213",
+    "stock_pe": "36.5",
     "book_value": "53.7",
-    "dividend_yield_pct": "1.53",
+    "dividend_yield_pct": "1.52",
     "roce_pct": "16.2",
     "roe_pct": "12",
     "debt_to_equity": "0.03",
     "face_value": "10",
-    "pb_ratio": "3.95",
-    "market_cap_num": 6798.0,
-    "current_price_num": 212.0,
-    "pe_num": 36.2,
+    "pb_ratio": "3.97",
+    "market_cap_num": 6847.0,
+    "current_price_num": 213.0,
+    "pe_num": 36.5,
     "book_value_num": 53.7,
     "roce_num": 16.2,
     "roe_num": 12.0,
-    "pb_num": 3.95,
-    "peg_ratio": "1.53",
-    "peg_num": 1.53
+    "pb_num": 3.97,
+    "peg_ratio": "1.55",
+    "peg_num": 1.55
   },
   "ranges": {
     "sales_cagr_3y": 20.0,
@@ -88,7 +88,7 @@
     "Fortress Balance Sheet (D/E: 0.03x)",
     "Cash Generative Profits (CFO/EBITDA: 69%)",
     "Capex Capacity Runway Active (CWIP: \u20b9217 Cr)",
-    "Reasonable GARP Multiple (PEG: 1.53x)"
+    "Reasonable GARP Multiple (PEG: 1.55x)"
   ],
   "red_flags": [
     "Working Capital Stretch (Debtor Days +34d)",

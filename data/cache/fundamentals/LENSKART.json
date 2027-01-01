@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "125443",
-    "current_price": "721",
-    "stock_pe": "160",
+    "market_cap_cr": "127009",
+    "current_price": "730",
+    "stock_pe": "162",
     "book_value": "53.6",
     "dividend_yield_pct": "0",
     "roce_pct": "8.08",
     "roe_pct": "6.55",
     "debt_to_equity": "0.37",
     "face_value": "2",
-    "pb_ratio": "13.45",
-    "market_cap_num": 125443.0,
-    "current_price_num": 721.0,
-    "pe_num": 160.0,
+    "pb_ratio": "13.62",
+    "market_cap_num": 127009.0,
+    "current_price_num": 730.0,
+    "pe_num": 162.0,
     "book_value_num": 53.6,
     "roce_num": 8.08,
     "roe_num": 6.55,
-    "pb_num": 13.45,
-    "peg_ratio": "2.46",
-    "peg_num": 2.46
+    "pb_num": 13.62,
+    "peg_ratio": "2.49",
+    "peg_num": 2.49
   },
   "ranges": {
     "sales_cagr_3y": 33.0,
@@ -93,7 +93,7 @@
   "red_flags": [
     "Sub-par ROCE (8.1%)",
     "High Non-Core Other Income (30% of PAT)",
-    "Stock is trading at 13.4 times its book value",
+    "Stock is trading at 13.6 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend"
   ]
 }

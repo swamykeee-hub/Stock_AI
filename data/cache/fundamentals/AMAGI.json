@@ -7,25 +7,25 @@
   "inflection_score": 10.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "13352",
-    "current_price": "599",
-    "stock_pe": "76.8",
+    "market_cap_cr": "13605",
+    "current_price": "611",
+    "stock_pe": "78.2",
     "book_value": "87.4",
     "dividend_yield_pct": "0",
     "roce_pct": "8.02",
     "roe_pct": "10.3",
     "debt_to_equity": "0.01",
     "face_value": "5",
-    "pb_ratio": "6.85",
-    "market_cap_num": 13352.0,
-    "current_price_num": 599.0,
-    "pe_num": 76.8,
+    "pb_ratio": "6.99",
+    "market_cap_num": 13605.0,
+    "current_price_num": 611.0,
+    "pe_num": 78.2,
     "book_value_num": 87.4,
     "roce_num": 8.02,
     "roe_num": 10.3,
-    "pb_num": 6.85,
-    "peg_ratio": "1.18",
-    "peg_num": 1.18
+    "pb_num": 6.99,
+    "peg_ratio": "1.20",
+    "peg_num": 1.2
   },
   "ranges": {
     "sales_cagr_3y": 30.0,
@@ -94,6 +94,6 @@
     "Sub-par ROCE (8.0%)",
     "High Non-Core Other Income (89% of PAT)",
     "Institutional Distribution (FII+DII -2.5% over 4Q)",
-    "Stock is trading at 6.86 times its book value"
+    "Stock is trading at 6.99 times its book value"
   ]
 }

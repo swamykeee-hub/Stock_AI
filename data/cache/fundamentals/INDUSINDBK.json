@@ -7,23 +7,23 @@
   "inflection_score": 10.0,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "78561",
-    "current_price": "1008",
-    "stock_pe": "27.4",
+    "market_cap_cr": "78265",
+    "current_price": "1004",
+    "stock_pe": "27.2",
     "book_value": "865",
     "dividend_yield_pct": "0.15",
     "roce_pct": "5.69",
     "roe_pct": "1.44",
     "debt_to_equity": "N/A",
     "face_value": "10",
-    "pb_ratio": "1.17",
-    "market_cap_num": 78561.0,
-    "current_price_num": 1008.0,
-    "pe_num": 27.4,
+    "pb_ratio": "1.16",
+    "market_cap_num": 78265.0,
+    "current_price_num": 1004.0,
+    "pe_num": 27.2,
     "book_value_num": 865.0,
     "roce_num": 5.69,
     "roe_num": 1.44,
-    "pb_num": 1.17,
+    "pb_num": 1.16,
     "peg_ratio": "N/A"
   },
   "ranges": {
@@ -36,7 +36,7 @@
     "roe_3y": 7.0,
     "roe_5y": 9.0,
     "price_cagr_3y": -14.0,
-    "price_cagr_5y": 3.0
+    "price_cagr_5y": 2.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 1.6,
@@ -86,7 +86,7 @@
     "Sharp Margin Inflection (OPM +1300 bps YoY)",
     "Explosive Quarterly PAT Surge (+100.0% YoY)",
     "Smart Money Accumulation (FII+DII +5.9% over 4Q)",
-    "Stock is trading at 1.17 times its book value"
+    "Stock is trading at 1.16 times its book value"
   ],
   "red_flags": [
     "Weak Financial ROE (1.4%)",
