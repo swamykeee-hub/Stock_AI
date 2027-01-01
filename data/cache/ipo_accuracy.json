@@ -46,20 +46,20 @@
   "terms": [
     {
       "term": "GMP",
-      "meaning": "Price per share above issue price in grey market",
-      "note": "IPO applicants tracking demand"
+      "meaning": "Grey market price per share above upper issue price",
+      "note": "Unofficial demand gauge"
     },
     {
       "term": "Kostak",
-      "meaning": "Fixed price for an entire IPO application — regardless of allotment",
-      "note": "Informal side deal with no legal recourse if the buyer does not pay"
+      "meaning": "Fixed amount paid per entire IPO application regardless of allotment",
+      "note": "Informal side deal; no exchange protection"
     },
     {
       "term": "Subject to Sauda",
-      "meaning": "Like Kostak but only paid if the application gets allotment",
-      "note": "Informal side deal, paid only if shares are allotted; no legal recourse"
+      "meaning": "Application premium paid only if allotment is received",
+      "note": "Informal side deal; no legal recourse"
     }
   ],
   "disclaimer": "GMP is unofficial, unverified & unregulated. SEBI advises investors not to treat GMP as an assured listing forecast.",
-  "updated_at": "2027-01-01 11:23"
+  "updated_at": "2027-01-01 11:44"
 }
