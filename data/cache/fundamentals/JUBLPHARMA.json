@@ -7,25 +7,25 @@
   "inflection_score": 4.3,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "18124",
-    "current_price": "1138",
-    "stock_pe": "61.4",
+    "market_cap_cr": "18347",
+    "current_price": "1152",
+    "stock_pe": "62.1",
     "book_value": "449",
-    "dividend_yield_pct": "0.44",
+    "dividend_yield_pct": "0.43",
     "roce_pct": "8.99",
     "roe_pct": "6.53",
     "debt_to_equity": "0.60",
     "face_value": "1",
-    "pb_ratio": "2.53",
-    "market_cap_num": 18124.0,
-    "current_price_num": 1138.0,
-    "pe_num": 61.4,
+    "pb_ratio": "2.57",
+    "market_cap_num": 18347.0,
+    "current_price_num": 1152.0,
+    "pe_num": 62.1,
     "book_value_num": 449.0,
     "roce_num": 8.99,
     "roe_num": 6.53,
-    "pb_num": 2.53,
-    "peg_ratio": "1.31",
-    "peg_num": 1.31
+    "pb_num": 2.57,
+    "peg_ratio": "1.32",
+    "peg_num": 1.32
   },
   "ranges": {
     "sales_cagr_3y": 10.0,
@@ -36,7 +36,7 @@
     "profit_growth_ttm": -41.0,
     "roe_3y": 5.0,
     "roe_5y": 3.0,
-    "price_cagr_3y": 25.0,
+    "price_cagr_3y": 26.0,
     "price_cagr_5y": 14.0
   },
   "inflection": {
@@ -87,13 +87,13 @@
     "Cash Generative Profits (CFO/EBITDA: 114%)",
     "Multi-Year Profit Compounding (3Y CAGR: +47%)",
     "Capex Capacity Runway Active (CWIP: \u20b93,707 Cr)",
-    "Reasonable GARP Multiple (PEG: 1.31x)",
+    "Reasonable GARP Multiple (PEG: 1.32x)",
     "Company has been maintaining a healthy dividend payout of 43.9%"
   ],
   "red_flags": [
     "Sub-par ROCE (9.0%)",
     "Operating Margin Compression (-700 bps YoY)",
     "Quarterly Earnings Contraction (-74.2% YoY)",
-    "Stock is trading at 2.53 times its book value"
+    "Stock is trading at 2.56 times its book value"
   ]
 }

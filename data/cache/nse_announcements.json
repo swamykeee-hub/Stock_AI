@@ -1,4 +1,84 @@
 {
+  "ICRA": [
+    {
+      "title": "[NSE Filing: Change in Director(s)] ICRA Limited has informed the Exchange regarding Change in Director(s) of the company.",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "01-Jan-2027 09:11:57",
+      "link": "https://nsearchives.nseindia.in/corporate/ICRA_01012027091116_BSER30012027.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "ESCORTS": [
+    {
+      "title": "[NSE Filing: Monthly Business Updates] Escorts Kubota Limited has informed the Exchange regarding Monthly Business Updates for the month of December 2026",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "01-Jan-2027 09:09:01",
+      "link": "https://nsearchives.nseindia.in/corporate/ESCORTS2_01012027090812_EKL_2026_12_31_Volume.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "XTGLOBAL": [
+    {
+      "title": "[NSE Filing: Disclosure of material issue] Appointment of Mr. Rajesh Khanna as Global Chief Executive Officer of wholly owned subsidiary, XTGlobal, Inc., USA",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "01-Jan-2027 08:58:29",
+      "link": "https://nsearchives.nseindia.in/corporate/XTGLOBAL_01012027085742_Intimation_of_appointment_of_Rajesh_Khanna.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "KPIL": [
+    {
+      "title": "[NSE Filing: Bagging/Receiving of orders/contracts] Kalpataru Projects International Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "01-Jan-2027 08:48:37",
+      "link": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_01012027084743_SEIntimationPR01012027.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "ESDS": [
+    {
+      "title": "[NSE Filing: Commencement of commercial production/operations] ESDS Software Solution Limited has informed the Exchange about Commencement of commercial production/operations",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "01-Jan-2027 08:47:21",
+      "link": "https://nsearchives.nseindia.in/corporate/ESDS_01012027084657_ESDS_Commencement_Commercial_Operations_BSE_NSE.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
   "MAHACOAL": [
     {
       "title": "[NSE Filing: Change in Management] Mahanadi Coalfields Limited has informed the Exchange about change in Management",
@@ -221,84 +301,6 @@
       "weight": 0.0,
       "recency_mult": 1.0,
       "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "SETL": [
-    {
-      "title": "[NSE Filing: Credit Rating] Standard Engineering Technology Limited has informed the Exchange about Credit Rating",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 01:15:52",
-      "link": "https://nsearchives.nseindia.in/corporate/SGLTPL_01012027011523_SETLCrisilRatingIntimation01Jan2027final.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "KOTAKBANK": [
-    {
-      "title": "[NSE Filing: General Updates] Updated list of Key Managerial Personnel for the purpose of determining materiality of events or information and for making disclosures to s",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "01-Jan-2027 00:17:14",
-      "link": "https://nsearchives.nseindia.in/corporate/KMBLOMKAR_01012027001618_KMBLReg30_5_.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    },
-    {
-      "title": "[NSE Filing: General Updates] Kotak Mahindra Bank Limited has informed the Exchange about General Updates.",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 00:09:12",
-      "link": "https://nsearchives.nseindia.in/corporate/KMBLOMKAR_01012027000749_KMBLUpdateJan12027.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "SASKEN": [
-    {
-      "title": "[NSE Filing: Action(s) initiated or orders passed] Sasken Technologies Limited has informed the Exchange about Action(s) initiated or orders passed",
-      "source": "NSE Exchange Filing (Order Win / Contract)",
-      "pubDate": "31-Dec-2026 23:57:15",
-      "link": "https://nsearchives.nseindia.in/corporate/SASKEN_31122026235655_Ltr_SE_Updates_SE_Dec_31_2026.pdf",
-      "sentiment": "Strong Bullish",
-      "weight": 3.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
-      "catalyst_type": "Order Win / Contract",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "HUDCO": [
-    {
-      "title": "[NSE Filing: General Updates] Housing & Urban Development Corporation Limited has informed the Exchange about General Updates - Business Performance of the Company for ni",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "31-Dec-2026 23:41:02",
-      "link": "https://nsearchives.nseindia.in/corporate/HUDCO_31122026234037_SE_DISCLOSURE.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 1,
       "catalyst_type": "Exchange Filing",
       "is_strict_governance": false,
       "is_critical": false,
