@@ -1,26 +1,10 @@
 {
-  "PFC": [
+  "CANHLIFE": [
     {
-      "title": "[NSE Filing: Trading Window] Power Finance Corporation Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Tr",
-      "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "01-Jan-2027 12:13:35",
-      "link": "https://nsearchives.nseindia.in/corporate/PFC2023_01012027121248_INTIMATION2027SIGNED.pdf",
-      "sentiment": "Critical Bearish",
-      "weight": -4.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Governance / Regulatory",
-      "is_strict_governance": true,
-      "is_critical": true,
-      "is_exchange_filing": true
-    }
-  ],
-  "SGFIN": [
-    {
-      "title": "[NSE Filing: Press Release] SG Finserve Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Loan Book Announcement\".",
+      "title": "[NSE Filing: Action(s) taken or orders passed] Canara HSBC Life Insurance Company Limited has informed the Exchange about Action(s) taken or orders passed",
       "source": "NSE Exchange Filing (Order Win / Contract)",
-      "pubDate": "01-Jan-2027 12:11:40",
-      "link": "https://nsearchives.nseindia.in/corporate/SGFINSERVE_01012027121015_Announcement_Loan_Book.pdf",
+      "pubDate": "01-Jan-2027 13:10:23",
+      "link": "https://nsearchives.nseindia.in/corporate/CANARAHSBCLIFE_01012027130959_SE_intimation_-_IRDAI_penalty_order_-_December_2026.pdf",
       "sentiment": "Strong Bullish",
       "weight": 3.0,
       "recency_mult": 1.0,
@@ -31,220 +15,12 @@
       "is_exchange_filing": true
     }
   ],
-  "BLSPOLY": [
+  "BHARATCOAL": [
     {
-      "title": "[NSE Filing: Price movement] Significant movement in price has been observed in BLS Polymers Limited. The Exchange, in order to ensure that investors have latest relevan",
-      "source": "NSE Exchange Filing (Order Win / Contract)",
-      "pubDate": "01-Jan-2027 12:09:01",
-      "link": "https://nsearchives.nseindia.in/corporate/BLSPOLYMERS_01012027120730_Clarification_Letter_on_Price_Movement.pdf",
-      "sentiment": "Strong Bullish",
-      "weight": 3.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Order Win / Contract",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "COALINDIA": [
-    {
-      "title": "[NSE Filing: General Updates] Provisional Production and Off-take Performance of CIL and Subsidiary Companies for the month of December 26 and Progressive December 26.",
+      "title": "[NSE Filing: Monthly Business Updates] Bharat Coking Coal Limited has informed the Exchange regarding Monthly Business Updates for the month of December 2026",
       "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 12:07:37",
-      "link": "https://nsearchives.nseindia.in/corporate/COALINDIA_01012027120717_Production.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "BOMDYEING": [
-    {
-      "title": "[NSE Filing: Credit Rating] Bombay Dyeing & Mfg Company Limited has informed the Exchange about Credit Rating",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 12:05:47",
-      "link": "https://nsearchives.nseindia.in/corporate/Savita_01012027120512_SE_Disclosure_Signed.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "NTPC": [
-    {
-      "title": "[NSE Filing: Appointment] NTPC Limited has informed the Exchange regarding Appointment of Mr Virendra Malik as Chief Financial Officer of the company w.e.f. January 0",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 12:03:27",
-      "link": "https://nsearchives.nseindia.in/corporate/NTPC_01012027115935_26122026_Appointment_of_CFO.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "AARON": [
-    {
-      "title": "[NSE Filing: Bagging/Receiving of orders/contracts] Aaron Industries Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-      "source": "NSE Exchange Filing (Order Win / Contract)",
-      "pubDate": "01-Jan-2027 12:02:00",
-      "link": "https://nsearchives.nseindia.in/corporate/AARON_01012027120147_ReceiptOfPurchaseOrder.pdf",
-      "sentiment": "Strong Bullish",
-      "weight": 3.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Order Win / Contract",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "FINKURVE": [
-    {
-      "title": "[NSE Filing: Credit Rating] Finkurve Financial Services Limited has informed the Exchange about Credit Rating",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 12:01:51",
-      "link": "https://nsearchives.nseindia.in/corporate/FINKURVE_01012027120139_Credit_Rating.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "TMB": [
-    {
-      "title": "[NSE Filing: General Updates] Tamilnad Mercantile Bank Limited has informed the Exchange about Provisional Business Figures of the Bank as on 31st December 2026",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 12:00:31",
-      "link": "https://nsearchives.nseindia.in/corporate/9659523378_01012027120014_106.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "JARO": [
-    {
-      "title": "[NSE Filing: Press Release] Jaro Institute of Technology Management and Research Limited has informed the Exchange regarding a press release dated January 01, 2027, tit",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 11:55:44",
-      "link": "https://nsearchives.nseindia.in/corporate/JARO2024_01012027115527_Covering_Letter.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "APLAPOLLO": [
-    {
-      "title": "[NSE Filing: Press Release] APL Apollo Tubes Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Q3FY27 Performance\".",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 11:54:56",
-      "link": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_01012027115303_Stock_Exchange_Release_Q3.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "SUBEXLTD": [
-    {
-      "title": "[NSE Filing: Awarding of order(s)/contract(s)] Subex Limited has informed the Exchange about Awarding of order(s)/contract(s)",
-      "source": "NSE Exchange Filing (Order Win / Contract)",
-      "pubDate": "01-Jan-2027 11:54:11",
-      "link": "https://nsearchives.nseindia.in/corporate/SUBEX123_01012027115235_Dealwinannouncement01012027.pdf",
-      "sentiment": "Strong Bullish",
-      "weight": 3.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Order Win / Contract",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "HAVISHA": [
-    {
-      "title": "[NSE Filing: Structural Digital Database] Pursuant to Regulation 3(5) and 3(6) of Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 and notifi",
-      "source": "NSE Exchange Filing (Order Win / Contract)",
-      "pubDate": "01-Jan-2027 11:52:26",
-      "link": "https://nsearchives.nseindia.in/corporate/HAVISHA_01012027115202_SDD_Certificate.pdf",
-      "sentiment": "Strong Bullish",
-      "weight": 3.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Order Win / Contract",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "BEL": [
-    {
-      "title": "[NSE Filing: Change in Director(s)] Bharat Electronics Limited has informed the Exchange regarding Change in Director(s) of the company.",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 11:48:35",
-      "link": "https://nsearchives.nseindia.in/corporate/BEL_01012027114533_Lettersigned.pdf",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "APTECHT": [
-    {
-      "title": "[NSE Filing: Resignation of Director/KMP/SMP] Aptech Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 11:48:11",
-      "link": "https://nsearchives.nseindia.in/corporate/APTECHT_ROID_106665_KMP_Doc.zip",
-      "sentiment": "Neutral",
-      "weight": 0.0,
-      "recency_mult": 1.0,
-      "age_days": 0,
-      "catalyst_type": "Exchange Filing",
-      "is_strict_governance": false,
-      "is_critical": false,
-      "is_exchange_filing": true
-    }
-  ],
-  "DOLATALGO": [
-    {
-      "title": "[NSE Filing: Credit Rating] Dolat Algotech Limited has informed the Exchange about Credit Rating",
-      "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 11:47:49",
-      "link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_01012027114701_01-01-2027-CP-CREDIT_RATING-signed.pdf",
+      "pubDate": "01-Jan-2027 13:09:49",
+      "link": "https://nsearchives.nseindia.in/corporate/BCCL_01012027130939_Production_Performance_Dec_26.pdf",
       "sentiment": "Neutral",
       "weight": 0.0,
       "recency_mult": 1.0,
@@ -255,10 +31,10 @@
       "is_exchange_filing": true
     },
     {
-      "title": "[NSE Filing: Credit Rating- New] Dolat Algotech Limited has informed the Exchange about Credit Rating- New assigned to the proposed Non-Convertible Debentures of the Company",
+      "title": "[NSE Filing: Change in Management] Bharat Coking Coal Limited has informed the Exchange about change in Management",
       "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 11:44:56",
-      "link": "https://nsearchives.nseindia.in/corporate/DOLATALGO_01012027114446_01-01-2027-NCD-CREDIT_RATING-signed.pdf",
+      "pubDate": "01-Jan-2027 12:25:49",
+      "link": "https://nsearchives.nseindia.in/corporate/BCCL_01012027122408_SMP_Change_Announcement.pdf",
       "sentiment": "Neutral",
       "weight": 0.0,
       "recency_mult": 1.0,
@@ -269,12 +45,12 @@
       "is_exchange_filing": true
     }
   ],
-  "NITINSPIN": [
+  "RVNL": [
     {
-      "title": "[NSE Filing: Press Release] Nitin Spinners Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Disclosure under Regulation 30 of",
+      "title": "[NSE Filing: Bagging/Receiving of orders/contracts] Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015- Letter of Acceptance from Central Railway",
       "source": "NSE Exchange Filing (Governance / Regulatory)",
-      "pubDate": "01-Jan-2027 11:46:53",
-      "link": "https://nsearchives.nseindia.in/corporate/NITINSPIN_01012027114641_PRESS_RELEASE.pdf",
+      "pubDate": "01-Jan-2027 13:08:24",
+      "link": "https://nsearchives.nseindia.in/corporate/RVNL_01012027130815_Coveringletter01012027final.pdf",
       "sentiment": "Critical Bearish",
       "weight": -4.0,
       "recency_mult": 1.0,
@@ -285,12 +61,58 @@
       "is_exchange_filing": true
     }
   ],
-  "HORIZONIND": [
+  "KTKBANK": [
     {
-      "title": "[NSE Filing: Copy of Newspaper Publication] Horizon Industrial Parks Limited has informed the Exchange about Copy of Newspaper Publication of Postal Ballot Notice",
+      "title": "[NSE Filing: General Updates] The Karnataka Bank Limited has informed the Exchange about Provisional Key Business Parameters as on 31.12.2026",
       "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 11:44:42",
-      "link": "https://nsearchives.nseindia.in/corporate/HORIZON_01012027114351_HIPLSENewspaper010127_signed.pdf",
+      "pubDate": "01-Jan-2027 13:07:55",
+      "link": "https://nsearchives.nseindia.in/corporate/KTKBANK_01012027130648_PKBPDEC.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    },
+    {
+      "title": "[NSE Filing: Updates] The Karnataka Bank Limited has informed the Exchange regarding 'Disclosure in terms of Regulations 6(1) and 7(1) of the SEBI (LODR) Regulati",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "01-Jan-2027 12:57:30",
+      "link": "https://nsearchives.nseindia.in/corporate/KTKBANK_01012027125509_Regulation6n7.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "XPROINDIA": [
+    {
+      "title": "[NSE Filing: General Updates] Xpro India Limited has informed the Exchange regarding 'Disclosure under Regulation 30(5) of the SEBI (Listing Obligations and Disclosure Re",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "01-Jan-2027 13:05:58",
+      "link": "https://nsearchives.nseindia.in/corporate/XPROINDIASKD_01012027125847_Regulation_30_5__signed.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "KALAMANDIR": [
+    {
+      "title": "[NSE Filing: Updates] Sai Silks (Kalamandir) Limited has informed the Exchange regarding 'Q3 Business Update'.",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "01-Jan-2027 13:05:21",
+      "link": "https://nsearchives.nseindia.in/corporate/SSKL_01012027130511_Q3_Business_Update.pdf",
       "sentiment": "Neutral",
       "weight": 0.0,
       "recency_mult": 1.0,
@@ -301,12 +123,186 @@
       "is_exchange_filing": true
     }
   ],
-  "ATULAUTO": [
+  "ONGC": [
     {
-      "title": "[NSE Filing: Monthly Business Updates] Atul Auto Limited has informed the Exchange regarding Monthly Business Updates for the month of December 2026",
+      "title": "[NSE Filing: General Updates] Oil & Natural Gas Corporation Limited has informed the Exchange about Change in Senior Management",
       "source": "NSE Exchange Filing (Exchange Filing)",
-      "pubDate": "01-Jan-2027 11:43:31",
-      "link": "https://nsearchives.nseindia.in/corporate/ATULAUTO_01012027114007_SignedLetter_SalesPerformance_BSE_NSE_Dec2026.pdf",
+      "pubDate": "01-Jan-2027 13:03:57",
+      "link": "https://nsearchives.nseindia.in/corporate/ONGC_01012027130333_seniormgt01012027.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "ZYDUSLIFE": [
+    {
+      "title": "[NSE Filing: General Updates] Zydus Lifesciences Limited has informed the Exchange about General Updates",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "01-Jan-2027 12:57:24",
+      "link": "https://nsearchives.nseindia.in/corporate/Cadilahc_01012027125613_SEIntimationdemandnotice31122026.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "HEGAM": [
+    {
+      "title": "[NSE Filing: Outcome of Board Meeting] HEG Advanced Materials Limited has informed the Exchange regarding approval for grant of loan to wholly owned subsidiary",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "01-Jan-2027 12:55:02",
+      "link": "https://nsearchives.nseindia.in/corporate/HEGAM_01012027125402_BM_outcome01012027.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    },
+    {
+      "title": "[NSE Filing: General Updates] HEG Advanced Materials Limited has informed the Exchange about Revised Unaudited Consolidated Financial Results of the Company for the quart",
+      "source": "NSE Exchange Filing (Results / Corporate Action)",
+      "pubDate": "01-Jan-2027 12:40:47",
+      "link": "https://nsearchives.nseindia.in/corporate/HEGAM_01012027124037_BM_outcome01012027.pdf",
+      "sentiment": "Bullish",
+      "weight": 1.2,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Results / Corporate Action",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "BALKRISHNA": [
+    {
+      "title": "[NSE Filing: Copy of Newspaper Publication] Balkrishna Paper Mills Limited has informed the Exchange about Copy of Newspaper Publication:Pursuant to Regulation 47 and Regulation 30 rea",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "01-Jan-2027 12:54:08",
+      "link": "https://nsearchives.nseindia.in/corporate/BALKRISHNA_01012027125322_Newspaperpublicationforrelodgementofshares.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "SMT": [
+    {
+      "title": "[NSE Filing: General Updates] Update on balance investment of USD 3,89,538 by the wholly owned subsidiary of the Company i.e. Sahajanand Medical Technologies Ireland Limi",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "01-Jan-2027 12:49:40",
+      "link": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_01012027124930_37_SNP_Investment_01-01-2027.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "INVENTURE": [
+    {
+      "title": "[NSE Filing: Reply to Clarification- Financial results] The Exchange had sought clarification from Inventure Growth & Securities Limited for the quarter ended 30-Sep-2026 with respect to Regulatio",
+      "source": "NSE Exchange Filing (Governance / Regulatory)",
+      "pubDate": "01-Jan-2027 12:48:41",
+      "link": "https://nsearchives.nseindia.in/corporate/INVENTURE_01012027115846_Clarification.pdf",
+      "sentiment": "Critical Bearish",
+      "weight": -4.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Governance / Regulatory",
+      "is_strict_governance": true,
+      "is_critical": true,
+      "is_exchange_filing": true
+    }
+  ],
+  "TMCV": [
+    {
+      "title": "[NSE Filing: Press Release] Tata Motors Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Tata Motors Limited (formerly TML Co",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "01-Jan-2027 12:48:34",
+      "link": "https://nsearchives.nseindia.in/corporate/TMLCOMMERCIAL_01012027124706_NSEBSESALES.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "MANORAMA": [
+    {
+      "title": "[NSE Filing: Shareholders meeting] Manorama Industries Limited has informed the Exchange regarding Notice of Postal Ballot",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "01-Jan-2027 12:44:21",
+      "link": "https://nsearchives.nseindia.in/corporate/MANORAMA_01012027124333_signednoticepostalballot.pdf",
+      "sentiment": "Neutral",
+      "weight": 0.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Exchange Filing",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "KPIGREEN": [
+    {
+      "title": "[NSE Filing: General Updates] KPI Green Energy Limited has informed the Exchange about receipt of Letter of Awards. The Disclosure is attached herewith.",
+      "source": "NSE Exchange Filing (Order Win / Contract)",
+      "pubDate": "01-Jan-2027 12:41:03",
+      "link": "https://nsearchives.nseindia.in/corporate/KPIGLOBAL_01012027124003_13_KPI_NTPC_01012027_Signed.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 3.0,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Order Win / Contract",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "BHAGERIA": [
+    {
+      "title": "[NSE Filing: General Updates] Bhageria Industries Limited Intimated regarding Commissioning and Commencement of Commercial Production of H-ACID Capacity Expansion at Bois",
+      "source": "NSE Exchange Filing (Capex / Expansion / M&A)",
+      "pubDate": "01-Jan-2027 12:25:24",
+      "link": "https://nsearchives.nseindia.in/corporate/BHAGERIA_01012027122513_Sign-Reg_30_HACID-Commissioned.pdf",
+      "sentiment": "Strong Bullish",
+      "weight": 2.5,
+      "recency_mult": 1.0,
+      "age_days": 0,
+      "catalyst_type": "Capex / Expansion / M&A",
+      "is_strict_governance": false,
+      "is_critical": false,
+      "is_exchange_filing": true
+    }
+  ],
+  "LFIC": [
+    {
+      "title": "[NSE Filing: Copy of Newspaper Publication] Lakshmi Finance & Industrial Corporation Limited has informed the Exchange about Copy of Newspaper Publication regarding notice to sharehold",
+      "source": "NSE Exchange Filing (Exchange Filing)",
+      "pubDate": "01-Jan-2027 12:21:46",
+      "link": "https://nsearchives.nseindia.in/corporate/LFIC_01012027122109_NSE_Intimation.pdf",
       "sentiment": "Neutral",
       "weight": 0.0,
       "recency_mult": 1.0,
