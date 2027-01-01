@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01 09:04:30",
+  "timestamp": "2027-01-01 09:09:07",
   "top_gainers": [
     {
       "symbol": "CGCL",
@@ -10,7 +10,7 @@
       "change_val": "15.22",
       "high": "0.00",
       "low": "0.00",
-      "volume": "35,097"
+      "volume": "46,053"
     },
     {
       "symbol": "CEMPRO",
@@ -21,7 +21,7 @@
       "change_val": "14.30",
       "high": "0.00",
       "low": "0.00",
-      "volume": "87"
+      "volume": "42"
     },
     {
       "symbol": "HSCL",
@@ -32,7 +32,7 @@
       "change_val": "3.05",
       "high": "0.00",
       "low": "0.00",
-      "volume": "2,981"
+      "volume": "3,482"
     },
     {
       "symbol": "ELGIEQUIP",
@@ -43,7 +43,7 @@
       "change_val": "2.00",
       "high": "0.00",
       "low": "0.00",
-      "volume": "29"
+      "volume": "274"
     },
     {
       "symbol": "LATENTVIEW",
@@ -54,7 +54,7 @@
       "change_val": "0.56",
       "high": "0.00",
       "low": "0.00",
-      "volume": "2,052"
+      "volume": "2,976"
     },
     {
       "symbol": "TITAGARH",
@@ -65,7 +65,7 @@
       "change_val": "2.00",
       "high": "0.00",
       "low": "0.00",
-      "volume": "1,061"
+      "volume": "1,291"
     },
     {
       "symbol": "PPLPHARMA",
@@ -76,7 +76,7 @@
       "change_val": "0.58",
       "high": "0.00",
       "low": "0.00",
-      "volume": "4,019"
+      "volume": "4,451"
     },
     {
       "symbol": "VIJAYA",
@@ -87,7 +87,7 @@
       "change_val": "2.40",
       "high": "0.00",
       "low": "0.00",
-      "volume": "310"
+      "volume": "360"
     },
     {
       "symbol": "HINDCOPPER",
@@ -98,7 +98,7 @@
       "change_val": "0.50",
       "high": "0.00",
       "low": "0.00",
-      "volume": "18,192"
+      "volume": "45,634"
     },
     {
       "symbol": "BALRAMCHIN",
@@ -109,7 +109,7 @@
       "change_val": "0.55",
       "high": "0.00",
       "low": "0.00",
-      "volume": "1,717"
+      "volume": "2,094"
     },
     {
       "symbol": "JSWCEMENT",
@@ -120,7 +120,7 @@
       "change_val": "0.06",
       "high": "0.00",
       "low": "0.00",
-      "volume": "864"
+      "volume": "2,326"
     },
     {
       "symbol": "COHANCE",
@@ -131,7 +131,7 @@
       "change_val": "0.25",
       "high": "0.00",
       "low": "0.00",
-      "volume": "941"
+      "volume": "1,008"
     },
     {
       "symbol": "PATANJALI",
@@ -142,7 +142,7 @@
       "change_val": "-",
       "high": "0.00",
       "low": "0.00",
-      "volume": "34,057"
+      "volume": "53,820"
     },
     {
       "symbol": "POLYCAB",
@@ -153,7 +153,7 @@
       "change_val": "-",
       "high": "0.00",
       "low": "0.00",
-      "volume": "677"
+      "volume": "1,015"
     },
     {
       "symbol": "KEI",
@@ -164,10 +164,98 @@
       "change_val": "-",
       "high": "0.00",
       "low": "0.00",
-      "volume": "661"
+      "volume": "694"
     }
   ],
   "top_losers": [
+    {
+      "symbol": "MAHABANK",
+      "name": "Bank of Mah",
+      "price": "\u20b985.11",
+      "price_raw": "85.11",
+      "change_pct": "-1.61%",
+      "change_val": "-1.39",
+      "high": "85.11",
+      "low": "85.11",
+      "volume": "11,859"
+    },
+    {
+      "symbol": "SYRMA",
+      "name": "Syrma SGS",
+      "price": "\u20b91,625.60",
+      "price_raw": "1625.60",
+      "change_pct": "-1.57%",
+      "change_val": "-25.90",
+      "high": "1,625.60",
+      "low": "1,625.60",
+      "volume": "3,616"
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "name": "Blue Star",
+      "price": "\u20b91,548.50",
+      "price_raw": "1548.50",
+      "change_pct": "-1.18%",
+      "change_val": "-18.50",
+      "high": "1,548.50",
+      "low": "1,548.50",
+      "volume": "256"
+    },
+    {
+      "symbol": "GROWW",
+      "name": "Billionbrains G",
+      "price": "\u20b9246.10",
+      "price_raw": "246.10",
+      "change_pct": "-1.16%",
+      "change_val": "-2.90",
+      "high": "246.10",
+      "low": "246.10",
+      "volume": "36,812"
+    },
+    {
+      "symbol": "SUMICHEM",
+      "name": "SUMITOMO",
+      "price": "\u20b9335.00",
+      "price_raw": "335.00",
+      "change_pct": "-1.15%",
+      "change_val": "-3.90",
+      "high": "335.00",
+      "low": "335.00",
+      "volume": "3,445"
+    },
+    {
+      "symbol": "AUBANK",
+      "name": "AU Small Financ",
+      "price": "\u20b9957.00",
+      "price_raw": "957.00",
+      "change_pct": "-0.88%",
+      "change_val": "-8.50",
+      "high": "957.00",
+      "low": "957.00",
+      "volume": "1,445"
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "name": "Kalyan Jeweller",
+      "price": "\u20b9689.60",
+      "price_raw": "689.60",
+      "change_pct": "-0.74%",
+      "change_val": "-5.15",
+      "high": "689.60",
+      "low": "689.60",
+      "volume": "15,023"
+    },
+    {
+      "symbol": "TMPV",
+      "name": "TMPV",
+      "price": "\u20b9245.00",
+      "price_raw": "245.00",
+      "change_pct": "-0.57%",
+      "change_val": "-1.40",
+      "high": "245.00",
+      "low": "245.00",
+      "volume": "9,938"
+    },
     {
       "symbol": "LTTS",
       "name": "LT Technology",
@@ -177,7 +265,7 @@
       "change_val": "-20.50",
       "high": "0.00",
       "low": "0.00",
-      "volume": "141"
+      "volume": "350"
     },
     {
       "symbol": "FLUOROCHEM",
@@ -188,84 +276,62 @@
       "change_val": "-21.20",
       "high": "0.00",
       "low": "0.00",
-      "volume": "106"
+      "volume": "130"
     },
     {
-      "symbol": "ASTERDM",
-      "name": "Aster DM Qua",
-      "price": "\u20b9855.55",
-      "price_raw": "855.55",
-      "change_pct": "-0.25%",
-      "change_val": "-2.15",
-      "high": "0.00",
-      "low": "0.00",
-      "volume": "143"
+      "symbol": "ASTRAL",
+      "name": "Astral Ltd",
+      "price": "\u20b91,101.00",
+      "price_raw": "1101.00",
+      "change_pct": "-0.36%",
+      "change_val": "-4.00",
+      "high": "1,101.00",
+      "low": "1,101.00",
+      "volume": "606"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTechCement",
+      "price": "\u20b911,550.00",
+      "price_raw": "11550.00",
+      "change_pct": "-0.35%",
+      "change_val": "-40.00",
+      "high": "11,550.00",
+      "low": "11,550.00",
+      "volume": "262"
+    },
+    {
+      "symbol": "CRAFTSMAN",
+      "name": "Craftsman",
+      "price": "\u20b913,952.00",
+      "price_raw": "13952.00",
+      "change_pct": "-0.35%",
+      "change_val": "-49.00",
+      "high": "13,952.00",
+      "low": "13,952.00",
+      "volume": "107"
     },
     {
       "symbol": "CAPLIPOINT",
       "name": "Caplin Labs",
-      "price": "\u20b92,008.00",
-      "price_raw": "2008.00",
-      "change_pct": "-0.13%",
-      "change_val": "-2.70",
-      "high": "0.00",
-      "low": "0.00",
-      "volume": "59"
+      "price": "\u20b92,004.00",
+      "price_raw": "2004.00",
+      "change_pct": "-0.33%",
+      "change_val": "-6.70",
+      "high": "2,004.00",
+      "low": "2,004.00",
+      "volume": "73"
     },
     {
-      "symbol": "SAILIFE",
-      "name": "Sai Life Sci",
-      "price": "\u20b92,183.90",
-      "price_raw": "2183.90",
-      "change_pct": "-0.11%",
-      "change_val": "-2.40",
-      "high": "0.00",
-      "low": "0.00",
-      "volume": "305"
-    },
-    {
-      "symbol": "JSWINFRA",
-      "name": "JSW Infra",
-      "price": "\u20b9329.05",
-      "price_raw": "329.05",
-      "change_pct": "-0.11%",
-      "change_val": "-0.35",
-      "high": "0.00",
-      "low": "0.00",
-      "volume": "373"
-    },
-    {
-      "symbol": "HFCL",
-      "name": "HFCL",
-      "price": "\u20b9164.00",
-      "price_raw": "164.00",
-      "change_pct": "-0.05%",
-      "change_val": "-0.09",
-      "high": "0.00",
-      "low": "0.00",
-      "volume": "9,916"
-    },
-    {
-      "symbol": "PCBL",
-      "name": "PCBL Chemical",
-      "price": "\u20b9223.80",
-      "price_raw": "223.80",
-      "change_pct": "-0.02%",
-      "change_val": "-0.05",
-      "high": "0.00",
-      "low": "0.00",
-      "volume": "541"
-    },
-    {
-      "symbol": "RHIM",
-      "name": "RHI Magnesita",
-      "price": "\u20b9336.50",
-      "price_raw": "336.50",
-      "change_pct": "-0.01%",
-      "change_val": "-0.05",
-      "high": "0.00",
-      "low": "0.00",
-      "volume": "16"
+      "symbol": "WOCKPHARMA",
+      "name": "Wockhardt",
+      "price": "\u20b92,237.50",
+      "price_raw": "2237.50",
+      "change_pct": "-0.29%",
+      "change_val": "-6.50",
+      "high": "2,237.50",
+      "low": "2,237.50",
+      "volume": "942"
     }
   ]
 }
