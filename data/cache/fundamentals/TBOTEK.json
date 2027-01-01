@@ -7,25 +7,25 @@
   "inflection_score": 5.9,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "17132",
-    "current_price": "1578",
-    "stock_pe": "60.4",
+    "market_cap_cr": "18032",
+    "current_price": "1661",
+    "stock_pe": "63.5",
     "book_value": "160",
     "dividend_yield_pct": "0",
     "roce_pct": "18.3",
     "roe_pct": "17.5",
     "debt_to_equity": "0.39",
     "face_value": "1",
-    "pb_ratio": "9.86",
-    "market_cap_num": 17132.0,
-    "current_price_num": 1578.0,
-    "pe_num": 60.4,
+    "pb_ratio": "10.38",
+    "market_cap_num": 18032.0,
+    "current_price_num": 1661.0,
+    "pe_num": 63.5,
     "book_value_num": 160.0,
     "roce_num": 18.3,
     "roe_num": 17.5,
-    "pb_num": 9.86,
-    "peg_ratio": "3.18",
-    "peg_num": 3.18
+    "pb_num": 10.38,
+    "peg_ratio": "3.34",
+    "peg_num": 3.34
   },
   "ranges": {
     "sales_cagr_3y": 36.0,
@@ -90,8 +90,8 @@
     "Company has a good return on equity (ROE) track record: 3 Years ROE 24.6%"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 3.18x)",
-    "Stock is trading at 9.86 times its book value",
+    "Expensive Valuation vs Growth (PEG: 3.34x)",
+    "Stock is trading at 10.4 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Company has high debtors of 724 days."
   ]

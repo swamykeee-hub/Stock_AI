@@ -7,25 +7,25 @@
   "inflection_score": 6.7,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "7900",
-    "current_price": "962",
-    "stock_pe": "43.7",
+    "market_cap_cr": "7840",
+    "current_price": "955",
+    "stock_pe": "43.4",
     "book_value": "159",
     "dividend_yield_pct": "0.06",
     "roce_pct": "21",
     "roe_pct": "15.6",
     "debt_to_equity": "0.21",
     "face_value": "4",
-    "pb_ratio": "6.05",
-    "market_cap_num": 7900.0,
-    "current_price_num": 962.0,
-    "pe_num": 43.7,
+    "pb_ratio": "6.01",
+    "market_cap_num": 7840.0,
+    "current_price_num": 955.0,
+    "pe_num": 43.4,
     "book_value_num": 159.0,
     "roce_num": 21.0,
     "roe_num": 15.6,
-    "pb_num": 6.05,
-    "peg_ratio": "1.62",
-    "peg_num": 1.62
+    "pb_num": 6.01,
+    "peg_ratio": "1.61",
+    "peg_num": 1.61
   },
   "ranges": {
     "sales_cagr_3y": 28.0,
@@ -88,7 +88,7 @@
     "Fortress Balance Sheet (D/E: 0.21x)",
     "Cash Generative Profits (CFO/EBITDA: 46%)",
     "Multi-Year Profit Compounding (3Y CAGR: +39%)",
-    "Reasonable GARP Multiple (PEG: 1.62x)"
+    "Reasonable GARP Multiple (PEG: 1.61x)"
   ],
   "red_flags": [
     "Company has a low return on equity of 13.2% over last 3 years.",

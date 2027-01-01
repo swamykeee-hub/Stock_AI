@@ -1,26 +1,6 @@
 {
-  "timestamp": "2026-12-31 18:06:25",
+  "timestamp": "2027-01-01 08:53:29",
   "dividends": [
-    {
-      "stock_name": "Rail Vikas",
-      "symbol": "RVNL",
-      "event_type": "Dividend - Interim",
-      "ex_date": "31/12/2026",
-      "dividend_amount": "\u20b91.00",
-      "cmp": "\u20b9173.90",
-      "estimated_yield": "0.58%",
-      "announcement_date": "24/12/2026"
-    },
-    {
-      "stock_name": "Ircon Internati",
-      "symbol": "IRCON",
-      "event_type": "Dividend - Interim",
-      "ex_date": "31/12/2026",
-      "dividend_amount": "\u20b92.00",
-      "cmp": "\u20b9101.46",
-      "estimated_yield": "1.97%",
-      "announcement_date": "24/12/2026"
-    },
     {
       "stock_name": "IRCTC",
       "symbol": "IRCTC",
@@ -54,39 +34,31 @@
   ],
   "earnings": [
     {
-      "date": "31 Dec",
-      "stock_name": "TMC Transformers India",
-      "symbol": "TTI02",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9788.20",
-      "market_cap": "\u20b96260.54 Cr"
+      "date": "1 Jan",
+      "stock_name": "HEG Advanced Materials",
+      "symbol": "HEGAM",
+      "result_type": "Q3 FY26-27",
+      "ltp": "\u20b9331.45",
+      "market_cap": "\u20b910931.18 Cr"
     },
     {
-      "date": "31 Dec",
-      "stock_name": "ELITECON INTERNATIONAL",
-      "symbol": "KJA",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b93.75",
-      "market_cap": "\u20b9599.44 Cr"
-    },
-    {
-      "date": "31 Dec",
-      "stock_name": "SRG Housing Finance",
-      "symbol": "SHF02",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b978.84",
-      "market_cap": "\u20b9123.84 Cr"
-    },
-    {
-      "date": "31 Dec",
-      "stock_name": "EYANTRA VENTURES",
-      "symbol": "PCL",
-      "result_type": "Q2 FY26-27",
-      "ltp": "\u20b9451.00",
-      "market_cap": "\u20b990.51 Cr"
+      "date": "1 Jan",
+      "stock_name": "Meta Tech Ventures",
+      "symbol": "MTVL",
+      "result_type": "Q3 FY26-27",
+      "ltp": "\u20b960.65",
+      "market_cap": "\u20b948.24 Cr"
     }
   ],
   "splits_and_actions": [
+    {
+      "stock_name": "Sheetal Cool Pr",
+      "symbol": "SCP02",
+      "action_type": "Stock Split",
+      "ex_date": "07/01/2027",
+      "ratio": "10:5",
+      "announcement_date": "12/11/2026"
+    },
     {
       "stock_name": "Stylam Ind",
       "symbol": "STYLAMIND",
@@ -104,5 +76,5 @@
       "announcement_date": "29/10/2026"
     }
   ],
-  "total_events": 11
+  "total_events": 8
 }

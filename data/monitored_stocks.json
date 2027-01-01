@@ -73,12 +73,12 @@
     "name": "Rubicon Research Ltd.",
     "sector": "Healthcare",
     "setup_type": "Auto-Promoted Laurus-Type Inflection",
-    "monitoring_status": "Auto-Discovered Entry (\u20b92031.71 \u2014 \u20b92139.24)",
+    "monitoring_status": "Auto-Discovered Entry (\u20b92022.64 \u2014 \u20b92139.24)",
     "entry_trigger": 2128.6,
-    "target_3m": 2396.53,
+    "target_3m": 2384.03,
     "target_1y": 2809.75,
-    "stop_loss": 1868.81,
-    "risk_reward": "1:1.03",
+    "stop_loss": 1859.51,
+    "risk_reward": "1:0.95",
     "cio_conviction": 9.3,
     "conviction_source": "Auto-Promoted Discovery",
     "auto_promoted": true,
@@ -89,7 +89,7 @@
       "Cash Generative Profits (CFO/EBITDA: 78%)"
     ],
     "cmp": 2128.6,
-    "day_change_pct": -0.8
+    "day_change_pct": 3.09
   },
   {
     "symbol": "BSE",
@@ -457,7 +457,7 @@
       "Alternative Investment Fund (AIF) administration fees growth"
     ],
     "cmp": 995.0,
-    "day_change_pct": -0.52,
+    "day_change_pct": 0.93,
     "baseline_conviction": 7.2,
     "conviction_source": "Live Auto-Synced"
   },
@@ -480,7 +480,7 @@
       "North America and Europe supply agreement expansions"
     ],
     "cmp": 1034.0,
-    "day_change_pct": 0.0,
+    "day_change_pct": 2.38,
     "baseline_conviction": 6.8,
     "conviction_source": "Live Auto-Synced"
   }

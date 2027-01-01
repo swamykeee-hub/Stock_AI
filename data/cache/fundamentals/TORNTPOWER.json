@@ -7,25 +7,25 @@
   "inflection_score": 6.5,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "61073",
-    "current_price": "1212",
-    "stock_pe": "25.4",
+    "market_cap_cr": "63215",
+    "current_price": "1254",
+    "stock_pe": "26.3",
     "book_value": "398",
-    "dividend_yield_pct": "1.65",
+    "dividend_yield_pct": "1.59",
     "roce_pct": "15.4",
     "roe_pct": "13.7",
     "debt_to_equity": "0.62",
     "face_value": "10",
-    "pb_ratio": "3.05",
-    "market_cap_num": 61073.0,
-    "current_price_num": 1212.0,
-    "pe_num": 25.4,
+    "pb_ratio": "3.15",
+    "market_cap_num": 63215.0,
+    "current_price_num": 1254.0,
+    "pe_num": 26.3,
     "book_value_num": 398.0,
     "roce_num": 15.4,
     "roe_num": 13.7,
-    "pb_num": 3.05,
-    "peg_ratio": "3.63",
-    "peg_num": 3.63
+    "pb_num": 3.15,
+    "peg_ratio": "3.76",
+    "peg_num": 3.76
   },
   "ranges": {
     "sales_cagr_3y": 5.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": -17.0,
     "roe_3y": 16.0,
     "roe_5y": 15.0,
-    "price_cagr_3y": 9.0,
-    "price_cagr_5y": 17.0
+    "price_cagr_3y": 10.0,
+    "price_cagr_5y": 18.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 7.0,
@@ -90,6 +90,6 @@
     "Company has been maintaining a healthy dividend payout of 38.5%"
   ],
   "red_flags": [
-    "Expensive Valuation vs Growth (PEG: 3.63x)"
+    "Expensive Valuation vs Growth (PEG: 3.76x)"
   ]
 }
