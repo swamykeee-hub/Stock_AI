@@ -7,25 +7,25 @@
   "inflection_score": 9.1,
   "valuation_score": 5.0,
   "metrics": {
-    "market_cap_cr": "180126",
-    "current_price": "3378",
-    "stock_pe": "94",
+    "market_cap_cr": "182525",
+    "current_price": "3423",
+    "stock_pe": "95.3",
     "book_value": "146",
     "dividend_yield_pct": "0.12",
     "roce_pct": "28.3",
     "roe_pct": "27.7",
     "debt_to_equity": "0.30",
     "face_value": "1",
-    "pb_ratio": "23.14",
-    "market_cap_num": 180126.0,
-    "current_price_num": 3378.0,
-    "pe_num": 94.0,
+    "pb_ratio": "23.45",
+    "market_cap_num": 182525.0,
+    "current_price_num": 3423.0,
+    "pe_num": 95.3,
     "book_value_num": 146.0,
     "roce_num": 28.3,
     "roe_num": 27.7,
-    "pb_num": 23.14,
-    "peg_ratio": "3.69",
-    "peg_num": 3.69
+    "pb_num": 23.45,
+    "peg_ratio": "3.74",
+    "peg_num": 3.74
   },
   "ranges": {
     "sales_cagr_3y": 35.0,
@@ -91,6 +91,6 @@
     "Smart Money Accumulation (FII+DII +2.0% over 4Q)"
   ],
   "red_flags": [
-    "Stock is trading at 23.2 times its book value"
+    "Stock is trading at 23.5 times its book value"
   ]
 }

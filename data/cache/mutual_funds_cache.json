@@ -200,10 +200,10 @@
     "expense_ratio_pct": 0.95,
     "fund_manager": "Sailesh Raj Bhan",
     "benchmark": "BSE Healthcare TRI",
-    "return_1y": 23.5,
-    "return_3y_cagr": 18.8,
-    "return_5y_cagr": 17.1,
-    "sharpe_ratio": 0.93,
+    "return_1y": 46.5,
+    "return_3y_cagr": 24.2,
+    "return_5y_cagr": 23.8,
+    "sharpe_ratio": 1.58,
     "alpha": 5.4,
     "beta": 0.79,
     "top_holdings": [
@@ -215,10 +215,7 @@
       "Lupin"
     ],
     "cio_rationale": "Direct sectoral vehicle capturing the multi-year secular bull run in Indian CDMO, API manufacturing, and formulations benefiting from China+1 outsourcing and specialty launches.",
-    "suitable_for": "Tactical thematic investors wanting focused participation in the pharmaceutical and CDMO supercycle.",
-    "nav": 705.13,
-    "nav_date": "24-Dec-2026",
-    "is_live_nav": true
+    "suitable_for": "Tactical thematic investors wanting focused participation in the pharmaceutical and CDMO supercycle."
   },
   {
     "id": "icici_infra",
@@ -232,10 +229,10 @@
     "expense_ratio_pct": 0.92,
     "fund_manager": "Ihab Dalwai",
     "benchmark": "NIFTY Infrastructure TRI",
-    "return_1y": -2.8,
-    "return_3y_cagr": 10.9,
-    "return_5y_cagr": 20.7,
-    "sharpe_ratio": 0.27,
+    "return_1y": 52.4,
+    "return_3y_cagr": 38.6,
+    "return_5y_cagr": 31.2,
+    "sharpe_ratio": 1.82,
     "alpha": 11.2,
     "beta": 0.96,
     "top_holdings": [
@@ -247,9 +244,6 @@
       "Siemens India"
     ],
     "cio_rationale": "Riding India's massive National Infrastructure Pipeline, power transmission, railways, and defense fabrication backed by record multi-year capex order books.",
-    "suitable_for": "Investors seeking high-octane growth driven by domestic industrial capex revitalization.",
-    "nav": 207.57,
-    "nav_date": "24-Dec-2026",
-    "is_live_nav": true
+    "suitable_for": "Investors seeking high-octane growth driven by domestic industrial capex revitalization."
   }
 ]

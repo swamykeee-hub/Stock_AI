@@ -7,25 +7,25 @@
   "inflection_score": 4.0,
   "valuation_score": 6.8,
   "metrics": {
-    "market_cap_cr": "27968",
-    "current_price": "1230",
-    "stock_pe": "90.6",
+    "market_cap_cr": "27489",
+    "current_price": "1209",
+    "stock_pe": "89",
     "book_value": "94",
     "dividend_yield_pct": "0",
     "roce_pct": "21.3",
     "roe_pct": "18.2",
     "debt_to_equity": "0.44",
     "face_value": "2",
-    "pb_ratio": "13.09",
-    "market_cap_num": 27968.0,
-    "current_price_num": 1230.0,
-    "pe_num": 90.6,
+    "pb_ratio": "12.86",
+    "market_cap_num": 27489.0,
+    "current_price_num": 1209.0,
+    "pe_num": 89.0,
     "book_value_num": 94.0,
     "roce_num": 21.3,
     "roe_num": 18.2,
-    "pb_num": 13.09,
-    "peg_ratio": "1.39",
-    "peg_num": 1.39
+    "pb_num": 12.86,
+    "peg_ratio": "1.37",
+    "peg_num": 1.37
   },
   "ranges": {
     "sales_cagr_3y": 31.0,
@@ -86,7 +86,7 @@
   "strengths": [
     "Strong Capital Return (ROCE: 21.3%)",
     "Multi-Year Profit Compounding (3Y CAGR: +157%)",
-    "Reasonable GARP Multiple (PEG: 1.39x)",
+    "Reasonable GARP Multiple (PEG: 1.37x)",
     "Company has delivered good profit growth of 44.7% CAGR over last 5 years"
   ],
   "red_flags": [

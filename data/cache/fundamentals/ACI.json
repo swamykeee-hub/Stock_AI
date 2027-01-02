@@ -7,25 +7,25 @@
   "inflection_score": 2.9,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "6767",
-    "current_price": "548",
-    "stock_pe": "67.8",
+    "market_cap_cr": "6746",
+    "current_price": "546",
+    "stock_pe": "67.6",
     "book_value": "159",
     "dividend_yield_pct": "0.46",
     "roce_pct": "7.41",
     "roe_pct": "5.42",
     "debt_to_equity": "0.28",
     "face_value": "2",
-    "pb_ratio": "3.45",
-    "market_cap_num": 6767.0,
-    "current_price_num": 548.0,
-    "pe_num": 67.8,
+    "pb_ratio": "3.43",
+    "market_cap_num": 6746.0,
+    "current_price_num": 546.0,
+    "pe_num": 67.6,
     "book_value_num": 159.0,
     "roce_num": 7.41,
     "roe_num": 5.42,
-    "pb_num": 3.45,
-    "peg_ratio": "9.83",
-    "peg_num": 9.83
+    "pb_num": 3.43,
+    "peg_ratio": "9.80",
+    "peg_num": 9.8
   },
   "ranges": {
     "sales_cagr_3y": -9.0,
@@ -92,6 +92,6 @@
     "Sub-par ROCE (7.4%)",
     "Operating Margin Compression (-300 bps YoY)",
     "Institutional Distribution (FII+DII -4.9% over 4Q)",
-    "Expensive Valuation vs Growth (PEG: 9.83x)"
+    "Expensive Valuation vs Growth (PEG: 9.80x)"
   ]
 }

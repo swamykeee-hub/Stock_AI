@@ -1,16 +1,6 @@
 {
-  "timestamp": "2027-01-01 18:07:35",
+  "timestamp": "2027-01-02 08:57:01",
   "dividends": [
-    {
-      "stock_name": "IRCTC",
-      "symbol": "IRCTC",
-      "event_type": "Dividend - Interim",
-      "ex_date": "01/01/2027",
-      "dividend_amount": "\u20b96.00",
-      "cmp": "\u20b9426.95",
-      "estimated_yield": "1.41%",
-      "announcement_date": "21/12/2026"
-    },
     {
       "stock_name": "SHUKRA MEDTECH",
       "symbol": "RP13",
@@ -34,20 +24,20 @@
   ],
   "earnings": [
     {
-      "date": "1 Jan",
-      "stock_name": "HEG Advanced Materials",
-      "symbol": "HEGAM",
+      "date": "2 Jan",
+      "stock_name": "Gujarat Victory Forgings",
+      "symbol": "GVFL",
       "result_type": "Q3 FY26-27",
-      "ltp": "\u20b9309.90",
-      "market_cap": "\u20b910220.47 Cr"
+      "ltp": "\u20b9167.75",
+      "market_cap": "\u20b91240.47 Cr"
     },
     {
-      "date": "1 Jan",
-      "stock_name": "Meta Tech Ventures",
-      "symbol": "MTVL",
+      "date": "2 Jan",
+      "stock_name": "Shreyas Fabtech",
+      "symbol": "SFL14",
       "result_type": "Q3 FY26-27",
-      "ltp": "\u20b959.00",
-      "market_cap": "\u20b946.93 Cr"
+      "ltp": "\u20b982.10",
+      "market_cap": "\u20b9169.25 Cr"
     }
   ],
   "splits_and_actions": [
@@ -76,5 +66,5 @@
       "announcement_date": "29/10/2026"
     }
   ],
-  "total_events": 8
+  "total_events": 7
 }

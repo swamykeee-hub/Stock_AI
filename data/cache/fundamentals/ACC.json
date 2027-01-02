@@ -7,25 +7,25 @@
   "inflection_score": 2.8,
   "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "19440",
-    "current_price": "1035",
-    "stock_pe": "21.2",
+    "market_cap_cr": "19643",
+    "current_price": "1046",
+    "stock_pe": "21.4",
     "book_value": "1101",
     "dividend_yield_pct": "0.72",
     "roce_pct": "11.2",
     "roe_pct": "10.9",
     "debt_to_equity": "0.02",
     "face_value": "10",
-    "pb_ratio": "0.94",
-    "market_cap_num": 19440.0,
-    "current_price_num": 1035.0,
-    "pe_num": 21.2,
+    "pb_ratio": "0.95",
+    "market_cap_num": 19643.0,
+    "current_price_num": 1046.0,
+    "pe_num": 21.4,
     "book_value_num": 1101.0,
     "roce_num": 11.2,
     "roe_num": 10.9,
-    "pb_num": 0.94,
-    "peg_ratio": "0.50",
-    "peg_num": 0.5
+    "pb_num": 0.95,
+    "peg_ratio": "0.51",
+    "peg_num": 0.51
   },
   "ranges": {
     "sales_cagr_3y": 13.0,
@@ -86,9 +86,9 @@
   "strengths": [
     "Fortress Balance Sheet (D/E: 0.02x)",
     "Multi-Year Profit Compounding (3Y CAGR: +42%)",
-    "Deep GARP Value (PEG: 0.50x)",
+    "Deep GARP Value (PEG: 0.51x)",
     "Company is almost debt free.",
-    "Stock is trading at 0.94 times its book value"
+    "Stock is trading at 0.95 times its book value"
   ],
   "red_flags": [
     "Working Capital Stretch (Debtor Days +34d)",

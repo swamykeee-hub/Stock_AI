@@ -7,25 +7,25 @@
   "inflection_score": 4.7,
   "valuation_score": 3.2,
   "metrics": {
-    "market_cap_cr": "21531",
-    "current_price": "6100",
-    "stock_pe": "128",
+    "market_cap_cr": "21382",
+    "current_price": "6058",
+    "stock_pe": "127",
     "book_value": "1238",
     "dividend_yield_pct": "0",
     "roce_pct": "10.3",
     "roe_pct": "5.99",
     "debt_to_equity": "1.08",
     "face_value": "10",
-    "pb_ratio": "4.93",
-    "market_cap_num": 21531.0,
-    "current_price_num": 6100.0,
-    "pe_num": 128.0,
+    "pb_ratio": "4.89",
+    "market_cap_num": 21382.0,
+    "current_price_num": 6058.0,
+    "pe_num": 127.0,
     "book_value_num": 1238.0,
     "roce_num": 10.3,
     "roe_num": 5.99,
-    "pb_num": 4.93,
-    "peg_ratio": "16.00",
-    "peg_num": 16.0
+    "pb_num": 4.89,
+    "peg_ratio": "15.88",
+    "peg_num": 15.88
   },
   "ranges": {
     "sales_cagr_3y": 21.0,
@@ -91,6 +91,6 @@
     "Elevated Leverage (D/E: 1.08x)",
     "High Non-Core Other Income (35% of PAT)",
     "Quarterly Earnings Contraction (-106.2% YoY)",
-    "Expensive Valuation vs Growth (PEG: 16.00x)"
+    "Expensive Valuation vs Growth (PEG: 15.88x)"
   ]
 }
