@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02 08:56:55",
+  "timestamp": "2027-01-02 09:23:15",
   "fii_dii_latest": {
     "date": "2027-01-01",
     "formatted_date": "Fri 01 Jan, 2027",
@@ -179,13 +179,13 @@
     }
   ],
   "derivatives": {
-    "pcr": 0.0,
-    "total_call_oi": 0,
-    "total_put_oi": 0,
-    "max_pain_strike": 19850.0,
+    "pcr": 0.79,
+    "total_call_oi": 3174442,
+    "total_put_oi": 2509295,
+    "max_pain_strike": 25300.0,
     "status": "LIVE"
   },
-  "smart_money_sentiment": "OVERSOLD_BOUNCE",
-  "sentiment_badge": "\ud83d\udfe1 OVERSOLD / REVERSAL WATCH",
-  "sentiment_rationale": "Nifty PCR is deeply oversold at 0.0. Call heavy positioning historically leads to sharp short-covering rallies once support holds."
+  "smart_money_sentiment": "BALANCED",
+  "sentiment_badge": "\ud83d\udd35 BALANCED / RANGE-BOUND",
+  "sentiment_rationale": "Nifty PCR is balanced at 0.79 around Max Pain strike (25300.0). Institutions active with FII -683.65 Cr and DII -1,215.61 Cr."
 }

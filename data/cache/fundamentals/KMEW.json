@@ -2,30 +2,30 @@
   "schema_version": 4,
   "data_source": "screener.in",
   "is_consolidated": true,
-  "score": 8.6,
+  "score": 8.8,
   "quality_score": 9.1,
   "inflection_score": 9.0,
-  "valuation_score": 6.8,
+  "valuation_score": 8.0,
   "metrics": {
-    "market_cap_cr": "9136",
-    "current_price": "720",
-    "stock_pe": "66.4",
+    "market_cap_cr": "8552",
+    "current_price": "674",
+    "stock_pe": "62.2",
     "book_value": "63.8",
     "dividend_yield_pct": "0",
     "roce_pct": "16.3",
     "roe_pct": "20",
     "debt_to_equity": "0.34",
     "face_value": "1",
-    "pb_ratio": "11.29",
-    "market_cap_num": 9136.0,
-    "current_price_num": 720.0,
-    "pe_num": 66.4,
+    "pb_ratio": "10.56",
+    "market_cap_num": 8552.0,
+    "current_price_num": 674.0,
+    "pe_num": 62.2,
     "book_value_num": 63.8,
     "roce_num": 16.3,
     "roe_num": 20.0,
-    "pb_num": 11.29,
-    "peg_ratio": "1.02",
-    "peg_num": 1.02
+    "pb_num": 10.56,
+    "peg_ratio": "0.96",
+    "peg_num": 0.96
   },
   "ranges": {
     "sales_cagr_3y": 8.0,
@@ -36,8 +36,8 @@
     "profit_growth_ttm": 179.0,
     "roe_3y": 22.0,
     "roe_5y": 26.0,
-    "price_cagr_3y": 69.0,
-    "price_cagr_5y": 119.0
+    "price_cagr_3y": 63.0,
+    "price_cagr_5y": 114.0
   },
   "inflection": {
     "qtr_sales_yoy_pct": 41.0,
@@ -91,7 +91,7 @@
     "Smart Money Accumulation (FII+DII +15.6% over 4Q)"
   ],
   "red_flags": [
-    "Stock is trading at 11.3 times its book value",
+    "Stock is trading at 10.6 times its book value",
     "Though the company is reporting repeated profits, it is not paying out dividend",
     "Promoter holding has decreased over last quarter: -1.26%",
     "Tax rate seems low"
